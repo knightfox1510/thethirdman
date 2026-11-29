@@ -1072,6 +1072,26 @@
    "status": "Ready",
    "link": "",
    "notes": "Built 27 Nov 2026 (v2, hype VO); on Drive; post only after MI announce"
+  },
+  {
+   "id": 10,
+   "date": "2026-11-29",
+   "platform": "YouTube Short",
+   "series": "02 The Replay Room",
+   "content": "Jurel: 88 From 116 for 6 | India vs New Zealand 2nd Test Day 3",
+   "status": "Posted",
+   "link": "https://youtu.be/ytmqkf9nh3c",
+   "notes": "Uploaded 29 Nov (private until published in Studio; ElevenLabs narration); on Drive"
+  },
+  {
+   "id": 11,
+   "date": "2026-11-29",
+   "platform": "Instagram Reel",
+   "series": "02 The Replay Room",
+   "content": "Jurel: 88 From 116 for 6 | India vs New Zealand 2nd Test Day 3 (IG)",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 29 Nov; on Drive; post by hand"
   }
  ]
 }
