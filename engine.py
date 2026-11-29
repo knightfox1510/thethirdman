@@ -335,9 +335,10 @@ def sc_timeline(c, g, t, D, s):
             p = eback(prog(t, st, st + .5)); a = clamp(prog(t, st, st + .3))
             hl = e.get("hl"); cc = C(e.get("c", "gold" if hl else "ink"))
             c.drawCircle(lx, y, (18 if hl else 13) * clamp(p, 0, 1.2), paint(cc, a))
-            text(c, e["y"], lx + 50, y + 18, 58 if hl else 50, "bebas", cc if hl else INK, a)
-            for j, l in enumerate(wrap(e["t"], g.x1 - lx - 220, 26, "interSB")[:2]):
-                text(c, l, lx + 200, y + 4 + j * 32, 26, "interSB", MUTED, a)
+            fs = 58 if hl else 50; text(c, e["y"], lx + 50, y + 18, fs, "bebas", cc if hl else INK, a)
+            dx = lx + 50 + max(twidth(e["y"], fs, "bebas"), 120) + 44                 # the detail starts after the label (a wide label such as "DAY 3" used to touch it)
+            for j, l in enumerate(wrap(e["t"], g.x1 - dx - 10, 26, "interSB")[:3]):
+                text(c, l, dx, y + 4 + j * 32, 26, "interSB", MUTED, a)
 
 
 def sc_stats(c, g, t, D, s):
