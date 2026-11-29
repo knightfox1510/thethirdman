@@ -17,6 +17,9 @@
     ? (location.pathname.split("/").filter(Boolean)[3] || "home")
     : ((location.pathname.match(/^\/([a-z-]+)\//) || [])[1] || "home");
   const KEY = "ttm_capture_" + SITE + "_" + matchId;
+  // Safety switches (1.9.1): add  ttm=off  to the page address (e.g. ...?ttm=off) to keep the panel off that page, or  ttm=reset  to wipe everything the extension stored and stay off. For when a page freezes on load.
+  if (/[?&#]ttm=off/.test(location.href)) return;
+  if (/[?&#]ttm=reset/.test(location.href)) { try { chrome.storage.local.clear(); indexedDB.deleteDatabase("ttm_capture"); sessionStorage.clear(); } catch (e) {} return; }
 
   // The capture is kept in IndexedDB, not sessionStorage: sessionStorage holds ~5 MB and its setItem failed silently once the scorecard / playing-XI pages and every API response
   // had been stored, so the commentary was lost on the next page load ("SAVED match: 0 balls"). IndexedDB has a far larger quota and stores the object as it is.
@@ -37,8 +40,17 @@
   let ready = false, dirty = false, saving = null; const pending = [];
   const flush = async () => { if (!dirty && !saving) return; while (saving) await saving; if (!dirty) return; dirty = false; saving = kvPut(KEY, store).finally(() => { saving = null; }); await saving; };
   const save = () => { dirty = true; };                                       // cheap: the actual write is debounced (below) and awaited by flush() before any navigation / download
-  setInterval(() => { if (dirty) flush(); }, 2000);
+  setInterval(() => { if (dirty && !document.hidden) flush(); }, 8000);                // every 8 s (was 2 s): a live match page rewrote the whole capture twice a second
   window.addEventListener("pagehide", () => { if (dirty) flush(); });
+
+  // Every JSON response the page loads is kept, but a live match polls the same endpoints all match long: skip exact repeats (same URL and same size), skip huge bodies, keep at most 400 entries (the oldest repeats go first).
+  const MAX_API = 400, MAX_BODY = 6_000_000, seen = new Set();
+  const pushApi = (url, body) => {
+    let len = 0; try { len = JSON.stringify(body).length; } catch (e) { return; }
+    const sig = url + "|" + len; if (seen.has(sig)) return; seen.add(sig);
+    if (len <= MAX_BODY) store.api.push({ url, at: new Date().toISOString(), body });
+    if (store.api.length > MAX_API) { const cnt = {}; for (const a of store.api) cnt[a.url] = (cnt[a.url] || 0) + 1; const i = store.api.findIndex((a) => cnt[a.url] > 1); store.api.splice(i >= 0 ? i : 0, 1); }
+  };
 
   // Ball-by-ball items can arrive in several responses; keep them unique.
   const harvest = (o, depth = 0) => {
@@ -77,8 +89,8 @@
     const d = ev.data;
     if (ev.source !== window || !d || !d.__ttm) return;
     if (!/cricinfo\.com|cricbuzz\.com/.test(new URL(d.url, location.href).hostname)) return;
-    if (!ready) { pending.push(d); return; }
-    store.api.push({ url: d.url, at: new Date().toISOString(), body: d.body });
+    if (!ready) { if (pending.length < 60) pending.push(d); return; }
+    pushApi(d.url, d.body);
     { const m = /inningNumber=(\d+)/.exec(d.url || ""); if (m) { store.reqInnings = store.reqInnings || []; if (!store.reqInnings.includes(+m[1])) store.reqInnings.push(+m[1]); } }   // which innings the page itself asked for
     harvest(d.body); save(); render();
   });
@@ -308,13 +320,16 @@
   const start = () => { document.body.appendChild(box); let c = true; try { c = localStorage.getItem("ttm_manual_collapsed") !== "0"; } catch (e) {} collapse(c); grabNext(); save(); render(); };
   const boot = async () => {
     let old = null; try { old = JSON.parse(sessionStorage.getItem(KEY)); } catch (e) {}                         // a capture started by the previous version of this panel
-    const stored = await kvGet(KEY); if (stored) store = stored; else if (old) store = old;
+    let big = 0; try { big = await new Promise((res) => chrome.storage.local.getBytesInUse(KEY, (n) => res(n || 0))); } catch (e) {}
+    if (big > 40_000_000) { await kvDel(KEY); lastErr = "an oversized stored capture (" + Math.round(big / 1e6) + " MB) was discarded to stop the page freezing"; try { console.warn("[ttm] " + lastErr); } catch (e) {} }      // loading it is what froze the browser
+    const stored = big > 40_000_000 ? null : await kvGet(KEY); if (stored) store = stored; else if (old) store = old;
+    if (store.api && store.api.length > MAX_API) store.api = store.api.slice(-MAX_API);
     store.comments = store.comments || {}; store.pages = store.pages || {}; store.api = store.api || [];
     delete store.pages[matchSlug]; delete store.pages[matchSlug + "_text"];                                       // left behind by the old tab-naming bug (every tab shared this key)
-    ready = true; for (const d of pending.splice(0)) { store.api.push({ url: d.url, at: new Date().toISOString(), body: d.body }); harvest(d.body); }
+    ready = true; for (const d of pending.splice(0)) { pushApi(d.url, d.body); harvest(d.body); }
     // direct.js (optional) stores what it fetches through these; they add to the capture exactly as the page's own requests and tab loads do
     const put = (tab, data) => { store.pages[tab] = data; harvest(data); save(); render(); };
-    const addApi = (url, body) => { store.api.push({ url, at: new Date().toISOString(), body }); { const m = /inningNumber=(\d+)/.exec(url || ""); if (m) { store.reqInnings = store.reqInnings || []; if (!store.reqInnings.includes(+m[1])) store.reqInnings.push(+m[1]); } } harvest(body); save(); render(); };
+    const addApi = (url, body) => { pushApi(url, body); { const m = /inningNumber=(\d+)/.exec(url || ""); if (m) { store.reqInnings = store.reqInnings || []; if (!store.reqInnings.includes(+m[1])) store.reqInnings.push(+m[1]); } } harvest(body); save(); render(); };
     const apiHost = () => { const u = (store.api.map((a) => a.url).find((x) => /\/\/hs-consumer-api\./.test(x || "")) || ""); const m = u.match(/^https:\/\/[^/]+/); return m ? m[0] : ""; };
     const check = () => { const d = pageData(), inn = (d && d.content && d.content.innings) || [], got = {};     // per innings: legal balls the scorecard says were bowled vs balls we hold (wides / no-balls are extra items)
       for (const c of Object.values(store.comments)) { const n = c.inningNumber ?? c.inning; if (n != null && !c.wides && !c.noballs) got[n] = (got[n] || 0) + 1; }

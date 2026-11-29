@@ -5,7 +5,7 @@
     if (!body || typeof body !== "object") return;
     window.postMessage({ __ttm: true, url: String(url), body }, "*");
   };
-  const wanted = (url) => /api|consumer|comments|scorecard|statistics|match/i.test(String(url));
+  const wanted = (url) => /api|consumer|comments|scorecard|statistics|match/i.test(String(url)) && !/doubleclick|googl|analytics|adsystem|adservice|taboola|outbrain|segment|sentry|datadog|newrelic|tracking|pixel|beacon|telemetry|omtrdc|chartbeat|amazon-adsystem|facebook|twitter/i.test(String(url));
 
   const origFetch = window.fetch;
   window.fetch = async function (...args) {
@@ -13,7 +13,7 @@
     try {
       const url = (args[0] && args[0].url) || args[0];
       const ct = res.headers.get("content-type") || "";
-      if (wanted(url) && ct.includes("json")) res.clone().json().then((b) => send(url, b)).catch(() => {});
+      if (wanted(url) && ct.includes("json") && !(+res.headers.get("content-length") > 8e6)) res.clone().json().then((b) => send(url, b)).catch(() => {});
     } catch (e) {}
     return res;
   };
