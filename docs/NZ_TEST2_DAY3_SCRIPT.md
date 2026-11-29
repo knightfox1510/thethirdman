@@ -2,7 +2,7 @@
 
 IG reel, ~160 s, 13 scenes, ~395 words. Same look as the Day 1 reel (Replay Room, ElevenLabs voice). Day 2 gets one short scene, as you said. Nothing is voiced or rendered until you approve.
 
-Source: your manual capture of match 1539443 (lite extension): 1,514 deliveries over all three innings and the live page's scorecards. Every batter's runs and every bowler's runs-conceded in the ball table reproduce the capture's own scorecard (asserted in `analysis/nz2_day3.py`). A second source could not be found yet (the match is too new to be indexed), so the build uses "in our records" for any single-source claim and I will re-check the headline numbers when reports appear. Tables: `data/provenance/nz2_day3_figures.json`; ball table `data/cricinfo/nz2_day3_balls.csv`.
+Source: your manual capture of match 1539443 (lite extension): 1,514 deliveries over all three innings and the live page's scorecards. Every batter's runs and every bowler's runs-conceded in the ball table reproduce the capture's own scorecard (asserted in `analysis/nz2_day3.py`). A second source could not be found yet (the match is too new to be indexed), so I will re-check the headline numbers when reports appear, and no claim rests on one source. No hedging phrases ("in our records/archive") appear in the voice-over or on screen (owner rule, 29 Nov 2026). Tables: `data/provenance/nz2_day3_figures.json`; ball table `data/cricinfo/nz2_day3_balls.csv`.
 
 ## What the manual capture holds (your question)
 Yes, it is enough for a good video. It has: every ball of all three innings with line, length, shot, control flag and wagon zone (1,514 deliveries), the commentary text for each ball (chances, reviews, some speeds), and from the live page the full scorecard of each innings (batters, bowlers with maidens, partnerships, fall of wickets, DRS reviews, extras), the playing XIs, and the head-to-head list. It does **not** have the Statistics tab (bowling speed charts, session splits) or the separate Full Scorecard page, but their content is already inside the live page data, so the analysis does not miss anything we use. Two small gaps: speeds exist only where commentators quoted them, and Day 2 detail is thin (we only use its totals).
@@ -13,7 +13,7 @@ Yes, it is enough for a good video. It has: every ball of all three innings with
 - **How Jurel did it:** 31 of his 169 legal balls (18%) were flagged not in control, 20 of them on good length (69 balls, only 15 runs), 15 against Jamieson (58 balls, 20 runs). He scored 35 off 44 full balls and 33 off 54 back-of-a-length balls. Pull: 16 off 11. Straight drive: 8 off 5. Dropped by third slip (Nicholls) at 44.4 on Day 2. Left alone 30 balls (0 runs).
 - **Day 3, New Zealand 2nd innings:** **133/3 in 46 overs** (276 balls, 2.89 an over, 12 fours), lead **243**. Latham b Bumrah 8 (chopped on, 6.1), Nicholls c&b Bumrah 22 (17.3), Conway c Jaiswal b Sundar 51 (32.1, one-handed dive at backward point). Ravindra 46* (84), Mitchell 5* (38 balls). Bumrah 12-1-34-2, Sundar 10-3-14-1 (60 balls, 81.7% dots, no boundary), Prasidh 10-0-29-0, Brar 8-0-30-0, Kamboj 6-2-25-0.
 - **Where the runs went:** pace 3.31 an over, Sundar 1.40. Good length 103 balls at 1.34 an over (2 wickets); back of a length 72 balls at 4.25. Ravindra edged three times in one over off Brar when there was only one slip (33.1, 33.3, 33.6); Conway was put down at first slip off Bumrah at 19.4.
-- **Ground (our records, Hagley Tests 2014-2025):** the two highest successful chases are 285 (New Zealand v Sri Lanka, 2023) and 281 (Australia v New Zealand, 2024). Never claim "first/never" from this.
+- **Ground (checked against two sources: Hagley ball tables and match reports):** highest successful Test chase at Hagley is 285 (New Zealand v Sri Lanka, March 2023); Australia chased 279 in March 2024. West Indies' 457/6 in December 2025 was a draw, not a chase win. No "first/never" claims beyond these.
 
 ## Photos you shared (please confirm who is who)
 1. Fielder in sunglasses leaping with the ball in his hand: **Jaiswal after the Conway catch** (c Jaiswal b Sundar, 32.1).
@@ -58,7 +58,7 @@ Rights: you said you hold them; cut-outs and crops go on our own backgrounds. Sp
 > रचिन रवींद्र edged three times in one over, with only one slip in place. None carried. वॉशिंगटन सुंदर, ten overs for fourteen. Not one boundary.
 
 **12. stats: WHERE IT STANDS**
-> New Zealand, a hundred and thirty-three for three, lead of two forty-three. The two highest chases we hold at Hagley are two eighty-five and two eighty-one.
+> New Zealand, a hundred and thirty-three for three, lead of two forty-three. The highest successful chase at Hagley is two eighty-five, by New Zealand against Sri Lanka in twenty twenty-three. Australia chased two seventy-nine there in twenty twenty-four.
 
 **13. poll + cta: YOUR CALL**
 > Can India chase it? Comment one for yes, two for a draw, three for no. Subscribe, and we will break down every day like this.

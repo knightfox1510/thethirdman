@@ -4,7 +4,7 @@ Rules (agreed with the channel owner):
   1. Every subcontinent player name - first and last - and Indian place names are written in Devanagari.
   2. "U19" / "U-19" / "U 19" is read as "Under nineteen" (the screen may still show U19).
   3. No digits in narration: years and numbers are spelled out in words."""
-import json, os, re, sys, glob
+import os, json, os, re, sys, glob
 
 # Latin -> Devanagari (longest first when applied). Add new names here AND their parts to engine.SHOW (done automatically below).
 NAMES = {
@@ -101,6 +101,10 @@ def fix_spec(spec):
 SOURCE = re.compile(r"cricbuzz|cricinfo|espn|sportmonks|cricsheet|wisden|sony\s?liv|star sports|hotstar|crichd", re.I)      # owner rule (21 Nov 2026): never name a data/news source in a video's voice-over or on screen; credit sources only in the YouTube description and the spec's sources[]
 
 
+HEDGE = re.compile(r"in our (records|archive|ball-by-ball|data|database|files)|by our count|according to our (records|data)|our records|our archive", re.I)      # owner rule (29 Nov 2026): no "in our records / archive" hedging in any video
+LEGACY = set(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice_lint_legacy.txt")).read().split()) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice_lint_legacy.txt")) else set()      # specs built before the rule: not failed, but never add new ones
+
+
 def _strings(o, key=None):
     if isinstance(o, dict):
         for k, v in o.items():
@@ -118,6 +122,8 @@ def check_spec(spec, fmts=("long", "short")):
             for e in problems(p.get("vo", "")): errs.append(f"{f} p{i}: {e}")
             for s in _strings(p):
                 m = SOURCE.search(s)
+                h = HEDGE.search(s)
+                if h and spec.get("slug") not in LEGACY: errs.append(f"{f} p{i}: hedge phrase '{h.group(0)}' (owner rule: state the number plainly, or verify it / leave it out)"); break
                 if m: errs.append(f"{f} p{i}: source name '{m.group(0)}' in voice-over or on-screen text (owner rule: credit sources only in the description)"); break
     return errs
 
