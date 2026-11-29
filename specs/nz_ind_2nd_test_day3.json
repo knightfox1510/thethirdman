@@ -1,0 +1,663 @@
+{
+ "slug": "nz_ind_2nd_test_day3",
+ "theme": "lab",
+ "theme_long": "lab",
+ "captions": "lab",
+ "captions_long": false,
+ "series": "replay",
+ "tag": "THE REPLAY ROOM",
+ "tagsub": "NZ V IND · 2ND TEST · DAY 3",
+ "files": {
+  "long": "_unused",
+  "short": "Replay_Room_Ep12_India_vs_New_Zealand_2nd_Test_Day_3_Short_9x16"
+ },
+ "venue": {
+  "time": "day",
+  "crowd": [
+   [
+    20,
+    20,
+    22
+   ],
+   [
+    230,
+    230,
+    230
+   ],
+   [
+    25,
+    100,
+    200
+   ],
+   [
+    20,
+    60,
+    140
+   ]
+  ],
+  "boards": [
+   [
+    20,
+    20,
+    22
+   ],
+   [
+    25,
+    100,
+    200
+   ]
+  ]
+ },
+ "thumb": {
+  "kicker": "NZ V IND · 2ND TEST · DAY 3",
+  "lines": [
+   {
+    "t": "88 FROM"
+   },
+   {
+    "t": "116/6",
+    "c": "gold"
+   }
+  ],
+  "hero": "88",
+  "herosize": 280
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "88 FROM"
+   },
+   {
+    "t": "116/6",
+    "c": "gold"
+   }
+  ],
+  "sub": "2ND TEST · DAY 3",
+  "hero": "88"
+ },
+ "sources": [
+  "The day (NZ v IND, 2nd Test, Hagley Oval, Christchurch, 29 November 2026; Day 2 recap 28 November): the channel owner's ESPNcricinfo ball-by-ball capture of match 1539443 (1,514 deliveries across three innings: line, length, shot, control, wagon zone; the commentary text; the live page's scorecards, partnerships and fall of wickets). Every batter's runs and every bowler's runs conceded in the ball table reproduce the scorecard (asserted in analysis/nz2_day3.py). Day boundaries are cut by timestamp (UTC+13).",
+  "Hagley Oval record chase: ESPNcricinfo and news reports of New Zealand's two-wicket win over Sri Lanka chasing 285 (March 2023); Australia chased 279 there in March 2024.",
+  "The wagon wheel is a diagram of the ball-by-ball wagon coordinates, not a broadcast graphic. Photographs: the channel owner's licensed images."
+ ],
+ "short": [
+  {
+   "vo": "A hundred and sixteen for six. A hundred and ten behind. And then ध्रुव जुरेल made eighty-eight.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "88 FROM 116/6",
+     "sub": "NZ V IND · 2ND TEST · DAY 3"
+    },
+    "tiles": [
+     {
+      "v": "116/6",
+      "l": "INDIA, 110 BEHIND, WHEN DAY 3 BEGAN",
+      "c": "ink"
+     },
+     {
+      "v": "88",
+      "l": "DHRUV JUREL, LAST MAN OUT",
+      "c": "red"
+     },
+     {
+      "v": "130",
+      "l": "RUNS FOR THE LAST FOUR WICKETS",
+      "c": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Day two, quickly. New Zealand added a hundred and ten for their last five wickets, three fifty-six all out. India lost six for a hundred and sixteen, यशस्वी जायसवाल bowled for nought.",
+   "scene": {
+    "type": "photocard",
+    "kicker": "DAY 2 · 28 NOVEMBER",
+    "title": "116/6.",
+    "img": "data/licensed/in/nz3_jaiswal_bowled.webp",
+    "crop_short": [
+     0,
+     0,
+     1280,
+     853
+    ],
+    "tag": "JAISWAL B HENRY 0 (6)",
+    "name": "INDIA, DAY 2",
+    "mono": "NZ 356 ALL OUT · IND 116/6",
+    "caption": "New Zealand added 110 for their last five wickets; India lost six",
+    "chip": "356",
+    "chip_sub": "NEW ZEALAND ALL OUT"
+   }
+  },
+  {
+   "vo": "जुरेल began day three on seven, off forty-five balls. Dropped at third slip on day two, beaten again and again by Kyle Jamieson, and still there.",
+   "scene": {
+    "type": "timeline",
+    "head": {
+     "t": "DHRUV JUREL'S INNINGS",
+     "sub": "INDIA'S SECOND INNINGS"
+    },
+    "events": [
+     {
+      "y": "DAY 2",
+      "t": "7 off 45 balls · dropped at third slip"
+     },
+     {
+      "y": "DAY 3",
+      "t": "81 off 124 balls"
+     },
+     {
+      "y": "50",
+      "t": "99 balls · India 199/8",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Fifty, off ninety-nine balls. India were a hundred and ninety-nine for eight, and he saluted.",
+   "scene": {
+    "type": "photocard",
+    "kicker": "THE FIFTY · OVER 66.4",
+    "title": "Saluted.",
+    "img": "data/licensed/in/nz3_jurel_salute.webp",
+    "crop_short": [
+     0,
+     0,
+     1280,
+     853
+    ],
+    "tag": "FIFTY OFF 99 BALLS",
+    "name": "DHRUV JUREL",
+    "mono": "88 (170) · 14 FOURS · 0 SIXES",
+    "caption": "India were 199 for 8 when he reached it",
+    "chip": "99",
+    "chip_sub": "BALLS TO FIFTY"
+   }
+  },
+  {
+   "vo": "Forty-six with आकाश दीप. Sixty-four with गुरनूर ब्रार, over a hundred and twenty balls. Nineteen with जसप्रीत बुमराह. Three stands, a hundred and twenty-nine runs.",
+   "scene": {
+    "type": "bars",
+    "head": {
+     "t": "THE LAST THREE STANDS",
+     "sub": "RUNS ADDED WITH JUREL AT THE CREASE"
+    },
+    "max": 70,
+    "dec": 0,
+    "items": [
+     {
+      "label": "AKASH DEEP · 74 BALLS",
+      "value": 46,
+      "color": "ink"
+     },
+     {
+      "label": "GURNOOR BRAR · 126 BALLS",
+      "value": 64,
+      "color": "gold"
+     },
+     {
+      "label": "BUMRAH · 34 BALLS",
+      "value": 19,
+      "color": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Good length was the problem: sixty-nine balls, fifteen runs, twenty times not in control. Pitch it fuller, and he took thirty-five off forty-four.",
+   "scene": {
+    "type": "bars",
+    "head": {
+     "t": "HOW JUREL SCORED",
+     "sub": "RUNS PER OVER FACED, BY LENGTH"
+    },
+    "max": 5,
+    "dec": 2,
+    "items": [
+     {
+      "label": "GOOD LENGTH · 69 BALLS",
+      "value": 1.3,
+      "color": "ink"
+     },
+     {
+      "label": "BACK OF A LENGTH · 54 BALLS",
+      "value": 3.67,
+      "color": "ink"
+     },
+     {
+      "label": "FULL · 44 BALLS",
+      "value": 4.77,
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Straight drives, eight runs off five balls. Pulls, sixteen off eleven. Fourteen fours, not one six.",
+   "scene": {
+    "type": "wagon",
+    "head": {
+     "t": "WHERE HE SCORED",
+     "sub": "EVERY SCORING SHOT · ILLUSTRATIVE"
+    },
+    "pts": [
+     [
+      -118.0,
+      1,
+      "n"
+     ],
+     [
+      -74.9,
+      4,
+      "f"
+     ],
+     [
+      127.5,
+      1,
+      "n"
+     ],
+     [
+      -82.9,
+      1,
+      "n"
+     ],
+     [
+      -161.6,
+      1,
+      "n"
+     ],
+     [
+      -73.7,
+      1,
+      "n"
+     ],
+     [
+      -68.7,
+      4,
+      "f"
+     ],
+     [
+      61.8,
+      3,
+      "n"
+     ],
+     [
+      -119.9,
+      1,
+      "n"
+     ],
+     [
+      132.2,
+      1,
+      "n"
+     ],
+     [
+      147.5,
+      2,
+      "n"
+     ],
+     [
+      -90.5,
+      1,
+      "n"
+     ],
+     [
+      -82.5,
+      2,
+      "n"
+     ],
+     [
+      93.3,
+      1,
+      "n"
+     ],
+     [
+      -169.1,
+      4,
+      "f"
+     ],
+     [
+      -135.3,
+      1,
+      "n"
+     ],
+     [
+      63.2,
+      4,
+      "f"
+     ],
+     [
+      -78.2,
+      1,
+      "n"
+     ],
+     [
+      -133.8,
+      1,
+      "n"
+     ],
+     [
+      145.3,
+      1,
+      "n"
+     ],
+     [
+      -9.8,
+      4,
+      "f"
+     ],
+     [
+      -162.0,
+      4,
+      "f"
+     ],
+     [
+      3.8,
+      4,
+      "f"
+     ],
+     [
+      -63.8,
+      4,
+      "f"
+     ],
+     [
+      -84.5,
+      2,
+      "n"
+     ],
+     [
+      -132.8,
+      1,
+      "n"
+     ],
+     [
+      -10.8,
+      4,
+      "f"
+     ],
+     [
+      -27.3,
+      1,
+      "n"
+     ],
+     [
+      -20.2,
+      1,
+      "n"
+     ],
+     [
+      73.5,
+      4,
+      "f"
+     ],
+     [
+      25.4,
+      1,
+      "n"
+     ],
+     [
+      98.0,
+      1,
+      "n"
+     ],
+     [
+      -138.4,
+      2,
+      "n"
+     ],
+     [
+      -154.7,
+      4,
+      "f"
+     ],
+     [
+      135.4,
+      4,
+      "f"
+     ],
+     [
+      -77.1,
+      1,
+      "n"
+     ],
+     [
+      -79.8,
+      4,
+      "f"
+     ],
+     [
+      99.8,
+      2,
+      "n"
+     ],
+     [
+      156.0,
+      4,
+      "f"
+     ]
+    ],
+    "batter_top": true,
+    "chips": [
+     [
+      "22",
+      "LEG SIDE"
+     ],
+     [
+      "4",
+      "STRAIGHT"
+     ],
+     [
+      "13",
+      "OFF SIDE"
+     ]
+    ],
+    "footnote": "ZONES FROM THE BALL-BY-BALL WAGON DATA · 88 RUNS, 14 FOURS"
+   }
+  },
+  {
+   "vo": "India, all out for two forty-six. A hundred and ten behind. The last four wickets gave them a hundred and thirty.",
+   "scene": {
+    "type": "statement",
+    "kicker": "INDIA ALL OUT · 246",
+    "lines": [
+     {
+      "t": "110 BEHIND."
+     },
+     {
+      "t": "NOT 200 BEHIND.",
+      "c": "gold"
+     }
+    ],
+    "sub": "The last four wickets added 130 runs."
+   }
+  },
+  {
+   "vo": "Then the ball. जसप्रीत बुमराह, sixth over: back of a length, outside off, chopped on. टॉम लेथम gone for eight. Then Nicholls, caught and bowled.",
+   "scene": {
+    "type": "photocard",
+    "kicker": "NEW ZEALAND 2ND INNINGS",
+    "title": "Chopped on.",
+    "img": "data/licensed/in/nz3_bumrah.webp",
+    "crop_short": [
+     0,
+     100,
+     1280,
+     953
+    ],
+    "tag": "LATHAM B BUMRAH 8 · OVER 6.1",
+    "name": "JASPRIT BUMRAH",
+    "mono": "12-1-34-2",
+    "caption": "Back of a length, outside off, chopped onto the stumps; then Nicholls, caught and bowled",
+    "chip": "22/1",
+    "chip_sub": "NEW ZEALAND"
+   }
+  },
+  {
+   "vo": "डेवन कॉनवे reached fifty, and then went for a cover drive. यशस्वी जायसवाल, at backward point: one hand, full stretch.",
+   "scene": {
+    "type": "photocard",
+    "kicker": "OVER 32.1",
+    "title": "Blinder.",
+    "img": "data/licensed/in/nz3_jaiswal_catch.webp",
+    "crop_short": [
+     0,
+     130,
+     1280,
+     983
+    ],
+    "tag": "CONWAY C JAISWAL B SUNDAR 51",
+    "name": "YASHASVI JAISWAL",
+    "mono": "BACKWARD POINT",
+    "caption": "A cover drive, a dive to the left, one hand",
+    "chip": "93/3",
+    "chip_sub": "NEW ZEALAND"
+   }
+  },
+  {
+   "vo": "Conway had been lucky. Nineteenth over, a hard cut off बुमराह, and the catch went over के एल राहुल's head at first slip. Down.",
+   "scene": {
+    "type": "photocard",
+    "kicker": "OVER 19.4",
+    "title": "Put down.",
+    "img": "data/licensed/in/nz3_conway_slip.webp",
+    "crop_short": [
+     0,
+     0,
+     1280,
+     853
+    ],
+    "tag": "CONWAY CUT · DROPPED AT FIRST SLIP",
+    "name": "DEVON CONWAY",
+    "mono": "OFF BUMRAH",
+    "caption": "A hard cut, over Rahul's head at first slip",
+    "chip": "1",
+    "chip_sub": "DROPPED CHANCE"
+   }
+  },
+  {
+   "vo": "रचिन रवींद्र edged three times in one over, with only one slip in place. None carried. वॉशिंगटन सुंदर, ten overs for fourteen: not one boundary.",
+   "scene": {
+    "type": "list",
+    "head": {
+     "t": "ONE SLIP, THREE EDGES",
+     "sub": "RAVINDRA OFF BRAR · OVER 33"
+    },
+    "items": [
+     {
+      "h": "33.1 · THICK EDGE, DRIVE",
+      "d": "through between keeper and slip",
+      "c": "gold",
+      "cue": "one"
+     },
+     {
+      "h": "33.3 · TOP EDGE, PULL",
+      "d": "fine on the leg side, no one there",
+      "cue": "two"
+     },
+     {
+      "h": "33.6 · LEADING EDGE",
+      "d": "drops short, ball over",
+      "cue": "three"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "New Zealand, a hundred and thirty-three for three. Lead, two forty-three. The highest successful chase at Hagley is two eighty-five, New Zealand against Sri Lanka, twenty twenty-three.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "WHERE IT STANDS",
+     "sub": "NZ V IND · 2ND TEST · END OF DAY 3"
+    },
+    "tiles": [
+     {
+      "v": "133/3",
+      "l": "NEW ZEALAND, 46 OVERS",
+      "c": "ink"
+     },
+     {
+      "v": "243",
+      "l": "THE LEAD",
+      "c": "red"
+     },
+     {
+      "v": "285",
+      "l": "HIGHEST SUCCESSFUL CHASE AT HAGLEY (NZ V SL, 2023)",
+      "c": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Can India chase it? Comment one, yes. Two, a draw. Three, no.",
+   "scene": {
+    "type": "list",
+    "head": {
+     "t": "YOUR CALL",
+     "sub": "CAN INDIA CHASE IT? COMMENT 1, 2 OR 3"
+    },
+    "items": [
+     {
+      "h": "1 · YES",
+      "d": "India win",
+      "c": "gold",
+      "cue": "one"
+     },
+     {
+      "h": "2 · A DRAW",
+      "d": "Day 5 holds",
+      "cue": "two"
+     },
+     {
+      "h": "3 · NO",
+      "d": "New Zealand win",
+      "cue": "three"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Subscribe, and we'll break down Day four the same way.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Jurel: 88 From 116 for 6 | India vs New Zealand 2nd Test Day 3 #Shorts",
+   "description": "India vs New Zealand, 2nd Test at Hagley Oval, Day 3 analysis: Dhruv Jurel's 88 from 116 for 6 (last four wickets 130 runs, stands of 46, 64 and 19), how Jamieson's good length beat him and the full ball paid, Jaiswal's one-handed catch to dismiss Conway, Bumrah's two wickets, Ravindra's three edges with one slip, and New Zealand's 133 for 3 and lead of 243 at stumps. #INDvNZ #IndiaVsNewZealand #2ndTest",
+   "tags": [
+    "India vs New Zealand",
+    "India vs New Zealand 2nd Test",
+    "NZ vs IND 2nd Test Day 3",
+    "Hagley Oval",
+    "Dhruv Jurel",
+    "Jasprit Bumrah",
+    "Yashasvi Jaiswal",
+    "Washington Sundar",
+    "Kyle Jamieson",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ }
+}
