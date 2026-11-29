@@ -4,6 +4,7 @@
 // Nothing is captured twice: finished matches/series are remembered in the browser; paste the ids the repo already holds with "Import known ids" (python3 -m dataops.store known).
 // Upcoming and live matches are skipped (nothing is saved for them). Stop is immediate (it cancels the pending wait / navigation), Clear queue empties the list.
 (() => {
+  if (/[?&#]ttm=(off|reset)/.test(location.href)) return;                      // safety switch (1.9.2): ?ttm=off keeps the extension off this page, ?ttm=reset wipes its stored data (panel.js does the wipe)
   const SITE = /cricbuzz/.test(location.hostname) ? "cricbuzz" : "cricinfo";
   const SCHEMA = 4;                                                     // bump when the capture gains new tabs/fields: older captures are then re-done once
   const TABS = SITE === "cricinfo"

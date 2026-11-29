@@ -5,6 +5,7 @@
 // It never saves anything itself: it hands what it fetched to panel.js (window.__ttm.put / addApi), so the saved JSON has the same format as before. If anything fails, run() returns ok:false and
 // batch.js falls back to the old way for that match. window.__ttm.direct.run(opts) -> { ok, blocked (HTTP 429), refused (the data API said 403: stop using direct fetch), notes[], tabs[], innings:[{n, want, got, ended}] }.
 (() => {
+  if (/[?&#]ttm=(off|reset)/.test(location.href)) return;                      // safety switch (1.9.2): ?ttm=off keeps the extension off this page, ?ttm=reset wipes its stored data (panel.js does the wipe)
   if (/cricbuzz/.test(location.hostname)) return;
   const sleep = (ms) => (window.__ttmSleep ? window.__ttmSleep(ms) : new Promise((r) => setTimeout(r, ms)));    // batch.js's timer: not throttled while the window is hidden
   const rnd = ([a, b]) => a + Math.random() * (b - a);
