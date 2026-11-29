@@ -1,0 +1,1641 @@
+{
+ "day2_nz": {
+  "balls": 189,
+  "runs": 110,
+  "wkts": 5,
+  "rr": 3.49,
+  "dot_pct": 76.2,
+  "fours": 16,
+  "sixes": 0,
+  "ctl2_pct": 23.3,
+  "left_pct": 20.1
+ },
+ "day2_ind": {
+  "balls": 276,
+  "runs": 116,
+  "wkts": 6,
+  "rr": 2.52,
+  "dot_pct": 80.4,
+  "fours": 9,
+  "sixes": 2,
+  "ctl2_pct": 17.8,
+  "left_pct": 24.6
+ },
+ "day3_ind": {
+  "balls": 241,
+  "runs": 130,
+  "wkts": 4,
+  "rr": 3.24,
+  "dot_pct": 76.8,
+  "fours": 19,
+  "sixes": 0,
+  "ctl2_pct": 21.6,
+  "left_pct": 17.8
+ },
+ "day3_nz": {
+  "balls": 276,
+  "runs": 133,
+  "wkts": 3,
+  "rr": 2.89,
+  "dot_pct": 72.5,
+  "fours": 12,
+  "sixes": 0,
+  "ctl2_pct": 12.7,
+  "left_pct": 25.0
+ },
+ "day2_nz_bowlers": {
+  "A Kamboj": {
+   "balls": 30,
+   "runs": 23,
+   "wkts": 1,
+   "rr": 4.6,
+   "dot_pct": 76.7,
+   "fours": 4,
+   "sixes": 0,
+   "ctl2_pct": 23.3,
+   "left_pct": 23.3
+  },
+  "Akash Deep": {
+   "balls": 63,
+   "runs": 48,
+   "wkts": 3,
+   "rr": 4.57,
+   "dot_pct": 66.7,
+   "fours": 8,
+   "sixes": 0,
+   "ctl2_pct": 23.8,
+   "left_pct": 19.0
+  },
+  "Gurnoor Brar": {
+   "balls": 54,
+   "runs": 26,
+   "wkts": 1,
+   "rr": 2.89,
+   "dot_pct": 81.5,
+   "fours": 2,
+   "sixes": 0,
+   "ctl2_pct": 22.2,
+   "left_pct": 22.2
+  },
+  "JJ Bumrah": {
+   "balls": 42,
+   "runs": 13,
+   "wkts": 0,
+   "rr": 1.86,
+   "dot_pct": 83.3,
+   "fours": 2,
+   "sixes": 0,
+   "ctl2_pct": 23.8,
+   "left_pct": 16.7
+  }
+ },
+ "ind_phases": {
+  "w6_7": {
+   "balls": 9,
+   "runs": 1,
+   "wkts": 0,
+   "rr": 0.67,
+   "dot_pct": 100.0,
+   "fours": 0,
+   "sixes": 0,
+   "ctl2_pct": 66.7,
+   "left_pct": 22.2
+  },
+  "w7_8": {
+   "balls": 74,
+   "runs": 46,
+   "wkts": 1,
+   "rr": 3.73,
+   "dot_pct": 70.3,
+   "fours": 5,
+   "sixes": 0,
+   "ctl2_pct": 16.2,
+   "left_pct": 17.6
+  },
+  "w8_9": {
+   "balls": 123,
+   "runs": 64,
+   "wkts": 1,
+   "rr": 3.12,
+   "dot_pct": 77.2,
+   "fours": 10,
+   "sixes": 0,
+   "ctl2_pct": 22.0,
+   "left_pct": 16.3
+  },
+  "w9_10": {
+   "balls": 34,
+   "runs": 19,
+   "wkts": 1,
+   "rr": 3.35,
+   "dot_pct": 82.4,
+   "fours": 4,
+   "sixes": 0,
+   "ctl2_pct": 17.6,
+   "left_pct": 23.5
+  }
+ },
+ "ind_day3_bowlers": {
+  "JA Duffy": {
+   "balls": 54,
+   "runs": 37,
+   "wkts": 0,
+   "rr": 4.11,
+   "dot_pct": 74.1,
+   "fours": 6,
+   "sixes": 0,
+   "ctl2_pct": 16.7,
+   "left_pct": 24.1
+  },
+  "KA Jamieson": {
+   "balls": 73,
+   "runs": 36,
+   "wkts": 2,
+   "rr": 2.96,
+   "dot_pct": 79.5,
+   "fours": 5,
+   "sixes": 0,
+   "ctl2_pct": 20.5,
+   "left_pct": 30.1
+  },
+  "MJ Henry": {
+   "balls": 60,
+   "runs": 29,
+   "wkts": 1,
+   "rr": 2.9,
+   "dot_pct": 80.0,
+   "fours": 5,
+   "sixes": 0,
+   "ctl2_pct": 20.0,
+   "left_pct": 3.3
+  },
+  "NG Smith": {
+   "balls": 36,
+   "runs": 26,
+   "wkts": 1,
+   "rr": 4.33,
+   "dot_pct": 63.9,
+   "fours": 3,
+   "sixes": 0,
+   "ctl2_pct": 33.3,
+   "left_pct": 11.1
+  },
+  "R Ravindra": {
+   "balls": 18,
+   "runs": 2,
+   "wkts": 0,
+   "rr": 0.67,
+   "dot_pct": 88.9,
+   "fours": 0,
+   "sixes": 0,
+   "ctl2_pct": 22.2,
+   "left_pct": 11.1
+  }
+ },
+ "jurel": {
+  "runs": 88,
+  "balls": 169,
+  "fours": 14,
+  "sixes": 0,
+  "day2_runs": 7,
+  "day2_balls": 45,
+  "day3_runs": 81,
+  "day3_balls": 124,
+  "dots_pct": 76.9,
+  "ctl2": 31,
+  "ctl2_pct": 18.3,
+  "left": 30,
+  "shots": {
+   "COVER_DRIVE": {
+    "n": 10,
+    "runs": 13
+   },
+   "CUT_SHOT": {
+    "n": 8,
+    "runs": 4
+   },
+   "DAB": {
+    "n": 3,
+    "runs": 2
+   },
+   "DEFENDED": {
+    "n": 51,
+    "runs": 5
+   },
+   "FLICK": {
+    "n": 14,
+    "runs": 12
+   },
+   "LATE_CUT": {
+    "n": 2,
+    "runs": 4
+   },
+   "LEFT_ALONE": {
+    "n": 30,
+    "runs": 0
+   },
+   "LEG_GLANCE": {
+    "n": 3,
+    "runs": 10
+   },
+   "ON_DRIVE": {
+    "n": 15,
+    "runs": 7
+   },
+   "PULL": {
+    "n": 11,
+    "runs": 16
+   },
+   "PUSH": {
+    "n": 14,
+    "runs": 6
+   },
+   "STEERED": {
+    "n": 3,
+    "runs": 1
+   },
+   "STRAIGHT_DRIVE": {
+    "n": 5,
+    "runs": 8
+   }
+  },
+  "zones": {
+   "1": 13,
+   "2": 7,
+   "3": 25,
+   "4": 10,
+   "5": 5,
+   "6": 12,
+   "7": 9,
+   "8": 7
+  },
+  "by_bowler": {
+   "JA Duffy": {
+    "balls": 46,
+    "runs": 29,
+    "ctl2": 5
+   },
+   "KA Jamieson": {
+    "balls": 58,
+    "runs": 20,
+    "ctl2": 15
+   },
+   "MJ Henry": {
+    "balls": 34,
+    "runs": 20,
+    "ctl2": 4
+   },
+   "NG Smith": {
+    "balls": 23,
+    "runs": 17,
+    "ctl2": 5
+   },
+   "R Ravindra": {
+    "balls": 8,
+    "runs": 2,
+    "ctl2": 2
+   }
+  },
+  "by_length": {
+   "FULL": {
+    "balls": 44,
+    "runs": 35,
+    "ctl2": 4
+   },
+   "FULL_TOSS": {
+    "balls": 1,
+    "runs": 1,
+    "ctl2": 0
+   },
+   "GOOD_LENGTH": {
+    "balls": 69,
+    "runs": 15,
+    "ctl2": 20
+   },
+   "SHORT": {
+    "balls": 1,
+    "runs": 4,
+    "ctl2": 0
+   },
+   "SHORT_OF_A_GOOD_LENGTH": {
+    "balls": 54,
+    "runs": 33,
+    "ctl2": 7
+   }
+  }
+ },
+ "jurel_blocks": [
+  {
+   "upto": 30,
+   "runs": 7,
+   "fours": 1
+  },
+  {
+   "upto": 60,
+   "runs": 6,
+   "fours": 1
+  },
+  {
+   "upto": 90,
+   "runs": 27,
+   "fours": 3
+  },
+  {
+   "upto": 120,
+   "runs": 15,
+   "fours": 3
+  },
+  {
+   "upto": 150,
+   "runs": 14,
+   "fours": 2
+  },
+  {
+   "upto": 169,
+   "runs": 19,
+   "fours": 4
+  }
+ ],
+ "jurel_by_partner": {
+  "A Kamboj": {
+   "balls": 6,
+   "runs": 0
+  },
+  "Akash Deep": {
+   "balls": 22,
+   "runs": 17
+  },
+  "Gurnoor Brar": {
+   "balls": 79,
+   "runs": 49
+  },
+  "JJ Bumrah": {
+   "balls": 17,
+   "runs": 15
+  },
+  "Washington Sundar": {
+   "balls": 45,
+   "runs": 7
+  }
+ },
+ "jurel_milestones": {
+  "50": {
+   "over": 66.4,
+   "score": 199
+  },
+  "88": {
+   "over": 84.5,
+   "score": 246
+  }
+ },
+ "jurel_fifty": {
+  "over": 66.4,
+  "balls": 99,
+  "day": 3
+ },
+ "last3": {
+  "from_score": 116,
+  "to": 246,
+  "balls": 239,
+  "jurel": 81
+ },
+ "nz2": {
+  "balls": 276,
+  "runs": 133,
+  "wkts": 3,
+  "rr": 2.89,
+  "dot_pct": 72.5,
+  "fours": 12,
+  "sixes": 0,
+  "ctl2_pct": 12.7,
+  "left_pct": 25.0
+ },
+ "nz2_bowlers": {
+  "A Kamboj": {
+   "balls": 36,
+   "runs": 25,
+   "wkts": 0,
+   "rr": 4.17,
+   "dot_pct": 61.1,
+   "fours": 1,
+   "sixes": 0,
+   "ctl2_pct": 19.4,
+   "left_pct": 41.7,
+   "len_pct": {
+    "SHORT_OF_A_GOOD_LENGTH": 63.9,
+    "GOOD_LENGTH": 19.4,
+    "FULL": 13.9,
+    "SHORT": 2.8
+   },
+   "line_pct": {
+    "ON_THE_STUMPS": 61.1,
+    "OUTSIDE_OFFSTUMP": 36.1,
+    "DOWN_LEG": 2.8
+   },
+   "overs": 6.0,
+   "conceded": 25
+  },
+  "Gurnoor Brar": {
+   "balls": 48,
+   "runs": 30,
+   "wkts": 0,
+   "rr": 3.75,
+   "dot_pct": 68.8,
+   "fours": 5,
+   "sixes": 0,
+   "ctl2_pct": 8.3,
+   "left_pct": 37.5,
+   "len_pct": {
+    "SHORT_OF_A_GOOD_LENGTH": 35.4,
+    "FULL": 25.0,
+    "SHORT": 20.8,
+    "GOOD_LENGTH": 16.7,
+    "FULL_TOSS": 2.1
+   },
+   "line_pct": {
+    "OUTSIDE_OFFSTUMP": 77.1,
+    "ON_THE_STUMPS": 14.6,
+    "DOWN_LEG": 8.3
+   },
+   "overs": 8.0,
+   "conceded": 30
+  },
+  "JJ Bumrah": {
+   "balls": 72,
+   "runs": 35,
+   "wkts": 2,
+   "rr": 2.92,
+   "dot_pct": 76.4,
+   "fours": 4,
+   "sixes": 0,
+   "ctl2_pct": 20.8,
+   "left_pct": 23.6,
+   "len_pct": {
+    "GOOD_LENGTH": 51.4,
+    "FULL": 23.6,
+    "SHORT_OF_A_GOOD_LENGTH": 19.4,
+    "SHORT": 4.2,
+    "FULL_TOSS": 1.4
+   },
+   "line_pct": {
+    "OUTSIDE_OFFSTUMP": 73.6,
+    "ON_THE_STUMPS": 22.2,
+    "DOWN_LEG": 2.8,
+    "WIDE_OUTSIDE_OFFSTUMP": 1.4
+   },
+   "overs": 12.0,
+   "conceded": 34
+  },
+  "M Prasidh Krishna": {
+   "balls": 60,
+   "runs": 29,
+   "wkts": 0,
+   "rr": 2.9,
+   "dot_pct": 68.3,
+   "fours": 2,
+   "sixes": 0,
+   "ctl2_pct": 5.0,
+   "left_pct": 20.0,
+   "len_pct": {
+    "GOOD_LENGTH": 45.0,
+    "FULL": 33.3,
+    "SHORT_OF_A_GOOD_LENGTH": 20.0,
+    "SHORT": 1.7
+   },
+   "line_pct": {
+    "OUTSIDE_OFFSTUMP": 73.3,
+    "ON_THE_STUMPS": 15.0,
+    "DOWN_LEG": 8.3,
+    "WIDE_OUTSIDE_OFFSTUMP": 3.3
+   },
+   "overs": 10.0,
+   "conceded": 29
+  },
+  "Washington Sundar": {
+   "balls": 60,
+   "runs": 14,
+   "wkts": 1,
+   "rr": 1.4,
+   "dot_pct": 81.7,
+   "fours": 0,
+   "sixes": 0,
+   "ctl2_pct": 10.0,
+   "left_pct": 11.7,
+   "len_pct": {
+    "FULL": 50.0,
+    "GOOD_LENGTH": 40.0,
+    "SHORT_OF_A_GOOD_LENGTH": 10.0
+   },
+   "line_pct": {
+    "OUTSIDE_OFFSTUMP": 83.3,
+    "ON_THE_STUMPS": 13.3,
+    "WIDE_OUTSIDE_OFFSTUMP": 1.7,
+    "DOWN_LEG": 1.7
+   },
+   "overs": 10.0,
+   "conceded": 14
+  }
+ },
+ "nz2_batters": {
+  "DJ Mitchell": {
+   "balls": 38,
+   "runs": 5,
+   "wkts": 0,
+   "rr": 0.79,
+   "dot_pct": 89.5,
+   "fours": 0,
+   "sixes": 0,
+   "ctl2_pct": 2.6,
+   "left_pct": 34.2,
+   "sr": 13.2,
+   "shots": {
+    "DEFENDED": 20,
+    "LEFT_ALONE": 13,
+    "PUSH": 1,
+    "ON_DRIVE": 1,
+    "SQUARE_DRIVE": 1,
+    "STEERED": 1
+   },
+   "zones": {
+    "3": 1,
+    "4": 1,
+    "6": 1,
+    "7": 2
+   }
+  },
+  "DP Conway": {
+   "balls": 97,
+   "runs": 51,
+   "wkts": 1,
+   "rr": 3.15,
+   "dot_pct": 68.0,
+   "fours": 6,
+   "sixes": 0,
+   "ctl2_pct": 12.4,
+   "left_pct": 26.8,
+   "sr": 52.6,
+   "shots": {
+    "LEFT_ALONE": 26,
+    "DEFENDED": 22,
+    "PUSH": 11,
+    "SQUARE_DRIVE": 8,
+    "COVER_DRIVE": 7,
+    "FLICK": 6
+   },
+   "zones": {
+    "1": 12,
+    "2": 9,
+    "3": 8,
+    "4": 4,
+    "6": 8,
+    "7": 3,
+    "8": 7
+   }
+  },
+  "HM Nicholls": {
+   "balls": 42,
+   "runs": 22,
+   "wkts": 1,
+   "rr": 3.14,
+   "dot_pct": 61.9,
+   "fours": 0,
+   "sixes": 0,
+   "ctl2_pct": 19.0,
+   "left_pct": 16.7,
+   "sr": 52.4,
+   "shots": {
+    "DEFENDED": 12,
+    "LEFT_ALONE": 7,
+    "FLICK": 7,
+    "PUSH": 3,
+    "ON_DRIVE": 3,
+    "COVER_DRIVE": 3
+   },
+   "zones": {
+    "2": 4,
+    "3": 2,
+    "4": 1,
+    "6": 8,
+    "7": 6,
+    "8": 1
+   }
+  },
+  "R Ravindra": {
+   "balls": 84,
+   "runs": 46,
+   "wkts": 0,
+   "rr": 3.29,
+   "dot_pct": 73.8,
+   "fours": 5,
+   "sixes": 0,
+   "ctl2_pct": 13.1,
+   "left_pct": 16.7,
+   "sr": 54.8,
+   "shots": {
+    "DEFENDED": 30,
+    "LEFT_ALONE": 14,
+    "ON_DRIVE": 9,
+    "FLICK": 8,
+    "COVER_DRIVE": 5,
+    "PULL": 5
+   },
+   "zones": {
+    "1": 4,
+    "2": 3,
+    "3": 4,
+    "4": 6,
+    "5": 1,
+    "6": 19,
+    "7": 5,
+    "8": 4
+   }
+  },
+  "TWM Latham": {
+   "balls": 15,
+   "runs": 8,
+   "wkts": 1,
+   "rr": 3.6,
+   "dot_pct": 80.0,
+   "fours": 1,
+   "sixes": 0,
+   "ctl2_pct": 20.0,
+   "left_pct": 60.0,
+   "sr": 53.3,
+   "shots": {
+    "LEFT_ALONE": 9,
+    "DEFENDED": 2,
+    "LEG_GLANCE": 1,
+    "SQUARE_DRIVE": 1,
+    "PULL": 1,
+    "STEERED": 1
+   },
+   "zones": {
+    "2": 4,
+    "6": 4
+   }
+  }
+ },
+ "nz2_by_length": {
+  "FULL": {
+   "balls": 84,
+   "runs": 46,
+   "rr": 3.29,
+   "ctl2_pct": 8.3,
+   "wkts": 1
+  },
+  "FULL_TOSS": {
+   "balls": 2,
+   "runs": 3,
+   "rr": 9.0,
+   "ctl2_pct": 50.0,
+   "wkts": 0
+  },
+  "GOOD_LENGTH": {
+   "balls": 103,
+   "runs": 23,
+   "rr": 1.34,
+   "ctl2_pct": 14.6,
+   "wkts": 2
+  },
+  "SHORT": {
+   "balls": 15,
+   "runs": 10,
+   "rr": 4.0,
+   "ctl2_pct": 6.7,
+   "wkts": 0
+  },
+  "SHORT_OF_A_GOOD_LENGTH": {
+   "balls": 72,
+   "runs": 51,
+   "rr": 4.25,
+   "ctl2_pct": 15.3,
+   "wkts": 0
+  }
+ },
+ "nz2_by_line": {
+  "DOWN_LEG": {
+   "balls": 13,
+   "runs": 10,
+   "rr": 4.62,
+   "ctl2_pct": 30.8,
+   "wkts": 0
+  },
+  "ON_THE_STUMPS": {
+   "balls": 62,
+   "runs": 38,
+   "rr": 3.68,
+   "ctl2_pct": 16.1,
+   "wkts": 1
+  },
+  "OUTSIDE_OFFSTUMP": {
+   "balls": 197,
+   "runs": 85,
+   "rr": 2.59,
+   "ctl2_pct": 10.7,
+   "wkts": 2
+  },
+  "WIDE_OUTSIDE_OFFSTUMP": {
+   "balls": 4,
+   "runs": 0,
+   "rr": 0.0,
+   "ctl2_pct": 0.0,
+   "wkts": 0
+  }
+ },
+ "nz2_wickets": [
+  {
+   "over": 6.1,
+   "bowler": "JJ Bumrah",
+   "bat": "TWM Latham",
+   "dis": " b Bumrah",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "score": 22,
+   "text": "Chopped on and Bumrah has his first wicket of the match! Gets Latham for the third time this series. This was back of length outside off and Latham brings his bat down late as he tries to fend. It crashes into the stumps off the inside edge"
+  },
+  {
+   "over": 17.3,
+   "bowler": "JJ Bumrah",
+   "bat": "HM Nicholls",
+   "dis": "c & b Bumrah",
+   "line": "ON_THE_STUMPS",
+   "length": "FULL",
+   "shot": "FLICK",
+   "ctl": 2.0,
+   "score": 63,
+   "text": "caught and bowled. Angle in. A bit of seam away. And some hold in the pitch as well. Nicholls is left playing the original line of the ball, closing the bat face, looking to hit towards mid-on. But he's into the shot too early. Leading edge, simple catch. Good strike for India. Now they have Ravindra, who's been suspect outside his off stump all series. Chance here. Chance to build pressure. To make it hard for NZ"
+  },
+  {
+   "over": 32.1,
+   "bowler": "Washington Sundar",
+   "bat": "DP Conway",
+   "dis": "c Jaiswal b Washington Sundar",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "COVER_DRIVE",
+   "ctl": 2.0,
+   "score": 93,
+   "text": "Oh, Jaiswal has taken a blinder! Conway goes after a full and wide one with an expansive drive but slices it behind point. Jaiswal at backward point moves to his left and dives with an outstretched left hand to take a one-handed catch. And out of nowhere, Conway is gone!"
+  }
+ ],
+ "nz2_chances": [
+  {
+   "over": 0.1,
+   "bowler": "JJ Bumrah",
+   "bat": "TWM Latham",
+   "line": "DOWN_LEG",
+   "length": "GOOD_LENGTH",
+   "shot": "LEG_GLANCE",
+   "ctl": 2.0,
+   "text": "Starts off with a length ball down leg, 129kph, it goes fine on the leg side off Latham's thigh pad and they start off with a leh bue"
+  },
+  {
+   "over": 0.3,
+   "bowler": "JJ Bumrah",
+   "bat": "DP Conway",
+   "line": "DOWN_LEG",
+   "length": "GOOD_LENGTH",
+   "shot": "SLOG_SHOT",
+   "ctl": 2.0,
+   "text": "Full down leg, Conway looks to whip it away and misses"
+  },
+  {
+   "over": 2.4,
+   "bowler": "JJ Bumrah",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "COVER_DRIVE",
+   "ctl": 2.0,
+   "text": "Full outside off, Conway flashes at it with hard hands and it flies aerially but goes wide of gully and runs away for four"
+  },
+  {
+   "over": 3.1,
+   "bowler": "A Kamboj",
+   "bat": "TWM Latham",
+   "line": "ON_THE_STUMPS",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": "Length ball angled across, blocked to the off side"
+  },
+  {
+   "over": 5.6,
+   "bowler": "A Kamboj",
+   "bat": "DP Conway",
+   "line": "DOWN_LEG",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "PUSH",
+   "ctl": 2.0,
+   "text": "On a length around leg, Conway parries it to the leg side"
+  },
+  {
+   "over": 6.1,
+   "bowler": "JJ Bumrah",
+   "bat": "TWM Latham",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": "Chopped on and Bumrah has his first wicket of the match! Gets Latham for the third time this series. This was back of length outside off and Latham brings his bat down late as he tries to fend. It crashes into the stumps off the inside edge"
+  },
+  {
+   "over": 6.4,
+   "bowler": "JJ Bumrah",
+   "bat": "HM Nicholls",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "PUSH",
+   "ctl": 2.0,
+   "text": "Full outside off, he blocks and it squirts towards midwicket off the inside half. Nicholls wanted a quick single but Conway rightly turns him down"
+  },
+  {
+   "over": 7.1,
+   "bowler": "A Kamboj",
+   "bat": "HM Nicholls",
+   "line": "ON_THE_STUMPS",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "PUSH",
+   "ctl": 2.0,
+   "text": "Oooh, past the inside edge! Back of length delivery angled across him, and Nicholls is late in bringing the bat down and it goes through the gap between the bat and his body"
+  },
+  {
+   "over": 7.2,
+   "bowler": "A Kamboj",
+   "bat": "HM Nicholls",
+   "line": "ON_THE_STUMPS",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "CUT_SHOT",
+   "ctl": 2.0,
+   "text": "Short ball angled across, he chops it square on the off side for a quick run"
+  },
+  {
+   "over": 7.4,
+   "bowler": "A Kamboj",
+   "bat": "HM Nicholls",
+   "line": "ON_THE_STUMPS",
+   "length": "GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": "Length ball around leg beats the inside edge and raps him on the pads"
+  },
+  {
+   "over": 7.5,
+   "bowler": "A Kamboj",
+   "bat": "HM Nicholls",
+   "line": "ON_THE_STUMPS",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "PULL",
+   "ctl": 2.0,
+   "text": "Dug in short on leg, pulled away in front of square. Washington Sundar doesn't pick it up and it allows them to run four for the second time today"
+  },
+  {
+   "over": 8.4,
+   "bowler": "JJ Bumrah",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": "Full outside off, 133kph, he squeezes it through square leg for a single"
+  },
+  {
+   "over": 8.5,
+   "bowler": "JJ Bumrah",
+   "bat": "HM Nicholls",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "COVER_DRIVE",
+   "ctl": 2.0,
+   "text": "Very full outside off, Nicholls squeezes it to cover"
+  },
+  {
+   "over": 9.4,
+   "bowler": "A Kamboj",
+   "bat": "DP Conway",
+   "line": "ON_THE_STUMPS",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "DAB",
+   "ctl": 2.0,
+   "text": "a little bit of an inside edge but the chop on doesn't happen because his body is in the way. Potentially the ball holding in the pitch now"
+  },
+  {
+   "over": 12.4,
+   "bowler": "M Prasidh Krishna",
+   "bat": "DP Conway",
+   "line": "ON_THE_STUMPS",
+   "length": "GOOD_LENGTH",
+   "shot": "FLICK",
+   "ctl": 2.0,
+   "text": "136kph and it's hurt Conway. The ball hits a good length and skids past his inside edge and thuds straight onto his knee roll. And Conway has that habit of playing with a very straight front foot, he doesn't always bend the knee and that might also have increased the pain"
+  },
+  {
+   "over": 13.5,
+   "bowler": "JJ Bumrah",
+   "bat": "HM Nicholls",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "COVER_DRIVE",
+   "ctl": 2.0,
+   "text": "play and miss and Nicholls slaps himself on the thigh for being so easily drawn to playing away from his body. The length was short so he could've left on that. The line was wide so he could've left on that. But Bumrah from around the wicket, hitting the deck hard, created enough doubts, created enough seam movement and bounce as well. With the new ball, there is help on the pitch."
+  },
+  {
+   "over": 15.2,
+   "bowler": "JJ Bumrah",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "FLICK",
+   "ctl": 2.0,
+   "text": "hits the top of the pad as Bumrah gets a back of a length ball to keep going on with the angle from around the wicket. The skid off the pitch beats Conway's flick"
+  },
+  {
+   "over": 16.5,
+   "bowler": "Gurnoor Brar",
+   "bat": "HM Nicholls",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "SHORT",
+   "shot": "LEFT_ALONE",
+   "ctl": 1.0,
+   "text": "drops his wrists and avoids the bouncer at 139kph outside off"
+  },
+  {
+   "over": 17.3,
+   "bowler": "JJ Bumrah",
+   "bat": "HM Nicholls",
+   "line": "ON_THE_STUMPS",
+   "length": "FULL",
+   "shot": "FLICK",
+   "ctl": 2.0,
+   "text": "caught and bowled. Angle in. A bit of seam away. And some hold in the pitch as well. Nicholls is left playing the original line of the ball, closing the bat face, looking to hit towards mid-on. But he's into the shot too early. Leading edge, simple catch. Good strike for India. Now they have Ravindra, who's been suspect outside his off stump all series. Chance here. Chance to build pressure. To make it hard for NZ"
+  },
+  {
+   "over": 18.6,
+   "bowler": "Gurnoor Brar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "PUSH",
+   "ctl": 1.0,
+   "text": "leading edge but it goes down before it reaches cover. Brar hitting 138kph, hitting a good length, keeping the stumps in play. India are rallying now. Just five runs in the last three overs, and a wicket"
+  },
+  {
+   "over": 19.1,
+   "bowler": "JJ Bumrah",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "LEFT_ALONE",
+   "ctl": 1.0,
+   "text": "beats the outside edge as Conway pushes away from his body. The 129kph delivery hits the deck and deviates sharply away, against the angle and gets some bounce too"
+  },
+  {
+   "over": 19.2,
+   "bowler": "JJ Bumrah",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "LEFT_ALONE",
+   "ctl": 1.0,
+   "text": "good leave. Bumrah probing away outside off, looking for the outside edge. India are getting purchase off the pitch again Ashwin: \"@Soham, you are either kidding or being smart - baiting people to comment!\""
+  },
+  {
+   "over": 19.3,
+   "bowler": "JJ Bumrah",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": "struck on the body. Bumrah angles the seam into the left-hander. Conway is in the firing line. He tries to protect himself. But the extra bounce, the seam movement all combine to hit him on the bottom glove"
+  },
+  {
+   "over": 19.4,
+   "bowler": "JJ Bumrah",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "CUT_SHOT",
+   "ctl": 2.0,
+   "text": "dropped, it is a really really difficult catch over Rahul's head at first slip with Conway cutting so very very hard. All that power into the shot makes sure the outside edge goes high enough and quick enough"
+  },
+  {
+   "over": 20.3,
+   "bowler": "Washington Sundar",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "PUSH",
+   "ctl": 1.0,
+   "text": "drifts in with the angle from around the wicket and gets the inside edge as Conway plays for turn"
+  },
+  {
+   "over": 20.4,
+   "bowler": "Washington Sundar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "DEFENDED",
+   "ctl": 1.0,
+   "text": "gets toward the pitch of the ball outside off and inside edges onto the pad as the drift messes with Ravindra now"
+  },
+  {
+   "over": 21.6,
+   "bowler": "M Prasidh Krishna",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "SQUARE_DRIVE",
+   "ctl": 2.0,
+   "text": "is that a chance? Ravindra is pushing hard at a hard length delivery outside off. Gets a thick edge on the drive but it falls short of gully"
+  },
+  {
+   "over": 24.1,
+   "bowler": "Washington Sundar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "SQUARE_DRIVE",
+   "ctl": 1.0,
+   "text": "looks to cut a ball that isn't quite short enough and gets a bit of an outside edge towards point"
+  },
+  {
+   "over": 25.4,
+   "bowler": "M Prasidh Krishna",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "FLICK",
+   "ctl": 1.0,
+   "text": "gets an inside edge as he defends a shortish delivery angled into him and bouncing a little bit extra on him"
+  },
+  {
+   "over": 26.3,
+   "bowler": "Washington Sundar",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "SQUARE_DRIVE",
+   "ctl": 2.0,
+   "text": "tossed up and dipping on the left-hander, outside off. Conway is going for the big drive, but the dip makes him mis-hit into the point region"
+  },
+  {
+   "over": 28.1,
+   "bowler": "Washington Sundar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "COVER_DRIVE",
+   "ctl": 1.0,
+   "text": "Dropped short and wide, chopped to cover"
+  },
+  {
+   "over": 30.5,
+   "bowler": "Washington Sundar",
+   "bat": "DP Conway",
+   "line": "ON_THE_STUMPS",
+   "length": "GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": "Full outside off, clipped square on the leg side. Briefly considered a single"
+  },
+  {
+   "over": 32.1,
+   "bowler": "Washington Sundar",
+   "bat": "DP Conway",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "COVER_DRIVE",
+   "ctl": 2.0,
+   "text": "Oh, Jaiswal has taken a blinder! Conway goes after a full and wide one with an expansive drive but slices it behind point. Jaiswal at backward point moves to his left and dives with an outstretched left hand to take a one-handed catch. And out of nowhere, Conway is gone!"
+  },
+  {
+   "over": 33.1,
+   "bowler": "Gurnoor Brar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "ON_DRIVE",
+   "ctl": 2.0,
+   "text": "Just one slip and that goes between keeper and that slip fielder! This is full outside off and Ravindra looks to drive, getting a thick edge that flies to Pant's left. The slip fielder was also positioned fairly wide and Rachin gets lucky"
+  },
+  {
+   "over": 33.3,
+   "bowler": "Gurnoor Brar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "SHORT",
+   "shot": "PULL",
+   "ctl": 2.0,
+   "text": "Shouts of \"catch it\" but there's no one there. Ravindra takes on the short ball with a pull and gets a bit of a top edge that flies fine on the leg side for a one-bounce four. Was very fine of long leg"
+  },
+  {
+   "over": 33.6,
+   "bowler": "Gurnoor Brar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": "Closes his bat face early to this length ball angled into him, drops down in front off the leading edge Amar: \"Just one slip in Test cricket when the batter is relatively new, the ball is doing plenty, and he's already flashed at one outside the off stump and got out before? What a piece of captaincy!\""
+  },
+  {
+   "over": 34.4,
+   "bowler": "Washington Sundar",
+   "bat": "DJ Mitchell",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "PUSH",
+   "ctl": 2.0,
+   "text": "Clipped to the leg side"
+  },
+  {
+   "over": 36.4,
+   "bowler": "Washington Sundar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "FULL",
+   "shot": "FLICK",
+   "ctl": 2.0,
+   "text": "Leading edge goes over extra cover! This is tossed up outside off and Ravindra reaches for it and looks to whip it leg side. Pops up off the leading edge but goes over the infield"
+  },
+  {
+   "over": 37.2,
+   "bowler": "Gurnoor Brar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "SHORT_OF_A_GOOD_LENGTH",
+   "shot": "CUT_SHOT",
+   "ctl": 2.0,
+   "text": "Short and wide, slashed out to deep point"
+  },
+  {
+   "over": 38.1,
+   "bowler": "Washington Sundar",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "CUT_SHOT",
+   "ctl": 2.0,
+   "text": "On a length outside off, slapped to point"
+  },
+  {
+   "over": 39.2,
+   "bowler": "JJ Bumrah",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": "This time, Ravindra is beaten as he brings hsi bat down late on this full delivery outside off"
+  },
+  {
+   "over": 39.5,
+   "bowler": "JJ Bumrah",
+   "bat": "R Ravindra",
+   "line": "ON_THE_STUMPS",
+   "length": "FULL",
+   "shot": "STRAIGHT_DRIVE",
+   "ctl": 1.0,
+   "text": "Full outside off, driven back and Bumrah I think gets a touch on this on its way to the stumps at the non-striker's end because he's confident in his appeal. Replays show Bumrah did get fingertips on that. Did Mitchell have his bat back? Comfortably so. On we move"
+  },
+  {
+   "over": 40.2,
+   "bowler": "M Prasidh Krishna",
+   "bat": "R Ravindra",
+   "line": "DOWN_LEG",
+   "length": "GOOD_LENGTH",
+   "shot": "PUSH",
+   "ctl": 2.0,
+   "text": "Full around middle, clipped through square leg"
+  },
+  {
+   "over": 43.2,
+   "bowler": "JJ Bumrah",
+   "bat": "R Ravindra",
+   "line": "ON_THE_STUMPS",
+   "length": "FULL_TOSS",
+   "shot": "FLICK",
+   "ctl": 2.0,
+   "text": ""
+  },
+  {
+   "over": 43.3,
+   "bowler": "JJ Bumrah",
+   "bat": "R Ravindra",
+   "line": "OUTSIDE_OFFSTUMP",
+   "length": "GOOD_LENGTH",
+   "shot": "DEFENDED",
+   "ctl": 2.0,
+   "text": ""
+  }
+ ],
+ "nz2_phases": {
+  "ov1_10": {
+   "balls": 66,
+   "runs": 44,
+   "wkts": 1,
+   "rr": 4.0,
+   "dot_pct": 68.2,
+   "fours": 4,
+   "sixes": 0,
+   "ctl2_pct": 21.2,
+   "left_pct": 36.4
+  },
+  "ov11_30": {
+   "balls": 120,
+   "runs": 43,
+   "wkts": 1,
+   "rr": 2.15,
+   "dot_pct": 73.3,
+   "fours": 3,
+   "sixes": 0,
+   "ctl2_pct": 7.5,
+   "left_pct": 21.7
+  },
+  "ov31_46": {
+   "balls": 90,
+   "runs": 46,
+   "wkts": 1,
+   "rr": 3.07,
+   "dot_pct": 74.4,
+   "fours": 5,
+   "sixes": 0,
+   "ctl2_pct": 13.3,
+   "left_pct": 21.1
+  }
+ },
+ "nz2_fow": [
+  [
+   1,
+   "TWM Latham",
+   22,
+   6.1
+  ],
+  [
+   2,
+   "HM Nicholls",
+   63,
+   17.3
+  ],
+  [
+   3,
+   "DP Conway",
+   93,
+   32.1
+  ]
+ ],
+ "nz2_partnerships": [
+  [
+   22,
+   37,
+   "DP Conway",
+   "TWM Latham"
+  ],
+  [
+   41,
+   68,
+   "DP Conway",
+   "HM Nicholls"
+  ],
+  [
+   30,
+   88,
+   "DP Conway",
+   "R Ravindra"
+  ],
+  [
+   40,
+   83,
+   "DJ Mitchell",
+   "R Ravindra"
+  ]
+ ],
+ "nz2_spin_vs_pace": {
+  "pace": {
+   "balls": 216,
+   "runs": 119,
+   "wkts": 2,
+   "rr": 3.31,
+   "dot_pct": 69.9,
+   "fours": 12,
+   "sixes": 0,
+   "ctl2_pct": 13.4,
+   "left_pct": 28.7
+  },
+  "spin": {
+   "balls": 60,
+   "runs": 14,
+   "wkts": 1,
+   "rr": 1.4,
+   "dot_pct": 81.7,
+   "fours": 0,
+   "sixes": 0,
+   "ctl2_pct": 10.0,
+   "left_pct": 11.7
+  }
+ },
+ "ind_fow": [
+  [
+   1,
+   "YBK Jaiswal",
+   0,
+   0.6
+  ],
+  [
+   2,
+   "D Padikkal",
+   33,
+   7.2
+  ],
+  [
+   3,
+   "Shubman Gill",
+   59,
+   14.4
+  ],
+  [
+   4,
+   "RR Pant",
+   96,
+   26.6
+  ],
+  [
+   5,
+   "KL Rahul",
+   104,
+   30.5
+  ],
+  [
+   6,
+   "Washington Sundar",
+   116,
+   45.6
+  ],
+  [
+   7,
+   "A Kamboj",
+   117,
+   47.4
+  ],
+  [
+   8,
+   "Akash Deep",
+   163,
+   59.6
+  ],
+  [
+   9,
+   "Gurnoor Brar",
+   227,
+   80.3
+  ],
+  [
+   10,
+   "DC Jurel",
+   246,
+   86.1
+  ]
+ ],
+ "ind_partnerships": [
+  [
+   0,
+   6,
+   "KL Rahul",
+   "YBK Jaiswal"
+  ],
+  [
+   33,
+   38,
+   "KL Rahul",
+   "D Padikkal"
+  ],
+  [
+   26,
+   45,
+   "KL Rahul",
+   "Shubman Gill"
+  ],
+  [
+   37,
+   76,
+   "KL Rahul",
+   "RR Pant"
+  ],
+  [
+   8,
+   23,
+   "KL Rahul",
+   "Washington Sundar"
+  ],
+  [
+   12,
+   91,
+   "Washington Sundar",
+   "DC Jurel"
+  ],
+  [
+   1,
+   11,
+   "A Kamboj",
+   "DC Jurel"
+  ],
+  [
+   46,
+   74,
+   "DC Jurel",
+   "Akash Deep"
+  ],
+  [
+   64,
+   126,
+   "DC Jurel",
+   "Gurnoor Brar"
+  ],
+  [
+   19,
+   34,
+   "JJ Bumrah",
+   "DC Jurel"
+  ]
+ ],
+ "ind_dismissals": [
+  {
+   "bat": "YBK Jaiswal",
+   "runs": 0,
+   "balls": 6,
+   "how": " b Henry"
+  },
+  {
+   "bat": "KL Rahul",
+   "runs": 25,
+   "balls": 80,
+   "how": "c Conway b Duffy"
+  },
+  {
+   "bat": "D Padikkal",
+   "runs": 21,
+   "balls": 20,
+   "how": "c \u2020Blundell b Jamieson"
+  },
+  {
+   "bat": "Shubman Gill",
+   "runs": 17,
+   "balls": 29,
+   "how": "c Latham b Jamieson"
+  },
+  {
+   "bat": "RR Pant",
+   "runs": 23,
+   "balls": 39,
+   "how": "c Jamieson b Duffy"
+  },
+  {
+   "bat": "Washington Sundar",
+   "runs": 10,
+   "balls": 60,
+   "how": "c Latham b Smith"
+  },
+  {
+   "bat": "DC Jurel",
+   "runs": 88,
+   "balls": 170,
+   "how": "c \u2020Blundell b Jamieson"
+  },
+  {
+   "bat": "A Kamboj",
+   "runs": 0,
+   "balls": 5,
+   "how": "c Nicholls b Henry"
+  },
+  {
+   "bat": "Akash Deep",
+   "runs": 29,
+   "balls": 52,
+   "how": "c \u2020Blundell b Smith"
+  },
+  {
+   "bat": "Gurnoor Brar",
+   "runs": 10,
+   "balls": 46,
+   "how": " b Jamieson"
+  },
+  {
+   "bat": "JJ Bumrah",
+   "runs": 4,
+   "balls": 17,
+   "how": "not out "
+  },
+  {
+   "bat": "M Prasidh Krishna",
+   "runs": null,
+   "balls": null,
+   "how": null
+  }
+ ],
+ "nz1_summary": {
+  "runs": 356,
+  "overs": 116.3,
+  "bowlers": [
+   [
+    "Akash Deep",
+    31.3,
+    8,
+    99,
+    5
+   ],
+   [
+    "A Kamboj",
+    22,
+    5,
+    79,
+    2
+   ],
+   [
+    "Gurnoor Brar",
+    28,
+    4,
+    78,
+    2
+   ],
+   [
+    "JJ Bumrah",
+    26,
+    6,
+    49,
+    0
+   ],
+   [
+    "Washington Sundar",
+    9,
+    1,
+    36,
+    1
+   ]
+  ],
+  "batters": [
+   [
+    "TWM Latham",
+    59,
+    128
+   ],
+   [
+    "DP Conway",
+    31,
+    79
+   ],
+   [
+    "HM Nicholls",
+    16,
+    46
+   ],
+   [
+    "R Ravindra",
+    0,
+    9
+   ],
+   [
+    "DJ Mitchell",
+    31,
+    74
+   ],
+   [
+    "TA Blundell",
+    89,
+    211
+   ],
+   [
+    "GD Phillips",
+    36,
+    67
+   ],
+   [
+    "NG Smith",
+    26,
+    45
+   ],
+   [
+    "KA Jamieson",
+    19,
+    26
+   ],
+   [
+    "MJ Henry",
+    19,
+    25
+   ],
+   [
+    "JA Duffy",
+    2,
+    2
+   ]
+  ]
+ },
+ "status": "Day 3 - New Zealand lead by 243 runs.",
+ "lead": {
+  "first_innings_lead": 110,
+  "now": 243
+ }
+}
