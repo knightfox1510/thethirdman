@@ -119,7 +119,8 @@
   "flip",
   "kinetic",
   "fieldmap",
-  "stumps"
+  "stumps",
+  "flip"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -241,6 +242,7 @@
   "nz_ind_2nd_test_day1__igshort": "flip",
   "nz_ind_2nd_test_day3": "kinetic",
   "nz_ind_2nd_test_day3__igshort": "fieldmap",
-  "nz_ind_2nd_test_day5_preview": "stumps"
+  "nz_ind_2nd_test_day5_preview": "stumps",
+  "nz_ind_2nd_test_day5_preview__igshort": "flip"
  }
 }

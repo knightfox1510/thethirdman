@@ -1092,6 +1092,26 @@
    "status": "Ready",
    "link": "",
    "notes": "Built 29 Nov; on Drive; post by hand"
+  },
+  {
+   "id": 12,
+   "date": "2026-11-30",
+   "platform": "YouTube Short",
+   "series": "03 Tactics Board",
+   "content": "Can India Survive 90 Overs? | India vs New Zealand 2nd Test Day 5 Preview",
+   "status": "Posted",
+   "link": "https://youtu.be/Ts42Nmo1lqE",
+   "notes": "Uploaded 30 Nov (private until published in Studio; ElevenLabs narration); on Drive"
+  },
+  {
+   "id": 13,
+   "date": "2026-11-30",
+   "platform": "Instagram Reel",
+   "series": "03 Tactics Board",
+   "content": "Can India Survive 90 Overs? | India vs New Zealand 2nd Test Day 5 Preview (IG)",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 30 Nov; on Drive; post by hand"
   }
  ]
 }
