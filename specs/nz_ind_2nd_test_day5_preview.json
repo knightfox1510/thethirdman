@@ -240,7 +240,7 @@
    }
   },
   {
-   "vo": "Now the second new ball, due at eighty overs: before, or just after, lunch. The wicket rate in that window is fifty per cent higher. And Kyle Jamieson has an official warning for bowling too short.",
+   "vo": "Now the second new ball, due at eighty overs: before, or just after, lunch. The wicket rate in that window is fifty per cent higher. And Kyle Jamieson has an official warning for short-pitched bowling: one more, and he can be taken off for the rest of the innings.",
    "scene": {
     "type": "timeline",
     "head": {
@@ -259,7 +259,7 @@
      },
      {
       "y": "WARNING",
-      "t": "Jamieson: first and final, short-pitched"
+      "t": "Jamieson: final warning for the innings"
      }
     ]
    }
@@ -389,17 +389,17 @@
       "h": "1 · BAT TIME",
       "d": "Rahul and Padikkal through the new ball",
       "c": "gold",
-      "cue": "one"
+      "cue": "plan"
      },
      {
       "h": "2 · HOLD GILL AND PANT BACK",
       "d": "until the new ball is old",
-      "cue": "two"
+      "cue": "held"
      },
      {
       "h": "3 · CHASE ONLY IF 200/1 BY LUNCH",
       "d": "a free option, not a plan",
-      "cue": "three"
+      "cue": "chase"
      }
     ]
    }
