@@ -11,8 +11,8 @@ Rules: no source named anywhere, no "in our records/archive" hedging, numbers in
 - **Weather:** rain probability 81% at the 11:00 start, 87-95% from midday to 15:00, heaviest 15:00-19:00 (about 3.5 mm). Realistic play: roughly 45-65 overs.
 - **Short-pitched bowling:** Jamieson has an official warning (first and final); he cannot keep bowling short.
 
-## Photos (Drive: Test 2, Day 4): my assignments, please confirm
-1. 425952: Ravindra raising bat and helmet (his hundred). 2. 425942: Mitchell swinging, Pant keeping (a Mitchell six off Sundar). 3. 425940: NZ batter driving (Ravindra, DSC bat). 4. 425944: NZ fielders celebrating (the Jaiswal wicket). 5. 425943: Jaiswal and Rahul walking in the middle (the opening stand). 6. 425951: Rahul acknowledging his fifty. 7. 425947: Padikkal driving or defending. 8. 425946 / 425949 / 425950: Padikkal or Rahul in defence (close-ups; I will use 425949 for Rahul's soft-hands defence). If any assignment is wrong, tell me which file is whom.
+## Photos (Drive: Test 2, Day 4), confirmed by you
+425943 = KL Rahul and Yashasvi Jaiswal (the opening stand); 425940 = Ravindra (driving); 425947 = Padikkal; 425949 = KL Rahul (soft-hands defence); 425942 = Mitchell (the sweep/slog). Still assumed (not yet confirmed): 425952 Ravindra raising bat and helmet (hundred); 425951 Rahul acknowledging his fifty; 425944 NZ celebrating the Jaiswal wicket; 425946 and 425950 (close-ups, Padikkal or Rahul): unused unless you say who.
 
 ## Script (13 scenes)
 **1. stats: 303 TO WIN** (tiles: 303 runs / 9 wickets / 90 overs)
