@@ -59,10 +59,30 @@ In the match so far: Jurel 88 (170), Rahul 25 and 50*, Padikkal 21 (20) and 36*,
 ## What NZ must do
 Nine wickets in about 50-65 overs on a flat deck: the old ball has no threat (4.5% false shots from over 26), so the plan is the new ball at 80, plus the short ball within the warning (no more than the umpires allow), plus Sundar-style drift for Padikkal. Reviews: NZ have burned several already. Spin has not been used on a fifth-day deck; Ravindra and Phillips are the options.
 
+## WTC points and the final (cycle 2025-27)
+Table as of 25 Nov 2026 (includes the 1st Test draw, not this Test), points = 12 for a win, 4 for a draw, PCT = points / (12 x Tests played); the top two play the final at The Oval, 8-12 June 2027. South Africa 77.78% (9 Tests, 5 left), Australia 69.23% (13, 9 left), **New Zealand 66.67% (7), India 50.00% (12: 5 W, 4 L, 3 D, 72 points)**, England 38.54%. India's remaining Tests: **this one, then five at home against Australia (January-March 2027)**: six Tests, 72 points available.
+| Result of this Test | India (PCT) | India's ceiling if they then beat Australia 5-0 | NZ (PCT) |
+|---|---|---|---|
+| India win (+12) | 53.85% | **66.67%** | 58.33% |
+| Draw (+4 each) | 48.72% | **62.96%** | 62.50% |
+| India lose (+0) | 46.15% | **61.11%** | 70.83% |
+- **India cannot qualify without a near-sweep of Australia, whatever happens here.** Even a win now leaves them needing to win the home series 4-0 or better (4-1 after a win: 61.1%, 3-2: 55.6%). Our cycle model (20,000 runs, strengths from the cycle to date) gives India a ~1% chance to finish in the top two overall; ~0.2% after a loss, ~0.8% after a draw, ~4% after a win. **If India then win the five Tests: 52.8% to finish top two after a loss here, 85.7% after a draw, 95.6% after a win.** So the draw keeps the sweep path 86% alive; a loss here cuts it to 53%; a win would add only another ten points.
+- **For NZ** (66.67% now): a win lifts them to 70.83% and a draw drops them to 62.50% (they still face four Tests in Australia first).
+
+## Should India go all in?
+Short answer: no. Expected WTC points for India in this Test (win 12, draw 4, loss 0) under three plans, 20,000 runs per case, mid-point wicket rates, new-ball bump at over 80, rain scenarios 45 / 60 / 75 / 90 overs weighted 20 / 40 / 25 / 15 (rain from midday, heavy 15:00-19:00):
+| Plan | Win | Draw | Loss | Expected points |
+|---|---|---|---|---|
+| Bat for time (2.2 an over) | ~0% | 82% | 18% | **3.3** |
+| Attack only while the chase is alive (adaptive) | 0.2% | 78% | 21% | **3.2** |
+| All in from ball one (3.8 an over) | 0.5% | 14% | 86% | **0.6** |
+With a full 90 overs, all-in wins 2.3% of the time and loses 98%. **A win is worth +8 points over a draw; a loss costs 4. All in turns a likely draw into a likely loss to buy a 0-2% win**, and still leaves the Australia series as the real route to the final. The sensible play is to bat for the draw, keep the chase as a free option (attack only if the required rate drops under about 4.6 with five wickets in hand), and take the 4 points: they are the difference between a 63% and a 61% ceiling, and a draw leaves the sweep path at 86%.
+
 ## Facts to verify before they are voiced (single-source today)
 - The Day 3 and Day 4 numbers come from the owner's capture only (no match report was indexed when searched): re-check 307/5 d, lead 417, 115/1, Rahul 50*, Padikkal 36* against a report before upload.
 - "Third-slowest Test fifty for Rahul (139 balls)" appears on the live ticker and in the owner's record list; use only if a second source confirms.
 - "India's longest fourth-innings stay in New Zealand: 96.3 overs, Auckland 2014 (lost by 40 chasing 407, all out 366)": two scorecard-style sources give 96.3 and one lists 81; **left out of the script until an official scorecard settles it**.
 - "India's highest chase 403 (Port of Spain 1976) and best Day 5 total 329/7 at the Gabba 2020/21": from the owner's record list only; not used.
 - Jamieson's warning: the live commentary says "warned officially" at 40.5; "Law 41.6" is from the owner's note, with the 2026 clause number unchecked.
+- WTC table: a reference page updated to 25 Nov 2026 (partly read in summary): India 12 Tests, 72 points, 50.00% and NZ 7 Tests, 56 points, 66.67% agree with the earlier Test 1 documents; the other teams' numbers, remaining fixtures and the cycle model are to be re-checked against the official table before any number is voiced. "South Africa qualified for the final" is a summary claim: not used.
 - Weather: one forecast model plus the live ticker's "rain forecast around post lunch": say "rain is forecast from around lunch" only.

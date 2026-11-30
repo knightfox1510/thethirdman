@@ -1,0 +1,284 @@
+{
+ "table": {
+  "SA": {
+   "m": 9,
+   "pts": 84,
+   "pct": 77.78
+  },
+  "AUS": {
+   "m": 13,
+   "pts": 108,
+   "pct": 69.23
+  },
+  "NZ": {
+   "m": 7,
+   "pts": 56,
+   "pct": 66.67
+  },
+  "IND": {
+   "m": 12,
+   "pts": 72,
+   "pct": 50.0
+  },
+  "ENG": {
+   "m": 16,
+   "pts": 74,
+   "pct": 38.54
+  },
+  "BAN": {
+   "m": 10,
+   "pts": 44,
+   "pct": 36.67
+  },
+  "WI": {
+   "m": 14,
+   "pts": 46,
+   "pct": 27.38
+  },
+  "SL": {
+   "m": 8,
+   "pts": 13,
+   "pct": 13.54
+  },
+  "PAK": {
+   "m": 11,
+   "pts": 16,
+   "pct": 12.12
+  }
+ },
+ "this_test": {
+  "IND": {
+   "win": {
+    "pts": 84,
+    "pct": 53.85,
+    "ceiling_5_0": 66.67,
+    "after_4_1": 61.11,
+    "after_3_2": 55.56,
+    "after_3_1_1d": 57.41
+   },
+   "draw": {
+    "pts": 76,
+    "pct": 48.72,
+    "ceiling_5_0": 62.96,
+    "after_4_1": 57.41,
+    "after_3_2": 51.85,
+    "after_3_1_1d": 53.7
+   },
+   "loss": {
+    "pts": 72,
+    "pct": 46.15,
+    "ceiling_5_0": 61.11,
+    "after_4_1": 55.56,
+    "after_3_2": 50.0,
+    "after_3_1_1d": 51.85
+   }
+  },
+  "NZ": {
+   "NZ win": {
+    "pts": 68,
+    "pct": 70.83
+   },
+   "draw": {
+    "pts": 60,
+    "pct": 62.5
+   },
+   "NZ loss": {
+    "pts": 56,
+    "pct": 58.33
+   }
+  }
+ },
+ "cycle": {
+  "IND_win": {
+   "top2": {
+    "SA": 99.8,
+    "AUS": 74.1,
+    "NZ": 21.8,
+    "IND": 4.2,
+    "ENG": 0.0
+   },
+   "ind_mean_pct": 49.2
+  },
+  "IND_draw": {
+   "top2": {
+    "SA": 99.8,
+    "AUS": 69.4,
+    "NZ": 30.0,
+    "IND": 0.8,
+    "ENG": 0.0
+   },
+   "ind_mean_pct": 45.5
+  },
+  "IND_loss": {
+   "top2": {
+    "SA": 99.4,
+    "AUS": 55.5,
+    "NZ": 45.0,
+    "IND": 0.2,
+    "ENG": 0.0
+   },
+   "ind_mean_pct": 43.7
+  },
+  "unconditional": {
+   "top2": {
+    "SA": 99.6,
+    "AUS": 63.9,
+    "NZ": 35.6,
+    "IND": 0.9,
+    "ENG": 0.0
+   },
+   "ind_mean_pct": 45.2
+  },
+  "IND_draw_then_5_0": {
+   "top2": {
+    "SA": 99.5,
+    "AUS": 0.0,
+    "NZ": 14.8,
+    "IND": 85.7,
+    "ENG": 0.0
+   },
+   "ind_mean_pct": 63.0
+  },
+  "IND_loss_then_5_0": {
+   "top2": {
+    "SA": 99.6,
+    "AUS": 0.0,
+    "NZ": 47.6,
+    "IND": 52.8,
+    "ENG": 0.0
+   },
+   "ind_mean_pct": 61.1
+  },
+  "IND_win_then_5_0": {
+   "top2": {
+    "SA": 99.4,
+    "AUS": 0.0,
+    "NZ": 5.1,
+    "IND": 95.5,
+    "ENG": 0.0
+   },
+   "ind_mean_pct": 66.7
+  }
+ },
+ "strength": {
+  "SA": 0.632,
+  "AUS": 0.609,
+  "NZ": 0.569,
+  "IND": 0.5,
+  "ENG": 0.429,
+  "BAN": 0.433,
+  "WI": 0.368,
+  "SL": 0.338,
+  "PAK": 0.302
+ },
+ "allin": {
+  "45_overs": {
+   "bat_for_time (2.2 an over)": {
+    "win": 0.0,
+    "draw": 96.6,
+    "loss": 3.4,
+    "exp_pts": 3.86
+   },
+   "all_in_from_ball_one (3.8 an over, wickets x2.2)": {
+    "win": 0.0,
+    "draw": 37.8,
+    "loss": 62.2,
+    "exp_pts": 1.51
+   },
+   "attack_only_if_alive (adaptive)": {
+    "win": 0.0,
+    "draw": 99.0,
+    "loss": 1.0,
+    "exp_pts": 3.96
+   }
+  },
+  "60_overs": {
+   "bat_for_time (2.2 an over)": {
+    "win": 0.0,
+    "draw": 88.6,
+    "loss": 11.4,
+    "exp_pts": 3.54
+   },
+   "all_in_from_ball_one (3.8 an over, wickets x2.2)": {
+    "win": 0.0,
+    "draw": 13.2,
+    "loss": 86.8,
+    "exp_pts": 0.53
+   },
+   "attack_only_if_alive (adaptive)": {
+    "win": 0.0,
+    "draw": 96.1,
+    "loss": 3.9,
+    "exp_pts": 3.85
+   }
+  },
+  "75_overs": {
+   "bat_for_time (2.2 an over)": {
+    "win": 0.0,
+    "draw": 74.7,
+    "loss": 25.3,
+    "exp_pts": 2.99
+   },
+   "all_in_from_ball_one (3.8 an over, wickets x2.2)": {
+    "win": 0.6,
+    "draw": 3.0,
+    "loss": 96.4,
+    "exp_pts": 0.19
+   },
+   "attack_only_if_alive (adaptive)": {
+    "win": 0.7,
+    "draw": 56.8,
+    "loss": 42.5,
+    "exp_pts": 2.35
+   }
+  },
+  "90_overs": {
+   "bat_for_time (2.2 an over)": {
+    "win": 0.0,
+    "draw": 57.6,
+    "loss": 42.4,
+    "exp_pts": 2.3
+   },
+   "all_in_from_ball_one (3.8 an over, wickets x2.2)": {
+    "win": 2.3,
+    "draw": 0.0,
+    "loss": 97.7,
+    "exp_pts": 0.28
+   },
+   "attack_only_if_alive (adaptive)": {
+    "win": 0.4,
+    "draw": 39.2,
+    "loss": 60.3,
+    "exp_pts": 1.62
+   }
+  }
+ },
+ "weather_weights": {
+  "45": 0.2,
+  "60": 0.4,
+  "75": 0.25,
+  "90": 0.15
+ },
+ "allin_weighted": {
+  "bat_for_time (2.2 an over)": 3.28,
+  "all_in_from_ball_one (3.8 an over, wickets x2.2)": 0.6,
+  "attack_only_if_alive (adaptive)": 3.16
+ },
+ "allin_weighted_outcomes": {
+  "bat_for_time (2.2 an over)": {
+   "win": 0.0,
+   "draw": 82.1,
+   "loss": 17.9
+  },
+  "all_in_from_ball_one (3.8 an over, wickets x2.2)": {
+   "win": 0.5,
+   "draw": 13.6,
+   "loss": 85.9
+  },
+  "attack_only_if_alive (adaptive)": {
+   "win": 0.2,
+   "draw": 78.3,
+   "loss": 21.4
+  }
+ }
+}
