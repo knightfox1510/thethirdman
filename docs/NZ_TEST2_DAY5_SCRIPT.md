@@ -9,7 +9,7 @@ Rules: no source named anywhere, no "in our records/archive" hedging, numbers in
 - **Do India have the batters?** To bat the day out, yes: Rahul, Padikkal, Gill, Pant, Jurel (88 two days ago), Sundar, Akash Deep and a tail that already added 130 on Day 3. To score 303 in 90 overs against this attack, no evidence yet. A lunch checkpoint of about 200/1 after 30 overs is what would keep the chase alive.
 - **Pitch:** flat. The old ball has barely threatened (4.5% false shots from over 26), but extra bounce and wobble seam keep appearing. NZ's good length is the only length India cannot score off (1.26 an over).
 - **New ball:** due at 80 overs, 28 overs from now, so before or just after lunch. The wicket rate in that window is 1.5 times higher than in the overs before it.
-- **Weather:** rain probability 81% at the 11:00 start, 87-95% from midday to 15:00, heaviest 15:00-19:00 (about 3.5 mm). Realistic play: roughly 45-65 overs.
+- **Weather:** rain probability 81% at the 11:00 start, 87-95% from midday to 15:00, heaviest 15:00-19:00 (3.8 mm from 16:00). Realistic play: roughly 45-65 overs.
 - **Short-pitched bowling:** Jamieson has an official warning (first and final); he cannot keep bowling short.
 
 ## Photos (Drive: Test 2, Day 4), confirmed by you
