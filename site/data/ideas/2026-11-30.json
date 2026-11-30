@@ -1,0 +1,146 @@
+{
+ "date": "2026-11-30",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "2nd Test, day 4 lunch: NZ 257/4 (71.3 ov), lead 367; Rachin Ravindra 120 off 174 (sixth Test hundred, reached with a top-edged pull off Brar; c Gill b Kamboj), Mitchell 51*; Bumrah 2/38, Sundar 1/32; rain forecast Tuesday, declaration timing the question",
+   "url": "https://www.nationpress.com/sports/rachins-120-puts-nz-367-runs-ahead",
+   "note": "Decider swinging to NZ; India face a record chase or a day-and-a-bit to bat out. Replay Room long after stumps / result. Ravindra also passed 2,000 Test runs in his 48th innings (milestone Short)."
+  },
+  {
+   "title": "Day 3: India all out 246 (86.1 ov), trail by 110; Jurel 88 off 170 (14 fours), 46 with Akash Deep and 64 with debutant Brar; Jamieson 4/69; NZ 133/3 at stumps (Latham and Nicholls b Bumrah, Conway 51 c Jaiswal b Sundar), lead 243",
+   "url": "https://www.newsx.com/sports/ind-vs-nz-2nd-test-india-fight-back-but-new-zealand-extend-lead-to-243-runs-on-day-3-and-more-295880/",
+   "note": "Jurel's rescue is the Indian story of the match; note Outlook's live blog gives the 9th-wicket stand as 57 at Brar's dismissal vs NewsX 64: check the official scorecard before using it."
+  },
+  {
+   "title": "Akash Deep ruled out of the Test with concussion (blows to the helmet while batting); Prasidh Krishna in as concussion substitute",
+   "url": "https://www.newsx.com/sports/ind-vs-nz-2nd-test-india-fight-back-but-new-zealand-extend-lead-to-243-runs-on-day-3-and-more-295880/",
+   "note": "Did You Know hook: how a like-for-like concussion replacement works mid-Test; also squad/fitness for the next assignment."
+  },
+  {
+   "title": "Mitchell dropped on 56.6 overs off Kamboj: the edge flew between KL Rahul at first slip and Rishabh Pant, neither moved (CREX also says India dropped several first-innings chances)",
+   "url": "https://crex.com/cricket-news/watch-kl-rahul-rishabh-pant-cluelessly-stare-at-each-other-as-daryl-mitchell-gets-a-lifeline-6b0cb938525603a2aa2208e3",
+   "note": "Slip-cordon debate is trending; Myth or Data / Tactics angle on the keeper-slip gap. Same incident in Nation Press (57th over)."
+  },
+  {
+   "title": "Highest successful 4th-innings chase at Hagley Oval is 285/8 (NZ v Sri Lanka, March 2023); only two 250-plus chases there; no team has chased 300-plus at the venue; highest 4th-innings total West Indies 457/6 (Dec 2025, a draw)",
+   "url": "https://crex.com/cricket-news/what-is-the-highest-successful-4th-innings-run-chase-at-hagley-oval-in-tests-6b0cb230525603a2aa2208b6",
+   "note": "Sets the frame for India's target: chase history and the West Indies save last December. Verify on Cricinfo ground records (Tier A) before use."
+  },
+  {
+   "title": "A win would have been India's first Test win in New Zealand since 2009 (CREX); 1st Test in Wellington was drawn, series 0-0 going into Christchurch",
+   "url": "https://www.cricketnews.com/en/cricket/news/ind-vs-nz-2nd-test-2026-live-score-result-highlights-christchurch/e06bc8e28d1aa327286975ed",
+   "note": "Context for the series breakdown; '2009' is a record-type claim, check Cricinfo before saying it."
+  },
+  {
+   "title": "Day 3 live blog: follow-on avoided at 160/7; Kamboj c Nicholls b Henry 0; Jurel's fourth Test fifty",
+   "url": "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-3-live-score-ind-vs-nz-2026-match-scorecard-commentary-latest-updates-highlights",
+   "note": "Supporting detail for the Replay Room breakdown."
+  },
+  {
+   "title": "IPL 2027 auction 16 Dec in Goa; franchise shortlists from the longlist due 1 Dec (per earlier reports)",
+   "url": "https://www.oneindia.com/sports/cricket/ipl-2027-auction-date-time-and-venue-confirmed-goa-to-host-bidding-event-on-16-december-8262989.html",
+   "note": "Stat Check window opens once the shortlist number is public (1-2 Dec)."
+  },
+  {
+   "title": "Sri Lanka tour of India: 1st ODI 13 Dec (Visakhapatnam), then Bengaluru 16 Dec, Ahmedabad 19 Dec; T20Is 22/24/27 Dec",
+   "url": "https://www.espn.in/cricket/scores/series/24286",
+   "note": "Next India white-ball series; India's squad not yet found today. Tactics preview by 11-12 Dec."
+  },
+  {
+   "title": "Australia v England men's T20Is: 4th T20I at the SCG (England lead 2-1)",
+   "url": "https://www.sydney.com/destinations/sydney/sydney-east/moore-park/events/mens-t20-international-series-australia-vs-england-4th-t20i",
+   "note": "England can clinch in Sydney; result not found today."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs New Zealand - 2nd Test Analysis | How Ravindra's 120 Took the Decider Away",
+   "format": "replay",
+   "why": "Lead of 367 at lunch on day four after India were 110 behind: walk through the three swings (Jurel's 88 rescue, Bumrah's two new-ball wickets, the Ravindra-Mitchell stand after the dropped edge). Retitle to the result once day five is done.",
+   "timing": "Long by noon IST on 2 Dec (after the result on 1 Dec); a day-four Short tonight",
+   "data": "Match capture (Cricinfo + Cricbuzz via ttm-capture) for both innings; headline numbers against the official Cricinfo scorecard",
+   "priority": "High"
+  },
+  {
+   "title": "Rachin Ravindra: 2,000 Test Runs in 48 Innings | Data Story #Shorts",
+   "format": "news",
+   "why": "Fresh milestone with a clean number: compare the innings count with New Zealand's fastest to 2,000 and with India's current top order at the same point.",
+   "timing": "Today or tomorrow while the hundred is news",
+   "data": "Cricinfo/Statsguru career records (Tier A) plus Wikipedia for the cross-check; no Cricsheet totals",
+   "priority": "High"
+  },
+  {
+   "title": "Can Anyone Chase 300 at Hagley Oval? | India vs New Zealand 2nd Test #Shorts",
+   "format": "lab",
+   "why": "Hook on screen: the record successful chase there is 285/8 and nobody has chased 300; then show what India would need per session and how the West Indies' 457/6 save (Dec 2025) was done.",
+   "timing": "Before day five starts (about 3:30 am IST on 1 Dec) or as soon as the target is set; dead after the result",
+   "data": "Cricinfo ground records for Hagley Oval fourth innings (Tier A), cross-checked with CREX/Wikipedia; NZ 2025 West Indies match from Cricsheet labelled 'in our archive'",
+   "priority": "High"
+  },
+  {
+   "title": "What Is a Concussion Substitute, and Why Could Prasidh Replace Akash Deep? | Did You Know Ep",
+   "format": "didyouknow",
+   "why": "Live example: Akash Deep was concussed batting and Prasidh came in like-for-like. Explain the rule, who approves it, what the substitute may do, and the twist (a batter cannot be replaced by an all-rounder bowler unless the referee agrees).",
+   "timing": "Within 48 h while the Test is talked about",
+   "data": "ICC Test Playing Conditions (concussion replacement clause, read on the ICC clause pages) plus MCC Laws 2026 edition; check the clause number in the current edition",
+   "priority": "High"
+  },
+  {
+   "title": "The Gap Between First Slip and the Keeper: Did It Cost India the Decider? | Myth or Data",
+   "format": "myth",
+   "why": "Mitchell's edge flew between Rahul and Pant with neither moving, and CREX says India dropped more in the first innings. Test the claim with every chance in the series: who stood where, what it cost in runs.",
+   "timing": "Within 2-3 days, while the slip debate runs",
+   "data": "Ball-by-ball capture (Cricinfo commentary marks dropped chances; verify each in two sources); runs added after each drop from the ball table",
+   "priority": "Medium"
+  },
+  {
+   "title": "Dhruv Jurel's 88: The Lower-Order Rescue in Numbers | Rising Star #Shorts",
+   "format": "rising",
+   "why": "From 116/6 overnight he added 46 with Akash Deep and a fifty stand with debutant Brar to take India to 246; four Test fifties now. Card back: his Test average in the lower order and the A-tour hundred at 160/6 earlier this month.",
+   "timing": "Within 48 h (by 2 Dec)",
+   "data": "Official scorecard for the stands (resolve 57 vs 64 for the ninth wicket first); Cricinfo career figures",
+   "priority": "Medium"
+  },
+  {
+   "title": "IPL 2027 Auction: 1,220 Names, 10 Shortlists - Who Has the Money? | Stat Check",
+   "format": "statcheck",
+   "why": "Shortlists are due on 1 Dec: rank the ten purses against the slots each team still has to fill and the roles our earlier 'What every team needs' story found missing.",
+   "timing": "1-3 Dec, when the shortlist size is reported",
+   "data": "Official IPL retention lists and purses (iplt20.com / team sites); role gaps from the Sportmonks IPL cache",
+   "priority": "Medium"
+  },
+  {
+   "title": "Bumrah's New-Ball Burst vs New Zealand's Top Order | Flip",
+   "format": "flip",
+   "why": "He bowled Latham and Nicholls in the second innings after going wicketless in the first: flip the two spells (lengths, balls per wicket) side by side.",
+   "timing": "This week, while the Test is fresh",
+   "data": "Match capture (Cricinfo line/length per ball); figures against the scorecard",
+   "priority": "Medium"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st ODI Preview | What Visakhapatnam's Scores Say",
+   "format": "tactics",
+   "why": "The series opener moved to Vizag (day-night): par first-innings totals, dew and chasing record at the ground, plus India's ODI squad once named.",
+   "timing": "11-12 Dec, before the 13 Dec opener",
+   "data": "Cricinfo ground records (Tier A); Cricsheet ODIs at Vizag labelled 'in our archive'",
+   "priority": "Low"
+  },
+  {
+   "title": "What If India Had Won in New Zealand Since 2009? | What If",
+   "format": "whatif",
+   "why": "Use the long wait for a Test win in New Zealand (2009, if confirmed) as the frame: replay the nearest misses since, ending on Christchurch 2026.",
+   "timing": "Quiet window after the series, 3-10 Dec",
+   "data": "Cricinfo India-in-NZ Test results (Tier A) and Wikipedia cross-check; confirm the 2009 claim before scripting",
+   "priority": "Low"
+  },
+  {
+   "title": "Can England Win in Sydney and Take the T20I Series? | Data Story #Shorts",
+   "format": "news",
+   "why": "England lead 2-1 going to the SCG: what England's record in T20Is in Australia says about closing out a series there.",
+   "timing": "Before the 4th T20I at the SCG (date to confirm)",
+   "data": "Sportmonks T20I cache, checked against Cricinfo head-to-head records",
+   "priority": "Low"
+  }
+ ]
+}
