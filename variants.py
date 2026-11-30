@@ -173,6 +173,27 @@ def _hashtag(s):
     return "#" + "".join(x if x.isupper() else x[:1].upper() + x[1:] for x in w) if w else ""
 
 
+IG_TAG_CAP = 5                                  # Instagram caps hashtags at 5 per post since 18 Dec 2025 (owner-verified); search keywords go in the first lines instead
+GENERIC_TAGS = {"#cricket", "#cricketanalysis", "#cricketstats", "#thethirdman"}
+
+
+def pick_tags(tags):
+    """At most IG_TAG_CAP hashtags: up to three specific ones (match, series, player) first, then #CricketAnalysis and #cricket. Keywords belong in the hook and context lines."""
+    seen, spec_ = set(), []
+    for h in tags:
+        if h and len(h) > 2 and len(h) <= 24 and h.lower() not in seen and h.lower() not in GENERIC_TAGS: seen.add(h.lower()); spec_.append(h)
+    return (spec_[:3] + ["#CricketAnalysis", "#cricket"])[:IG_TAG_CAP]
+
+
+def lint_caption(text, keywords=None):
+    """Run the vendored caption linter (tools/ig_skill/caption.py, MIT) and print any WARN/FAIL; returns its result."""
+    sys.path.insert(0, f"{ROOT}/tools/ig_skill"); import caption as _cl
+    a = _cl.analyse(text, keywords=keywords or [])
+    for c in a["checks"]:
+        if c["status"] != "PASS": print(f"  caption {c['status']} {c['check']}: {c['detail']}")
+    print("  caption lint:", a["verdict"]); return a
+
+
 def caption_text(spec):
     """Instagram caption for a spec's Short: hook, context, call to action (YouTube + link in bio), hashtags."""
     y = (spec.get("yt") or {}).get("short") or (spec.get("yt") or {}).get("long") or {}
@@ -210,11 +231,8 @@ def caption_text(spec):
             q = re.sub(r"(comments)[^.]*\.", r"\1.", m_.group(0).strip()); break
     cta = ("Full breakdown on YouTube: The Third Man (" + YT_HANDLE + ")" if has_long else "More cricket analysis on YouTube: The Third Man (" + YT_HANDLE + ")") + ". Link in bio."
     tags = re.findall(r"#\w+", desc.replace("#Shorts", "")) + [_hashtag(t) for t in y.get("tags", []) if t.lower() not in ("the third man",)]
-    seen, tagl = set(), []
-    for h in tags + BASE_TAGS:
-        if h and h.lower() not in seen and len(h) > 2: seen.add(h.lower()); tagl.append(h)
-    tagl = [h for h in tagl if len(h) <= 24]
-    lines = [hook + ("." if hook[-1] not in ".!?" else ""), ctx, "", body, "", q, "", cta, "", " ".join(tagl[:12])]
+    tagl = pick_tags(tags)
+    lines = [hook + ("." if hook[-1] not in ".!?" else ""), ctx, "", body, "", q, "", cta, "", " ".join(tagl)]
     return "\n".join(l for i, l in enumerate(lines) if l or (i and lines[i - 1])).strip() + "\n"
 
 
@@ -233,7 +251,8 @@ def write_caption(spec_path):
     base = (spec.get("files") or {}).get("short")
     if not base or "unused" in base.lower(): return None
     d = f"{ROOT}/deliver/{slug}"; os.makedirs(d, exist_ok=True)
-    path = f"{d}/{base}_IG_caption.txt"; open(path, "w", encoding="utf-8").write(caption_text(spec)); return path
+    path = f"{d}/{base}_IG_caption.txt"; txt = caption_text(spec); open(path, "w", encoding="utf-8").write(txt)
+    kw = [t for t in ((spec.get("yt") or {}).get("short") or {}).get("tags", [])[:3]]; lint_caption(txt, kw); return path
 
 
 def deepcut(spec_path):
