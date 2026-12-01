@@ -127,7 +127,8 @@
   "flip",
   "kinetic",
   "fieldmap",
-  "stumps"
+  "stumps",
+  "flip"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -257,6 +258,7 @@
   "gambhir_reality_check": "flip",
   "gambhir_reality_check__igshort": "kinetic",
   "gambhir_coaches_check": "fieldmap",
-  "gambhir_coaches_check__igshort": "stumps"
+  "gambhir_coaches_check__igshort": "stumps",
+  "gambhir_reality_long": "flip"
  }
 }

@@ -548,5 +548,36 @@
   "publish_at": null,
   "thumbnail": true,
   "captions": true
+ },
+ {
+  "slug": "gambhir_reality_check",
+  "fmt": "short",
+  "video_id": "QWY4g7orDGo",
+  "title": "Gambhir's Test Record: The Reality Check | India vs New Zealand #Shorts",
+  "uploaded": "2026-12-01T14:51:46+00:00",
+  "privacy": "private",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "gambhir_coaches_check",
+  "fmt": "short",
+  "video_id": "GkBtsRNxwHA",
+  "title": "Gambhir vs Every India Test Coach Since 2016 | India vs New Zealand #Shorts",
+  "uploaded": "2026-12-01T14:52:01+00:00",
+  "privacy": "private",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "gambhir_reality_long",
+  "fmt": "long",
+  "video_id": "3EUCVxYrgkg",
+  "title": "India vs New Zealand - Test Series Reality Check | Gambhir vs Every Captain and Coach",
+  "uploaded": "2026-12-01T14:59:41+00:00",
+  "privacy": "private",
+  "publish_at": null,
+  "thumbnail": true,
+  "captions": true
  }
 ]

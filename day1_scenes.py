@@ -176,6 +176,14 @@ def sc_photocard(c, g, t, D, s):
 
 def sc_vclip(c, g, t, D, s):
     """A cropped video clip (pre-extracted frames s["frames"]/f%04d.jpg at s["fps"]) in a photo card, with the quote under it. Plays from the moment the clip's audio starts."""
+    if g.fmt != "short":
+        q = eo(prog(t, .0, .4)); fps = s.get("fps", 30); k = max(0, min(s["n"] - 1, int((t - s.get("_lead", 0)) * fps)))
+        text(c, s["kicker"], 140, 150, 28, "monoSB", LK.RED, q, track=2)
+        draw_photo(c, os.path.join(s["frames"], "f%04d.jpg" % (k + 1)), 140, 230, 600, 702, q, 22, rot=0, shadow=True)
+        _tag(c, 164, 254, s["tag"], q)
+        for j, ln in enumerate(E.wrap(s["quote"], 900, 52, "interB")[:6]): text(c, ln, 840, 360 + 70 * j, 52, "interB", gfx.INK, eo(prog(t, .2, .7)))
+        if s.get("chip"): text(c, s["chip"], 840, 880, E.fit(s["chip"], 900, 30, "monoSB", 1), "monoSB", LK.RED, eo(prog(t, .4, .9)), track=1)
+        return
     W, H = g.W, g.H; q = eo(prog(t, .0, .4)); x0 = 80; fps = s.get("fps", 30)
     text(c, s["kicker"], x0, 250, 28, "monoSB", LK.RED, q, track=2)
     k = max(0, min(s["n"] - 1, int((t - s.get("_lead", 0)) * fps)))

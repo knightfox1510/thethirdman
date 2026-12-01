@@ -1162,6 +1162,36 @@
    "status": "Ready",
    "link": "",
    "notes": "Built 1 Dec; on Drive; coaches-only version with cropped clips"
+  },
+  {
+   "id": 19,
+   "date": "2026-12-01",
+   "platform": "YouTube Short",
+   "series": "09 Data Stories",
+   "content": "Gambhir's Test Record: The Reality Check | India vs New Zealand #Shorts",
+   "status": "Posted",
+   "link": "https://youtu.be/QWY4g7orDGo",
+   "notes": "Uploaded 1 Dec (private); on Drive"
+  },
+  {
+   "id": 20,
+   "date": "2026-12-01",
+   "platform": "YouTube Short",
+   "series": "09 Data Stories",
+   "content": "Gambhir vs Every India Test Coach Since 2016 | India vs New Zealand #Shorts",
+   "status": "Posted",
+   "link": "https://youtu.be/GkBtsRNxwHA",
+   "notes": "Uploaded 1 Dec (private); on Drive"
+  },
+  {
+   "id": 21,
+   "date": "2026-12-01",
+   "platform": "YouTube long",
+   "series": "09 Data Stories",
+   "content": "India vs New Zealand - Test Series Reality Check | Gambhir vs Every Captain and Coach",
+   "status": "Posted",
+   "link": "https://youtu.be/3EUCVxYrgkg",
+   "notes": "Built 1 Dec; audio re-used; uploaded private; on Drive"
   }
  ]
 }
