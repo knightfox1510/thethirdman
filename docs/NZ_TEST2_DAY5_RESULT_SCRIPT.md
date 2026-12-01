@@ -11,7 +11,7 @@ IG reel / YouTube Short, ~150 s, 12 scenes + end card, ~390 words. Series: The R
 - **What we said before the day:** a draw was the likeliest result in every rain scenario (our model: about nine in ten at 60 overs), and the forecast model had an 81% chance of rain at the 11:00 start with heavy rain in the afternoon. The covers came on 58 minutes in.
 
 ## Photos (confirm who is who)
-90 rain and covers on the square with an umbrella (use as is); 93 groundstaff pulling the covers (as is); 91 Latham and Gill with the series trophy (as is); 92 an India batter in a cream sweater and grey helmet (**who is it: Padikkal or Rahul?**). Already confirmed from Day 4: 425949 = KL Rahul, 425947 = Padikkal, 425940 = Ravindra; assumed: 425952 Ravindra's hundred, 425951 Rahul's fifty.
+90 rain and covers on the square with an umbrella (use as is); 93 groundstaff pulling the covers (as is); 91 Latham and Gill with the series trophy (as is); 92 Padikkal batting in a cream sweater and grey helmet (confirmed by the owner). Already confirmed from Day 4: 425949 = KL Rahul, 425947 = Padikkal, 425940 = Ravindra; assumed: 425952 Ravindra's hundred, 425951 Rahul's fifty.
 
 ## Script
 **1. stats: 58 MINUTES** (13.4 overs / 35 runs / 0 wickets)
