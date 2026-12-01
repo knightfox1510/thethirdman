@@ -1132,6 +1132,16 @@
    "status": "Ready",
    "link": "",
    "notes": "Built 1 Dec 2026; on Drive; post by hand (Business Suite)"
+  },
+  {
+   "id": 16,
+   "date": "2026-12-01",
+   "platform": "YouTube long",
+   "series": "02 The Replay Room",
+   "content": "India vs New Zealand - Test Series Analysis | Two Draws, Fifty Wickets and 58 Minutes of Rain",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 1 Dec 2026 (ElevenLabs, mostly re-used narration); on Drive; not uploaded"
   }
  ]
 }
