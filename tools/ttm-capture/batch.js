@@ -10,7 +10,11 @@
   const TABS = SITE === "cricinfo"
     ? { score: "full-scorecard", xi: "match-playing-xi", comm: "ball-by-ball-commentary", stats: "match-statistics" }
     : { score: "live-cricket-scorecard", comm: "live-cricket-full-commentary" };       // tab slugs: adjust here if a site renames them
-  const TAB_LABEL = { score: "scorecard", xi: "playing XI", comm: "commentary", stats: "statistics" };
+  const TAB_LABEL = { score: "scorecard", xi: "playing XI", comm: "commentary", stats: "statistics", report: "match report", blog: "live blog", table: "points table", impact: "impact players" };
+  // 1.9.5, optional ("also save report, blog and table"): Cricinfo's other text tabs, saved as page text + page data. They are visited BEFORE the commentary (the last tab stays a base tab). A tab the match does not have is skipped, never retried.
+  const EXTRA = SITE === "cricinfo" ? { report: "match-report", blog: "live-match-blog", table: "points-table-standings", impact: "match-impact-player" } : {};
+  const ALLTABS = Object.assign({}, TABS, EXTRA);
+  const planFor = (s) => { const base = Object.keys(TABS); if (!s.extras || !Object.keys(EXTRA).length) return base; const i = base.indexOf("comm"); return base.slice(0, i).concat(Object.keys(EXTRA), base.slice(i)); };
   const MAX_DEFAULT = 20, DELAY = [4000, 9000], BETWEEN = [12000, 25000], BETWEEN_DIRECT = [8000, 16000], BETWEEN_QUICK = [5000, 10000];   // direct fetch (direct.js) needs one page load per match, so the rest between matches can be shorter
   const rnd = ([a, b]) => a + Math.random() * (b - a);
   // A hidden page (screen locked, window minimised or covered) gets its timers throttled by Chrome (down to about one tick a minute after a few minutes). While hidden, waits are timed by the
@@ -23,8 +27,8 @@
   let stopFlag = false;                                                 // set by Stop / Clear: every wait below checks it, so nothing keeps running after you press Stop
   const wait = async (ms) => { const end = Date.now() + ms; while (Date.now() < end) { if (stopFlag) return false; await sleep(Math.min(hidden() ? 1000 : 250, end - Date.now())); } return !stopFlag; };
   const BACKOFF = [20, 45, 90];                                         // minutes to wait after a human-check / access-denied page when auto-resume is on (3 tries, then it stops and waits for you)
-  const blank = () => ({ screen: false, direct: true, quick: false, auto: false, cool: 20, keepAwake: true, backoff: null, blockTries: 0, navTries: 0, errs: 0, pausedUntil: 0, resumeUrl: null, running: false, queue: [], idx: 0, tab: 0, plan: null, max: MAX_DEFAULT, since: 0, saveLists: false, log: [], results: [], done: {}, now: "", ui: { min: false, opts: false, log: true } });
-  const OPTS = ["auto", "cool", "keepAwake", "backoff", "direct", "quick", "screen"];                // settings live in their own key so changing them mid-run is never overwritten by a running step
+  const blank = () => ({ screen: false, direct: true, quick: false, auto: false, cool: 20, keepAwake: true, extras: false, backoff: null, blockTries: 0, navTries: 0, errs: 0, pausedUntil: 0, resumeUrl: null, running: false, queue: [], idx: 0, tab: 0, plan: null, max: MAX_DEFAULT, since: 0, saveLists: false, log: [], results: [], done: {}, now: "", ui: { min: false, opts: false, log: true } });
+  const OPTS = ["auto", "cool", "keepAwake", "backoff", "direct", "quick", "screen", "extras"];                // settings live in their own key so changing them mid-run is never overwritten by a running step
   const get = () => new Promise((r) => chrome.storage.local.get(["ttm_batch", "ttm_opts"], (v) => r(Object.assign(blank(), v.ttm_batch || {}, v.ttm_opts || {}))));
   const setOpts = (s) => new Promise((r) => chrome.storage.local.set({ ttm_opts: Object.fromEntries(OPTS.map((k) => [k, s[k]])) }, r));
   const set = (s) => new Promise((r) => chrome.storage.local.set({ ttm_batch: s }, r));
@@ -153,13 +157,15 @@
     const k = kind(job), key = doneKey(job);
     if (!s.force && s.done[key] && s.done[key].schema === SCHEMA) { await advance(s); return goNext(s, false); }                       // already captured: skip, no waiting
     const here = clean(location.href), target = k === "match" ? matchId(job) : clean(job);
-    const wantTab = k === "match" ? TABS[(s.plan || Object.keys(TABS))[s.tab || 0]] : null;
+    const wantTab = k === "match" ? ALLTABS[(s.plan || planFor(s))[s.tab || 0]] : null;
     const onTab = (t) => SITE === "cricinfo" ? location.pathname.split("/").filter(Boolean)[3] === t : location.pathname.replace(/^\//, "").startsWith(t);
     const onTarget = k === "match" ? (matchId(here) === target && onTab(wantTab)) : here.split("?")[0] === clean(job).split("?")[0];   // same MATCH is not enough: a resume on the statistics tab was recorded as the scorecard
     s.now = label(job); render(s);
     const go = k === "match" ? tabUrl(job, wantTab) : (k === "series" && SITE === "cricinfo" && !/match-schedule-fixtures-and-results|match-results/.test(job) && seriesSeg(job) ? `${new URL(job).origin}/series/${seriesSeg(job)}/match-schedule-fixtures-and-results` : job);
     if (!onTarget && !(k === "series" && clean(location.href).split("?")[0] === clean(go).split("?")[0])) {
-      s.opens = s.opens || {}; const ok_ = key + ":" + (s.tab || 0); s.opens[ok_] = (s.opens[ok_] || 0) + 1;                  // 1.9.3 loop breaker: the same page opened over and over means something on it sends the browser away (a link clicked, a redirect)
+      s.opens = s.opens || {}; const ok_ = key + ":" + (s.tab || 0); s.opens[ok_] = (s.opens[ok_] || 0) + 1;
+      const nmx = k === "match" && s.plan ? s.plan[s.tab || 0] : null;
+      if (nmx && EXTRA[nmx] && s.opens[ok_] >= 2 && (s.tab || 0) + 1 < s.plan.length) { s.opens[ok_] = 0; await log(s, `  ${TAB_LABEL[nmx]} page not available for this match (the site sent the browser elsewhere): skipped`); s.tab = (s.tab || 0) + 1; await set(s); if (!(await wait(rnd(DELAY)))) return; nav(tabUrl(job, ALLTABS[s.plan[s.tab]])); return; }                  // 1.9.3 loop breaker: the same page opened over and over means something on it sends the browser away (a link clicked, a redirect)
       if (s.opens[ok_] > 4) { s.opens[ok_] = 0; await log(s, `  STUCK: ${label(job)} was opened ${5} times and the page keeps leaving it (now on ${location.pathname}). Skipping this link for now, NOT marked done: re-run it later or send this line.`); await advance(s); return goNext(s); }
       await log(s, `opening ${s.idx + 1}/${s.queue.length}: ${label(job)}${s.opens[ok_] > 1 ? ` (again, ${s.opens[ok_]}; now on ${location.pathname})` : ""}`); if (!(await wait(rnd(DELAY)))) return; nav(go); return; }
     if (!(await wait(rnd(DELAY)))) return;
@@ -184,7 +190,7 @@
     }
     // ---- a match
     const T = window.__ttm; if (!T) { if (!(await wait(2500))) return; return step(); }
-    if (!s.plan) s.plan = Object.keys(TABS);                                           // scorecard first; the other tabs only if the match has them
+    if (!s.plan) s.plan = planFor(s);                                           // scorecard first; the other tabs only if the match has them
     const idx = s.tab || 0, name = s.plan[idx]; s.now = `match ${target} · ${TAB_LABEL[name] || name}`; await log(s, `match ${target}: ${TAB_LABEL[name] || name}`);
     if (notFound()) {
       if (idx === 0) { s.done[key] = { at: new Date().toISOString(), schema: SCHEMA, missing: true }; await log(s, "  match page not found: skipped"); await advance(s); return goNext(s); }
@@ -223,10 +229,9 @@
       }
       directOk = r.ok; (r.tabs || []).forEach((x) => gotTabs.add(x));                    // tabs fetched as HTML are not opened again even when the commentary has to be done the old way
     }
-    let nx = idx + 1; while (nx < s.plan.length && (!applies(s.plan[nx]) || (s.plan[nx] !== "comm" && gotTabs.has(TABS[s.plan[nx]])))) nx++;
-    if (directOk) nx = s.plan.length;                                                  // everything is already in the capture: go straight to saving
+    let nx = idx + 1; while (nx < s.plan.length && (!applies(s.plan[nx]) || (directOk ? !EXTRA[s.plan[nx]] : (s.plan[nx] !== "comm" && gotTabs.has(ALLTABS[s.plan[nx]]))))) nx++;
     const inf = T.info(); await log(s, `  store: ${inf.balls} balls kept (${inf.storage}${inf.error ? ": " + inf.error : ""}) on ${inf.origin.replace("https://", "")}; innings ${inf.innings.join(", ") || "?"}`); await T.flush();   // where the balls are, tab by tab: a loss shows up here
-    if (nx < s.plan.length) { s.tab = nx; await set(s); if (!(await wait(rnd(DELAY)))) return; nav(tabUrl(job, TABS[s.plan[nx]])); return; }
+    if (nx < s.plan.length) { s.tab = nx; await set(s); if (!(await wait(rnd(DELAY)))) return; nav(tabUrl(job, ALLTABS[s.plan[nx]])); return; }
     const needs = mtn.hasCommentary !== false, have = T.count();
     const exp = T.expected(), seenInn = T.innings(), missingInn = exp.length ? exp.filter((n) => !seenInn.includes(n)) : (seenInn.length >= 2 ? [] : [2]);   // what the page itself lists (2 for an ODI, 4 for a Test) minus what we captured
     const twoInn = !needs || missingInn.length === 0;
@@ -269,6 +274,7 @@
         <label style="display:block;margin-bottom:2px"><input id="tb-direct" type="checkbox"> <b>Direct fetch</b> (faster: one page load per match)</label>
         <div style="color:${C.mute};font-size:11px;margin:0 0 6px 20px">Reads the commentary and the other tabs through the page's own data instead of clicking and scrolling. If it fails for a match, that match is done the old way.</div>
         <label style="display:block;margin:0 0 8px 20px"><input id="tb-quick" type="checkbox"> Quick pace (5-10 s between matches instead of 8-16 s)</label>
+        <label style="display:block;margin-bottom:8px"><input id="tb-extras" type="checkbox"> also save the match report, live blog, points table and impact players (Cricinfo; four more page loads per match)</label>
         <div style="border-top:1px solid ${C.line};margin:2px 0 8px;padding-top:8px">
           <label style="display:block;margin-bottom:4px"><input id="tb-auto" type="checkbox"> <b>Auto-resume</b> (keeps going while you sleep)</label>
           <div style="color:${C.mute};font-size:11px;margin:0 0 6px 20px">After the run limit it rests, then carries on; after a human-check page it waits 20, 45 then 90 minutes and tries again, then stops for you.</div>
@@ -301,9 +307,9 @@
   };
   const start = async () => {
     document.body.appendChild(box); let s = await get();
-    $("tb-q").value = s.queue.slice(s.idx).join("\n"); $("tb-max").value = s.max; $("tb-since").value = s.since || 0; $("tb-lists").checked = !!s.saveLists; $("tb-strict").checked = !!s.strict; $("tb-auto").checked = !!s.auto; $("tb-direct").checked = s.direct !== false; $("tb-quick").checked = !!s.quick; $("tb-cool").value = s.cool || 20; $("tb-awake").checked = s.keepAwake !== false; $("tb-screen").checked = !!s.screen; render(s);
-    const saveOpts = async () => { const t = await get(); t.auto = $("tb-auto").checked; t.cool = Math.min(240, Math.max(5, +$("tb-cool").value || 20)); t.keepAwake = $("tb-awake").checked; t.screen = $("tb-screen").checked; t.direct = $("tb-direct").checked; t.quick = $("tb-quick").checked; await setOpts(t); heartbeat(); };   // applies at once, even mid-run
-    $("tb-auto").onchange = $("tb-cool").onchange = $("tb-awake").onchange = $("tb-screen").onchange = $("tb-direct").onchange = $("tb-quick").onchange = saveOpts;
+    $("tb-q").value = s.queue.slice(s.idx).join("\n"); $("tb-max").value = s.max; $("tb-since").value = s.since || 0; $("tb-lists").checked = !!s.saveLists; $("tb-strict").checked = !!s.strict; $("tb-auto").checked = !!s.auto; $("tb-direct").checked = s.direct !== false; $("tb-extras").checked = !!s.extras; $("tb-quick").checked = !!s.quick; $("tb-cool").value = s.cool || 20; $("tb-awake").checked = s.keepAwake !== false; $("tb-screen").checked = !!s.screen; render(s);
+    const saveOpts = async () => { const t = await get(); t.auto = $("tb-auto").checked; t.cool = Math.min(240, Math.max(5, +$("tb-cool").value || 20)); t.keepAwake = $("tb-awake").checked; t.screen = $("tb-screen").checked; t.direct = $("tb-direct").checked; t.quick = $("tb-quick").checked; t.extras = $("tb-extras").checked; await setOpts(t); heartbeat(); };   // applies at once, even mid-run
+    $("tb-auto").onchange = $("tb-cool").onchange = $("tb-awake").onchange = $("tb-screen").onchange = $("tb-direct").onchange = $("tb-quick").onchange = $("tb-extras").onchange = saveOpts;
     setInterval(heartbeat, 45000); heartbeat();
     $("tb-q").oninput = () => render(s);
     const ui = async (k) => { s = await get(); s.ui[k] = !s.ui[k]; await set(s); render(s); };
