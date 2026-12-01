@@ -1112,6 +1112,26 @@
    "status": "Ready",
    "link": "",
    "notes": "Built 30 Nov; on Drive; post by hand"
+  },
+  {
+   "id": 14,
+   "date": "2026-12-01",
+   "platform": "YouTube Short",
+   "series": "02 The Replay Room",
+   "content": "Rain Has the Final Say, Series Ends 0-0 | India vs New Zealand 2nd Test Day 5",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 1 Dec 2026 (ElevenLabs); on Drive; not uploaded"
+  },
+  {
+   "id": 15,
+   "date": "2026-12-01",
+   "platform": "Instagram Reel",
+   "series": "02 The Replay Room",
+   "content": "Rain Has the Final Say, Series Ends 0-0 | India vs New Zealand 2nd Test Day 5 (IG)",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 1 Dec 2026; on Drive; post by hand (Business Suite)"
   }
  ]
 }
