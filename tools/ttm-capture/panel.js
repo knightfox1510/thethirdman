@@ -194,6 +194,9 @@
       const o = [...sel.options].map((x) => x.text.trim()); if (vis(sel) && o.length >= 2 && o.length <= 4 && o.every((t) => words.has(t) || CODE_RE.test(t) || names.some((n) => t.includes(n) || n.includes(t)))) return { kind: "select", el: sel, label: o[sel.selectedIndex] };
     }
     const { lbl, chips } = toolbarChips(); const SORT = /^(new|old|newest|oldest|latest|full commentary|highlights|wickets|fours|sixes|commentary)$/i;
+    const txt = (e) => ownText(e) || (e.textContent || "").replace(/\s+/g, " ").trim();
+    const inn = chips.find((e) => INN_RE.test(txt(e))) || (lbl && rowItems(lbl).find((e) => INN_RE.test(txt(e)))) || [...document.querySelectorAll("button, [role=button], [role=combobox]")].find((e) => vis(e) && !e.closest(AD) && INN_RE.test(txt(e)));
+    if (inn) return { kind: "button", el: clickable(inn), label: txt(inn) };                                    // 1.9.4: a Test's commentary has an INNINGS dropdown ("IND 2nd Innings": NZ 1st, IND 1st, NZ 2nd, IND 2nd). It is looked for FIRST: the header's team name (a link) used to win and took the batch away from the page
     let hit = chips.find((e) => words.has(ownText(e)));                                                          // 1. on the filter's row: an item that IS a team's abbreviation or name (from the page's own data)
     if (!hit && lbl) hit = rowItems(lbl).find((e) => words.has(ownText(e)));
     if (!hit) {                                                                                                  // 2. anywhere above the first commentary item: a short item that is exactly a team label
