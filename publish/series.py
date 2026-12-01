@@ -82,6 +82,7 @@ EPISODES = {
     "ipl_trades_2027": ("channel", "02", "IPL 2027 Trades, Every Deal"),
     "rohit_mumbai_cha_raja": ("channel", "03", "Mumbai cha Raja"),
     "channel_trailer": ("channel", "00", "Welcome to The Third Man"),
+    "gambhir_reality_check": ("data", "17", "Gambhir Test Record Reality Check"),
     "dyk_third_man": ("didyouknow", "01", "Third Man, Position and the Name Mystery"),
     "dyk_fielding_positions": ("didyouknow", "02", "Fielding Positions, Reading the Names"),
 }

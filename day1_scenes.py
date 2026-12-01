@@ -174,6 +174,18 @@ def sc_photocard(c, g, t, D, s):
         rrect(c, 1260, 720, 230, 110, 16, (255, 255, 255), eo(prog(t, .8, 1.3)), stroke=4, scol=gfx.INK, sa=1); text(c, s["chip"], 1375, 800, 70, "interB", gfx.INK, eo(prog(t, .8, 1.3)), "c")
 
 
+def sc_vclip(c, g, t, D, s):
+    """A cropped video clip (pre-extracted frames s["frames"]/f%04d.jpg at s["fps"]) in a photo card, with the quote under it. Plays from the moment the clip's audio starts."""
+    W, H = g.W, g.H; q = eo(prog(t, .0, .4)); x0 = 80; fps = s.get("fps", 30)
+    text(c, s["kicker"], x0, 250, 28, "monoSB", LK.RED, q, track=2)
+    k = max(0, min(s["n"] - 1, int((t - s.get("_lead", 0)) * fps)))
+    pw, ph = 760, 890; px, py = (W - pw) // 2, 320
+    draw_photo(c, os.path.join(s["frames"], "f%04d.jpg" % (k + 1)), px, py, pw, ph, q, 22, rot=0, shadow=True)
+    _tag(c, px + 24, py + 24, s["tag"], q)
+    for j, ln in enumerate(E.wrap(s["quote"], 920, 40, "interB")[:5]): text(c, ln, x0, 1290 + 52 * j, 40, "interB", gfx.INK, eo(prog(t, .2, .7)))
+    if s.get("chip"): text(c, s["chip"], x0, 1620, E.fit(s["chip"], 920, 34, "monoSB", 1), "monoSB", LK.RED, eo(prog(t, .4, .9)), track=1)
+
+
 def sc_photovs(c, g, t, D, s):
     sh = g.fmt == "short"; W, H = g.W, g.H; q = eo(prog(t, .0, .45)); x0 = 80 if sh else 140
     text(c, s["kicker"], x0, 250 if sh else 130, 26, "monoSB", LK.RED, q, track=2)
@@ -223,4 +235,4 @@ LINE_ = (222, 220, 212)
 
 
 def install_photo(engine, looks):
-    engine.SCENES.update({"photohero": sc_photohero, "photocard": sc_photocard, "photovs": sc_photovs, "photostand": sc_photostand, "photopoll": sc_photopoll})
+    engine.SCENES.update({"photohero": sc_photohero, "photocard": sc_photocard, "photovs": sc_photovs, "photostand": sc_photostand, "photopoll": sc_photopoll, "vclip": sc_vclip})

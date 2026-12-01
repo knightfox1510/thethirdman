@@ -1,0 +1,563 @@
+{
+ "slug": "gambhir_reality_check",
+ "theme": "lab",
+ "theme_long": "lab",
+ "captions": "lab",
+ "captions_long": false,
+ "series": "data",
+ "tag": "DATA STORIES",
+ "tagsub": "GAMBHIR · THE REALITY CHECK",
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep17_Gambhir_Test_Record_Reality_Check_Short_9x16"
+ },
+ "venue": {
+  "time": "day",
+  "crowd": [
+   [
+    20,
+    20,
+    22
+   ],
+   [
+    230,
+    230,
+    230
+   ],
+   [
+    25,
+    100,
+    200
+   ],
+   [
+    20,
+    60,
+    140
+   ]
+  ],
+  "boards": [
+   [
+    20,
+    20,
+    22
+   ],
+   [
+    25,
+    100,
+    200
+   ]
+  ]
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "THE REALITY"
+   },
+   {
+    "t": "CHECK",
+    "c": "gold"
+   }
+  ],
+  "sub": "GAMBHIR V THE RECORD",
+  "hero": "9-10-5"
+ },
+ "thumb": {
+  "kicker": "GAMBHIR · TEST RECORD",
+  "lines": [
+   {
+    "t": "THE REALITY"
+   },
+   {
+    "t": "CHECK",
+    "c": "gold"
+   }
+  ],
+  "hero": "9-10-5",
+  "herosize": 240
+ },
+ "sources": [
+  "Captains' Test records (matches, won, lost, draw) and the list of India's Test series results: the channel owner's ESPNcricinfo captures (1 December 2026). Head coaches' Test records and the 2025-27 World Test Championship table: the same list, with Business Standard (1 December 2026) and the ICC table. Series home/away splits, 'series won by three Tests or more' and the Kohli-era and Dhoni-era series windows are our own counts from the series list (data/reference/india_test_series_cricinfo_2026-12-01.json, analysis/gambhir_reality.py).",
+  "Press conference clip: the channel owner's file (rights confirmed by the owner); cropped to the speaker, quotations as spoken. Gambhir named no one in the quoted remarks.",
+  "Not tested here: 'dominated most of the sessions'."
+ ],
+ "short": [
+  {
+   "vo": "So-called great captains have come here and I've lost the series, and a young captain has come here and dominated most of the sessions in these two Test matches.",
+   "clip": 0,
+   "scene": {
+    "type": "vclip",
+    "kicker": "THE PRESS CONFERENCE · 1 DEC 2026",
+    "tag": "GAUTAM GAMBHIR · AFTER THE 0-0",
+    "frames": "out/gambhir_clips/c0",
+    "n": 249,
+    "fps": 30,
+    "quote": "\"So-called great captains have come here and I've lost the series, and a young captain has come here and dominated most of the sessions in these two Test matches.\"",
+    "chip": "HE NAMED NO ONE"
+   }
+  },
+  {
+   "vo": "After a nil-nil series in New Zealand, गौतम गंभीर pointed at the so-called great captains, naming nobody. So we checked every captain India has had, and the coaches.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "THE REALITY CHECK",
+     "sub": "INDIA'S TEST CAPTAINS AND COACHES"
+    },
+    "tiles": [
+     {
+      "v": "40",
+      "l": "KOHLI'S WINS AS CAPTAIN",
+      "c": "gold"
+     },
+     {
+      "v": "9-10-5",
+      "l": "INDIA UNDER GAMBHIR · W-L-D",
+      "c": "red"
+     },
+     {
+      "v": "24",
+      "l": "TESTS AS HEAD COACH",
+      "c": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "His claims, checked. One Test series win in New Zealand since nineteen seventy-six: true. Draws in England and New Zealand: true. Only शुभमन गिल has drawn both: true.",
+   "scene": {
+    "type": "list",
+    "head": {
+     "t": "HIS CLAIMS",
+     "sub": "CHECKED"
+    },
+    "items": [
+     {
+      "h": "ONE NZ SERIES WIN SINCE 1976",
+      "d": "India won there in 2008/09",
+      "c": "gold",
+      "cue": "one"
+     },
+     {
+      "h": "DREW IN ENGLAND · 2025",
+      "d": "2-2, Anderson-Tendulkar Trophy",
+      "cue": "two"
+     },
+     {
+      "h": "DREW IN NEW ZEALAND · 2026/27",
+      "d": "0-0, two Tests",
+      "cue": "three"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "But India's eleven series in New Zealand: two wins, three draws, six defeats. A draw is their second-best result there.",
+   "scene": {
+    "type": "bars",
+    "head": {
+     "t": "INDIA IN NEW ZEALAND",
+     "sub": "ELEVEN TEST SERIES"
+    },
+    "max": 6,
+    "dec": 0,
+    "items": [
+     {
+      "label": "DEFEATS",
+      "value": 6,
+      "color": "red"
+     },
+     {
+      "label": "DRAWS",
+      "value": 3,
+      "color": "gold"
+     },
+     {
+      "label": "WINS",
+      "value": 2,
+      "color": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Every India Test captain. विराट कोहली: forty wins. महेंद्र सिंह धोनी, twenty-seven. सौरव गांगुली, twenty-one.",
+   "scene": {
+    "type": "bars",
+    "head": {
+     "t": "TEST WINS AS CAPTAIN",
+     "sub": "INDIA'S TOP FIVE"
+    },
+    "max": 40,
+    "dec": 0,
+    "items": [
+     {
+      "label": "KOHLI",
+      "value": 40,
+      "color": "gold"
+     },
+     {
+      "label": "DHONI",
+      "value": 27,
+      "color": "ink"
+     },
+     {
+      "label": "GANGULY",
+      "value": 21,
+      "color": "ink"
+     },
+     {
+      "label": "AZHARUDDIN",
+      "value": 14,
+      "color": "ink"
+     },
+     {
+      "label": "ROHIT",
+      "value": 12,
+      "color": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Of the captains with twenty Tests or more, कोहली wins fifty-eight point eight per cent. रोहित शर्मा, fifty. धोनी, forty-five. गांगुली, forty-three.",
+   "scene": {
+    "type": "bars",
+    "head": {
+     "t": "TEST WIN % AS CAPTAIN",
+     "sub": "20 TESTS OR MORE · GILL HAS 13"
+    },
+    "max": 60,
+    "dec": 1,
+    "items": [
+     {
+      "label": "KOHLI",
+      "value": 58.8,
+      "color": "gold"
+     },
+     {
+      "label": "ROHIT",
+      "value": 50.0,
+      "color": "ink"
+     },
+     {
+      "label": "GILL",
+      "value": 46.2,
+      "color": "red"
+     },
+     {
+      "label": "DHONI",
+      "value": 45.0,
+      "color": "ink"
+     },
+     {
+      "label": "GANGULY",
+      "value": 42.9,
+      "color": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "And he did it with fire. Only sixteen per cent of विराट कोहली's Tests were drawn. Under धोनी, twenty-five. For many fans, he brought the aggression and the passion back to Test cricket, the thing people say is missing today.",
+   "scene": {
+    "type": "bars",
+    "head": {
+     "t": "TESTS DRAWN",
+     "sub": "SHARE OF EACH CAPTAIN'S TESTS"
+    },
+    "max": 35,
+    "dec": 1,
+    "items": [
+     {
+      "label": "KOHLI",
+      "value": 16.2,
+      "color": "gold"
+     },
+     {
+      "label": "DHONI",
+      "value": 25.0,
+      "color": "ink"
+     },
+     {
+      "label": "GANGULY",
+      "value": 30.6,
+      "color": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "At home, India won every Test series in his years: thirteen out of thirteen. Under धोनी, nine out of eleven.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "HOME SERIES",
+     "sub": "THE KOHLI YEARS · 2014-2022"
+    },
+    "tiles": [
+     {
+      "v": "13/13",
+      "l": "SERIES WON AT HOME",
+      "c": "gold"
+     },
+     {
+      "v": "9/11",
+      "l": "THE DHONI YEARS",
+      "c": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Abroad, it was mixed: six series won, five lost, two drawn. Two wins in Australia, but defeats in South Africa, England and New Zealand.",
+   "scene": {
+    "type": "bars",
+    "head": {
+     "t": "AWAY SERIES",
+     "sub": "THE KOHLI YEARS · 13 SERIES"
+    },
+    "max": 6,
+    "dec": 0,
+    "items": [
+     {
+      "label": "WON",
+      "value": 6,
+      "color": "gold"
+     },
+     {
+      "label": "LOST",
+      "value": 5,
+      "color": "red"
+     },
+     {
+      "label": "DRAWN",
+      "value": 2,
+      "color": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Series won by three Tests or more: five in the कोहली years, one in धोनी's.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "SERIES WON BY 3+ TESTS",
+     "sub": "HOME AND AWAY"
+    },
+    "tiles": [
+     {
+      "v": "5",
+      "l": "KOHLI YEARS · OF 27 SERIES",
+      "c": "gold"
+     },
+     {
+      "v": "1",
+      "l": "DHONI YEARS · OF 21 SERIES",
+      "c": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Now the coaches. अनिल कुंबले, seventy per cent. रवि शास्त्री, fifty-eight. राहुल द्रविड़, fifty-eight. गौतम गंभीर, thirty-seven point five.",
+   "scene": {
+    "type": "bars",
+    "head": {
+     "t": "TEST WIN % BY HEAD COACH",
+     "sub": "SINCE 2016"
+    },
+    "max": 75,
+    "dec": 1,
+    "items": [
+     {
+      "label": "KUMBLE",
+      "value": 70.6,
+      "color": "ink"
+     },
+     {
+      "label": "DRAVID",
+      "value": 58.3,
+      "color": "ink"
+     },
+     {
+      "label": "SHASTRI",
+      "value": 58.1,
+      "color": "ink"
+     },
+     {
+      "label": "GAMBHIR",
+      "value": 37.5,
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Nine wins, ten defeats, five draws. In ten years, the only India Test coach to lose more than he has won.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "UNDER GAMBHIR",
+     "sub": "24 TESTS · JULY 2024 ON"
+    },
+    "tiles": [
+     {
+      "v": "9",
+      "l": "WINS",
+      "c": "gold"
+     },
+     {
+      "v": "10",
+      "l": "DEFEATS",
+      "c": "red"
+     },
+     {
+      "v": "5",
+      "l": "DRAWS",
+      "c": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "People talk that this Test team is struggling. That is the kind of narrative people want to create.",
+   "clip": 1,
+   "scene": {
+    "type": "vclip",
+    "kicker": "HIS ANSWER",
+    "tag": "GAUTAM GAMBHIR · AFTER THE 0-0",
+    "frames": "out/gambhir_clips/c1",
+    "n": 186,
+    "fps": 30,
+    "quote": "\"People talk that this Test team is struggling. That is the kind of narrative people want to create.\"",
+    "chip": "9 WINS · 10 DEFEATS · 5 DRAWS"
+   }
+  },
+  {
+   "vo": "The home fortress cracked: New Zealand, nought-three, South Africa, nought-two. Five wins in ten home Tests.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "HOME AND AWAY",
+     "sub": "UNDER GAMBHIR"
+    },
+    "tiles": [
+     {
+      "v": "5/10",
+      "l": "HOME TESTS WON",
+      "c": "ink"
+     },
+     {
+      "v": "4/14",
+      "l": "AWAY TESTS WON",
+      "c": "red"
+     },
+     {
+      "v": "2",
+      "l": "HOME SERIES LOST",
+      "c": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "India are fourth in the Test Championship, on forty-eight point seven two per cent. Even a five-nil sweep of Australia leaves the final in doubt.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "WORLD TEST CHAMPIONSHIP",
+     "sub": "2025-27 · INDIA"
+    },
+    "tiles": [
+     {
+      "v": "4TH",
+      "l": "ON THE TABLE",
+      "c": "red"
+     },
+     {
+      "v": "5-4-4",
+      "l": "13 TESTS · W-L-D",
+      "c": "ink"
+     },
+     {
+      "v": "48.72%",
+      "l": "POINTS PERCENTAGE",
+      "c": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Tell me how many captains in the past have gone to England and come to New Zealand and drawn a series?",
+   "clip": 2,
+   "scene": {
+    "type": "vclip",
+    "kicker": "THE QUESTION",
+    "tag": "GAUTAM GAMBHIR · AFTER THE 0-0",
+    "frames": "out/gambhir_clips/c2",
+    "n": 172,
+    "fps": 30,
+    "quote": "\"Tell me how many captains in the past have gone to England and come to New Zealand and drawn a series?\"",
+    "chip": "DRAWN BOTH: SHUBMAN GILL"
+   }
+  },
+  {
+   "vo": "Is he right? On the draws, yes. On the record, the struggle is real. विराट कोहली's India played to win. Harsh, or fair?",
+   "scene": {
+    "type": "statement",
+    "kicker": "THE VERDICT",
+    "lines": [
+     {
+      "t": "HALF TRUE."
+     },
+     {
+      "t": "THE RECORD DECIDES.",
+      "c": "gold"
+     }
+    ],
+    "sub": "Draws: fair. Test wins under Gambhir: 9 in 24."
+   }
+  },
+  {
+   "vo": "Subscribe, and we'll check the next claim the same way.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Gambhir's Test Record: The Reality Check | India vs New Zealand #Shorts",
+   "description": "Gautam Gambhir's 'so-called great captains' remark checked against the Test record: every India Test captain, Virat Kohli's win rate and appetite for a result, home and away series, the head coaches since 2016 and India's World Test Championship position. #GautamGambhir #ViratKohli #TestCricket",
+   "tags": [
+    "Gautam Gambhir",
+    "Virat Kohli",
+    "India Test captains",
+    "India Test coach",
+    "Gambhir press conference",
+    "India vs New Zealand",
+    "India Test record",
+    "Test cricket",
+    "World Test Championship",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ }
+}

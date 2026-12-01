@@ -996,6 +996,7 @@ def draw(c, g, spec, scenes, i, lt, D, T, total, frame, lead, grps, words=None):
     drift = s["type"] in CLASSIC_DRIFT and not s.get("no_drift")
     if drift:                                   # slow camera push on classic chart scenes
         z = 1 + .035 * eio(clamp(lt / max(D, .1))); c.save(); c.translate(g.W / 2, g.H * .55); c.scale(z, z); c.translate(-g.W / 2, -g.H * .55)
+    s["_lead"] = lead
     SCENES[s["type"]](c, g, lt, D, s)
     if drift: c.restore()
     c.restore()
