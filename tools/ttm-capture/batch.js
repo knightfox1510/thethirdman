@@ -169,7 +169,7 @@
       if (nmx && EXTRA[nmx] && s.opens[ok_] >= 2 && (s.tab || 0) + 1 < s.plan.length) { s.opens[ok_] = 0; await log(s, `  ${TAB_LABEL[nmx]} page not available for this match (the site sent the browser elsewhere): skipped`); s.tab = (s.tab || 0) + 1; await set(s); if (!(await wait(rnd(DELAY)))) return; nav(tabUrl(job, ALLTABS[s.plan[s.tab]])); return; }                  // 1.9.3 loop breaker: the same page opened over and over means something on it sends the browser away (a link clicked, a redirect)
       if (s.opens[ok_] > 4) { s.opens[ok_] = 0; await log(s, `  STUCK: ${label(job)} was opened ${5} times and the page keeps leaving it (now on ${location.pathname}). Skipping this link for now, NOT marked done: re-run it later or send this line.`); await advance(s); return goNext(s); }
       await log(s, `opening ${s.idx + 1}/${s.queue.length}: ${label(job)}${s.opens[ok_] > 1 ? ` (again, ${s.opens[ok_]}; now on ${location.pathname})` : ""}`); if (!(await wait(rnd(DELAY)))) return; nav(go); return; }
-    if (!(await wait(rnd(DELAY)))) return;
+    if (!(await wait(s.once && !(s.tab || 0) ? 800 : rnd(DELAY)))) return;                        // 1.9.7: "capture this match" starts at once (the page is already open); every other step keeps the human-pace delay
     if (k !== "match" && notFound()) { s.done[key] = { at: new Date().toISOString(), schema: SCHEMA, missing: true }; await log(s, "  page not found: skipped"); await advance(s); return goNext(s); }
 
     if (k === "list" || k === "series") {                                              // collect the next level down
@@ -190,7 +190,8 @@
       await log(s, `  saved page (${n} tables)`); await advance(s); return goNext(s);
     }
     // ---- a match
-    const T = window.__ttm; if (!T) { if (!(await wait(2500))) return; return step(); }
+    const T = window.__ttm; if (!T) { s.waitT = (s.waitT || 0) + 1; if (s.waitT === 3 || s.waitT % 10 === 0) await log(s, "  waiting for the capture engine on this page (not started yet): if this repeats, reload the page (F5) and press the button again"); if (!(await wait(2500))) return; return step(); }
+    s.waitT = 0;
     if (!s.plan) s.plan = planFor(s);                                           // scorecard first; the other tabs only if the match has them
     const idx = s.tab || 0, name = s.plan[idx]; s.now = `match ${target} · ${TAB_LABEL[name] || name}`; await log(s, `match ${target}: ${TAB_LABEL[name] || name}`);
     if (notFound()) {

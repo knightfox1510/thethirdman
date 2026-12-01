@@ -133,3 +133,6 @@ Options > "also save the match report, live blog, points table and impact player
 ## 1.9.6
 - **Capture the match open in this tab**: a button under Start/Stop. It captures the match the tab is showing (scorecard, XI, commentary, statistics, plus the optional extra tabs), re-captures it even if it was done before, and then stops; the queue and your options are left as they were (Resume carries on with the queue).
 - **The panel no longer grows past the window**: its body scrolls inside a panel that is at most as tall as the window.
+
+## 1.9.7
+"Capture the match open in this tab" now starts at once (no 4-9 s human-pace wait before the first tab), and the log says so when the capture engine of the page is not running yet (reload the page and press again).
