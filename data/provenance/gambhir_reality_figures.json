@@ -1,0 +1,88 @@
+{
+ "Kirsten": {
+  "series": 11,
+  "tests": 30,
+  "W": 15,
+  "L": 5,
+  "D": 10,
+  "sw": 7,
+  "sl": 1,
+  "sd": 3,
+  "win_pct": 50.0
+ },
+ "Fletcher": {
+  "series": 11,
+  "tests": 35,
+  "W": 13,
+  "L": 15,
+  "D": 7,
+  "sw": 5,
+  "sl": 6,
+  "sd": 0,
+  "win_pct": 37.1
+ },
+ "Shastri director": {
+  "series": 4,
+  "tests": 12,
+  "W": 5,
+  "L": 3,
+  "D": 4,
+  "sw": 2,
+  "sl": 1,
+  "sd": 1,
+  "win_pct": 41.7
+ },
+ "Kumble": {
+  "series": 5,
+  "tests": 17,
+  "W": 12,
+  "L": 1,
+  "D": 4,
+  "sw": 5,
+  "sl": 0,
+  "sd": 0,
+  "win_pct": 70.6
+ },
+ "Shastri head coach (to WTC final 2021)": {
+  "series": 14,
+  "tests": 39,
+  "W": 23,
+  "L": 12,
+  "D": 4,
+  "sw": 10,
+  "sl": 4,
+  "sd": 0,
+  "note": "plus Eng 2021-22 tests 1-4 (2W 1L 1D) not included here",
+  "win_pct": 59.0
+ },
+ "Dravid": {
+  "series": 8,
+  "tests": 23,
+  "W": 14,
+  "L": 6,
+  "D": 3,
+  "sw": 6,
+  "sl": 1,
+  "sd": 2,
+  "note": "Pataudi 2021-22 split: Shastri 2W1L1D, Dravid 0W1L0D (5th Test); adjustment applied below",
+  "win_pct": 60.9
+ },
+ "Shastri incl Eng 2021 (4 Tests)": {
+  "tests": 43,
+  "W": 25,
+  "L": 13,
+  "D": 5,
+  "win_pct": 58.1
+ },
+ "Gambhir": {
+  "series": 9,
+  "tests": 24,
+  "W": 9,
+  "L": 10,
+  "D": 5,
+  "sw": 4,
+  "sl": 3,
+  "sd": 2,
+  "win_pct": 37.5
+ }
+}

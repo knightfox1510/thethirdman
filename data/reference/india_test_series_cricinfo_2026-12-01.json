@@ -1,0 +1,1112 @@
+[
+ {
+  "name": "India in England Test Match, 1932",
+  "season": "1932",
+  "winner": "England",
+  "score": "1-0 (1)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 1,
+  "where": "away"
+ },
+ {
+  "name": "England in India Test Series, 1933/34",
+  "season": "1933/34",
+  "winner": "England",
+  "score": "2-0 (3)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "India in England Test Series, 1936",
+  "season": "1936",
+  "winner": "England",
+  "score": "2-0 (3)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1946",
+  "season": "1946",
+  "winner": "England",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1952",
+  "season": "1952",
+  "winner": "England",
+  "score": "3-0 (4)",
+  "w_wins": 3,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1959",
+  "season": "1959",
+  "winner": "England",
+  "score": "5-0 (5)",
+  "w_wins": 5,
+  "l_wins": 0,
+  "tests": 5,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1967",
+  "season": "1967",
+  "winner": "England",
+  "score": "3-0 (3)",
+  "w_wins": 3,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in New Zealand Test Series, 1967/68",
+  "season": "1967/68",
+  "winner": "India",
+  "score": "3-1 (4)",
+  "w_wins": 3,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1971",
+  "season": "1971",
+  "winner": "India",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1974",
+  "season": "1974",
+  "winner": "England",
+  "score": "3-0 (3)",
+  "w_wins": 3,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in New Zealand Test Series, 1975/76",
+  "season": "1975/76",
+  "winner": "drawn",
+  "score": "1-1 (3)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1979",
+  "season": "1979",
+  "winner": "England",
+  "score": "1-0 (4)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "India in New Zealand Test Series, 1980/81",
+  "season": "1980/81",
+  "winner": "New Zealand",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1982",
+  "season": "1982",
+  "winner": "England",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1986",
+  "season": "1986",
+  "winner": "India",
+  "score": "2-0 (3)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in New Zealand Test Series, 1989/90",
+  "season": "1989/90",
+  "winner": "New Zealand",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1990",
+  "season": "1990",
+  "winner": "England",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in New Zealand Test Match, 1993/94",
+  "season": "1993/94",
+  "winner": "drawn",
+  "score": "0-0 (1)",
+  "w_wins": 0,
+  "l_wins": 0,
+  "tests": 1,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 1996",
+  "season": "1996",
+  "winner": "England",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in New Zealand Test Series, 1998/99",
+  "season": "1998/99",
+  "winner": "New Zealand",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "India in Zimbabwe Test Match, 1998/99",
+  "season": "1998/99",
+  "winner": "Zimbabwe",
+  "score": "1-0 (1)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 1,
+  "where": "away"
+ },
+ {
+  "name": "India in Zimbabwe Test Series, 2001",
+  "season": "2001",
+  "winner": "drawn",
+  "score": "1-1 (2)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "India in Sri Lanka Test Series, 2001",
+  "season": "2001",
+  "winner": "Sri Lanka",
+  "score": "2-1 (3)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in South Africa Test Series, 2001/02",
+  "season": "2001/02",
+  "winner": "South Africa",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "England in India Test Series, 2001/02",
+  "season": "2001/02",
+  "winner": "India",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "Zimbabwe in India Test Series, 2001/02",
+  "season": "2001/02",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "India in West Indies Test Series, 2002",
+  "season": "2002",
+  "winner": "West Indies",
+  "score": "2-1 (5)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 5,
+  "where": "away"
+ },
+ {
+  "name": "India in England Test Series, 2002",
+  "season": "2002",
+  "winner": "drawn",
+  "score": "1-1 (4)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "West Indies in India Test Series, 2002/03",
+  "season": "2002/03",
+  "winner": "India",
+  "score": "2-0 (3)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "India in New Zealand Test Series, 2002/03",
+  "season": "2002/03",
+  "winner": "New Zealand",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "New Zealand in India Test Series, 2003/04",
+  "season": "2003/04",
+  "winner": "drawn",
+  "score": "0-0 (2)",
+  "w_wins": 0,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (India in Australia), 2003/04",
+  "season": "2003/04",
+  "winner": "drawn",
+  "score": "1-1 (4)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "India in Pakistan Test Series, 2003/04",
+  "season": "2003/04",
+  "winner": "India",
+  "score": "2-1 (3)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (Australia in India), 2004/05",
+  "season": "2004/05",
+  "winner": "Australia",
+  "score": "2-1 (4)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "home"
+ },
+ {
+  "name": "South Africa in India Test Series, 2004/05",
+  "season": "2004/05",
+  "winner": "India",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "India in Bangladesh Test Series, 2004/05",
+  "season": "2004/05",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Pakistan in India Test Series, 2004/05",
+  "season": "2004/05",
+  "winner": "drawn",
+  "score": "1-1 (3)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "India in Zimbabwe Test Series, 2005",
+  "season": "2005",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Sri Lanka in India Test Series, 2005/06",
+  "season": "2005/06",
+  "winner": "India",
+  "score": "2-0 (3)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "India in Pakistan Test Series, 2005/06",
+  "season": "2005/06",
+  "winner": "Pakistan",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "England in India Test Series, 2005/06",
+  "season": "2005/06",
+  "winner": "drawn",
+  "score": "1-1 (3)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "India in West Indies Test Series, 2006",
+  "season": "2006",
+  "winner": "India",
+  "score": "1-0 (4)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "India in South Africa Test Series, 2006/07",
+  "season": "2006/07",
+  "winner": "South Africa",
+  "score": "2-1 (3)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in Bangladesh Test Series, 2007",
+  "season": "2007",
+  "winner": "India",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Pataudi Trophy (India in England), 2007",
+  "season": "2007",
+  "winner": "India",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Pakistan in India Test Series, 2007/08",
+  "season": "2007/08",
+  "winner": "India",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (India in Australia), 2007/08",
+  "season": "2007/08",
+  "winner": "Australia",
+  "score": "2-1 (4)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "South Africa in India Test Series, 2007/08",
+  "season": "2007/08",
+  "winner": "drawn",
+  "score": "1-1 (3)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "India in Sri Lanka Test Series, 2008",
+  "season": "2008",
+  "winner": "Sri Lanka",
+  "score": "2-1 (3)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (Australia in India), 2008/09",
+  "season": "2008/09",
+  "winner": "India",
+  "score": "2-0 (4)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "home"
+ },
+ {
+  "name": "England in India Test Series, 2008/09",
+  "season": "2008/09",
+  "winner": "India",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "India in New Zealand Test Series, 2008/09",
+  "season": "2008/09",
+  "winner": "India",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Sri Lanka in India Test Series, 2009/10",
+  "season": "2009/10",
+  "winner": "India",
+  "score": "2-0 (3)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "India in Bangladesh Test Series, 2009/10",
+  "season": "2009/10",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "South Africa in India Test Series, 2009/10",
+  "season": "2009/10",
+  "winner": "drawn",
+  "score": "1-1 (2)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "India in Sri Lanka Test Series, 2010",
+  "season": "2010",
+  "winner": "drawn",
+  "score": "1-1 (3)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (Australia in India), 2010/11",
+  "season": "2010/11",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "New Zealand in India Test Series, 2010/11",
+  "season": "2010/11",
+  "winner": "India",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "India in South Africa Test Series, 2010/11",
+  "season": "2010/11",
+  "winner": "drawn",
+  "score": "1-1 (3)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "India in West Indies Test Series, 2011",
+  "season": "2011",
+  "winner": "India",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Pataudi Trophy (India in England), 2011",
+  "season": "2011",
+  "winner": "England",
+  "score": "4-0 (4)",
+  "w_wins": 4,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "West Indies in India Test Series, 2011/12",
+  "season": "2011/12",
+  "winner": "India",
+  "score": "2-0 (3)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (India in Australia), 2011/12",
+  "season": "2011/12",
+  "winner": "Australia",
+  "score": "4-0 (4)",
+  "w_wins": 4,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "New Zealand in India Test Series, 2012",
+  "season": "2012",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "England in India Test Series, 2012/13",
+  "season": "2012/13",
+  "winner": "England",
+  "score": "2-1 (4)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "home"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (Australia in India), 2012/13",
+  "season": "2012/13",
+  "winner": "India",
+  "score": "4-0 (4)",
+  "w_wins": 4,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "home"
+ },
+ {
+  "name": "West Indies in India Test Series, 2013/14",
+  "season": "2013/14",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "India in South Africa Test Series, 2013/14",
+  "season": "2013/14",
+  "winner": "South Africa",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "India in New Zealand Test Series, 2013/14",
+  "season": "2013/14",
+  "winner": "New Zealand",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Pataudi Trophy (India in England), 2014",
+  "season": "2014",
+  "winner": "England",
+  "score": "3-1 (5)",
+  "w_wins": 3,
+  "l_wins": 1,
+  "tests": 5,
+  "where": "away"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (India in Australia), 2014/15",
+  "season": "2014/15",
+  "winner": "Australia",
+  "score": "2-0 (4)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "India in Bangladesh Test Match, 2015",
+  "season": "2015",
+  "winner": "drawn",
+  "score": "0-0 (1)",
+  "w_wins": 0,
+  "l_wins": 0,
+  "tests": 1,
+  "where": "away"
+ },
+ {
+  "name": "India in Sri Lanka Test Series, 2015",
+  "season": "2015",
+  "winner": "India",
+  "score": "2-1 (3)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Freedom Trophy (South Africa in India), 2015/16",
+  "season": "2015/16",
+  "winner": "India",
+  "score": "3-0 (4)",
+  "w_wins": 3,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "home"
+ },
+ {
+  "name": "India in West Indies Test Series, 2016",
+  "season": "2016",
+  "winner": "India",
+  "score": "2-0 (4)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "New Zealand in India Test Series, 2016/17",
+  "season": "2016/17",
+  "winner": "India",
+  "score": "3-0 (3)",
+  "w_wins": 3,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "England in India Test Series, 2016/17",
+  "season": "2016/17",
+  "winner": "India",
+  "score": "4-0 (5)",
+  "w_wins": 4,
+  "l_wins": 0,
+  "tests": 5,
+  "where": "home"
+ },
+ {
+  "name": "Bangladesh in India Test Match, 2016/17",
+  "season": "2016/17",
+  "winner": "India",
+  "score": "1-0 (1)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 1,
+  "where": "home"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (Australia in India), 2016/17",
+  "season": "2016/17",
+  "winner": "India",
+  "score": "2-1 (4)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "home"
+ },
+ {
+  "name": "India in Sri Lanka Test Series, 2017",
+  "season": "2017",
+  "winner": "India",
+  "score": "3-0 (3)",
+  "w_wins": 3,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Sri Lanka in India Test Series, 2017/18",
+  "season": "2017/18",
+  "winner": "India",
+  "score": "1-0 (3)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "Freedom Trophy (India in South Africa), 2017/18",
+  "season": "2017/18",
+  "winner": "South Africa",
+  "score": "2-1 (3)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Afghanistan in India Test Match, 2018",
+  "season": "2018",
+  "winner": "India",
+  "score": "1-0 (1)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 1,
+  "where": "home"
+ },
+ {
+  "name": "Pataudi Trophy (India in England), 2018",
+  "season": "2018",
+  "winner": "England",
+  "score": "4-1 (5)",
+  "w_wins": 4,
+  "l_wins": 1,
+  "tests": 5,
+  "where": "away"
+ },
+ {
+  "name": "West Indies in India Test Series, 2018/19",
+  "season": "2018/19",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (India in Australia), 2018/19",
+  "season": "2018/19",
+  "winner": "India",
+  "score": "2-1 (4)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "India in West Indies Test Series, 2019",
+  "season": "2019",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Freedom Trophy (South Africa in India), 2019/20",
+  "season": "2019/20",
+  "winner": "India",
+  "score": "3-0 (3)",
+  "w_wins": 3,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "Bangladesh in India Test Series, 2019/20",
+  "season": "2019/20",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "India in New Zealand Test Series, 2019/20",
+  "season": "2019/20",
+  "winner": "New Zealand",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (India in Australia), 2020/21",
+  "season": "2020/21",
+  "winner": "India",
+  "score": "2-1 (4)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "away"
+ },
+ {
+  "name": "Anthony de Mello Trophy (England in India), 2020/21",
+  "season": "2020/21",
+  "winner": "India",
+  "score": "3-1 (4)",
+  "w_wins": 3,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "home"
+ },
+ {
+  "name": "India v New Zealand Test Match (in England), 2021",
+  "season": "2021",
+  "winner": "New Zealand",
+  "score": "1-0 (1)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 1,
+  "where": "neutral"
+ },
+ {
+  "name": "New Zealand in India Test Series, 2021/22",
+  "season": "2021/22",
+  "winner": "India",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "Freedom Trophy (India in South Africa), 2021/22",
+  "season": "2021/22",
+  "winner": "South Africa",
+  "score": "2-1 (3)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 3,
+  "where": "away"
+ },
+ {
+  "name": "Sri Lanka in India Test Series, 2021/22",
+  "season": "2021/22",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "Pataudi Trophy (India in England), 2021-2022",
+  "season": "2021-2022",
+  "winner": "drawn",
+  "score": "2-2 (5)",
+  "w_wins": 2,
+  "l_wins": 2,
+  "tests": 5,
+  "where": "away"
+ },
+ {
+  "name": "India in Bangladesh Test Series, 2022/23",
+  "season": "2022/23",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (Australia in India), 2022/23",
+  "season": "2022/23",
+  "winner": "India",
+  "score": "2-1 (4)",
+  "w_wins": 2,
+  "l_wins": 1,
+  "tests": 4,
+  "where": "home"
+ },
+ {
+  "name": "India in West Indies Test Series, 2023",
+  "season": "2023",
+  "winner": "India",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Freedom Trophy (India in South Africa), 2023/24",
+  "season": "2023/24",
+  "winner": "drawn",
+  "score": "1-1 (2)",
+  "w_wins": 1,
+  "l_wins": 1,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "Anthony de Mello Trophy (England in India), 2023/24",
+  "season": "2023/24",
+  "winner": "India",
+  "score": "4-1 (5)",
+  "w_wins": 4,
+  "l_wins": 1,
+  "tests": 5,
+  "where": "home"
+ },
+ {
+  "name": "Bangladesh in India Test Series, 2024/25",
+  "season": "2024/25",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "New Zealand in India Test Series, 2024/25",
+  "season": "2024/25",
+  "winner": "New Zealand",
+  "score": "3-0 (3)",
+  "w_wins": 3,
+  "l_wins": 0,
+  "tests": 3,
+  "where": "home"
+ },
+ {
+  "name": "Border-Gavaskar Trophy (India in Australia), 2024/25",
+  "season": "2024/25",
+  "winner": "Australia",
+  "score": "3-1 (5)",
+  "w_wins": 3,
+  "l_wins": 1,
+  "tests": 5,
+  "where": "away"
+ },
+ {
+  "name": "Anderson-Tendulkar Trophy (India in England), 2025",
+  "season": "2025",
+  "winner": "drawn",
+  "score": "2-2 (5)",
+  "w_wins": 2,
+  "l_wins": 2,
+  "tests": 5,
+  "where": "away"
+ },
+ {
+  "name": "West Indies in India Test Series, 2025/26",
+  "season": "2025/26",
+  "winner": "India",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "Freedom Trophy (South Africa in India), 2025/26",
+  "season": "2025/26",
+  "winner": "South Africa",
+  "score": "2-0 (2)",
+  "w_wins": 2,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "home"
+ },
+ {
+  "name": "Afghanistan in India Test Match, 2026",
+  "season": "2026",
+  "winner": "India",
+  "score": "1-0 (1)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 1,
+  "where": "home"
+ },
+ {
+  "name": "India in Sri Lanka Test Series, 2026",
+  "season": "2026",
+  "winner": "India",
+  "score": "1-0 (2)",
+  "w_wins": 1,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ },
+ {
+  "name": "India in New Zealand Test Series, 2026/27",
+  "season": "2026/27",
+  "winner": "drawn",
+  "score": "0-0 (2)",
+  "w_wins": 0,
+  "l_wins": 0,
+  "tests": 2,
+  "where": "away"
+ }
+]
