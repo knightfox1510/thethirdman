@@ -125,7 +125,9 @@
   "fieldmap",
   "stumps",
   "flip",
-  "kinetic"
+  "kinetic",
+  "fieldmap",
+  "stumps"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -253,6 +255,8 @@
   "nz_ind_2nd_test_day5_result__igshort": "fieldmap",
   "nz_ind_series_review_long": "stumps",
   "gambhir_reality_check": "flip",
-  "gambhir_reality_check__igshort": "kinetic"
+  "gambhir_reality_check__igshort": "kinetic",
+  "gambhir_coaches_check": "fieldmap",
+  "gambhir_coaches_check__igshort": "stumps"
  }
 }

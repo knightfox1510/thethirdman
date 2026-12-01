@@ -83,6 +83,7 @@ EPISODES = {
     "rohit_mumbai_cha_raja": ("channel", "03", "Mumbai cha Raja"),
     "channel_trailer": ("channel", "00", "Welcome to The Third Man"),
     "gambhir_reality_check": ("data", "17", "Gambhir Test Record Reality Check"),
+    "gambhir_coaches_check": ("data", "18", "Gambhir vs Every India Test Coach"),
     "dyk_third_man": ("didyouknow", "01", "Third Man, Position and the Name Mystery"),
     "dyk_fielding_positions": ("didyouknow", "02", "Fielding Positions, Reading the Names"),
 }

@@ -1152,6 +1152,16 @@
    "status": "Ready",
    "link": "",
    "notes": "Built 1 Dec; on Drive; IG reel with cropped press-conference clips; post by hand via Business Suite"
+  },
+  {
+   "id": 18,
+   "date": "2026-12-01",
+   "platform": "Instagram Reel",
+   "series": "09 Data Stories",
+   "content": "Gambhir vs Every India Test Coach Since 2016",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 1 Dec; on Drive; coaches-only version with cropped clips"
   }
  ]
 }
