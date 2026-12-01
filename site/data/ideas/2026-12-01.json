@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-01",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "2nd Test, day 5: rain forces an early lunch with India 150/1 (65.4 ov) chasing 418; KL Rahul 62*, Devdutt Padikkal 59*, unbeaten stand of 107 off 287 balls; 268 needed with nine wickets left",
+   "url": "https://newsable.asianetnews.com/sports/rain-stalls-india-chase-in-christchurch-as-rahul-and-padikkal-stand-articleshow-wdytf8g",
+   "note": "Decider still open: India saving it (or a record chase) vs NZ needing nine wickets in a rain-shortened day. Replay Room long the morning after the result. Note the ANI copy's stand figure (107) doesn't add up with 62+59; check the official scorecard."
+  },
+  {
+   "title": "Day 4: NZ declared at 307/5 just after lunch (lead 417; added 50 in 21 balls after lunch), Ravindra 120 off 174, Mitchell 76* (164 for the fourth wicket); India 115/1 at stumps, Jaiswal 22 c Blundell b Smith",
+   "url": "https://mymotherlode.com/news/world/11351577/rain-threat-looms-as-india-chases-303-and-new-zealand-hunts-9-wickets-on-day-5-of-2nd-cricket-test.html",
+   "note": "Gives the frame for the breakdown; AP says Ravindra passed 2,000 Test runs in his 48th innings."
+  },
+  {
+   "title": "Gavaskar questions NZ's late declaration; Ravindra defends it ('give ourselves a decent amount of time bowling')",
+   "url": "https://khanlist.com/story/did-new-zealand-delay-declaration-rachin-ravindra-defends-0818695a",
+   "note": "Trending debate with a data answer: how much time do teams need to bowl a side out on day five? Myth or Data angle, sharper if rain saves India."
+  },
+  {
+   "title": "Chase records: 418 would equal the Test record (West Indies v Australia, St John's 2003); highest at Hagley 285 (2023); India's best 406/4 (Port of Spain 1976); sources disagree on the record chase in New Zealand (AP 324, India Today 348)",
+   "url": "https://khanlist.com/story/did-new-zealand-delay-declaration-rachin-ravindra-defends-0818695a",
+   "note": "Good Lab/Short hook, but the New Zealand record is in CONFLICT across two outlets: settle it on Cricinfo records before any use."
+  },
+  {
+   "title": "Day 5 forecast: 72-97% rain chance through the morning and afternoon in Christchurch (AccuWeather via CREX)",
+   "url": "https://crex.com/cricket-news/rain-stops-play-in-ind-vs-nz-2nd-test-day-5-check-christchurch-weather-report-6b0e03ec525603a2aa220c16",
+   "note": "A washout draw makes the series 0-0 and the declaration debate the story."
+  },
+  {
+   "title": "Australia v England 4th T20I (SCG, 29 Nov): England 181/7 beat Australia 174/7 by 7 runs, take a 3-1 lead",
+   "url": "https://www.wisden.com/match/78633475-b701-40c9-8bef-e396a061e33e",
+   "note": "England have won the series in Australia; quick news/data Short only (T20I data in Sportmonks)."
+  },
+  {
+   "title": "India's next Tests: five-Test home series vs Australia from 21 Jan 2027 (Nagpur), ending in Ahmedabad (starts by 3 Mar)",
+   "url": "https://www.crictracker.com/cricket-appeal/when-will-india-play-test-cricket-next-full-schedule-7989/",
+   "note": "The NZ result sets India's WTC position for the Australia series (India fourth on 50% per India Today); WTC-scenario long after this Test."
+  },
+  {
+   "title": "IPL 2027: KKR (Rahane retired), LSG (Pant to DC) and DC still without a named captain; auction 16 Dec, Goa",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-kkr-to-mi-which-teams-need-to-find-a-captain-ahead-of-new-season-459353.html",
+   "note": "Stat Check: rank the internal candidates' IPL records. Auction shortlist size was due 1 Dec but no report found today."
+  },
+  {
+   "title": "Vaibhav Sooryavanshi skipped the Under nineteen Asia Cup (BCCI one-World-Cup rule) and moved to the senior pathway: India A at the Rising Stars Asia Cup in Doha (19-29 Nov)",
+   "url": "https://www.freepressjournal.in/sports/why-is-vaibhav-sooryavanshi-not-playing-u19-asia-cup-2026",
+   "note": "Sources disagree on which U19 World Cup he played (FPJ 2024, Outlook 2026); check before any claim. Rising Star material once SMAT/Rising Stars numbers are verified."
+  },
+  {
+   "title": "Sri Lanka tour of India: ODIs 13 Dec (Visakhapatnam), 16 Dec (Bengaluru), 19 Dec (Ahmedabad); T20Is 22/24/27 Dec; India ODI squad not found today",
+   "url": "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2026%E2%80%9327",
+   "note": "Tactics preview by 11-12 Dec once squads are named."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs New Zealand - 2nd Test Analysis | Could Anyone Chase 418 at Hagley?",
+   "format": "replay",
+   "why": "Whatever day five brings, the story is the 418 target: Jurel's 88 rescue, Ravindra's 120 and the late declaration, then Rahul and Padikkal's long stand against the rain. Retitle the hook to the result (e.g. 'How Rain/Rahul Saved the Series' or 'How New Zealand Won the Decider').",
+   "timing": "Long by noon IST on 2 Dec (day after the result); 2-3 Shorts the same day",
+   "data": "Match capture (Cricinfo + Cricbuzz via ttm-capture) for all four innings; headline numbers against the official Cricinfo scorecard",
+   "priority": "High"
+  },
+  {
+   "title": "Did New Zealand Declare Too Late? | Myth or Data #Shorts",
+   "format": "myth",
+   "why": "Gavaskar vs Ravindra: test the claim with how many overs teams have needed to bowl sides out on days four and five, and how often a 400-plus target has been chased or saved. Verdict stamp fits either result.",
+   "timing": "1-3 Dec, while the declaration debate runs",
+   "data": "Cricinfo fourth-innings records (Tier A) for chases/saves; Cricsheet men's Tests (filter gender male) for overs-to-bowl-out, labelled 'in our archive'",
+   "priority": "High"
+  },
+  {
+   "title": "418: The Number Only One Team Has Chased in Test History | Data Story #Shorts",
+   "format": "news",
+   "why": "Hook on screen: 418 equals the record chase (West Indies 2003); Hagley's best is 285, India's 406. Expires the moment the Test ends, so post at the result with the outcome added.",
+   "timing": "Today (1 Dec), at or just after the result",
+   "data": "Cricinfo records for highest successful chases (Tier A) plus Wikipedia; resolve the New Zealand record (324 vs 348) or leave it out",
+   "priority": "High"
+  },
+  {
+   "title": "KL Rahul and Devdutt Padikkal: The Day-Five Stand in Numbers | Flip",
+   "format": "flip",
+   "why": "A hundred-plus stand off nearly 290 balls with the series on the line: flip their strike rates and leaves against India's usual fourth-innings partnerships.",
+   "timing": "Within 48 h of the result",
+   "data": "Match capture (Cricinfo line/length, leaves) for the stand; India fourth-innings partnerships from Cricinfo Statsguru",
+   "priority": "Medium"
+  },
+  {
+   "title": "India's WTC Path After New Zealand: What the Australia Series Needs | Data Story",
+   "format": "lab",
+   "why": "India sit fourth on 50% (India Today): model the points they need from the five home Tests against Australia (from 21 Jan) to reach the final, for each Christchurch result.",
+   "timing": "3-7 Dec, once the result and the official table are out",
+   "data": "ICC WTC standings page (Tier A) and the published points system; scenarios computed and asserted in code",
+   "priority": "Medium"
+  },
+  {
+   "title": "IPL 2027 Captaincy: Who Should Lead KKR, LSG and DC? | Stat Check",
+   "format": "statcheck",
+   "why": "Three franchises still without a named captain before the 16 Dec auction: compare the internal candidates (Rinku, Narine; Markram, Marsh) on IPL leadership and batting impact numbers.",
+   "timing": "This week, before any announcement and well before 16 Dec",
+   "data": "Sportmonks IPL cache (2013-2026) for player records; captaincy records cross-checked on iplt20.com/Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "Why Can't India's Best Teenager Play the Under-19 Asia Cup? | Did You Know",
+   "format": "didyouknow",
+   "why": "Sooryavanshi skipped the junior event under the BCCI rule of one Under nineteen World Cup per player; explain the rule, why it exists and the twist (age eligibility is not the issue). Board policy, not a Law, so say so.",
+   "timing": "This week",
+   "data": "BCCI policy as reported by two outlets (FPJ, Outlook); confirm which World Cup he played before scripting (sources conflict)",
+   "priority": "Low"
+  },
+  {
+   "title": "England Won a T20I Series in Australia: How Rare Is That? | Data Story #Shorts",
+   "format": "news",
+   "why": "England lead 3-1 after the SCG win by 7 runs; put it against England's T20I series record in Australia.",
+   "timing": "Before or just after the 5th T20I (date to confirm)",
+   "data": "Sportmonks T20I cache, checked against Cricinfo head-to-head series results (Tier A)",
+   "priority": "Low"
+  },
+  {
+   "title": "What If India Had Batted Day Five Without Rain? | What If",
+   "format": "whatif",
+   "why": "If rain decides the Test, replay the 'dry day' scenario: India's required rate and NZ's wicket rate at Hagley projected over the lost overs. Only if rain actually cost play.",
+   "timing": "2-5 Dec, if the match is drawn because of rain",
+   "data": "Match capture for the overs bowled; Hagley Oval day-five rates from Cricsheet labelled 'in our archive'; label projections illustrative",
+   "priority": "Low"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st ODI Preview | What Visakhapatnam's Scores Say",
+   "format": "tactics",
+   "why": "Carried from yesterday (no squad yet): par first-innings totals, dew and chasing at the day-night venue, then India's ODI squad once named.",
+   "timing": "11-12 Dec, before the 13 Dec opener",
+   "data": "Cricinfo ground records (Tier A); Cricsheet ODIs at Vizag labelled 'in our archive'",
+   "priority": "Low"
+  }
+ ]
+}
