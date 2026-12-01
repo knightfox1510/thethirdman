@@ -204,6 +204,8 @@
     if (!hit) hit = chips.find((e) => CODE_RE.test(ownText(e)) || names.some((n) => ownText(e) === n || ownText(e).startsWith(n)));
     if (!hit) hit = chips.find((e) => INN_RE.test(ownText(e)));
     if (!hit) { const rest = chips.filter((e) => !SORT.test(ownText(e))); if (rest.length === 1) hit = rest[0]; }
+    const goesElsewhere = (el) => { const a = el && el.closest && el.closest("a[href]"); if (!a) return false; try { return new URL(a.getAttribute("href"), location.href).pathname !== location.pathname; } catch (e) { return false; } };     // 1.9.3: the header's team name is a LINK to the team page: clicking it left the commentary page and the batch reopened it again and again
+    if (hit && goesElsewhere(clickable(hit))) { store.diag = (store.diag || []).concat({ at: new Date().toISOString(), what: "team control is a link to another page: not clicked", control: html(clickable(hit)) }); hit = null; }
     return hit ? { kind: "button", el: clickable(hit), label: ownText(hit) } : null;
   };
   const describeToolbar = () => {                                                  // what the page actually has near the filter, for the log when the control is not found
