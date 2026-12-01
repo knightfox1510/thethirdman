@@ -129,3 +129,7 @@ A display that is simply turned off (not locked) is fine on most systems.
 
 ## 1.9.5: optional extra tabs
 Options > "also save the match report, live blog, points table and impact players" (Cricinfo only, off by default). Per match it also opens `match-report`, `live-match-blog`, `points-table-standings` and `match-impact-player` (before the commentary) and saves each page's text and data next to the other tabs (`<tab>_text` and the page data). A tab the match does not have (for example impact players on a Test) is skipped, never retried. Costs four more page loads per match.
+
+## 1.9.6
+- **Capture the match open in this tab**: a button under Start/Stop. It captures the match the tab is showing (scorecard, XI, commentary, statistics, plus the optional extra tabs), re-captures it even if it was done before, and then stops; the queue and your options are left as they were (Resume carries on with the queue).
+- **The panel no longer grows past the window**: its body scrolls inside a panel that is at most as tall as the window.

@@ -129,6 +129,7 @@
   const goNext = async (s, pause = true) => {
     if (stopFlag) return;
     if (s.idx >= s.queue.length) return stopped(s, `DONE: queue finished, ${s.results.length} captured this run.`);
+    if (s.once && (s.results.length >= 1 || s.idx > 0)) { const P = s.prev || {}; s.once = false; s.force = !!P.force; s.strict = !!P.strict; s.max = P.max || MAX_DEFAULT; s.resumeUrl = null; return stopped(s, s.results.length ? `Captured this match. ${Math.max(0, s.queue.length - s.idx)} still queued: press Resume to carry on with them.` : "This match was not saved (see the lines above). The queue is as it was."); }
     if (s.results.length >= s.max && s.auto) { s.resumeUrl = null; return coolDown(s, `Run limit reached (${s.max})`, (+s.cool || 20) * (0.8 + Math.random() * 0.4), true); }
     if (s.results.length >= s.max) return stopped(s, `Run limit reached (${s.max}). ${s.queue.length - s.idx} still queued: press Resume to continue.`);
     s.now = `next: ${label(s.queue[s.idx])}`; await set(s); render(s);
@@ -251,19 +252,20 @@
   // ---------- panel (dark card, light text everywhere: nothing white-on-white)
   const C = { bg: "#0f172a", card: "#1e293b", line: "#334155", text: "#e2e8f0", mute: "#94a3b8", green: "#16a34a", red: "#dc2626", amber: "#d97706", blue: "#3b82f6" };
   const box = document.createElement("div"); box.setAttribute("data-ttm-panel", "1");
-  box.style.cssText = `position:fixed;left:16px;bottom:16px;z-index:2147483647;background:${C.bg};color:${C.text};font:13px/1.45 system-ui,sans-serif;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.45);width:330px;border:1px solid ${C.line}`;
+  box.style.cssText = `position:fixed;left:16px;bottom:16px;z-index:2147483647;background:${C.bg};color:${C.text};font:13px/1.45 system-ui,sans-serif;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.45);width:330px;border:1px solid ${C.line};max-height:calc(100vh - 32px);display:flex;flex-direction:column`;      // 1.9.5: never taller than the window: the body scrolls instead
   const B = (id, text, bg, extra = "") => `<button id="${id}" style="background:${bg};color:#fff;border:0;border-radius:8px;padding:8px 10px;font:600 13px system-ui;cursor:pointer;${extra}">${text}</button>`;
   const INP = `background:${C.card};color:${C.text};border:1px solid ${C.line};border-radius:6px;padding:4px 6px;font:13px system-ui`;
   box.innerHTML = `
     <div id="tb-head" style="display:flex;align-items:center;gap:8px;padding:10px 12px;cursor:pointer">
       <b style="flex:1">Third Man capture</b><span id="tb-chip" style="font:700 11px system-ui;padding:2px 8px;border-radius:99px;background:${C.line}">IDLE</span><span id="tb-min" style="color:${C.mute}">–</span></div>
-    <div id="tb-body" style="padding:0 12px 12px">
+    <div id="tb-body" style="padding:0 12px 12px;overflow-y:auto;min-height:0;flex:1 1 auto">
       <div id="tb-now" style="color:${C.mute};font-size:12px;min-height:18px;margin-bottom:4px"></div>
       <div style="height:8px;background:${C.card};border-radius:99px;overflow:hidden"><div id="tb-bar" style="height:100%;width:0;background:${C.green};transition:width .3s"></div></div>
       <div id="tb-stats" style="display:flex;justify-content:space-between;color:${C.mute};font-size:12px;margin:5px 0 10px"></div>
       <div style="font-weight:600;margin-bottom:3px">Links to capture <span id="tb-count" style="color:${C.mute};font-weight:400"></span></div>
       <textarea id="tb-q" rows="4" spellcheck="false" placeholder="Paste links here, one per line:&#10;• match pages&#10;• a series page&#10;• a team's season / results list&#10;• a player's stats page" style="width:100%;box-sizing:border-box;${INP};font:11px ui-monospace,monospace;resize:vertical"></textarea>
       <div style="display:flex;gap:6px;margin:8px 0 6px">${B("tb-go", "▶ Start", C.green, "flex:2")}${B("tb-stop", "■ Stop", C.red, "flex:1")}</div>
+      <div style="margin:0 0 6px">${B("tb-here", "⬇ Capture the match open in this tab", C.blue, "width:100%")}</div>
       <div style="display:flex;gap:6px">${B("tb-add", "＋ Add links from this page", C.card, "flex:2;border:1px solid " + C.line)}${B("tb-clear", "Clear queue", C.card, "flex:1;border:1px solid " + C.line)}</div>
       <div id="tb-optt" style="margin:10px 0 4px;color:${C.mute};cursor:pointer;font-size:12px">▸ Options</div>
       <div id="tb-opts" style="display:none;border:1px solid ${C.line};border-radius:8px;padding:8px;margin-bottom:6px">
@@ -320,10 +322,16 @@
       let force = false, strictTag = false; if (!same) while (typed[0] && /^#(force|strict)\s*$/i.test(typed[0].trim())) { const d = typed.shift().trim().toLowerCase(); if (d === "#force") force = true; else strictTag = true; }   // directive lines at the top: #force = re-capture these links even if already done (the new file replaces the old one); #strict = capture only the pasted links, never expand a series or list link
       s.force = same ? !!s.force : force; s.strict = same ? !!s.strict : (strictTag || $("tb-strict").checked);
       const q = same ? s.queue : typed.filter((u) => force || !(s.done[doneKey(u)] && s.done[doneKey(u)].schema === SCHEMA));
-      Object.assign(s, { opens: {}, queue: q, idx: same ? s.idx : 0, tab: 0, plan: null, running: q.length > 0, started: q.length > 0, results: same ? s.results : [], max: Math.min(100, +$("tb-max").value || MAX_DEFAULT), since: +$("tb-since").value || 0, saveLists: $("tb-lists").checked, pausedUntil: 0, resumeUrl: null, blockTries: 0, navTries: 0, errs: 0, auto: $("tb-auto").checked, cool: Math.min(240, Math.max(5, +$("tb-cool").value || 20)), keepAwake: $("tb-awake").checked, directOff: false, screen: $("tb-screen").checked, direct: $("tb-direct").checked, quick: $("tb-quick").checked });
+      Object.assign(s, { once: false, opens: {}, queue: q, idx: same ? s.idx : 0, tab: 0, plan: null, running: q.length > 0, started: q.length > 0, results: same ? s.results : [], max: Math.min(100, +$("tb-max").value || MAX_DEFAULT), since: +$("tb-since").value || 0, saveLists: $("tb-lists").checked, pausedUntil: 0, resumeUrl: null, blockTries: 0, navTries: 0, errs: 0, auto: $("tb-auto").checked, cool: Math.min(240, Math.max(5, +$("tb-cool").value || 20)), keepAwake: $("tb-awake").checked, directOff: false, screen: $("tb-screen").checked, direct: $("tb-direct").checked, quick: $("tb-quick").checked });
       await setOpts(s);
       if (!q.length) { await log(s, "Nothing to do: the queue is empty (or everything in it is already done)."); return; }
       await log(s, `${same ? "RESUME" : "START"}: ${q.length - s.idx} to capture, up to ${s.max} this run${s.auto ? ", auto-resume ON" : ""}`); heartbeat(); step();
+    };
+    $("tb-here").onclick = async () => {                                                            // 1.9.5: one-off capture of the match this tab is showing; the queue and the options are left as they were
+      const here = clean(location.href); if (!matchId(here)) { alert("Open a match page first (the scorecard, commentary or summary of ONE match), then press this again."); return; }
+      s = await get(); stopFlag = false; window.__ttmStop = false; const url = tabUrl(here, TABS.score), rest = s.queue.slice(s.idx).filter((u) => doneKey(u) !== doneKey(url));
+      Object.assign(s, { opens: {}, queue: [url].concat(rest), idx: 0, tab: 0, plan: null, running: true, started: true, results: [], once: true, prev: { force: !!s.force, strict: !!s.strict, max: s.max }, force: true, strict: true, max: 1, pausedUntil: 0, resumeUrl: null, blockTries: 0, navTries: 0, errs: 0, tries: {}, noctl: {} });
+      await setOpts(s); await log(s, `CAPTURE THIS MATCH: ${label(url)} (one match; ${rest.length} still queued afterwards, untouched)`); heartbeat(); step();
     };
     $("tb-stop").onclick = async () => { stopFlag = true; window.__ttmStop = true; s = await get(); s.running = false; s.now = ""; s.pausedUntil = 0; s.resumeUrl = null; await log(s, `Stopped. ${Math.max(0, s.queue.length - s.idx)} still queued: press Resume to continue, or Clear queue.`); };
     $("tb-clear").onclick = async () => { stopFlag = true; window.__ttmStop = true; s = await get(); Object.assign(s, { pausedUntil: 0, resumeUrl: null, running: false, started: false, queue: [], idx: 0, tab: 0, plan: null, now: "", results: [] }); $("tb-q").value = ""; await log(s, "Queue cleared."); };
