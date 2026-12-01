@@ -236,6 +236,8 @@
     if (nx < s.plan.length) { s.tab = nx; await set(s); if (!(await wait(rnd(DELAY)))) return; nav(tabUrl(job, ALLTABS[s.plan[nx]])); return; }
     const needs = mtn.hasCommentary !== false, have = T.count();
     const exp = T.expected(), seenInn = T.innings(), missingInn = exp.length ? exp.filter((n) => !seenInn.includes(n)) : (seenInn.length >= 2 ? [] : [2]);   // what the page itself lists (2 for an ODI, 4 for a Test) minus what we captured
+    let shortInn = []; try { shortInn = (T.check() || []).filter((c) => c.want > 0 && c.got < c.want - 6).map((c) => c.n); } catch (e) {}        // 1.9.8: an innings that was seen but only partly loaded (the scorecard says N legal balls, the capture holds fewer) counts as missing: it is retried and, if still short, flagged INCOMPLETE
+    if (shortInn.length) { missingInn.push(...shortInn.filter((n) => !missingInn.includes(n))); await log(s, `  short innings: ${(T.check() || []).filter((c) => c.got < c.want - 6).map((c) => `${c.n}: ${c.got} of ${c.want} legal balls`).join(", ")}`); }
     const twoInn = !needs || missingInn.length === 0;
     const noCtl = !!(s.noctl && s.noctl[key]);                                        // no team control on this page: reloading cannot add the other innings, so do not waste three loads on it
     if (needs && !noCtl && !directOk && (have < 150 || !twoInn)) {                               // reloading only helps when something can change (a slow load): never when the control is missing or will not switch                                                         // thin commentary: do NOT save a near-empty file and do NOT mark the match done

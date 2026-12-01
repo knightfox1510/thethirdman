@@ -136,3 +136,6 @@ Options > "also save the match report, live blog, points table and impact player
 
 ## 1.9.7
 "Capture the match open in this tab" now starts at once (no 4-9 s human-pace wait before the first tab), and the log says so when the capture engine of the page is not running yet (reload the page and press again).
+
+## 1.9.8
+A match whose innings were all SEEN but one only partly loaded (scorecard: N legal balls, capture: fewer; e.g. an innings that stopped scrolling at 263 of 450) is no longer saved as complete: the log says `short innings: 3: 253 of 450 legal balls`, the commentary is loaded again (up to 2 tries) and, if still short, the match is saved flagged INCOMPLETE (so "Redo low captures" finds it).
