@@ -46,6 +46,7 @@ EPISODES = {
     "nz_ind_2nd_test_day3": ("replay", "12", "India vs New Zealand 2nd Test Day 3"),
     "nz_ind_2nd_test_day5_preview": ("tactics", "06", "India vs New Zealand 2nd Test Day 5 Preview"),
     "nz_ind_2nd_test_day5_result": ("replay", "13", "India vs New Zealand 2nd Test Day 5 and the Series"),
+    "nz_ind_series_review_long": ("replay", "14", "India vs New Zealand Test Series Review"),
     "lab_ep4_kohli_rauf_19th_over_hi": ("lab", "04h", "Kohli v Rauf The 19th Over Hindi"),
     "lab_ep4_kohli_rauf_19th_over": ("lab", "04", "Kohli v Rauf The 19th Over"),
     "lab_ep3_vaibhav_204": ("lab", "03", "Vaibhav Suryavanshi 204 Off 53"),
