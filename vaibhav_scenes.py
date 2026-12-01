@@ -95,16 +95,16 @@ def sc_shotfig(c, g, t, D, s):
 def sc_cordon(c, g, t, D, s):
     """The slip cordon from above (our illustration; fielder positions are typical, not the actual field): a wedge from straight behind the wicket round to gully, the edges' directions from the day's wagon coordinates (numbered rays and a legend), and an empty chair where a third slip would stand."""
     LK.header(c, g, t, D, dict(s, title=s["head"]["t"], sub=s["head"].get("sub", ""))); l = SS._L(g); x0, x1 = l["x0"], l["x1"]; a = eo(prog(t, .05, .5))
-    cx = x0 + 70; cy = l["bot"] - 120; Rb = 800; top = l["top"] + 40
+    cx = x0 + 70; cy = l["bot"] - 120; top = l["top"] + 40; Rb = 800 if g.fmt == "short" else max(300, min(800, cy - top - 30)); K = Rb / 800      # the landscape (long) frame is short: the wedge and the rays scale down to fit under the title
     sec = skia.Path(); sec.moveTo(cx, cy)
     for k in range(0, 91, 3): th = math.radians(-8 + k); sec.lineTo(cx + Rb * math.sin(th), cy - Rb * math.cos(th))
     sec.close(); c.save(); c.clipRect(skia.Rect.MakeLTRB(x0 - 20, top, x1 + 20, cy + 60)); c.drawPath(sec, paint((226, 233, 214), a)); c.drawPath(sec, paint(gfx.INK, a, stroke=4))
-    for rr in (260, 520): c.drawCircle(cx, cy, rr, paint(gfx.INK, .22 * a, stroke=2))
+    for rr in (260 * K, 520 * K): c.drawCircle(cx, cy, rr, paint(gfx.INK, .22 * a, stroke=2))
     c.restore()
     rrect(c, cx - 12, cy - 30, 24, 70, 4, (214, 196, 150), a)
     for k in (-1, 0, 1): c.drawRect(skia.Rect.MakeXYWH(cx + k * 7 - 1.5, cy - 34, 3, 9), paint(gfx.INK, a))
     text(c, "BATTER'S STUMPS", cx + 22, cy + 50, 17, "monoSB", gfx.MUTED, a, "l", track=1); text(c, "BEHIND THE WICKET", cx - 8, top + 30, 17, "monoSB", gfx.MUTED, a, "l", track=2)
-    F = [("KEEPER", 0, 90), ("1ST SLIP", 11, 170), ("2ND SLIP", 20, 235), (None, 30, 300), ("GULLY", 60, 300)]
+    F = [("KEEPER", 0, 90 * K), ("1ST SLIP", 11, 170 * K), ("2ND SLIP", 20, 235 * K), (None, 30, 300 * K), ("GULLY", 60, 300 * K)]
     for i, (lab, ang, r) in enumerate(F):
         q = eo(prog(t, .2 + .12 * i, .7 + .12 * i)); th = math.radians(ang); fx = cx + r * math.sin(th); fy = cy - r * math.cos(th)
         if lab:
@@ -113,7 +113,7 @@ def sc_cordon(c, g, t, D, s):
             col = LK.RED; c.drawCircle(fx, fy, 24, paint(col, q, stroke=5)); c.drawRect(skia.Rect.MakeXYWH(fx - 9, fy - 10, 18, 12), paint(col, q))      # a chair: seat, back, legs
             c.drawRect(skia.Rect.MakeXYWH(fx - 9, fy - 22, 4, 13), paint(col, q)); c.drawLine(fx - 8, fy + 2, fx - 8, fy + 13, paint(col, q, stroke=3)); c.drawLine(fx + 8, fy + 2, fx + 8, fy + 13, paint(col, q, stroke=3))
             text(c, s["empty"], fx + 34, fy - 30, 22, "interB", col, q, "l")
-    ly = cy - 250
+    ly = (cy - 250) if g.fmt == "short" else (top + 20)
     for i, e in enumerate(s["edges"]):
         q = clamp((t - (s.get("ray_at", 1.2) + .5 * i)) / .6)
         if q <= 0: continue
