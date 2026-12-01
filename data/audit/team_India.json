@@ -12,24 +12,56 @@
     "drawn": 54
    },
    "reference": {
-    "matches": 601,
+    "matches": 603,
     "won": 187,
     "lost": 188,
     "tied": 1,
-    "drawn": 225
+    "drawn": 227
    },
    "gap": {
-    "matches": 382,
+    "matches": 384,
     "won": 82,
     "lost": 128,
     "tied": 1,
-    "drawn": 171
+    "drawn": 173
    },
    "status": "GAPS",
-   "as_of": "v  at Sinhalese Sports Club Cricket Ground, Colombo, 2nd Test, 23 August - 27 August 2026.",
+   "as_of": "v  at Hagley Oval, Christchurch, 2nd Test, 27 November - 1 December 2026.",
    "source": "https://en.wikipedia.org/wiki/Template:India_Test_cricket_records_by_opponent (cites ESPNcricinfo results summaries)",
    "held_from": "2001-12-19",
-   "held_to": "2026-08-23"
+   "held_to": "2026-08-23",
+   "window": {
+    "since": "2014-12-01",
+    "matches": 116,
+    "by_event": {
+     "Border-Gavaskar Trophy": "LLDDWDW",
+     "": "DW",
+     "India in Sri Lanka Test Series": "LWW",
+     "Freedom Trophy": "WDWW",
+     "India in West Indies Test Series": "WDWDWW",
+     "New Zealand in India Test Series": "WWW",
+     "England in India Test Series": "DWWWW",
+     "Australia in India Test Series": "L",
+     "India tour of Sri Lanka": "WWWWD",
+     "Sri Lanka tour of India": "DWDWW",
+     "India tour of South Africa": "LLWWLLLW",
+     "India tour of Ireland and England": "LLWLL",
+     "West Indies tour of India": "WWWW",
+     "India tour of Australia": "WLWDLWDWWLDLL",
+     "South Africa in India Test Series": "WWW",
+     "Bangladesh in India Test Series": "WW",
+     "India in New Zealand Test Series": "LL",
+     "England tour of India": "LWWWLWWWW",
+     "ICC World Test Championship": "LL",
+     "India tour of England": "DWLWLLWLDW",
+     "New Zealand tour of India": "DWLLL",
+     "India tour of Bangladesh": "WW",
+     "Australia tour of India": "WWLD",
+     "India tour of West Indies": "WD",
+     "Bangladesh tour of India": "WW",
+     "South Africa tour of India": "LL"
+    }
+   }
   },
   "ODI": {
    "held": {
@@ -58,7 +90,42 @@
    "as_of": "v  at Bay Oval, Tauranga, 15 November 2026",
    "source": "https://en.wikipedia.org/wiki/Template:India_ODI_cricket_records_by_opponent (cites ESPNcricinfo results summaries)",
    "held_from": "2002-06-29",
-   "held_to": "2026-10-03"
+   "held_to": "2026-10-03",
+   "window": {
+    "since": "2014-12-01",
+    "matches": 210,
+    "by_event": {
+     "Carlton Mid One-Day International Tri-Series": "LLnL",
+     "ICC Cricket World Cup": "WWWWWWWLWWWWWWWWWL",
+     "India in Bangladesh ODI Series": "LLW",
+     "India in Zimbabwe ODI Series": "WWWWWW",
+     "South Africa in India ODI Series": "LWLWL",
+     "India in Australia ODI Series": "LLLLW",
+     "New Zealand in India ODI Series": "WLWLW",
+     "England in India ODI Series": "WWL",
+     "ICC Champions Trophy": "WLWWLWWWWW",
+     "India in West Indies ODI Series": "nWWLW",
+     "India tour of Sri Lanka": "WWWWWWWLtLL",
+     "Australia tour of India": "WWWLWWWLLLLWWWLLWWL",
+     "New Zealand tour of India": "LWWWWWWLL",
+     "Sri Lanka tour of India": "LWWWWW",
+     "India tour of South Africa": "WWWLWWLLLWLW",
+     "India tour of Ireland and England": "WLL",
+     "Asia Cup": "WWWWWnWWWLW",
+     "West Indies tour of India": "WtLWWLWWWWWWWL",
+     "India tour of Australia": "LWWLLWLLW",
+     "India tour of New Zealand": "WWWLWLLLLnn",
+     "World Cup": "WWWWLWWL",
+     "India tour of United States of America and West Indies": "nWW",
+     "England tour of India": "WLWWWW",
+     "India tour of England": "WLWWLL",
+     "India tour of West Indies": "WWWW",
+     "India tour of Zimbabwe": "WWW",
+     "South Africa tour of India": "LWWWLW",
+     "India tour of Bangladesh": "LLW",
+     "India tour of West Indies and United States of America": "LW"
+    }
+   }
   },
   "T20I": {
    "held": {
@@ -93,7 +160,46 @@
    "as_of": "v  at Seddon Park, Hamilton, New Zealand|Hamilton, 1 November 2026",
    "source": "https://en.wikipedia.org/wiki/Template:India_T20I_cricket_records_by_opponent (cites ESPNcricinfo results summaries)",
    "held_from": "2006-12-01",
-   "held_to": "2026-11-01"
+   "held_to": "2026-11-01",
+   "window": {
+    "since": "2014-12-01",
+    "matches": 239,
+    "by_event": {
+     "India in Zimbabwe T20I Series": "WLLWW",
+     "South Africa in India T20I Series": "LL",
+     "India in Australia T20I Series": "WWW",
+     "Sri Lanka in India T20I Series": "LWW",
+     "Asia Cup": "WWWWWWWLL",
+     "World T20": "LWWWL",
+     "West Indies v India T20I Series": "LnWW",
+     "England in India T20I Series": "LWW",
+     "": "L",
+     "India tour of Sri Lanka": "WWLLWWt",
+     "Australia tour of India": "WLLLLWWWWLWW",
+     "New Zealand tour of India": "WLWWWWLWWWWWLW",
+     "Sri Lanka tour of India": "WWWWWWWWWLW",
+     "India tour of South Africa": "WLWLWWLWW",
+     "Nidahas Trophy": "LWWWW",
+     "India tour of Ireland and England": "WWWLW",
+     "West Indies tour of India": "WWWWLWWWWWLWLn",
+     "India tour of Australia": "LnWWWLnLWWn",
+     "India tour of New Zealand": "LWLWWttWWtWWWLL",
+     "India tour of United States of America and West Indies": "WWW",
+     "South Africa tour of India": "WLLLWWnWWLWLWW",
+     "Bangladesh tour of India": "LWWWWW",
+     "India v England": "L",
+     "England tour of India": "WLWWWWLWW",
+     "ICC Men's T20 World Cup": "LLWWWWLWWLWWWWWWWWWWWLWWWW",
+     "India tour of Ireland": "WWWWLL",
+     "India tour of England": "WWLnLLLL",
+     "India tour of West Indies": "WLW",
+     "India tour of West Indies and United States of America": "LLWWL",
+     "Asian Games Men's Cricket Competition": "WWWW",
+     "India tour of Zimbabwe": "LWWWWWWW",
+     "Men's T20 Asia Cup": "WWWWWtW",
+     "India tour of Japan": "W"
+    }
+   }
   }
  }
 }
