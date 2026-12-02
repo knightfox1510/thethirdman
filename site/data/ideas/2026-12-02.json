@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-02",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "2nd Test drawn at Hagley Oval: rain ends India's chase of 418 at 150/1; series finishes 0-0",
+   "url": "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-5-hagley-oval-christchurch-match-draw-in-pics",
+   "note": "An India Test just finished: replay is due today. Rahul 62* off 185, Padikkal 59*, unbeaten stand of 107. The story is 'what the rain took away' and whether 418 was ever on."
+  },
+  {
+   "title": "Rachin Ravindra Player of the Match (120); KL Rahul Player of the Series with 223 runs",
+   "url": "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-5-hagley-oval-christchurch-match-draw-in-pics",
+   "note": "Rahul's series is a clean news/flip Short; Ravindra's 120 plus the declaration debate feeds the myth angle."
+  },
+  {
+   "title": "Ravindra and Oram defend New Zealand's declaration timing after Gavaskar's criticism",
+   "url": "https://www.thestatesman.com/sports/rain-interrupts-indias-chase-of-418-as-oram-backs-new-zealands-declaration-urges-positive-approach-1503669083.html",
+   "note": "Live debate now settled by the weather: a data answer (how often 400+ targets are chased or saved) still has a day or two of search interest."
+  },
+  {
+   "title": "Report: Rahul and Padikkal 'achieve a first for India' in the Christchurch stand (claim not yet verified)",
+   "url": "https://www.rvcj.com/kl-rahul-devdutt-padikkal-create-history-against-new-zealand-achieve-a-first-for-india/",
+   "note": "Single, low-tier outlet and the page could not be read: verify against Cricinfo records before any 'first' line goes in a video."
+  },
+  {
+   "title": "Australia v England 5th T20I at Manuka Oval, Canberra, today (2 Dec); England lead 3-1",
+   "url": "https://hindi.cricketaddictor.com/cricket-live-score/australia-vs-england-5th-t20i-aus-vs-eng-2026/",
+   "note": "Series result lands tonight IST: 4-1 England would be a rare scoreline in Australia (Data Story Short)."
+  },
+  {
+   "title": "Sri Lanka name ODI squad for the India tour, Charith Asalanka captain",
+   "url": "https://icc-cricket.com/news/sri-lanka-name-odi-squad-to-face-india",
+   "note": "Series starts 13 Dec in Visakhapatnam; India's squad still not found today. Tactics preview window is 11-12 Dec."
+  },
+  {
+   "title": "IPL 2027: KKR and LSG still without a captain, DC undecided; auction 16 Dec in Goa",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-kkr-to-mi-which-teams-need-to-find-a-captain-ahead-of-new-season-459353.html",
+   "note": "Captaincy question plus the auction in two weeks: Stat Check material; the final auction list (shortlists were due 1 Dec) is not out yet."
+  },
+  {
+   "title": "India Under nineteen won the Asia Cup final in Oman (14 Nov) by one wicket chasing 338; Aaryavir Sehwag top scorer with 303 runs before the final",
+   "url": "https://www.deccanchronicle.com/sports/ind-vs-pak-u19-asia-cup-final-at-muscat-live-updates-scorecard-2004321",
+   "note": "Already covered by our Aaryavir pieces; useful context for a Rising Star follow-up only if he features in the Australia Under nineteen series."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs New Zealand - 2nd Test Analysis | How Rain Saved 418 From History",
+   "format": "replay",
+   "why": "The match had three acts: Jurel's 88 from 116/6, Ravindra's 120 and the late declaration, then Rahul and Padikkal's 107* stand cut short at 150/1. Answer what India would have needed per session to get to 418 and where the chase stood against history at the same point.",
+   "timing": "Long today (2 Dec), by evening IST; it is the day after the result",
+   "data": "Match capture (Cricinfo + Cricbuzz via ttm-capture) of all four innings; totals and awards against the official scorecard",
+   "priority": "High"
+  },
+  {
+   "title": "KL Rahul: 223 Runs, Player of the Series | India vs New Zealand Test Series #Shorts",
+   "format": "news",
+   "why": "Rahul held the top order together in a 0-0 series. Show where his 223 runs came from (balls faced, leaves, scoring zones) against the rest of India's top three.",
+   "timing": "Today or tomorrow, while the series result is fresh",
+   "data": "Match capture for both Tests; series total checked on Cricinfo's series stats page",
+   "priority": "High"
+  },
+  {
+   "title": "Was 418 Ever On? Fourth-Innings Targets of 400+ | Myth or Data #Shorts",
+   "format": "myth",
+   "why": "Gavaskar said New Zealand declared too late; New Zealand said they needed time to bowl. Data answer: how often 400+ targets are chased, lost or drawn, and how many overs teams typically need. Verdict stamp on 'NZ left it too late'.",
+   "timing": "Within 2 days (by 4 Dec) while the declaration debate is live",
+   "data": "ESPNcricinfo records (highest successful chases, fourth-innings results by target) as Tier A; Cricsheet only for over-count baselines labelled 'in our archive'",
+   "priority": "High"
+  },
+  {
+   "title": "Rahul and Padikkal at Christchurch: The Stand in Numbers | Flip",
+   "format": "flip",
+   "why": "107 unbeaten in the fourth innings of an away Test: flip it against India's other big fourth-innings stands. Only use the 'first for India' line if Cricinfo records confirm it.",
+   "timing": "2-3 Dec",
+   "data": "Match capture for ball counts; ESPNcricinfo partnership records to verify any 'first' claim",
+   "priority": "Medium"
+  },
+  {
+   "title": "Australia vs England T20I Series: How Rare Is England Winning Down Under? | Data Story #Shorts",
+   "format": "news",
+   "why": "England lead 3-1 with the Canberra decider today. Rebuild the hook from tonight's result (4-1 or 3-2) and show England's T20I series record in Australia.",
+   "timing": "3 Dec, after today's 5th T20I",
+   "data": "Sportmonks T20I cache for the five matches; series record from ESPNcricinfo head-to-head pages",
+   "priority": "Medium"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st ODI Preview | What Visakhapatnam's Scores Say",
+   "format": "tactics",
+   "why": "Carried from yesterday, now the next India match. Day/night ODIs in Vizag: par first-innings totals, dew and chasing record, plus Sri Lanka's Asalanka-led squad. Build once India's squad is named.",
+   "timing": "Post 11-12 Dec, 1-2 days before the 13 Dec opener",
+   "data": "ODI history from ESPNcricinfo ground records (Tier A); India and Sri Lanka squads from BCCI and SLC",
+   "priority": "Medium"
+  },
+  {
+   "title": "IPL 2027 Captaincy: Who Should Lead KKR and LSG? | Stat Check",
+   "format": "statcheck",
+   "why": "KKR and LSG still have no captain two weeks before the auction. Compare the in-squad candidates (Rinku, Narine; Markram, Marsh) on match impact while captaining and not, in IPL and other T20 leagues.",
+   "timing": "Before the 16 Dec auction; refresh if either team announces",
+   "data": "Sportmonks IPL ball-by-ball cache (2013-2026), filtered by team and season; squads from official franchise announcements",
+   "priority": "Medium"
+  },
+  {
+   "title": "India's Test Year in Numbers: Where the WTC Campaign Stands Before Australia | Data Story",
+   "format": "lab",
+   "why": "With two draws in New Zealand, India's next Tests are five at home against Australia from 21 Jan. A quiet stretch for Tests: model what result India need from that series, using official WTC points.",
+   "timing": "Mid-December, in the gap between the Sri Lanka ODIs and T20Is",
+   "data": "ICC WTC standings (official table) and match results; check the points percentage on icc-cricket.com before building",
+   "priority": "Low"
+  },
+  {
+   "title": "What If It Hadn't Rained at Hagley? | What If",
+   "format": "whatif",
+   "why": "India were 150/1 needing 268 with a full day planned. Simulate the remaining overs from Rahul's and Padikkal's scoring rates and New Zealand's bowling in the match; label as a model, not a result.",
+   "timing": "Within the week, as the long-form follow-up to the replay",
+   "data": "Match capture for both innings; fourth-innings scoring baselines from Cricsheet labelled 'in our archive'",
+   "priority": "Low"
+  },
+  {
+   "title": "Why Does Rain Leave a Test Drawn, Not Shared? | Did You Know",
+   "format": "didyouknow",
+   "why": "A rain-ruined fifth day ended a chase of 418: explain what the Laws say about a match left unfinished (the draw), and how it differs from a tie and from no result in limited-overs cricket.",
+   "timing": "This week, tied to the Christchurch draw",
+   "data": "MCC Laws of Cricket (Law 16, The result; check the clause number in the 2026 edition) and ICC Test Playing Conditions",
+   "priority": "Low"
+  },
+  {
+   "title": "Aaryavir Sehwag After the Asia Cup: Is the Run Rate Real? | Rising Star",
+   "format": "rising",
+   "why": "Only if he plays in the Under nineteen series against Australia: compare his Asia Cup scoring with the Australia matches. Otherwise hold.",
+   "timing": "After the India Under nineteen v Australia matches; check dates first",
+   "data": "Official BCCI/ACC scorecards (Tier A) plus a second outlet; no Cricsheet coverage of youth cricket",
+   "priority": "Low"
+  }
+ ]
+}
