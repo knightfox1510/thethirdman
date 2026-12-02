@@ -207,8 +207,8 @@ def sc_archive(c, g, t, D, s):
     text(c, s.get("stamp", "ARCHIVE"), 0, 10, 34, "monoSB", (176, 38, 30), qa * eo(prog(t, .5, .8)), "c", track=4); c.restore()
     y = 1330
     for k, ln in enumerate(s["lines"]):
-        ln = ln["t"] if isinstance(ln, dict) else ln
-        z = E.fit(ln, 920, 104, "serif"); text(c, ln, x0, y + 100 * k, z, "serif", (30, 24, 18), eo(prog(t, .35 + .15 * k, .85 + .15 * k)))
+        red_ = isinstance(ln, dict) and ln.get("c") == "gold"; ln = ln["t"] if isinstance(ln, dict) else ln
+        z = E.fit(ln, 920, 104, "serif"); text(c, ln, x0, y + 100 * k, z, "serif", (176, 38, 30) if red_ else (30, 24, 18), eo(prog(t, .35 + .15 * k, .85 + .15 * k)))
     yy = y + 100 * len(s["lines"]) + 10
     for j, ln in enumerate(E.wrap(s.get("sub", ""), 920, 32, "mono")[:3]): text(c, ln, x0, yy + 44 * j, 32, "mono", (80, 70, 56), eo(prog(t, .8, 1.3)))
 
