@@ -194,6 +194,39 @@ def sc_vclip(c, g, t, D, s):
     if s.get("chip"): text(c, s["chip"], x0, 1620, E.fit(s["chip"], 920, 34, "monoSB", 1), "monoSB", LK.RED, eo(prog(t, .4, .9)), track=1)
 
 
+def sc_archive(c, g, t, D, s):
+    """Newsprint archive photo (halftone), red ARCHIVE stamp, serif headline, typewriter caption. Vertical layout."""
+    W, H = g.W, g.H; x0 = 80; q = eo(prog(t, .0, .45)); qa = eo(prog(t, .1, .6))
+    text(c, s["kicker"], x0, 250, 26, "mono", (90, 80, 66), q, track=3)
+    rule = paint((60, 50, 40), q); rule.setStrokeWidth(3); c.drawLine(x0, 275, W - x0, 275, rule); c.drawLine(x0, 283, W - x0, 283, paint((60, 50, 40), q, stroke=1))
+    pw, ph = 920, 900; py = 320 + (1 - qa) * 30
+    draw_photo(c, s["img"], x0, py, pw, ph, qa, 4, crop=s.get("crop"), rot=-.8, shadow=True)
+    c.save(); c.translate(W - 250, py + 90); c.rotate(-.12); sw = twidth(s.get("stamp", "ARCHIVE"), 34, "monoSB", 4) + 40
+    c.drawRect(skia.Rect.MakeXYWH(-sw / 2, -34, sw, 62), paint((238, 230, 210), qa * eo(prog(t, .5, .8))))
+    c.drawRect(skia.Rect.MakeXYWH(-sw / 2, -34, sw, 62), paint((176, 38, 30), qa * eo(prog(t, .5, .8)), stroke=5))
+    text(c, s.get("stamp", "ARCHIVE"), 0, 10, 34, "monoSB", (176, 38, 30), qa * eo(prog(t, .5, .8)), "c", track=4); c.restore()
+    y = 1330
+    for k, ln in enumerate(s["lines"]):
+        ln = ln["t"] if isinstance(ln, dict) else ln
+        z = E.fit(ln, 920, 104, "serif"); text(c, ln, x0, y + 100 * k, z, "serif", (30, 24, 18), eo(prog(t, .35 + .15 * k, .85 + .15 * k)))
+    yy = y + 100 * len(s["lines"]) + 10
+    for j, ln in enumerate(E.wrap(s.get("sub", ""), 920, 32, "mono")[:3]): text(c, ln, x0, yy + 44 * j, 32, "mono", (80, 70, 56), eo(prog(t, .8, 1.3)))
+
+
+def sc_pullquote(c, g, t, D, s):
+    """Newsprint pull-quote: kicker, double rule, big serif italic quote, attribution. Vertical layout."""
+    W, H = g.W, g.H; x0 = 80; q = eo(prog(t, .0, .45))
+    text(c, s["kicker"], x0, 330, 26, "mono", (176, 38, 30), q, track=3)
+    for k, yy in enumerate((355, 363)): c.drawLine(x0, yy, W - x0, yy, paint((60, 50, 40), q, stroke=3 if k == 0 else 1))
+    text(c, "\u201c", x0 - 6, 560, 260, "serif", (176, 38, 30), eo(prog(t, .1, .6)))
+    size = s.get("size", 66); lines = E.wrap(s["quote"], 900, size, "serifI"); y = 640
+    for j, ln in enumerate(lines[:9]): text(c, ln, x0, y + j * size * 1.22, size, "serifI", (30, 24, 18), eo(prog(t, .2 + .08 * j, .7 + .08 * j)))
+    yb = y + min(len(lines), 9) * size * 1.22 + 30
+    c.drawLine(x0, yb, x0 + 220, yb, paint((60, 50, 40), q, stroke=4))
+    if s.get("by"): text(c, s["by"], x0, yb + 62, 36, "mono", (80, 70, 56), eo(prog(t, .6, 1.1)), track=1)
+    if s.get("note"): text(c, s["note"], x0, yb + 112, 28, "mono", (176, 38, 30), eo(prog(t, .8, 1.3)), track=2)
+
+
 def sc_photovs(c, g, t, D, s):
     sh = g.fmt == "short"; W, H = g.W, g.H; q = eo(prog(t, .0, .45)); x0 = 80 if sh else 140
     text(c, s["kicker"], x0, 250 if sh else 130, 26, "monoSB", LK.RED, q, track=2)
@@ -243,4 +276,4 @@ LINE_ = (222, 220, 212)
 
 
 def install_photo(engine, looks):
-    engine.SCENES.update({"photohero": sc_photohero, "photocard": sc_photocard, "photovs": sc_photovs, "photostand": sc_photostand, "photopoll": sc_photopoll, "vclip": sc_vclip})
+    engine.SCENES.update({"photohero": sc_photohero, "photocard": sc_photocard, "photovs": sc_photovs, "photostand": sc_photostand, "photopoll": sc_photopoll, "vclip": sc_vclip, "archive": sc_archive, "pullquote": sc_pullquote})

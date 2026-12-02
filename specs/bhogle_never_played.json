@@ -1,0 +1,375 @@
+{
+ "slug": "bhogle_never_played",
+ "theme": "retro",
+ "theme_long": "retro",
+ "captions": "serif",
+ "captions_long": false,
+ "series": "channel",
+ "tag": "THE THIRD MAN",
+ "tagsub": "HARSHA BHOGLE · THE VOICE",
+ "files": {
+  "long": "_unused",
+  "short": "Channel_Ep04_Harsha_Bhogle_The_Man_Who_Never_Played_for_India_Short_9x16"
+ },
+ "venue": {
+  "time": "day",
+  "crowd": [
+   [
+    20,
+    20,
+    22
+   ],
+   [
+    230,
+    230,
+    230
+   ],
+   [
+    25,
+    100,
+    200
+   ],
+   [
+    20,
+    60,
+    140
+   ]
+  ],
+  "boards": [
+   [
+    20,
+    20,
+    22
+   ],
+   [
+    25,
+    100,
+    200
+   ]
+  ]
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "NEVER PLAYED"
+   },
+   {
+    "t": "FOR INDIA",
+    "c": "gold"
+   }
+  ],
+  "sub": "HARSHA BHOGLE",
+  "hero": "40+"
+ },
+ "thumb": {
+  "kicker": "HARSHA BHOGLE",
+  "lines": [
+   {
+    "t": "NEVER PLAYED"
+   },
+   {
+    "t": "FOR INDIA",
+    "c": "gold"
+   }
+  ],
+  "hero": "40+",
+  "herosize": 240
+ },
+ "sources": [
+  "Career facts: Wikipedia, CricTracker (2016), Wisden interview (2018), Sportskeeda; the 10 April 2016 removal: the Indian Express, Scroll, Dawn, DNA and others; the 2019 World Cup panel (24 commentators, three Indians: Ganguly, Manjrekar, Bhogle): the ICC announcement of 16 May 2019 as reported by the Quint, India TV and others. His post of 2 December 2026: his public account. BBC at the 1996 and 1999 World Cups: Wikipedia only (to be re-checked before upload).",
+  "Photographs: the channel owner's cleared images; processed in a halftone newsprint style (bhogle_halftone.py). No tweet screenshots.",
+  "Gautam Gambhir's remarks of 1 December 2026: reported 'without naming anyone'; Harsha Bhogle's post names no one."
+ ],
+ "short": [
+  {
+   "vo": "After the nil-nil series in New Zealand, गौतम गंभीर hit out at commentators, naming nobody. A day later, हर्षा भोगले posted this.",
+   "scene": {
+    "type": "pullquote",
+    "kicker": "1 DEC 2026 · A DAY LATER",
+    "quote": "As all good batsmen know, to play a long innings, you leave some balls outside the off stump.",
+    "by": "HARSHA BHOGLE",
+    "note": "HE NAMED NO ONE",
+    "size": 70,
+    "film": false
+   }
+  },
+  {
+   "vo": "As all good batsmen know, to play a long innings, you leave some balls outside the off stump. And when you do, the bowler's aggression is wasted. I have had a long innings.",
+   "scene": {
+    "type": "pullquote",
+    "kicker": "THE POST · 2 DEC 2026",
+    "quote": "And when you do, the bowler's aggression is wasted. I have had a long innings. Leaving another and marking my guard for the next ball.",
+    "by": "HARSHA BHOGLE",
+    "size": 62,
+    "film": false
+   }
+  },
+  {
+   "vo": "He never played for India. He started on All India Radio at nineteen, and he has been on air for more than forty years.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "THE OUTSIDER",
+     "sub": "HARSHA BHOGLE"
+    },
+    "tiles": [
+     {
+      "v": "19",
+      "l": "HIS AGE ON ALL INDIA RADIO",
+      "c": "gold"
+     },
+     {
+      "v": "0",
+      "l": "MATCHES PLAYED FOR INDIA",
+      "c": "red"
+     },
+     {
+      "v": "40+",
+      "l": "YEARS ON AIR",
+      "c": "ink"
+     }
+    ],
+    "film": false
+   }
+  },
+  {
+   "vo": "An engineer from हैदराबाद. Chemical engineering at ओस्मानिया, then a management degree at I I M अहमदाबाद.",
+   "scene": {
+    "type": "archive",
+    "kicker": "THE ENGINEER",
+    "img": "data/licensed/cut/bhogle_studio_ht.jpg",
+    "crop": [
+     110,
+     0,
+     726,
+     656
+    ],
+    "stamp": "PORTRAIT",
+    "lines": [
+     "CHEMICAL",
+     "ENGINEER."
+    ],
+    "sub": "Osmania, then I I M Ahmedabad.",
+    "film": false
+   }
+  },
+  {
+   "vo": "At nineteen, he asked why an under nineteen match should not have an under nineteen commentator. He got an audition, and a year later, he was on All India Radio.",
+   "scene": {
+    "type": "archive",
+    "kicker": "THE AUDITION",
+    "img": "data/licensed/cut/bhogle_radio_ht.jpg",
+    "crop": [
+     130,
+     0,
+     541,
+     438
+    ],
+    "lines": [
+     "AT NINETEEN,",
+     "ON AIR."
+    ],
+    "sub": "All India Radio.",
+    "film": false
+   }
+  },
+  {
+   "vo": "Then advertising, then sports management. And in nineteen ninety, he went freelance.",
+   "scene": {
+    "type": "timeline",
+    "head": {
+     "t": "THE DETOUR",
+     "sub": "BEFORE THE FULL-TIME VOICE"
+    },
+    "events": [
+     {
+      "y": "FIRST",
+      "t": "An advertising agency"
+     },
+     {
+      "y": "THEN",
+      "t": "A sports management company"
+     },
+     {
+      "y": "1990",
+      "t": "He goes freelance",
+      "hl": true
+     }
+    ],
+    "film": false
+   }
+  },
+  {
+   "vo": "Nineteen ninety-one, ninety-two: the first Indian commentator invited by the Australian national broadcaster, on India's tour before the World Cup.",
+   "scene": {
+    "type": "archive",
+    "kicker": "AUSTRALIA · 1991-92",
+    "img": "data/licensed/cut/bhogle_pressbox_ht.jpg",
+    "crop": [
+     700,
+     0,
+     1756,
+     1125
+    ],
+    "lines": [
+     "THE FIRST",
+     "INDIAN VOICE."
+    ],
+    "sub": "Invited to commentate on India's tour of Australia.",
+    "film": false
+   }
+  },
+  {
+   "vo": "Then the world stage: a British broadcaster's commentary team at the nineteen ninety-six and nineteen ninety-nine World Cups.",
+   "scene": {
+    "type": "archive",
+    "kicker": "THE WORLD STAGE",
+    "img": "data/licensed/cut/bhogle_autograph_ht.jpg",
+    "crop": [
+     480,
+     0,
+     1536,
+     1125
+    ],
+    "lines": [
+     "1996 AND 1999",
+     "WORLD CUPS."
+    ],
+    "sub": "Part of a British broadcaster's commentary team.",
+    "film": false
+   }
+  },
+  {
+   "vo": "On the tenth of April twenty sixteen, the cricket board ended his I P L commentary contract. No reason was given. He said he did not know why.",
+   "scene": {
+    "type": "statement",
+    "kicker": "10 APRIL 2016",
+    "lines": [
+     {
+      "t": "CONTRACT"
+     },
+     {
+      "t": "ENDED.",
+      "c": "gold"
+     }
+    ],
+    "sub": "No reason was given.",
+    "film": false
+   }
+  },
+  {
+   "vo": "Later, he said: what I thought was a setback in twenty sixteen became the biggest boost to my career. That year, he moved to digital, writing and presenting for a cricket website.",
+   "scene": {
+    "type": "pullquote",
+    "kicker": "HIS WORDS",
+    "quote": "What I thought was a setback in 2016 became the biggest boost to my career.",
+    "by": "HARSHA BHOGLE",
+    "note": "HE JOINED A CRICKET WEBSITE THAT YEAR",
+    "size": 72,
+    "film": false
+   }
+  },
+  {
+   "vo": "Twenty nineteen: one of twenty-four commentators on the World Cup panel. Three Indians. The other two had played for India. He had not.",
+   "scene": {
+    "type": "stats",
+    "head": {
+     "t": "THE 2019 WORLD CUP PANEL",
+     "sub": "ICC COMMENTARY TEAM"
+    },
+    "tiles": [
+     {
+      "v": "24",
+      "l": "COMMENTATORS ON THE PANEL",
+      "c": "ink"
+     },
+     {
+      "v": "3",
+      "l": "INDIANS",
+      "c": "gold"
+     },
+     {
+      "v": "1",
+      "l": "NEVER PLAYED FOR INDIA",
+      "c": "red"
+     }
+    ],
+    "film": false
+   }
+  },
+  {
+   "vo": "More than forty years on air. A long innings. And now, leaving another, and marking his guard for the next ball.",
+   "scene": {
+    "type": "pullquote",
+    "kicker": "THE LONG INNINGS",
+    "quote": "I have had a long innings. Leaving another and marking my guard for the next ball.",
+    "by": "HARSHA BHOGLE",
+    "size": 70,
+    "film": false
+   }
+  },
+  {
+   "vo": "Can you be a great without ever playing for India? Comment one, yes. Two, no.",
+   "scene": {
+    "type": "list",
+    "head": {
+     "t": "YOUR CALL",
+     "sub": "CAN YOU BE A GREAT WITHOUT PLAYING FOR INDIA?"
+    },
+    "items": [
+     {
+      "h": "1 · YES",
+      "d": "the voice is the career",
+      "c": "gold",
+      "cue": "one"
+     },
+     {
+      "h": "2 · NO",
+      "d": "you have to have played",
+      "cue": "two"
+     }
+    ],
+    "film": false
+   }
+  },
+  {
+   "vo": "Subscribe, and we'll tell the next story the same way.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "film": false
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Harsha Bhogle: The Man Who Never Played for India | Cricket Commentary #Shorts",
+   "description": "Harsha Bhogle never played for India. How a chemical engineer from Hyderabad became the voice of Indian cricket: radio at nineteen, the first Indian commentator invited by the Australian national broadcaster, two World Cups, the day his IPL contract ended, and the long innings. #HarshaBhogle #Cricket",
+   "tags": [
+    "Harsha Bhogle",
+    "cricket commentary",
+    "Harsha Bhogle story",
+    "voice of Indian cricket",
+    "Gautam Gambhir",
+    "commentators",
+    "India Test",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ }
+}
