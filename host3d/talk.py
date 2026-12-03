@@ -14,9 +14,10 @@ EXPR = {  # resting face per expression (lids 0.8 = neutral)
     "shock": dict(smile=0, browL=1.6, browR=1.6, lidL=1.2, lidR=1.2, base_open=.35),
     "think": dict(smile=.0, browL=-.2, browR=.9, tiltL=.4, lidL=.65, lidR=.8, lookX=-.5, lookY=.5, ry=.18, rz=.06),
     "busted": dict(smile=-.3, sad=.8, browL=-.6, browR=-.6, tiltL=.5, tiltR=.5, lidL=.55, lidR=.55),
+    "point": dict(smile=.6, skew=1, browR=.8, tiltR=-.3, arm=1),
     "laugh": dict(smile=1, browL=.8, browR=.8, lidL=.5, lidR=.5, base_open=.5),
 }
-P = {k: 0 for k in "open round wide smile sad skew blink browL browR tiltL tiltR lookX lookY rx ry rz bob sway".split()}
+P = {k: 0 for k in "open round wide smile sad skew blink browL browR tiltL tiltR lookX lookY rx ry rz bob sway arm".split()}
 
 
 def bg(w, h, seed=2):
