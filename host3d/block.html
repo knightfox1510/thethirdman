@@ -14,10 +14,10 @@ document.body.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
 const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(new RoomEnvironment(), .04).texture; scene.environmentIntensity = .5;
 const cam = new THREE.PerspectiveCamera(+q.get('fov') || 26, W / H, .1, 100);
-const CAMY = +q.get('cy') || -1.9, CAMZ = +q.get('cz') || 20; cam.position.set(0, CAMY, CAMZ); cam.lookAt(0, CAMY, 0);
+const CAMY = +q.get('cy') || -2.3, CAMZ = +q.get('cz') || 24; cam.position.set(0, CAMY, CAMZ); cam.lookAt(0, CAMY, 0);
 scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x6a4a3a, .9));
-const key = new THREE.DirectionalLight(0xffe0bf, 2.3); key.position.set(-5, 6, 8); key.castShadow = true; key.shadow.mapSize.set(1024, 1024);
-Object.assign(key.shadow.camera, {left: -5, right: 5, top: 5, bottom: -6, near: 1, far: 24}); key.shadow.radius = 5; key.shadow.bias = -.0004; scene.add(key);
+const key = new THREE.DirectionalLight(0xffe0bf, 2.3); key.position.set(-5, 8, 9); key.castShadow = true; key.shadow.mapSize.set(1024, 1024);
+Object.assign(key.shadow.camera, {left: -7, right: 7, top: 5, bottom: -9, near: 1, far: 40}); key.shadow.radius = 5; key.shadow.bias = -.0004; scene.add(key);
 const rim = new THREE.DirectionalLight(0x8fb8ff, 2.0); rim.position.set(6, 3, -5); scene.add(rim);
 const fill = new THREE.DirectionalLight(0xffc9a0, .6); fill.position.set(6, -1, 6); scene.add(fill);
 
@@ -31,22 +31,23 @@ const add = (g, m, parent, p = [0, 0, 0], r = [0, 0, 0]) => { const o = new THRE
 // head, ears, nose, beard
 add(RB(2.0, 2.1, 1.8, .42), skin, head);
 for (const s of [-1, 1]) { add(RB(.18, .5, .34, .07), skin, head, [s * 1.05, -.05, -.05]); add(RB(.06, .3, .2, .03), skinD, head, [s * 1.1, -.05, -.02]); }
-add(RB(.28, .38, .24, .1), skinD, head, [0, -.1, .94]);
 add(RB(2.06, .98, 1.86, .4), beardM, head, [0, -.58, .03]);
 for (const s of [-1, 1]) add(RB(.2, .95, .95, .08), beardM, head, [s * .98, -.12, -.12]);
 { const sh = new THREE.Shape(); sh.moveTo(-.56, -.13); sh.bezierCurveTo(-.46, .1, -.2, .15, 0, .07); sh.bezierCurveTo(.2, .15, .46, .1, .56, -.13); sh.bezierCurveTo(.42, -.03, .2, -.11, 0, -.07); sh.bezierCurveTo(-.2, -.11, -.42, -.03, -.56, -.13);
   const mg = new THREE.ExtrudeGeometry(sh, {depth: .05, bevelEnabled: true, bevelSize: .03, bevelThickness: .035, bevelSegments: 4, curveSegments: 20});
   add(mg, M(0x0a0707, {roughness: .95}), head, [0, -.4, .95]); }
 
-// eyes
-const eyeMat = M(0x120c0b, {roughness: .3}), hlMat = new THREE.MeshBasicMaterial({color: 0xffffff});
+// eyes: white sclera, moving dark pupil, squash-and-stretch lids
+const scl = M(0xf7f2ea, {roughness: .3}), eyeMat = M(0x120c0b, {roughness: .25}), hlMat = new THREE.MeshBasicMaterial({color: 0xffffff});
 const eyes = [], brows = [];
 for (const s of [-1, 1]) {
   const g = new THREE.Group(); g.position.set(s * .47, .1, .905); head.add(g);
-  const e = add(RB(.2, .42, .08, .07), eyeMat, g); add(RB(.06, .06, .02, .02), hlMat, e, [.04, .12, .045]);
-  eyes.push({g, e, s});
-  const b = new THREE.Group(); b.position.set(s * .47, .6, .91); head.add(b); add(RB(.62, .14, .1, .06), M(0x1a1514), b, [0, 0, 0]); brows.push({b, s});
+  const e = new THREE.Group(); g.add(e); add(RB(.3, .46, .08, .1), scl, e);
+  const pu = new THREE.Group(); e.add(pu); pu.position.z = .035; add(RB(.17, .27, .06, .07), eyeMat, pu); add(RB(.055, .055, .02, .02), hlMat, pu, [.035, .08, .035]);
+  eyes.push({g, e, pu, s});
+  const b = new THREE.Group(); b.position.set(s * .47, .66, .91); head.add(b); add(RB(.62, .14, .1, .06), M(0x1a1514), b, [0, 0, 0]); brows.push({b, s});
 }
+const nose = add(RB(.28, .38, .24, .1), skinD, head, [0, -.1, .94]);
 // mouth (rebuilt per frame)
 const mouth = new THREE.Group(); mouth.position.set(0, -.68, .975); head.add(mouth);
 const lipMat = new THREE.MeshBasicMaterial({color: 0xb04c47, side: THREE.DoubleSide}), seamMat = new THREE.MeshBasicMaterial({color: 0x4a1714, side: THREE.DoubleSide}), hiMat = new THREE.MeshBasicMaterial({color: 0xe08a82, transparent: true, opacity: .55, side: THREE.DoubleSide}), cavMat = new THREE.MeshBasicMaterial({color: 0x2a0a0e, side: THREE.DoubleSide}), toothMat = new THREE.MeshBasicMaterial({color: 0xf3eee6, side: THREE.DoubleSide}), tonMat = new THREE.MeshBasicMaterial({color: 0xc45a60, side: THREE.DoubleSide});
@@ -90,28 +91,38 @@ for (let i = 0; i < 6; i++) tuft([(i % 2 ? 1 : -1) * (.95 + rnd() * .05), .6 + r
 // front hairline (low fringe)
 for (const x of [-.7, -.35, 0, .35, .7]) tuft([x, .98, .85], .27, [1.2, .8, .8], null, x % .7 ? hairMat : hairMat2);
 
-// body: plain black t-shirt
-const tee = M(0x17171a, {roughness: .9});
+// body: plain black tee, jeans, white sneakers
+const tee = M(0x17171a, {roughness: .9}), jeans = M(0x24365c, {roughness: .85}), sole = M(0xf2f2f0, {roughness: .5}), shoe = M(0xe9e9e6, {roughness: .55});
+const torso = new THREE.Group(); torso.position.y = -2.6; body.add(torso);
 add(RB(.62, .55, .6, .16), skinD, body, [0, -1.28, -.02]);
-add(RB(2.5, 5.2, 1.3, .5), tee, body, [0, -4.0, -.05]);
+add(RB(2.3, 2.2, 1.3, .5), tee, torso, [0, 0, -.03]);
 add(new THREE.TorusGeometry(.4, .07, 12, 40), M(0x1e1e22), body, [0, -1.5, .1], [Math.PI / 2 + .55, 0, 0]);
-const armL = new THREE.Group(); armL.position.set(-1.38, -1.9, 0); body.add(armL); add(RB(.66, .8, .66, .2), tee, armL, [0, -.38, 0]); add(RB(.52, .8, .52, .18), skin, armL, [0, -1.0, 0]);
-const sh = new THREE.Group(); sh.position.set(1.38, -1.9, 0); body.add(sh); add(RB(.66, .8, .66, .2), tee, sh, [0, -.38, 0]);
-const el = new THREE.Group(); el.position.set(0, -.8, 0); sh.add(el); add(RB(.52, .8, .52, .18), skin, el, [0, -.38, 0]); add(RB(.56, .5, .5, .2), skin, el, [0, -.92, 0]);
-const fingerG = new THREE.Group(); el.add(fingerG);
-add(RB(.16, .56, .16, .07), skin, fingerG, [.15, -1.3, .05], [0, 0, -.1]);       // raised index finger on the inner side of the fist
-for (const x of [.18, 0, -.18]) add(RB(.17, .14, .2, .06), skin, el, [x, -1.0, .27]);   // three curled fingers
-add(RB(.16, .26, .16, .06), skin, el, [-.27, -.9, .16], [0, 0, .4]);                // thumb tucked across
-const finger = fingerG;
+add(RB(2.2, .9, 1.2, .3), jeans, body, [0, -3.95, -.03]);                      // hips
+add(RB(2.22, .14, 1.22, .05), M(0x111111), body, [0, -3.55, -.03]);            // belt
+for (const s of [-1, 1]) {
+  add(RB(.95, 2.7, .98, .3), jeans, body, [s * .52, -5.1, 0]);                   // legs
+  add(RB(1.0, .55, 1.45, .25), shoe, body, [s * .54, -6.45, .22]);               // sneakers
+  add(RB(1.04, .16, 1.5, .07), sole, body, [s * .54, -6.68, .22]);
+}
+const mkArm = (side) => { const sh = new THREE.Group(); sh.position.set(side * 1.42, -1.95, 0); body.add(sh); add(RB(.68, .82, .68, .22), tee, sh, [0, -.36, 0]);
+  const el = new THREE.Group(); el.position.set(0, -.8, 0); sh.add(el); add(RB(.52, .85, .52, .18), skin, el, [0, -.4, 0]); add(RB(.56, .5, .5, .2), skin, el, [0, -.98, 0]);
+  const fing = new THREE.Group(); el.add(fing); add(RB(.16, .56, .16, .07), skin, fing, [.15 * side * -1, -1.36, .05], [0, 0, .1 * side]);
+  for (const x of [.18, 0, -.18]) add(RB(.17, .14, .2, .06), skin, el, [x, -1.06, .27]); add(RB(.16, .26, .16, .06), skin, el, [-.27 * -side * -1, -.96, .16], [0, 0, .4]);
+  return {sh, el, fing, side}; };
+const armR = mkArm(1), armL = mkArm(-1);
+// ground + contact shadow
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({opacity: .38})); ground.rotation.x = -Math.PI / 2; ground.position.y = -6.76; ground.receiveShadow = true; scene.add(ground);
 
-const D = {open: 0, round: 0, wide: 0, smile: .35, sad: 0, skew: 0, blink: 0, lidL: .8, lidR: .8, browL: 0, browR: 0, tiltL: 0, tiltR: 0, lookX: 0, lookY: 0, rx: 0, ry: 0, rz: 0, bob: 0, sway: 0, arm: 0};
+const D = {open: 0, round: 0, wide: 0, smile: .35, sad: 0, skew: 0, blink: 0, lidL: .8, lidR: .8, browL: 0, browR: 0, tiltL: 0, tiltR: 0, lookX: 0, lookY: 0, pupil: 1, nose: 0, rx: 0, ry: 0, rz: 0, bob: 0, sway: 0, armR: 0, armL: 0, pointR: 0, pointL: 0, shrug: 0, breath: 0, shift: 0, zoom: 0, lean: 0};
 window.pose = function (p) {
   const P = Object.assign({}, D, p); buildMouth(P);
-  head.rotation.set(P.rx, P.ry, P.rz); head.position.y = .12 + P.bob; body.position.y = P.bob * .4; rig.rotation.y = P.sway;
-  eyes.forEach((e, i) => { const lid = i ? P.lidR : P.lidL; e.e.scale.y = Math.max(lid * (1 - P.blink) / .8, .07); e.g.position.x = e.s * .47 + P.lookX * .05; e.g.position.y = .1 + P.lookY * .04; });
-  brows.forEach((b, i) => { const h = i ? P.browR : P.browL, t = i ? P.tiltR : P.tiltL; b.b.position.y = .6 + h * .12; b.b.rotation.z = -b.s * t * .5; });
-  sh.rotation.z = P.arm * .3; el.rotation.z = P.arm * 2.8; finger.visible = P.arm > .5; finger.rotation.x = 0;
-  renderer.render(scene, cam);
+  head.rotation.set(P.rx, P.ry, P.rz); head.position.y = .12 + P.bob + P.shrug * -.1; head.position.x = P.shift * .25;
+  body.position.set(P.shift * .12, 6.7 + P.bob * .3, 0); rig.rotation.set(P.lean, P.sway, -P.shift * .025); rig.position.y = -6.7; torso.scale.set(1 + P.breath * .5, 1 + P.breath, 1 + P.breath * .5);
+  eyes.forEach((e, i) => { const lid = i ? P.lidR : P.lidL; e.e.scale.y = Math.max(lid * (1 - P.blink) / .8, .07); e.pu.position.x = P.lookX * .05; e.pu.position.y = P.lookY * .07; e.pu.scale.setScalar(P.pupil); });
+  nose.scale.y = 1 - P.nose * .15; nose.position.y = -.1 + P.nose * .02;
+  brows.forEach((b, i) => { const h = i ? P.browR : P.browL, t = i ? P.tiltR : P.tiltL; b.b.position.y = .66 + h * .12; b.b.rotation.z = -b.s * t * .5; });
+  for (const [A, raise, pt] of [[armR, P.armR, P.pointR], [armL, P.armL, P.pointL]]) { A.sh.rotation.z = A.side * raise * .3; A.el.rotation.z = A.side * raise * 2.8; A.fing.visible = pt > .5; A.sh.position.y = -1.95 + P.shrug * .22; }
+  cam.position.z = CAMZ - P.zoom; renderer.render(scene, cam);
 };
 window.pose({}); window.ready = true;
 </script>
