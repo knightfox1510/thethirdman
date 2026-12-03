@@ -1,0 +1,289 @@
+{
+ "slug": "ipl_big_bids_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "WHO COULD GO BIG",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "short": "Data_Story_Ep20_IPL_2027_Auction_Who_Could_Go_Big_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHO COULD"
+   },
+   {
+    "t": "GO BIG?",
+    "c": "gold"
+   }
+  ],
+  "hero": "66",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHO COULD"
+   },
+   {
+    "t": "GO BIG?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "66"
+ },
+ "sources": [
+  "Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga) and the 1,220 registered players: the registered lists published on 25 Nov 2026 by KhelNow (https://khelnow.com/cricket/ipl-2027-auction-players-2-crore-price-202611) and MyKhel (https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-to-deepak-chahar-full-list-of-rs-2-crore-base-price-players-registered-460025.html). Not the official list: franchises submitted preferred names by 1 Dec and the final shortlist had not been published when this was made.",
+  "Economy by phase (runs per over, legal balls; powerplay = overs 1-6, death = overs 16-20, pace and spin by bowling style) for IPL 2025 and 2026, super overs excluded, against the league average in the same phase: our own analysis of the Sportmonks ball-by-ball data (analysis/ipl2027_big_bids.py). Small samples (Pathirana 143 death balls, Hasaranga 216 middle-over balls, all 2025).",
+  "Purses, slots and the role gaps (capacity index under 0.70 at the death, 0.65 in the powerplay, 0.50 in spin): our needs model (analysis/ipl2027_needs.py); purses as of 17-18 Nov 2026 agree across Sportskeeda, M9 and cricketnews.com (https://www.cricketnews.com/en/cricket/news/ipl-2027-mini-auction-remaining-purse-budget/c9b5bc94e78e3e790531ef50). 'Most a team can pay' = purse minus Rs 30 lakh for each other open slot: our arithmetic.",
+  "Team icons: official iplt20.com team assets, used to identify each franchise."
+ ],
+ "short": [
+  {
+   "vo": "twelve hundred and twenty players have registered for the IPL auction. Sixty-six will be bought. Four names could draw the biggest bids.",
+   "scene": {
+    "type": "lab_big_text",
+    "kicker": "IPL 2027 AUCTION · GOA · 16 DEC",
+    "lines": [
+     "1,220 players.",
+     "[66 slots.]",
+     "Four could go big."
+    ]
+   }
+  },
+  {
+   "vo": "Trent Boult. Base price, two crore. At the death, he has conceded nine point one three an over in the last two seasons. The league average is ten point three nine. Four teams are short of death bowling, with over a hundred and fifty crore between them. लखनऊ could pay up to forty-five crore for one player, and still fill every slot.",
+   "scene": {
+    "type": "needs_player",
+    "kicker": "WHO COULD GO BIG · OUR MODEL",
+    "title": "",
+    "name": "Trent Boult",
+    "sub": "NEW ZEALAND · LEFT-ARM PACE",
+    "base": 2,
+    "rows": [
+     {
+      "label": "DEATH OVERS",
+      "balls": 119,
+      "v": 9.13,
+      "lg": 10.39
+     },
+     {
+      "label": "POWERPLAY",
+      "balls": 228,
+      "v": 9.29,
+      "lg": 9.35
+     }
+    ],
+    "verdict": "Death bowling is the hole",
+    "need": "TEAMS THIN AT THE DEATH · MOST A TEAM CAN PAY",
+    "buyers": [
+     [
+      "LSG",
+      45.65
+     ],
+     [
+      "KKR",
+      39.55
+     ],
+     [
+      "DC",
+      37.1
+     ],
+     [
+      "CSK",
+      26.55
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "मथीशा पथिराना. Base price, two crore. More than half of his balls come at the death, where he goes for nine point six nine, against the league's ten point three nine. Same four buyers. If Boult is gone, he is the next call.",
+   "scene": {
+    "type": "needs_player",
+    "kicker": "WHO COULD GO BIG · OUR MODEL",
+    "title": "",
+    "name": "Matheesha Pathirana",
+    "sub": "SRI LANKA · RIGHT-ARM PACE",
+    "base": 2,
+    "rows": [
+     {
+      "label": "DEATH OVERS",
+      "balls": 143,
+      "v": 9.69,
+      "lg": 10.39
+     }
+    ],
+    "verdict": "The death-over specialist",
+    "need": "TEAMS THIN AT THE DEATH · MOST A TEAM CAN PAY",
+    "buyers": [
+     [
+      "LSG",
+      45.65
+     ],
+     [
+      "KKR",
+      39.55
+     ],
+     [
+      "DC",
+      37.1
+     ],
+     [
+      "CSK",
+      26.55
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दीपक चाहर. Base price, two crore, and he is Indian, so no overseas slot is needed. In the powerplay he goes for eight point three four, against the league's nine point three five, over three hundred balls. At the death, the risk: twelve. Five teams are thin with the new ball.",
+   "scene": {
+    "type": "needs_player",
+    "kicker": "WHO COULD GO BIG · OUR MODEL",
+    "title": "",
+    "name": "Deepak Chahar",
+    "sub": "INDIA · RIGHT-ARM PACE",
+    "base": 2,
+    "rows": [
+     {
+      "label": "POWERPLAY",
+      "balls": 300,
+      "v": 8.34,
+      "lg": 9.35
+     },
+     {
+      "label": "DEATH OVERS",
+      "balls": 51,
+      "v": 12.0,
+      "lg": 10.39
+     }
+    ],
+    "verdict": "A new-ball bowler, not a death one",
+    "need": "TEAMS THIN WITH THE NEW BALL · MOST A TEAM CAN PAY",
+    "buyers": [
+     [
+      "LSG",
+      45.65
+     ],
+     [
+      "KKR",
+      39.55
+     ],
+     [
+      "DC",
+      37.1
+     ],
+     [
+      "CSK",
+      26.55
+     ],
+     [
+      "PBKS",
+      17.1
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "वानिन्दु हसरंगा. Base price, two crore. He is not cheap: eight point eight three an over in the middle overs, against the league's eight point five eight. But मुंबई and हैदराबाद are the two teams short of spin. This is about scarcity, not value.",
+   "scene": {
+    "type": "needs_player",
+    "kicker": "WHO COULD GO BIG · OUR MODEL",
+    "title": "",
+    "name": "Wanindu Hasaranga",
+    "sub": "SRI LANKA · LEG-SPIN",
+    "base": 2,
+    "rows": [
+     {
+      "label": "MIDDLE OVERS",
+      "balls": 216,
+      "v": 8.83,
+      "lg": 8.58
+     }
+    ],
+    "verdict": "Scarcity, not a bargain",
+    "need": "TEAMS THIN ON SPIN · MOST A TEAM CAN PAY",
+    "buyers": [
+     [
+      "SRH",
+      38.35
+     ],
+     [
+      "MI",
+      30.2
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "That is our model, an opinion, not a price prediction. The final list is not out yet, so names can still drop. Who goes first on the sixteenth of December? Tell us in the comments.",
+   "scene": {
+    "type": "lab_big_text",
+    "kicker": "BEFORE YOU QUOTE THIS",
+    "lines": [
+     "Our model.",
+     "[Not a price.]",
+     "Final list still to come."
+    ]
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Who Could Go Big at the IPL 2027 Auction? | Data Story Ep 20 #Shorts",
+   "description": "Who could go big at the IPL 2027 auction? Trent Boult, Matheesha Pathirana, Deepak Chahar and Wanindu Hasaranga, each at a Rs 2 crore base price, matched to the teams that need them and the purse they hold. Our model from IPL 2025-26 ball-by-ball data: an opinion, not a price prediction.\n\nEconomy is runs per over by phase against the league average. Names and base prices are from the registered lists of 25 November; the final shortlist is not out yet. Small samples: Pathirana 143 death balls, Hasaranga 216 middle-over balls.\n\n#IPL2027 #IPLAuction #Shorts",
+   "tags": [
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "IPL mini auction 2026",
+    "Trent Boult",
+    "Matheesha Pathirana",
+    "Deepak Chahar",
+    "Wanindu Hasaranga",
+    "IPL base price",
+    "IPL auction targets",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}

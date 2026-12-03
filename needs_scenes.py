@@ -130,7 +130,29 @@ def sc_needs_bids(c, g, t, D, s):
             for j, code in enumerate(it["buyers"]): logo(c, code, l["x1"] - sz * .55 - (len(it["buyers"]) - 1 - j) * (sz * 1.1), y + rh * .45, sz, q)
 
 
+def sc_needs_player(c, g, t, D, s):
+    """One auction target: name, base price, economy by phase vs the league (bars), the teams that need him with their purse ceiling."""
+    LK.header(c, g, t, D, s); l = _L(g); sh = g.fmt == "short"; a = eo(prog(t, .0, .4)); x0, x1 = l["x0"], l["x1"]; top = l["top"]
+    z = E.fit(s["name"].upper(), x1 - x0, 104 if sh else 90, "interB", -3)
+    text(c, s["name"].upper(), x0, top + 90, z, "interB", gfx.INK, a, track=-3)
+    text(c, s["sub"], x0, top + 150, 34, "monoSB", gfx.MUTED, eo(prog(t, .05, .45)))
+    pw = 330; rrect(c, x1 - pw, top + 175, pw, 76, 38, LK.RED, eo(prog(t, .1, .5))); text(c, f"BASE ₹{s['base']} CR", x1 - pw / 2, top + 226, 38, "interB", (255, 255, 255), eo(prog(t, .1, .5)), "c")
+    by = top + 330; bw = x1 - x0 - 230; rows = s["rows"]
+    for k, r in enumerate(rows):
+        q = stag(t, D, k, len(rows), .12, .45); y = by + k * 255; mx = max(r["lg"], r["v"]) * 1.12; good = r["v"] < r["lg"]
+        text(c, r["label"], x0, y, 34, "monoSB", gfx.INK, q); text(c, f"{r['balls']} balls", x1, y, 28, "mono", gfx.MUTED, q, "r")
+        for j, (nm, val, col) in enumerate((("LEAGUE", r["lg"], (170, 170, 160)), (s["name"].split()[-1].upper(), r["v"], GRN if good else LK.RED))):
+            yy = y + 36 + j * 92; rrect(c, x0, yy, bw, 60, 10, (224, 222, 214), q); rrect(c, x0, yy, max(14, bw * val / mx * q), 60, 10, col, q)
+            text(c, nm, x0 + 18, yy + 42, 28, "monoSB", (255, 255, 255), q); text(c, f"{val:.2f}", x0 + bw + 24, yy + 46, 50, "interB", col if j else gfx.MUTED, q)
+    ty = by + len(rows) * 255 + 20; q = eo(prog(t, D * .5, D * .5 + .6)); text(c, s["verdict"].upper(), x0, ty, 44, "interB", gfx.INK, q, track=-1)
+    text(c, s["need"], x0, ty + 62, 28, "monoSB", gfx.MUTED, q)
+    for j, (code, cr_) in enumerate(s["buyers"]):
+        sz = 96; cx = x0 + sz / 2 + j * 190; cy = ty + 175
+        logo(c, code, cx, cy, sz, q); text(c, f"₹{cr_:g} CR", cx, cy + 82, 26, "monoSB", gfx.INK, q, "c")
+    text(c, "ECONOMY = RUNS PER OVER · OUR MODEL, IPL 2025-26 · NOT A PRICE PREDICTION", x0, l["bot"] + 10, 19, "mono", gfx.MUTED, eo(prog(t, D * .6, D * .6 + .6)))
+
+
 def install(engine, looks):
     global E, LK
     E = engine; LK = looks
-    E.SCENES.update({"needs_hook": sc_needs_hook, "needs_purse": sc_needs_purse, "needs_map": sc_needs_map, "needs_team": sc_needs_team, "needs_pool": sc_needs_pool, "needs_bids": sc_needs_bids})
+    E.SCENES.update({"needs_hook": sc_needs_hook, "needs_purse": sc_needs_purse, "needs_map": sc_needs_map, "needs_team": sc_needs_team, "needs_pool": sc_needs_pool, "needs_bids": sc_needs_bids, "needs_player": sc_needs_player})

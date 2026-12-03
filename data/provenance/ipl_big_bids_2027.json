@@ -1,0 +1,455 @@
+{
+ "slug": "ipl_big_bids_2027",
+ "claims": [
+  {
+   "claim": "registered players",
+   "value": 1220,
+   "sources": {
+    "khelnow": 1220,
+    "mykhel": 1220
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "auction slots",
+   "value": 66,
+   "sources": {
+    "sportskeeda": 66,
+    "cricketnews": 66
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult base price (cr)",
+   "value": 2,
+   "sources": {
+    "khelnow": 2,
+    "mykhel": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana base price (cr)",
+   "value": 2,
+   "sources": {
+    "khelnow": 2,
+    "mykhel": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar base price (cr)",
+   "value": 2,
+   "sources": {
+    "khelnow": 2,
+    "mykhel": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga base price (cr)",
+   "value": 2,
+   "sources": {
+    "khelnow": 2,
+    "mykhel": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "league economy pp (IPL 2025-26)",
+   "value": 9.35,
+   "sources": {
+    "sportmonks": 9.35
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league economy death (IPL 2025-26)",
+   "value": 10.39,
+   "sources": {
+    "sportmonks": 10.39
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league economy spin_mid (IPL 2025-26)",
+   "value": 8.58,
+   "sources": {
+    "sportmonks": 8.58
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult death economy (IPL 2025-26)",
+   "value": 9.13,
+   "sources": {
+    "sportmonks": 9.13
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult death balls",
+   "value": 119,
+   "sources": {
+    "sportmonks": 119
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana death economy (IPL 2025-26)",
+   "value": 9.69,
+   "sources": {
+    "sportmonks": 9.69
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana death balls",
+   "value": 143,
+   "sources": {
+    "sportmonks": 143
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar pp economy (IPL 2025-26)",
+   "value": 8.34,
+   "sources": {
+    "sportmonks": 8.34
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar pp balls",
+   "value": 300,
+   "sources": {
+    "sportmonks": 300
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga mid economy (IPL 2025-26)",
+   "value": 8.83,
+   "sources": {
+    "sportmonks": 8.83
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga mid balls",
+   "value": 216,
+   "sources": {
+    "sportmonks": 216
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult pp economy (IPL 2025-26)",
+   "value": 9.29,
+   "sources": {
+    "sportmonks": 9.29
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult pp balls",
+   "value": 228,
+   "sources": {
+    "sportmonks": 228
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar death economy (IPL 2025-26)",
+   "value": 12.0,
+   "sources": {
+    "sportmonks": 12.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar death balls",
+   "value": 51,
+   "sources": {
+    "sportmonks": 51
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK purse (cr)",
+   "value": 28.05,
+   "sources": {
+    "sportskeeda": 28.05,
+    "m9": 28.05,
+    "cricketnews": 28.05
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK slots",
+   "value": 6,
+   "sources": {
+    "sportskeeda": 6,
+    "cricketnews": 6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI purse (cr)",
+   "value": 32.6,
+   "sources": {
+    "sportskeeda": 32.6,
+    "m9": 32.6,
+    "cricketnews": 32.6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI slots",
+   "value": 9,
+   "sources": {
+    "sportskeeda": 9,
+    "cricketnews": 9
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB purse (cr)",
+   "value": 14.15,
+   "sources": {
+    "sportskeeda": 14.15,
+    "m9": 14.15,
+    "cricketnews": 14.15
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB slots",
+   "value": 5,
+   "sources": {
+    "sportskeeda": 5,
+    "cricketnews": 5
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR purse (cr)",
+   "value": 41.65,
+   "sources": {
+    "sportskeeda": 41.65,
+    "m9": 41.65,
+    "cricketnews": 41.65
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR slots",
+   "value": 8,
+   "sources": {
+    "sportskeeda": 8,
+    "cricketnews": 8
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH purse (cr)",
+   "value": 40.15,
+   "sources": {
+    "sportskeeda": 40.15,
+    "m9": 40.15,
+    "cricketnews": 40.15
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH slots",
+   "value": 7,
+   "sources": {
+    "sportskeeda": 7,
+    "cricketnews": 7
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "RR purse (cr)",
+   "value": 27.05,
+   "sources": {
+    "sportskeeda": 27.05,
+    "m9": 27.05,
+    "cricketnews": 27.05
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "RR slots",
+   "value": 6,
+   "sources": {
+    "sportskeeda": 6,
+    "cricketnews": 6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "DC purse (cr)",
+   "value": 39.5,
+   "sources": {
+    "sportskeeda": 39.5,
+    "m9": 39.5,
+    "cricketnews": 39.5
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "DC slots",
+   "value": 9,
+   "sources": {
+    "sportskeeda": 9,
+    "cricketnews": 9
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS purse (cr)",
+   "value": 18.6,
+   "sources": {
+    "sportskeeda": 18.6,
+    "m9": 18.6,
+    "cricketnews": 18.6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS slots",
+   "value": 6,
+   "sources": {
+    "sportskeeda": 6,
+    "cricketnews": 6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "GT purse (cr)",
+   "value": 8.75,
+   "sources": {
+    "sportskeeda": 8.75,
+    "m9": 8.75,
+    "cricketnews": 8.75
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "GT slots",
+   "value": 3,
+   "sources": {
+    "sportskeeda": 3,
+    "cricketnews": 3
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG purse (cr)",
+   "value": 47.45,
+   "sources": {
+    "sportskeeda": 47.45,
+    "m9": 47.45,
+    "cricketnews": 47.45
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG slots",
+   "value": 7,
+   "sources": {
+    "sportskeeda": 7,
+    "cricketnews": 7
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 26,
+  "LABELLED": 15
+ }
+}

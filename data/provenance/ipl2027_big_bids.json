@@ -1,0 +1,130 @@
+{
+ "league": {
+  "pp": 9.35,
+  "death": 10.39,
+  "spin_mid": 8.58
+ },
+ "players": {
+  "Trent Boult": {
+   "found": "Trent Boult",
+   "balls": 443,
+   "wkts": 25,
+   "econ": 9.21,
+   "pp": [
+    228,
+    9.29
+   ],
+   "mid": [
+    96,
+    9.12
+   ],
+   "death": [
+    119,
+    9.13
+   ],
+   "seasons": [
+    2025,
+    2026
+   ]
+  },
+  "Matheesha Pathirana": {
+   "found": "Matheesha Pathirana",
+   "balls": 259,
+   "wkts": 14,
+   "econ": 9.13,
+   "pp": [
+    8,
+    5.25
+   ],
+   "mid": [
+    108,
+    8.67
+   ],
+   "death": [
+    143,
+    9.69
+   ],
+   "seasons": [
+    2025,
+    2026
+   ]
+  },
+  "Deepak Chahar": {
+   "found": "Deepak Chahar",
+   "balls": 399,
+   "wkts": 20,
+   "econ": 9.16,
+   "pp": [
+    300,
+    8.34
+   ],
+   "mid": [
+    48,
+    11.25
+   ],
+   "death": [
+    51,
+    12.0
+   ],
+   "seasons": [
+    2025,
+    2026
+   ]
+  },
+  "Wanindu Hasaranga": {
+   "found": "Wanindu Hasaranga",
+   "balls": 246,
+   "wkts": 11,
+   "econ": 8.93,
+   "pp": [
+    0,
+    null
+   ],
+   "mid": [
+    216,
+    8.83
+   ],
+   "death": [
+    30,
+    9.6
+   ],
+   "seasons": [
+    2025
+   ]
+  },
+  "Avesh Khan": {
+   "found": "Avesh Khan",
+   "balls": 432,
+   "wkts": 19,
+   "econ": 10.32,
+   "pp": [
+    107,
+    12.73
+   ],
+   "mid": [
+    174,
+    8.83
+   ],
+   "death": [
+    151,
+    10.33
+   ],
+   "seasons": [
+    2025,
+    2026
+   ]
+  }
+ },
+ "ceiling": {
+  "CSK": 26.55,
+  "MI": 30.2,
+  "RCB": 12.95,
+  "KKR": 39.55,
+  "SRH": 38.35,
+  "RR": 25.55,
+  "DC": 37.1,
+  "PBKS": 17.1,
+  "GT": 8.15,
+  "LSG": 45.65
+ }
+}
