@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-03",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "Australia beat England by 33 runs in the 5th T20I at Manuka Oval (2 Dec): England collapsed chasing 165 after a Mitch Marsh hundred; England take the series 3-2",
+   "url": "https://www.tntsports.co.uk/cricket/twenty20/2026-2027/australia-v-england-live-t20i-latest-news-as-the-hosts-win-the-toss-and-opt-to-bat-first-in-final-match-in-series_lci50032012/liveevent.shtml",
+   "note": "Changes yesterday's idea: the hook is now a 3-2 England series win in Australia, with Australia's consolation. Cricinfo match report headline (\"Magnificent Marsh towers above all as Australia seal consolation win\") confirms: https://www.cricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-5th-t20i-1528710/match-report. Marsh's exact score not read yet: take it from the scorecard."
+  },
+  {
+   "title": "India's squads for the Sri Lanka ODIs and T20Is still not named: the 29 Nov selection meeting was postponed with no new date",
+   "url": "https://khelnow.com/cricket/major-update-indias-squad-sri-lanka-odi-202611",
+   "note": "ETV Bharat (2 Dec) expects the squads 'within the next day or two' (https://www.etvbharat.com/en/sports/india-next-series-2026-check-indian-cricket-team-full-schedule-for-rest-of-season-enn26120201178). Squad day is a news Short and settles the tactics preview."
+  },
+  {
+   "title": "Predicted squads (Cricket News, 28 Nov, not official): Gill to lead the ODIs, Shreyas Iyer the T20Is; Rohit and Kohli's places the main question after the New Zealand series",
+   "url": "https://www.cricketnews.com/en/cricket/news/india-squad-sri-lanka-odi-t20i-series-2026-team-lists-ind-vs-sl/fda61c117818a896b1511cd1",
+   "note": "Predictions only, do not state them as fact. The Rohit/Kohli selection debate is a Stat Check that can run on the day the squad lands, either way."
+  },
+  {
+   "title": "IPL 2027 auction: 1,220 players registered for 66 slots; final list and sets due Friday 4 Dec; auction 16 Dec, 11 am IST, Goa",
+   "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-1220-players-66-slots-ben-stokes-goa-126112500477_1.html",
+   "note": "LSG have the biggest purse (Rs 47.45 crore, 7 slots), GT the smallest (Rs 8.75 crore, 3 slots). Ben Stokes, Boult, Pathirana in the Rs 2 crore bracket. Final list tomorrow sets up the auction Stat Checks."
+  },
+  {
+   "title": "India's home white-ball series v Sri Lanka: ODIs 13 Dec Visakhapatnam, 16 Dec Bengaluru, 19 Dec Ahmedabad (2 pm IST); T20Is 22 Dec Rajkot, 24 Dec Cuttack, 27 Dec Pune (7 pm IST)",
+   "url": "https://www.etvbharat.com/en/sports/india-next-series-2026-check-indian-cricket-team-full-schedule-for-rest-of-season-enn26120201178",
+   "note": "Fixtures unchanged. ETV calls it India's last series of 2026; Australia Tests follow in 2027."
+  },
+  {
+   "title": "Zimbabwe to tour India for a bilateral series in 2027, the first in about 25 years",
+   "url": "https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_India_in_2026%E2%80%9327",
+   "note": "Dates still to verify on an official page (BCCI/ICC home-season schedule: https://www.icc-cricket.com/news/india-announce-schedule-for-blockbuster-home-season). 'First in 25 years' needs a Tier A check before use."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India Squad for Sri Lanka ODIs: Who's In, Who's Out, in Numbers | India vs Sri Lanka #Shorts",
+   "format": "news",
+   "why": "The squad is overdue (meeting postponed from 29 Nov) and expected any day. A fast Short on announcement day: each change explained by one number (ODI average since the 2025 Champions Trophy, recent form), no predictions in the meantime.",
+   "timing": "Same day the BCCI names the squad (expected 3-5 Dec); it expires within 24 hours",
+   "data": "BCCI squad release (Tier A); ODI figures from ESPNcricinfo player pages checked against a second source",
+   "priority": "High"
+  },
+  {
+   "title": "Rohit and Kohli in ODIs: Do the Numbers Say Pick Them? | Stat Check",
+   "format": "statcheck",
+   "why": "Their places are the selection debate of the week after the New Zealand tour (89 all out in the 4th ODI). Compare their ODI output since 2025 with the openers and No. 3 options (Jaiswal, Gaikwad, Gill) on runs per innings, new-ball survival and strike rate in the first ten overs.",
+   "timing": "Build now, publish the day the squad is named so the verdict matches the news",
+   "data": "ESPNcricinfo ODI records (Tier A) for totals; our NZ ODI captures (Cricinfo + Cricbuzz) for the new-ball breakdown",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: Rs 47 Crore for 7 Slots, Who Can Really Spend? | Stat Check",
+   "format": "statcheck",
+   "why": "1,220 names for 66 slots. Purse per open slot ranges from LSG (Rs 47.45 crore, 7) to GT (Rs 8.75 crore, 3): show buying power per slot and per overseas slot, and which roles each team must fill. Refresh with the final list due 4 Dec.",
+   "timing": "Publish 5-6 Dec, after the final auction list; reuse in the auction-week preview",
+   "data": "Official IPL purse figures and final list (iplt20.com) checked against Business Standard; squad gaps from our retention data (Ep 15 analysis)",
+   "priority": "High"
+  },
+  {
+   "title": "Ben Stokes Is Back in the IPL Auction: Has He Ever Been Worth the Price? | Myth or Data",
+   "format": "myth",
+   "why": "Stokes returns at Rs 2 crore base after sitting out; the old line is that he never delivered in the IPL. Test it ball by ball: batting and bowling impact per match by season, against what his fee bought. Verdict stamp.",
+   "timing": "Week of 7-14 Dec, ahead of the 16 Dec auction",
+   "data": "Sportmonks IPL ball-by-ball cache (seasons he played), dismissals counted per the out_id rule; fees from official auction results",
+   "priority": "Medium"
+  },
+  {
+   "title": "England Win in Australia 3-2: How Rare Is a T20I Series Win Down Under? | Data Story #Shorts",
+   "format": "datastories",
+   "why": "Updates yesterday's idea with the result: England took the series 3-2 despite Marsh's hundred and a 33-run loss in Canberra. Show England's T20I series record in Australia and where the series was won (powerplay and death-over margins across five games).",
+   "timing": "3-4 Dec, while the series result is fresh",
+   "data": "Sportmonks T20I cache for the five matches; series history from ESPNcricinfo head-to-head records (Tier A)",
+   "priority": "Medium"
+  },
+  {
+   "title": "India vs Sri Lanka - ODI Series Preview | Beating Sri Lanka's Spin in the Middle Overs",
+   "format": "tactics",
+   "why": "A second preview angle to pair with yesterday's Vizag-scores idea: Sri Lanka won the last bilateral ODI series between the sides in 2024 with spin. Board scenes for how India's middle order scored (or didn't) against spin in overs 11-40, and the field Asalanka is likely to set (illustrative).",
+   "timing": "11-12 Dec, before the 13 Dec opener; final XI questions answered by the squad",
+   "data": "ESPNcricinfo ODI records for the 2024 series (Tier A); ball-level detail from owner captures if available, otherwise Cricsheet labelled 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "What Is a Concussion Substitute? The Akash Deep Swap at Hagley | Did You Know",
+   "format": "didyouknow",
+   "why": "Akash Deep took five wickets in the Christchurch Test and was later replaced by Prasidh Krishna as a concussion substitute. Explain who can come in (like-for-like), who decides, and the twist: the substitute can bat and bowl, unlike an ordinary sub.",
+   "timing": "This week, while the 2nd Test is still in the news",
+   "data": "ICC Test Playing Conditions (concussion replacement clause; check the current clause number) and MCC Laws (Law 24, fielders' absence and substitutes, 2026 edition); match facts from the official scorecard",
+   "priority": "Medium"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi for India's T20I Side? The Case in Numbers | Rising Star",
+   "format": "rising",
+   "why": "Named in predicted T20I squads for the Sri Lanka series. If the BCCI picks him, a Rising Star on his senior T20 record (IPL and domestic) within 48 hours; if not, hold for the IPL season.",
+   "timing": "Only on selection: the day the T20I squad is named",
+   "data": "Sportmonks IPL cache for his IPL balls; domestic T20 figures from BCCI scorecards plus ESPNcricinfo (two sources)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Mitch Marsh vs England in T20Is: The Hundred in Context | Flip",
+   "format": "flip",
+   "why": "Marsh's hundred in Canberra could not stop England taking the series. Flip his T20I record against England with his record against everyone else. Check the 'second hundred' wording on Cricinfo before using it.",
+   "timing": "3-5 Dec; low urgency, non-India",
+   "data": "Sportmonks T20I cache; career totals from ESPNcricinfo (Tier A)",
+   "priority": "Low"
+  },
+  {
+   "title": "The Value Model: Which Released Players Give the Most per Crore? | The Lab",
+   "format": "lab",
+   "why": "A quiet India week before the auction: rate the 2027 auction pool's IPL regulars on runs and wickets added per match against their base price, and find the bargains the market may miss.",
+   "timing": "Weekend 5-6 Dec or the quiet days before the auction",
+   "data": "Sportmonks IPL ball-by-ball cache 2013-2026 (players with enough balls); base prices from the official final list",
+   "priority": "Low"
+  },
+  {
+   "title": "What If the IPL Had No Mini-Auction? Squads Built Only by Trades | What If",
+   "format": "whatif",
+   "why": "This trade window moved Hardik, Pant and Shami before a single bid. Model what each team's 2027 squad would look like without the auction, from retentions and trades only, and which gaps would stay open. Illustrative, labelled as a model.",
+   "timing": "Evergreen; weekend slot before 16 Dec",
+   "data": "Official retention and trade announcements; role gaps from the Sportmonks IPL cache",
+   "priority": "Low"
+  }
+ ]
+}
