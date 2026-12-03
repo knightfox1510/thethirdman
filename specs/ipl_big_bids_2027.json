@@ -94,7 +94,7 @@
       "scale": 1
      },
      {
-      "img": "data/licensed/cut/stokes_eng.png",
+      "img": "data/licensed/cut/stokes_ball.png",
       "name": "STOKES",
       "scale": 1
      },
@@ -293,7 +293,7 @@
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/stokes_eng.png",
+    "img": "data/licensed/cut/stokes_ball.png",
     "big": "2023",
     "big_sub": "LAST IPL SEASON",
     "name": "Ben Stokes",

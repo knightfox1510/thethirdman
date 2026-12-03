@@ -33,7 +33,7 @@ assert 150 < sum(N[t]["purse_cr"] for t in DB) < 160 and P["Trent Boult"]["death
 assert P["Deepak Chahar"]["death"][1] > LG["death"] and P["Wanindu Hasaranga"]["mid"][1] > LG["spin_mid"] and ceil_("LSG") == 45.65
 
 CUT = {"Trent Boult": "data/licensed/cut/boult_mi.png", "Matheesha Pathirana": "data/licensed/cut/pathirana_sl.png", "Deepak Chahar": "data/licensed/cut/chahar_mi.png", "Wanindu Hasaranga": "data/licensed/cut/hasaranga_rr.png",
-       "Ben Stokes": "data/licensed/cut/stokes_eng.png", "Shahrukh Khan": "data/licensed/cut/shahrukh_gt.png", "Pathum Nissanka": "data/licensed/cut/nissanka_sl.png", "Nitish Rana": "data/licensed/cut/rana_kkr.png", "Shimron Hetmyer": "data/licensed/cut/hetmyer_wi.png"}
+       "Ben Stokes": "data/licensed/cut/stokes_ball.png", "Shahrukh Khan": "data/licensed/cut/shahrukh_gt.png", "Pathum Nissanka": "data/licensed/cut/nissanka_sl.png", "Nitish Rana": "data/licensed/cut/rana_kkr.png", "Shimron Hetmyer": "data/licensed/cut/hetmyer_wi.png"}
 BO, PA, CH, HA = "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga"; SK, SH, NI, RA, HE = "Ben Stokes", "Shahrukh Khan", "Pathum Nissanka", "Nitish Rana", "Shimron Hetmyer"
 B = BB["bat"]; BL = B["league"]; BP = B["players"]
 # batter claims: our model (one source, labelled) + the two-source facts
