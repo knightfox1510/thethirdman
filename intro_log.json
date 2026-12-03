@@ -131,7 +131,8 @@
   "flip",
   "kinetic",
   "fieldmap",
-  "stumps"
+  "stumps",
+  "flip"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -265,6 +266,7 @@
   "gambhir_reality_long": "flip",
   "bhogle_never_played": "kinetic",
   "bhogle_never_played__igshort": "fieldmap",
-  "ipl_big_bids_2027": "stumps"
+  "ipl_big_bids_2027": "stumps",
+  "ipl_big_bids_2027__igshort": "flip"
  }
 }

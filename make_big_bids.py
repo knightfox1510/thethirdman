@@ -34,7 +34,7 @@ assert P["Deepak Chahar"]["death"][1] > LG["death"] and P["Wanindu Hasaranga"]["
 
 BAND = {"kicker": "WHO COULD GO BIG · IPL 2027 AUCTION", "title": ""}
 def card(name, sub, rows, verdict, need, bl):
-    return {"type": "needs_player", "kicker": "WHO COULD GO BIG · OUR MODEL", "title": "", "name": name, "sub": sub, "base": 2, "rows": rows, "verdict": verdict, "need": need, "buyers": [[t, ceil_(t)] for t in bl]}
+    return {"type": "needs_player", "kicker": "WHO COULD GO BIG · OUR MODEL", "title": "", "name": name, "info": sub, "base": 2, "rows": rows, "verdict": verdict, "need": need, "buyers": [[t, ceil_(t)] for t in bl]}
 def row(label, n, ph, lg): return {"label": label, "balls": P[n][ph][0], "v": P[n][ph][1], "lg": lg}
 BO, PA, CH, HA = "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga"
 short = [
@@ -59,7 +59,7 @@ DS = ("Who could go big at the IPL 2027 auction? Trent Boult, Matheesha Pathiran
       "Economy is runs per over by phase against the league average. Names and base prices are from the registered lists of 25 November; the final shortlist is not out yet. Small samples: Pathirana 143 death balls, Hasaranga 216 middle-over balls.\n\n#IPL2027 #IPLAuction #Shorts")
 spec = {"slug": "ipl_big_bids_2027", "theme": "lab", "captions": "lab", "series": "data", "tag": "DATA STORY", "tagsub": "WHO COULD GO BIG",
         "short_gap": {".": .95, "?": 1.0, "!": .95, "default": .6}, "short_lead": .35, "short_duck": {"ratio": 3, "attack": 80, "release": 1500},
-        "files": {"short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "WHO COULD"}, {"t": "GO BIG?", "c": "gold"}], "hero": "66", "herosize": 520},
+        "files": {"long": "_unused", "short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "WHO COULD"}, {"t": "GO BIG?", "c": "gold"}], "hero": "66", "herosize": 520},
         "ig_cover": {"lines": [{"t": "WHO COULD"}, {"t": "GO BIG?", "c": "gold"}], "sub": "IPL 2027 AUCTION", "hero": "66"}, "sources": SRC, "short": short,
         "yt": {"short": {"title": "Who Could Go Big at the IPL 2027 Auction? | Data Story Ep 20 #Shorts", "description": DS, "tags": TAGS}}}
 c.save(spec); voice_lint.fix_spec(spec)

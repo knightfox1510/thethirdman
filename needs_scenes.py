@@ -135,7 +135,7 @@ def sc_needs_player(c, g, t, D, s):
     LK.header(c, g, t, D, s); l = _L(g); sh = g.fmt == "short"; a = eo(prog(t, .0, .4)); x0, x1 = l["x0"], l["x1"]; top = l["top"]
     z = E.fit(s["name"].upper(), x1 - x0, 104 if sh else 90, "interB", -3)
     text(c, s["name"].upper(), x0, top + 90, z, "interB", gfx.INK, a, track=-3)
-    text(c, s["sub"], x0, top + 150, 34, "monoSB", gfx.MUTED, eo(prog(t, .05, .45)))
+    text(c, s["info"], x0, top + 150, 34, "monoSB", gfx.MUTED, eo(prog(t, .05, .45)))
     pw = 330; rrect(c, x1 - pw, top + 175, pw, 76, 38, LK.RED, eo(prog(t, .1, .5))); text(c, f"BASE ₹{s['base']} CR", x1 - pw / 2, top + 226, 38, "interB", (255, 255, 255), eo(prog(t, .1, .5)), "c")
     by = top + 330; bw = x1 - x0 - 230; rows = s["rows"]
     for k, r in enumerate(rows):

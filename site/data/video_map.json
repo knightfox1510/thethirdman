@@ -280,5 +280,53 @@
   "kind": "short",
   "title": "nz_ind_2nd_test_day1",
   "format": "replay"
+ },
+ "ytmqkf9nh3c": {
+  "slug": "nz_ind_2nd_test_day3",
+  "kind": "short",
+  "title": "nz_ind_2nd_test_day3",
+  "format": "replay"
+ },
+ "Ts42Nmo1lqE": {
+  "slug": "nz_ind_2nd_test_day5_preview",
+  "kind": "short",
+  "title": "nz_ind_2nd_test_day5_preview",
+  "format": "tactics"
+ },
+ "CY8lgWcNrVE": {
+  "slug": "nz_ind_2nd_test_day5_result",
+  "kind": "short",
+  "title": "nz_ind_2nd_test_day5_result",
+  "format": "replay"
+ },
+ "ybPKxzA3Z-U": {
+  "slug": "nz_ind_series_review_long",
+  "kind": "long",
+  "title": "nz_ind_series_review_long",
+  "format": "replay"
+ },
+ "QWY4g7orDGo": {
+  "slug": "gambhir_reality_check",
+  "kind": "short",
+  "title": "gambhir_reality_check",
+  "format": "datastories"
+ },
+ "GkBtsRNxwHA": {
+  "slug": "gambhir_coaches_check",
+  "kind": "short",
+  "title": "gambhir_coaches_check",
+  "format": "datastories"
+ },
+ "3EUCVxYrgkg": {
+  "slug": "gambhir_reality_long",
+  "kind": "long",
+  "title": "gambhir_reality_long",
+  "format": "datastories"
+ },
+ "dfTePHWjfGY": {
+  "slug": "bhogle_never_played",
+  "kind": "short",
+  "title": "bhogle_never_played",
+  "format": "news"
  }
 }
