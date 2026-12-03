@@ -1,0 +1,319 @@
+{
+ "slug": "ipl_hope_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "SHAI HOPE",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep21_Shai_Hope_Could_He_Go_Big_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "SHAI HOPE:"
+   },
+   {
+    "t": "GO BIG?",
+    "c": "gold"
+   }
+  ],
+  "hero": "539",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "SHAI HOPE:"
+   },
+   {
+    "t": "GO BIG?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "539"
+ },
+ "sources": [
+  "Base prices (Rs 2 crore) and the final list: the official IPL auction list of 3 Dec 2026 (TATA_IPL_2027_Auction_List_3rd_December.pdf) and the IPL media advisory (https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced); also the registered lists of 25 Nov 2026 (KhelNow, MyKhel).",
+  "Strike rate by phase (powerplay overs 1-6, middle 7-15, death 16-20) and against pace and spin, legal balls, super overs excluded, against the league in the same seasons: our own analysis of the Sportmonks ball-by-ball data (analysis/ipl2027_hope_mitchell.py). Career totals and averages: ESPNcricinfo Statsguru (captured 3 Dec 2026) and Wikipedia. Team gaps and purses: our needs model (analysis/ipl2027_needs.py), purses as of 17-18 Nov 2026.",
+  "Team icons: official iplt20.com team assets, used to identify each franchise.",
+  "India tour: ESPNcricinfo Statsguru, KhelNow, Al Jazeera (third ODI), Outlook India."
+ ],
+ "short": [
+  {
+   "vo": "Five hundred and thirty-nine runs. Eight games. Four hundreds, against India. Shai Hope is in the IPL auction.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "IPL 2027 AUCTION · SET 3",
+    "lines": [
+     {
+      "t": "THE KEEPER"
+     },
+     {
+      "t": "WHO TORE IN",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "539",
+    "big_sub": "RUNS V INDIA",
+    "name": "Shai Hope",
+    "info": "WEST INDIES · BASE ₹2 CR",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The peak: one hundred and sixty-two not out in the third ODI, a record chase for his side. And a T-twenty hundred on the same tour.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHAI HOPE · 2 OF 6",
+    "lines": [
+     {
+      "t": "RECORD"
+     },
+     {
+      "t": "CHASE",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "162*",
+    "big_sub": "THIRD ODI",
+    "name": "Shai Hope",
+    "info": "WEST INDIES · BASE ₹2 CR",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
+   }
+  },
+  {
+   "vo": "This is not a one-series wonder. Twenty-one ODI hundreds, and an average of fifty-one point five.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHAI HOPE · 3 OF 6",
+    "lines": [
+     {
+      "t": "NOT A FLUKE"
+     },
+     {
+      "t": "21 HUNDREDS",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "51.5",
+    "big_sub": "ODI AVERAGE",
+    "name": "Shai Hope",
+    "info": "WEST INDIES · KEEPER",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
+   }
+  },
+  {
+   "vo": "In the IPL, he played nine games for दिल्ली in twenty twenty-four. In the middle overs, he struck at one hundred and eighty point eight. The league, one hundred and forty point seven.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHAI HOPE · 4 OF 6",
+    "lines": [
+     {
+      "t": "THE MIDDLE"
+     },
+     {
+      "t": "OVERS",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "180.8",
+    "big_sub": "STRIKE RATE · MIDDLE",
+    "name": "Shai Hope",
+    "info": "DELHI · IPL 2024",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
+   }
+  },
+  {
+   "vo": "But with the new ball, one hundred and thirty, against the league's one hundred and forty-eight point six. So he is a middle-overs keeper, not an opener.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHAI HOPE · 5 OF 6",
+    "lines": [
+     {
+      "t": "NOT AN"
+     },
+     {
+      "t": "OPENER",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "130.0",
+    "big_sub": "STRIKE RATE · PP",
+    "name": "Shai Hope",
+    "info": "DELHI · IPL 2024",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
+   }
+  },
+  {
+   "vo": "One team is thinnest in the middle overs, and holds more than forty-one crore. कोलकाता. His base price is two crore.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHAI HOPE · 6 OF 6",
+    "lines": [
+     {
+      "t": "THE BUYER"
+     },
+     {
+      "t": "KOLKATA?",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "41.65",
+    "big_sub": "PURSE · ₹ CR",
+    "name": "Shai Hope",
+    "info": "THINNEST IN THE MIDDLE OVERS",
+    "buyers": [
+     "KKR"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
+   }
+  },
+  {
+   "vo": "That is our model, an opinion, not a price. Nine games is a small sample. Does Hope go big on the sixteenth of December? Tell us in the comments.",
+   "scene": {
+    "type": "lab_big_text",
+    "kicker": "BEFORE YOU QUOTE THIS",
+    "lines": [
+     "Our model.",
+     "[Not a price.]",
+     "Nine IPL games."
+    ]
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Shai Hope: Could He Go Big at the IPL 2027 Auction? | Data Story Ep 21 #Shorts",
+   "description": "Shai Hope at the IPL 2027 auction: 539 runs and four hundreds on West Indies' India tour, 162 not out in a record chase, and what his nine IPL games for Delhi say. Matched to the team that needs a middle-overs bat. Our model: an opinion, not a price prediction.\n\nStrike rate is by phase against the league in IPL 2024. Small sample: nine games, 122 balls. Base price Rs 2 crore (official final list, 3 December).\n\n#IPL2027 #IPLAuction #ShaiHope #Shorts",
+   "tags": [
+    "Shai Hope",
+    "West Indies",
+    "India vs West Indies 2026",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "IPL base price",
+    "Kolkata Knight Riders",
+    "KKR",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}

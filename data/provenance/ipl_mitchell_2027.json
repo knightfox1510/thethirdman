@@ -1,0 +1,297 @@
+{
+ "slug": "ipl_mitchell_2027",
+ "claims": [
+  {
+   "claim": "Hope base price (cr)",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "khelnow": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope on the final list",
+   "value": true,
+   "sources": {
+    "iplt20_list": true,
+    "advisory": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope 2026/27 season runs (8 matches, India tour)",
+   "value": 539,
+   "sources": {
+    "cricinfo_statsguru": 539,
+    "khelnow": 539
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope unbeaten 162, third ODI",
+   "value": 162,
+   "sources": {
+    "cricinfo_statsguru": 162,
+    "aljazeera": 162
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope ODI average",
+   "value": 51.48,
+   "sources": {
+    "cricinfo_statsguru": 51.48,
+    "wikipedia": 51.48
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope ODI hundreds",
+   "value": 21,
+   "sources": {
+    "cricinfo_statsguru": 21,
+    "wikipedia": 21
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope IPL runs (Delhi 2024)",
+   "value": 183,
+   "sources": {
+    "cricinfo_statsguru": 183,
+    "sportmonks": 183
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope IPL strike rate",
+   "value": 150.0,
+   "sources": {
+    "cricinfo_statsguru": 150.0,
+    "sportmonks": 150.0
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope IPL games",
+   "value": 9,
+   "sources": {
+    "cricinfo_statsguru": 9,
+    "sportmonks": 9
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope powerplay strike rate (IPL 2024)",
+   "value": 130.0,
+   "sources": {
+    "sportmonks": 130.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league powerplay strike rate (IPL 2024)",
+   "value": 148.6,
+   "sources": {
+    "sportmonks": 148.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope middle strike rate (IPL 2024)",
+   "value": 180.8,
+   "sources": {
+    "sportmonks": 180.8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league middle strike rate (IPL 2024)",
+   "value": 140.7,
+   "sources": {
+    "sportmonks": 140.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell base price (cr)",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "khelnow": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell on the final list",
+   "value": true,
+   "sources": {
+    "iplt20_list": true,
+    "advisory": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell runs v India Jan 2026 ODIs",
+   "value": 352,
+   "sources": {
+    "cricinfo_statsguru": 352,
+    "outlook": 352,
+    "espn": 352
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell ODI average",
+   "value": 56.74,
+   "sources": {
+    "cricinfo_statsguru": 56.74,
+    "wikipedia": 56.74
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell T20I average",
+   "value": 27.77,
+   "sources": {
+    "cricinfo_statsguru": 27.77,
+    "wikipedia": 27.77
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell T20I hundreds",
+   "value": 0,
+   "sources": {
+    "cricinfo_statsguru": 0,
+    "wikipedia": 0
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell IPL runs",
+   "value": 351,
+   "sources": {
+    "cricinfo_statsguru": 351,
+    "sportmonks": 351
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell IPL games",
+   "value": 15,
+   "sources": {
+    "cricinfo_statsguru": 15,
+    "sportmonks": 15
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell spin strike rate (IPL 2022, 2024)",
+   "value": 143.8,
+   "sources": {
+    "sportmonks": 143.8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league spin strike rate (IPL 2022, 2024)",
+   "value": 133.7,
+   "sources": {
+    "sportmonks": 133.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell pace strike rate (IPL 2022, 2024)",
+   "value": 125.2,
+   "sources": {
+    "sportmonks": 125.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league pace strike rate (IPL 2022, 2024)",
+   "value": 146.2,
+   "sources": {
+    "sportmonks": 146.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell middle strike rate (IPL 2022, 2024)",
+   "value": 137.7,
+   "sources": {
+    "sportmonks": 137.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league middle strike rate (IPL 2022, 2024)",
+   "value": 134.2,
+   "sources": {
+    "sportmonks": 134.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 17,
+  "LABELLED": 10
+ }
+}
