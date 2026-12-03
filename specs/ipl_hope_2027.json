@@ -56,20 +56,25 @@
  ],
  "short": [
   {
-   "vo": "Five hundred and thirty-nine runs. Eight games. Four hundreds, against India. Shai Hope is in the IPL auction.",
+   "vo": "Five hundred and thirty-nine runs on one tour of India, with four hundreds. Shai Hope is in the auction. Would you pay two crore for that?",
    "scene": {
-    "type": "photoplay",
+    "type": "broll",
     "kicker": "IPL 2027 AUCTION · SET 3",
     "lines": [
      {
-      "t": "THE KEEPER"
+      "t": "539 RUNS."
      },
      {
-      "t": "WHO TORE IN",
+      "t": "FOUR HUNDREDS.",
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/hope_wi.png",
+    "frames": "out/clips_hm/hope_open",
+    "n": 154,
+    "fps": 30,
+    "w": 700,
+    "h": 778,
+    "tag": "WEST INDIES V INDIA · T20I",
     "big": "539",
     "big_sub": "RUNS V INDIA",
     "name": "Shai Hope",
@@ -84,8 +89,7 @@
       "kind": "stamp",
       "at": 0.3
      }
-    ],
-    "scale": 1.05
+    ]
    },
    "sfx": [
     {
@@ -95,55 +99,22 @@
    ]
   },
   {
-   "vo": "The peak: one hundred and sixty-two not out in the third ODI, a record chase for his side. And a T-twenty hundred on the same tour.",
+   "vo": "The one I keep replaying: one hundred and sixty-two not out in the third ODI, a record chase against India.",
    "scene": {
     "type": "photoplay",
     "kicker": "SHAI HOPE · 2 OF 6",
     "lines": [
      {
-      "t": "RECORD"
+      "t": "THE KNOCK I"
      },
      {
-      "t": "CHASE",
+      "t": "KEEP REPLAYING",
       "c": "gold"
      }
     ],
     "img": "data/licensed/cut/hope_wi.png",
     "big": "162*",
     "big_sub": "THIRD ODI",
-    "name": "Shai Hope",
-    "info": "WEST INDIES · BASE ₹2 CR",
-    "buyers": [],
-    "sfx": [
-     {
-      "kind": "whoosh",
-      "at": 0.02
-     },
-     {
-      "kind": "stamp",
-      "at": 0.3
-     }
-    ],
-    "scale": 1.05
-   }
-  },
-  {
-   "vo": "This is not a one-series wonder. Twenty-one ODI hundreds, and an average of fifty-one point five.",
-   "scene": {
-    "type": "photoplay",
-    "kicker": "SHAI HOPE · 3 OF 6",
-    "lines": [
-     {
-      "t": "NOT A FLUKE"
-     },
-     {
-      "t": "21 HUNDREDS",
-      "c": "gold"
-     }
-    ],
-    "img": "data/licensed/cut/hope_wi.png",
-    "big": "51.5",
-    "big_sub": "ODI AVERAGE",
     "name": "Shai Hope",
     "info": "WEST INDIES · KEEPER",
     "buyers": [],
@@ -161,16 +132,49 @@
    }
   },
   {
-   "vo": "In the IPL, he played nine games for दिल्ली in twenty twenty-four. In the middle overs, he struck at one hundred and eighty point eight. The league, one hundred and forty point seven.",
+   "vo": "Go back further and it holds up. Twenty-one ODI hundreds, an average of fifty-one point five.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHAI HOPE · 3 OF 6",
+    "lines": [
+     {
+      "t": "IT GOES BACK"
+     },
+     {
+      "t": "FURTHER",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "51.5",
+    "big_sub": "ODI AVERAGE",
+    "name": "Shai Hope",
+    "info": "21 ODI HUNDREDS",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
+   }
+  },
+  {
+   "vo": "The IPL is where I hesitate. Nine games for दिल्ली, twenty twenty-four. In the middle overs, he went at one hundred and eighty point eight. The league went at one hundred and forty point seven.",
    "scene": {
     "type": "photoplay",
     "kicker": "SHAI HOPE · 4 OF 6",
     "lines": [
      {
-      "t": "THE MIDDLE"
+      "t": "NINE IPL GAMES."
      },
      {
-      "t": "OVERS",
+      "t": "ONE SEASON.",
       "c": "gold"
      }
     ],
@@ -194,20 +198,25 @@
    }
   },
   {
-   "vo": "But with the new ball, one hundred and thirty, against the league's one hundred and forty-eight point six. So he is a middle-overs keeper, not an opener.",
+   "vo": "With the new ball, it's one hundred and thirty against one hundred and forty-eight point six. So I'd use him in the middle overs and leave the opening to someone else.",
    "scene": {
-    "type": "photoplay",
+    "type": "broll",
     "kicker": "SHAI HOPE · 5 OF 6",
     "lines": [
      {
-      "t": "NOT AN"
+      "t": "NEW BALL,"
      },
      {
-      "t": "OPENER",
+      "t": "DIFFERENT STORY",
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/hope_wi.png",
+    "frames": "out/clips_hm/hope_close",
+    "n": 151,
+    "fps": 30,
+    "w": 700,
+    "h": 778,
+    "tag": "WEST INDIES V INDIA · T20I",
     "big": "130.0",
     "big_sub": "STRIKE RATE · PP",
     "name": "Shai Hope",
@@ -222,21 +231,20 @@
       "kind": "stamp",
       "at": 0.3
      }
-    ],
-    "scale": 1.05
+    ]
    }
   },
   {
-   "vo": "One team is thinnest in the middle overs, and holds more than forty-one crore. कोलकाता. His base price is two crore.",
+   "vo": "कोलकाता have the thinnest middle overs in our model, and more than forty-one crore to spend. I'd back him to clear his base price.",
    "scene": {
     "type": "photoplay",
     "kicker": "SHAI HOPE · 6 OF 6",
     "lines": [
      {
-      "t": "THE BUYER"
+      "t": "WHERE HE"
      },
      {
-      "t": "KOLKATA?",
+      "t": "COULD LAND",
       "c": "gold"
      }
     ],
@@ -262,15 +270,36 @@
    }
   },
   {
-   "vo": "That is our model, an opinion, not a price. Nine games is a small sample. Does Hope go big on the sixteenth of December? Tell us in the comments.",
+   "vo": "That's our read, and nine IPL games is a small sample. So what counts for more: one India tour, or nine games in दिल्ली colours?",
    "scene": {
-    "type": "lab_big_text",
-    "kicker": "BEFORE YOU QUOTE THIS",
+    "type": "photoplay",
+    "kicker": "THE ARGUMENT",
     "lines": [
-     "Our model.",
-     "[Not a price.]",
-     "Nine IPL games."
-    ]
+     {
+      "t": "WHICH COUNTS"
+     },
+     {
+      "t": "MORE?",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "9",
+    "big_sub": "IPL GAMES",
+    "name": "Shai Hope",
+    "info": "ONE INDIA TOUR OR NINE IPL GAMES",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
    }
   },
   {

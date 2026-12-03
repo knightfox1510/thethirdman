@@ -56,20 +56,25 @@
  ],
  "short": [
   {
-   "vo": "Three hundred and fifty-two runs in three ODIs, against India. Two hundreds. Daryl Mitchell is in the IPL auction.",
+   "vo": "Three hundred and fifty-two runs against India in January, two hundreds. And that's him in the IPL, hitting Pat Cummins for six and four in चेन्नई.",
    "scene": {
-    "type": "photoplay",
+    "type": "broll",
     "kicker": "IPL 2027 AUCTION · SET 1",
     "lines": [
      {
-      "t": "THE INDIA"
+      "t": "352 V INDIA."
      },
      {
-      "t": "DESTROYER",
+      "t": "TWO HUNDREDS.",
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/mitchell_nz.png",
+    "frames": "out/clips_hm/mit_open",
+    "n": 127,
+    "fps": 30,
+    "w": 920,
+    "h": 613,
+    "tag": "CSK V SRH · CHENNAI · 2024",
     "big": "352",
     "big_sub": "RUNS V INDIA",
     "name": "Daryl Mitchell",
@@ -84,8 +89,7 @@
       "kind": "stamp",
       "at": 0.3
      }
-    ],
-    "scale": 1.0
+    ]
    },
    "sfx": [
     {
@@ -95,16 +99,16 @@
    ]
   },
   {
-   "vo": "In ODIs, he averages fifty-six point seven. In T-twenty internationals, twenty-seven point eight, and no hundred. Same man, different game.",
+   "vo": "So why am I not sold? In T-twenty internationals, he averages twenty-seven point eight, with no hundred. In ODIs, fifty-six point seven.",
    "scene": {
     "type": "photoplay",
     "kicker": "DARYL MITCHELL · 2 OF 6",
     "lines": [
      {
-      "t": "SAME MAN,"
+      "t": "WHY I'M NOT"
      },
      {
-      "t": "OTHER GAME",
+      "t": "SOLD YET",
       "c": "gold"
      }
     ],
@@ -128,20 +132,25 @@
    }
   },
   {
-   "vo": "In the IPL, fifteen games. Three hundred and fifty-one runs. An average of twenty-seven. Not what that India series says.",
+   "vo": "His IPL: fifteen games, three fifty-one runs, an average of twenty-seven. That grin is his first IPL fifty, चेन्नई against हैदराबाद.",
    "scene": {
-    "type": "photoplay",
+    "type": "broll",
     "kicker": "DARYL MITCHELL · 3 OF 6",
     "lines": [
      {
-      "t": "THE IPL"
+      "t": "HIS FIRST"
      },
      {
-      "t": "REALITY",
+      "t": "IPL FIFTY",
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/mitchell_nz.png",
+    "frames": "out/clips_hm/mit_fifty",
+    "n": 173,
+    "fps": 30,
+    "w": 920,
+    "h": 613,
+    "tag": "FIRST IPL FIFTY · 2024",
     "big": "351",
     "big_sub": "RUNS IN 15 GAMES",
     "name": "Daryl Mitchell",
@@ -156,21 +165,20 @@
       "kind": "stamp",
       "at": 0.3
      }
-    ],
-    "scale": 1.0
+    ]
    }
   },
   {
-   "vo": "Against pace, he strikes at one hundred and twenty-five point two. The league, one hundred and forty-six point two. That is the problem.",
+   "vo": "Pace is where it goes wrong. one hundred and twenty-five point two, against a league one hundred and forty-six point two.",
    "scene": {
     "type": "photoplay",
     "kicker": "DARYL MITCHELL · 4 OF 6",
     "lines": [
      {
-      "t": "AGAINST"
+      "t": "PACE IS"
      },
      {
-      "t": "PACE",
+      "t": "THE ISSUE",
       "c": "gold"
      }
     ],
@@ -194,20 +202,25 @@
    }
   },
   {
-   "vo": "Against spin, one hundred and forty-three point eight. The league, one hundred and thirty-three point seven. In the middle overs, above the league too. He is a spin-hunter.",
+   "vo": "Spin is a different story. Those two fours are off शाहबाज़ अहमद. one hundred and forty-three point eight, against the league's one hundred and thirty-three point seven.",
    "scene": {
-    "type": "photoplay",
+    "type": "broll",
     "kicker": "DARYL MITCHELL · 5 OF 6",
     "lines": [
      {
-      "t": "THE SPIN"
+      "t": "SPIN IS A"
      },
      {
-      "t": "HUNTER",
+      "t": "DIFFERENT STORY",
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/mitchell_nz.png",
+    "frames": "out/clips_hm/mit_spin",
+    "n": 143,
+    "fps": 30,
+    "w": 920,
+    "h": 613,
+    "tag": "CSK V SRH · CHENNAI · 2024",
     "big": "143.8",
     "big_sub": "STRIKE RATE VS SPIN",
     "name": "Daryl Mitchell",
@@ -222,21 +235,20 @@
       "kind": "stamp",
       "at": 0.3
      }
-    ],
-    "scale": 1.0
+    ]
    }
   },
   {
-   "vo": "कोलकाता are the thinnest team in the middle overs, and they hold more than forty-one crore. The match is there. The price is two crore.",
+   "vo": "कोलकाता's middle overs are the thinnest in our model, and they hold more than forty-one crore. A spin-hitter at two crore fits.",
    "scene": {
     "type": "photoplay",
     "kicker": "DARYL MITCHELL · 6 OF 6",
     "lines": [
      {
-      "t": "THE MIDDLE-"
+      "t": "WHERE HE"
      },
      {
-      "t": "OVERS FIX",
+      "t": "COULD LAND",
       "c": "gold"
      }
     ],
@@ -262,15 +274,36 @@
    }
   },
   {
-   "vo": "That is our model, an opinion, not a price. Fifteen games, two seasons. Does Mitchell go big on the sixteenth of December? Tell us in the comments.",
+   "vo": "That's our read, from fifteen IPL games. Two crore for a man who struggles against pace in T-twenty: bargain, or trap?",
    "scene": {
-    "type": "lab_big_text",
-    "kicker": "BEFORE YOU QUOTE THIS",
+    "type": "photoplay",
+    "kicker": "THE ARGUMENT",
     "lines": [
-     "Our model.",
-     "[Not a price.]",
-     "Fifteen IPL games."
-    ]
+     {
+      "t": "BARGAIN,"
+     },
+     {
+      "t": "OR TRAP?",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/mitchell_nz.png",
+    "big": "₹2 CR",
+    "big_sub": "BASE PRICE",
+    "name": "Daryl Mitchell",
+    "info": "STRUGGLES AGAINST PACE IN T20",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
    }
   },
   {

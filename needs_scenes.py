@@ -172,6 +172,28 @@ def sc_photoplay(c, g, t, D, s):
     if s["buyers"]: text(c, s.get("buyers_label", "WHO NEEDS HIM"), 1040, 1618, 18, "monoSB", gfx.MUTED, eo(prog(t, D * .5, D * .5 + .6)), "r", track=1)
 
 
+def sc_broll(c, g, t, D, s):
+    """Reel beat: a cropped match clip (pre-extracted frames s["frames"]/f%04d.jpg at s["fps"], looped; the clip's own audio is NOT used, our narration runs over it) in a framed card,
+    a two-line hook, ONE stat sticker on the card corner, the player's name and one line of context. The card size follows the clip (s["w"] x s["h"])."""
+    import day1_scenes as DS
+    W = g.W; q = eo(prog(t, .0, .4)); qb = eback(prog(t, .08, .75)); x0 = 80; fps = s.get("fps", 30)
+    text(c, s["kicker"], x0, 275, 26, "monoSB", LK.RED, q, track=2)
+    for k, ln in enumerate(s["lines"]):
+        z = E.fit(ln["t"], W - 2 * x0, 124, "interB", -3); qq = eo(prog(t, .05 + .12 * k, .5 + .12 * k)); dx = (1 - qq) * -60
+        text(c, ln["t"], x0 + dx, 410 + k * 135, z, "interB", LK.RED if ln.get("c") == "gold" else gfx.INK, qq, track=-3)
+    pw, ph = s["w"], s["h"]; px = (W - pw) // 2; py = 800 if ph < 700 else 670; k_ = int(max(0, t - s.get("_lead", 0)) * fps) % s["n"]; push = .985 + .015 * qb
+    DS.draw_photo(c, os.path.join(s["frames"], "f%04d.jpg" % (k_ + 1)), px, py + (1 - qb) * 40, pw, ph, clamp(qb), 22, rot=0, shadow=True)
+    DS._tag(c, px + 24, py + 24 + (1 - qb) * 40, s["tag"], clamp(qb))
+    qs = eback(prog(t, D * .28, D * .28 + .55)); sx, sy, sr = px + pw - 50, py + 60, 150 * (.4 + .6 * qs)
+    c.save(); c.translate(sx, sy); c.rotate(-8); c.drawCircle(0, 8, sr, paint((0, 0, 0), .25 * clamp(qs), blur=18)); c.drawCircle(0, 0, sr, paint((255, 214, 0), clamp(qs))); c.drawCircle(0, 0, sr, paint(gfx.INK, clamp(qs), stroke=5))
+    text(c, s["big"], 0, 22, E.fit(s["big"], 250, 110, "interB", -2), "interB", gfx.INK, clamp(qs), "c", track=-2); text(c, s["big_sub"], 0, 78, E.fit(s["big_sub"], 236, 22, "monoSB", 1), "monoSB", gfx.INK, clamp(qs), "c"); c.restore()
+    qn = eo(prog(t, .3, .8)); text(c, s["name"].upper(), x0, 1555, E.fit(s["name"].upper(), 520, 76, "interB", -2), "interB", gfx.INK, qn, track=-2)
+    text(c, s["info"], x0, 1600, 26, "monoSB", gfx.MUTED, qn)
+    nb = len(s.get("buyers", [])); ls_ = 78 if nb <= 4 else 62
+    for j, code in enumerate(s.get("buyers", [])): logo(c, code, 1000 - j * 92, 1560, ls_, eo(prog(t, D * .5 + .1 * j, D * .5 + .6 + .1 * j)))
+    if nb: text(c, s.get("buyers_label", "WHO NEEDS HIM"), 1040, 1618, 18, "monoSB", gfx.MUTED, eo(prog(t, D * .5, D * .5 + .6)), "r", track=1)
+
+
 def sc_photoquad(c, g, t, D, s):
     """Reel opener: four cut-outs popping into a 2x2 grid under a big hook."""
     import day1_scenes as DS
@@ -190,4 +212,4 @@ def sc_photoquad(c, g, t, D, s):
 def install(engine, looks):
     global E, LK
     E = engine; LK = looks
-    E.SCENES.update({"needs_hook": sc_needs_hook, "needs_purse": sc_needs_purse, "needs_map": sc_needs_map, "needs_team": sc_needs_team, "needs_pool": sc_needs_pool, "needs_bids": sc_needs_bids, "needs_player": sc_needs_player, "photoplay": sc_photoplay, "photoquad": sc_photoquad})
+    E.SCENES.update({"needs_hook": sc_needs_hook, "needs_purse": sc_needs_purse, "needs_map": sc_needs_map, "needs_team": sc_needs_team, "needs_pool": sc_needs_pool, "needs_bids": sc_needs_bids, "needs_player": sc_needs_player, "photoplay": sc_photoplay, "photoquad": sc_photoquad, "broll": sc_broll})

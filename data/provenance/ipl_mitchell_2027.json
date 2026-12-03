@@ -288,10 +288,52 @@
    "scope": "archive",
    "status": "LABELLED",
    "conflicts": []
+  },
+  {
+   "claim": "Mitchell first IPL fifty date (28 Apr 2024, CSK v SRH)",
+   "value": "2024-04-28",
+   "sources": {
+    "sportmonks": "2024-04-28",
+    "cricinfo report ('maiden IPL fifty', 29 Apr 2024)": "2024-04-28"
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell 52 off 32 v SRH, 28 Apr 2024",
+   "value": "52 off 32",
+   "sources": {
+    "sportmonks": "52 off 32",
+    "espncricinfo scorecard": "52 off 32"
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell two fours off Shahbaz Ahmed (over 11), same match",
+   "value": 2,
+   "sources": {
+    "sportmonks": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell a six and a four off Pat Cummins, same match",
+   "value": "1 six, 1 four",
+   "sources": {
+    "sportmonks": "1 six, 1 four"
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
   }
  ],
  "summary": {
-  "OK": 17,
-  "LABELLED": 10
+  "OK": 19,
+  "LABELLED": 12
  }
 }
