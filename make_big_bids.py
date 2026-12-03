@@ -21,8 +21,9 @@ def buyers(role, lim): return sorted([t for t in N if N[t][role][0] < lim], key=
 
 # ------------------------------------------------------------------ claims
 c = V.Claims("ipl_big_bids_2027"); KN, MK = "khelnow", "mykhel"
-c.check("registered players", 1220, {KN: 1220, MK: 1220}); c.check("auction slots", 66, {"sportskeeda": 66, "cricketnews": 66})
-for n in ("Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga"): c.check(f"{n} base price (cr)", 2, {KN: 2, MK: 2})
+OF, AD = "iplt20_list", "iplt20_advisory"
+c.check("players on the final auction list", 282, {OF: 282, AD: 282}); c.check("auction slots", 66, {"sportskeeda": 66, "cricketnews": 66})
+for n in ("Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga"): c.check(f"{n} base price (cr)", 2, {KN: 2, OF: 2})
 for k, v in LG.items(): c.check(f"league economy {k} (IPL 2025-26)", v, {"sportmonks": v}, scope="archive")
 for n, ph in (("Trent Boult", "death"), ("Matheesha Pathirana", "death"), ("Deepak Chahar", "pp"), ("Wanindu Hasaranga", "mid"), ("Trent Boult", "pp"), ("Deepak Chahar", "death")):
     c.check(f"{n} {ph} economy (IPL 2025-26)", P[n][ph][1], {"sportmonks": P[n][ph][1]}, scope="archive"); c.check(f"{n} {ph} balls", P[n][ph][0], {"sportmonks": P[n][ph][0]}, scope="archive")
@@ -37,7 +38,7 @@ CUT = {"Trent Boult": "data/licensed/cut/boult_mi.png", "Matheesha Pathirana": "
 BO, PA, CH, HA = "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga"; SK, SH, NI, RA, HE = "Ben Stokes", "Shahrukh Khan", "Pathum Nissanka", "Nitish Rana", "Shimron Hetmyer"
 B = BB["bat"]; BL = B["league"]; BP = B["players"]
 # batter claims: our model (one source, labelled) + the two-source facts
-c.check("Stokes base price (cr)", 2, {KN: 2, MK: 2}); c.check("Hetmyer base price (cr)", 2, {KN: 2, MK: 2})
+c.check("Stokes base price (cr)", 2, {KN: 2, OF: 2}); c.check("Hetmyer base price (cr)", 2, {KN: 2, OF: 2})
 c.check("Stokes last IPL season", BP[SK]["last_season"], {"sportmonks": BP[SK]["last_season"], "press (Outlook, 24 Nov 2026: last played April 2023)": 2023})
 for k, v in BL.items(): c.check(f"league batting strike rate {k} (IPL 2025-26)", v, {"sportmonks": v}, scope="archive")
 for n, ph in ((SH, "death"), (NI, "pp"), (RA, "mid"), (HE, "death")):
@@ -48,7 +49,7 @@ assert BP[SH]["death"][1] > BL["death"] and BP[NI]["pp"][1] > BL["powerplay"] an
 def play(n, kick, lines, big, big_sub, info, bl, **kw): return {"type": "photoplay", "kicker": kick, "lines": lines, "img": CUT[n], "big": big, "big_sub": big_sub, "name": n, "info": info, "buyers": bl, "sfx": [{"kind": "whoosh", "at": .02}, {"kind": "stamp", "at": .3}], **kw}
 K = lambda i: f"WHO GOES BIG · {i} OF 9"
 short = [
-    {"vo": f"Sixty-six slots. {w(1220).capitalize()} players. Nine names could draw the biggest bids at the IPL auction. Let's go.", "scene": {"type": "photoquad", "kicker": "IPL 2027 AUCTION · GOA · 16 DEC", "lines": [{"t": "WHO GOES"}, {"t": "BIG?", "c": "gold"}], "foot": "66 SLOTS · 1,220 PLAYERS · OUR MODEL",
+    {"vo": f"Sixty-six slots. {w(282).capitalize()} players. Nine names could draw the biggest bids at the IPL auction. Let's go.", "scene": {"type": "photoquad", "kicker": "IPL 2027 AUCTION · GOA · 16 DEC", "lines": [{"t": "WHO GOES"}, {"t": "BIG?", "c": "gold"}], "foot": "66 SLOTS · 282 PLAYERS · OUR MODEL",
       "items": [{"img": CUT[n], "name": nm, "scale": sc} for n, nm, sc in ((BO, "BOULT", 1), (PA, "PATHIRANA", 1), (CH, "CHAHAR", 1.05), (HA, "HASARANGA", 1), (SK, "STOKES", 1), (SH, "SHAHRUKH", 1), (NI, "NISSANKA", 1), (RA, "RANA", 1), (HE, "HETMYER", 1))]}, "sfx": [{"kind": "whoosh", "at": .02}]},
     {"vo": f"Trent Boult. At the death, he gives away {dec(P[BO]['death'][1])} an over. The league gives {dec(LG['death'])}. Four teams are desperate for exactly that, and Lucknow could pay up to forty-five crore.",
      "scene": play(BO, K(1), [{"t": "THE DEATH"}, {"t": "OVER FIX", "c": "gold"}], f"{P[BO]['death'][1]:.2f}", "AT THE DEATH", "NEW ZEALAND · BASE ₹2 CR", DB, scale=.92, dx=-25)},
@@ -71,7 +72,7 @@ short = [
     {"vo": "That is our model, an opinion, not a price. The final list is not out yet, so names can still drop. Who goes first on the sixteenth of December? Tell us in the comments.", "scene": {"type": "lab_big_text", "kicker": "BEFORE YOU QUOTE THIS", "lines": ["Our model.", "[Not a price.]", "Final list still to come."]}},
     YT_CTA,
 ]
-SRC = ["Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga, Stokes, Hetmyer) and the 1,220 registered players: the registered lists published on 25 Nov 2026 by KhelNow (https://khelnow.com/cricket/ipl-2027-auction-players-2-crore-price-202611) and MyKhel (https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-to-deepak-chahar-full-list-of-rs-2-crore-base-price-players-registered-460025.html). Not the official list: franchises submitted preferred names by 1 Dec and the final shortlist had not been published when this was made.",
+SRC = ["Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga, Stokes, Hetmyer) and the 282 players on the final list (208 Indian, 74 overseas; 66 slots, 25 for overseas): the official IPL auction list of 3 Dec 2026 (TATA_IPL_2027_Auction_List_3rd_December.pdf) and the IPL media advisory (https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced). Rs 2 crore also in the registered lists published on 25 Nov 2026 by KhelNow (https://khelnow.com/cricket/ipl-2027-auction-players-2-crore-price-202611) and MyKhel (https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-to-deepak-chahar-full-list-of-rs-2-crore-base-price-players-registered-460025.html). All nine names are on the final list: Boult, Pathirana, Chahar, Hasaranga, Stokes, Hetmyer at Rs 2 crore, Nissanka Rs 75 lakh, Nitish Rana (uncapped) Rs 50 lakh, Shahrukh Khan (uncapped) Rs 30 lakh.",
        "Ben Stokes last played an IPL season in 2023: the Sportmonks cache has no balls from him after that year, and the Outlook India report of 24 Nov 2026 (https://www.outlookindia.com/sports/cricket/ben-stokes-enters-ipl-2027-auction-after-two-years) puts his last IPL appearance in April 2023; he registered at Rs 2 crore (KhelNow, MyKhel lists).",
        "Batting: strike rate by phase (powerplay overs 1-6, middle 7-15, death 16-20) for IPL 2025 and 2026, legal balls, super overs excluded, against the league average in the same phase: our own analysis of the Sportmonks ball-by-ball data. Small samples: Shahrukh Khan 51 death balls, Nissanka 139 powerplay balls (all 2026), Rana 152 middle-over balls, Hetmyer 119 death balls. Team gaps from our needs model.",
        "Economy by phase (runs per over, legal balls; powerplay = overs 1-6, death = overs 16-20, pace and spin by bowling style) for IPL 2025 and 2026, super overs excluded, against the league average in the same phase: our own analysis of the Sportmonks ball-by-ball data (analysis/ipl2027_big_bids.py). Small samples (Pathirana 143 death balls, Hasaranga 216 middle-over balls, all 2025).",
@@ -79,7 +80,7 @@ SRC = ["Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga, Stokes,
        "Team icons: official iplt20.com team assets, used to identify each franchise."]
 TAGS = ["IPL 2027", "IPL 2027 auction", "IPL auction", "IPL mini auction 2026", "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga", "Ben Stokes", "Shahrukh Khan", "Pathum Nissanka", "Nitish Rana", "Shimron Hetmyer", "IPL base price", "IPL auction targets", "IPL data", "cricket analysis", "The Third Man"]
 DS = ("Who could go big at the IPL 2027 auction? Trent Boult, Matheesha Pathirana, Deepak Chahar, Wanindu Hasaranga, Ben Stokes, Shahrukh Khan, Pathum Nissanka, Nitish Rana and Shimron Hetmyer, matched to the teams that need them and the purse they hold. Our model from IPL 2025-26 ball-by-ball data: an opinion, not a price prediction.\n\n"
-      "Economy is runs per over by phase against the league average. Names and base prices are from the registered lists of 25 November; the final shortlist is not out yet. Small samples: Pathirana 143 death balls, Hasaranga 216 middle-over balls, Shahrukh Khan 51 death balls. Ben Stokes has no IPL numbers since 2023.\n\n#IPL2027 #IPLAuction #Shorts")
+      "Economy is runs per over by phase against the league average. Names and base prices are from the official final list of 3 December (282 players, auction in Goa on 16 December). Small samples: Pathirana 143 death balls, Hasaranga 216 middle-over balls, Shahrukh Khan 51 death balls. Ben Stokes has no IPL numbers since 2023.\n\n#IPL2027 #IPLAuction #Shorts")
 spec = {"slug": "ipl_big_bids_2027", "theme": "lab", "captions": "lab", "series": "data", "tag": "DATA STORY", "tagsub": "WHO COULD GO BIG",
         "short_gap": {".": .95, "?": 1.0, "!": .95, "default": .6}, "short_lead": .35, "short_duck": {"ratio": 3, "attack": 80, "release": 1500},
         "files": {"long": "_unused", "short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "WHO COULD"}, {"t": "GO BIG?", "c": "gold"}], "hero": "66", "herosize": 520},
