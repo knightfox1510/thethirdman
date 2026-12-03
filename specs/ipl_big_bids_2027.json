@@ -49,14 +49,16 @@
   "hero": "66"
  },
  "sources": [
-  "Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga) and the 1,220 registered players: the registered lists published on 25 Nov 2026 by KhelNow (https://khelnow.com/cricket/ipl-2027-auction-players-2-crore-price-202611) and MyKhel (https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-to-deepak-chahar-full-list-of-rs-2-crore-base-price-players-registered-460025.html). Not the official list: franchises submitted preferred names by 1 Dec and the final shortlist had not been published when this was made.",
+  "Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga, Stokes, Hetmyer) and the 1,220 registered players: the registered lists published on 25 Nov 2026 by KhelNow (https://khelnow.com/cricket/ipl-2027-auction-players-2-crore-price-202611) and MyKhel (https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-to-deepak-chahar-full-list-of-rs-2-crore-base-price-players-registered-460025.html). Not the official list: franchises submitted preferred names by 1 Dec and the final shortlist had not been published when this was made.",
+  "Ben Stokes last played an IPL season in 2023: the Sportmonks cache has no balls from him after that year, and the Outlook India report of 24 Nov 2026 (https://www.outlookindia.com/sports/cricket/ben-stokes-enters-ipl-2027-auction-after-two-years) puts his last IPL appearance in April 2023; he registered at Rs 2 crore (KhelNow, MyKhel lists).",
+  "Batting: strike rate by phase (powerplay overs 1-6, middle 7-15, death 16-20) for IPL 2025 and 2026, legal balls, super overs excluded, against the league average in the same phase: our own analysis of the Sportmonks ball-by-ball data. Small samples: Shahrukh Khan 51 death balls, Nissanka 139 powerplay balls (all 2026), Rana 152 middle-over balls, Hetmyer 119 death balls. Team gaps from our needs model.",
   "Economy by phase (runs per over, legal balls; powerplay = overs 1-6, death = overs 16-20, pace and spin by bowling style) for IPL 2025 and 2026, super overs excluded, against the league average in the same phase: our own analysis of the Sportmonks ball-by-ball data (analysis/ipl2027_big_bids.py). Small samples (Pathirana 143 death balls, Hasaranga 216 middle-over balls, all 2025).",
   "Purses, slots and the role gaps (capacity index under 0.70 at the death, 0.65 in the powerplay, 0.50 in spin): our needs model (analysis/ipl2027_needs.py); purses as of 17-18 Nov 2026 agree across Sportskeeda, M9 and cricketnews.com (https://www.cricketnews.com/en/cricket/news/ipl-2027-mini-auction-remaining-purse-budget/c9b5bc94e78e3e790531ef50). 'Most a team can pay' = purse minus Rs 30 lakh for each other open slot: our arithmetic.",
   "Team icons: official iplt20.com team assets, used to identify each franchise."
  ],
  "short": [
   {
-   "vo": "Sixty-six slots. Twelve hundred and twenty players. Four names could draw the biggest bids at the IPL auction.",
+   "vo": "Sixty-six slots. Twelve hundred and twenty players. Nine names could draw the biggest bids at the IPL auction. Let's go.",
    "scene": {
     "type": "photoquad",
     "kicker": "IPL 2027 AUCTION · GOA · 16 DEC",
@@ -74,12 +76,12 @@
      {
       "img": "data/licensed/cut/boult_mi.png",
       "name": "BOULT",
-      "scale": 1.0,
-      "dx": -20
+      "scale": 1
      },
      {
       "img": "data/licensed/cut/pathirana_sl.png",
-      "name": "PATHIRANA"
+      "name": "PATHIRANA",
+      "scale": 1
      },
      {
       "img": "data/licensed/cut/chahar_mi.png",
@@ -88,22 +90,48 @@
      },
      {
       "img": "data/licensed/cut/hasaranga_rr.png",
-      "name": "HASARANGA"
-     }
-    ],
-    "sfx": [
+      "name": "HASARANGA",
+      "scale": 1
+     },
      {
-      "kind": "whoosh",
-      "at": 0.02
+      "img": "data/licensed/cut/stokes_eng.png",
+      "name": "STOKES",
+      "scale": 1
+     },
+     {
+      "img": "data/licensed/cut/shahrukh_gt.png",
+      "name": "SHAHRUKH",
+      "scale": 1
+     },
+     {
+      "img": "data/licensed/cut/nissanka_sl.png",
+      "name": "NISSANKA",
+      "scale": 1
+     },
+     {
+      "img": "data/licensed/cut/rana_kkr.png",
+      "name": "RANA",
+      "scale": 1
+     },
+     {
+      "img": "data/licensed/cut/hetmyer_wi.png",
+      "name": "HETMYER",
+      "scale": 1
      }
     ]
-   }
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
   },
   {
    "vo": "Trent Boult. At the death, he gives away nine point one three an over. The league gives ten point three nine. Four teams are desperate for exactly that, and लखनऊ could pay up to forty-five crore.",
    "scene": {
     "type": "photoplay",
-    "kicker": "WHO GOES BIG · 1 OF 4",
+    "kicker": "WHO GOES BIG · 1 OF 9",
     "lines": [
      {
       "t": "THE DEATH"
@@ -142,7 +170,7 @@
    "vo": "मथीशा पथिराना. A death-over specialist. nine point six nine an over, against the league's ten point three nine. Same four buyers, and if Boult goes, he is the next call.",
    "scene": {
     "type": "photoplay",
-    "kicker": "WHO GOES BIG · 2 OF 4",
+    "kicker": "WHO GOES BIG · 2 OF 9",
     "lines": [
      {
       "t": "THE NEXT"
@@ -180,7 +208,7 @@
    "vo": "दीपक चाहर. Indian, so no overseas slot needed. With the new ball, eight point three four an over, against the league's nine point three five. At the death, the risk: twelve. Five teams want a new-ball bowler.",
    "scene": {
     "type": "photoplay",
-    "kicker": "WHO GOES BIG · 3 OF 4",
+    "kicker": "WHO GOES BIG · 3 OF 9",
     "lines": [
      {
       "t": "THE NEW-BALL"
@@ -219,7 +247,7 @@
    "vo": "वानिन्दु हसरंगा. Not a bargain, a scarcity. Only मुंबई and हैदराबाद are short of spin, and that is what makes him pricey.",
    "scene": {
     "type": "photoplay",
-    "kicker": "WHO GOES BIG · 4 OF 4",
+    "kicker": "WHO GOES BIG · 4 OF 9",
     "lines": [
      {
       "t": "SCARCE,"
@@ -249,6 +277,189 @@
      }
     ],
     "scale": 0.92
+   }
+  },
+  {
+   "vo": "Ben Stokes. The wild card. He has not played an IPL season since twenty twenty-three, so there is no recent form to judge him by. Base price, two crore. The four biggest purses can all afford a gamble.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 5 OF 9",
+    "lines": [
+     {
+      "t": "THE WILD"
+     },
+     {
+      "t": "CARD",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/stokes_eng.png",
+    "big": "2023",
+    "big_sub": "LAST IPL SEASON",
+    "name": "Ben Stokes",
+    "info": "ENGLAND · BASE ₹2 CR",
+    "buyers": [
+     "LSG",
+     "KKR",
+     "SRH",
+     "DC"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 0.9,
+    "buyers_label": "BIGGEST PURSES"
+   }
+  },
+  {
+   "vo": "शाहरुख़ खान. An Indian finisher. At the death, he strikes at one hundred and eighty point four, against the league's one hundred and seventy point eight. कोलकाता and चेन्नई are both thin with the bat at the death.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 6 OF 9",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "FINISHER",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/shahrukh_gt.png",
+    "big": "180.4",
+    "big_sub": "STRIKE RATE · DEATH",
+    "name": "Shahrukh Khan",
+    "info": "INDIA · FINISHER",
+    "buyers": [
+     "KKR",
+     "CSK"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 0.95
+   }
+  },
+  {
+   "vo": "पथुम निसंका. An opener. In the powerplay, he strikes at one hundred and sixty-nine point one, against the league's one hundred and fifty-five point seven. दिल्ली, कोलकाता and हैदराबाद are all short of openers.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 7 OF 9",
+    "lines": [
+     {
+      "t": "THE OPENER"
+     },
+     {
+      "t": "FIX",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/nissanka_sl.png",
+    "big": "169.1",
+    "big_sub": "STRIKE RATE · PP",
+    "name": "Pathum Nissanka",
+    "info": "SRI LANKA · OPENER",
+    "buyers": [
+     "KKR",
+     "SRH",
+     "DC"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 0.95
+   }
+  },
+  {
+   "vo": "नितीश राणा. The middle-order fix. In the middle overs, he strikes at one hundred and sixty-one point eight, against the league's one hundred and forty-six point two. कोलकाता are the one team thin there.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 8 OF 9",
+    "lines": [
+     {
+      "t": "THE MIDDLE-"
+     },
+     {
+      "t": "ORDER FIX",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/rana_kkr.png",
+    "big": "161.8",
+    "big_sub": "STRIKE RATE · MIDDLE",
+    "name": "Nitish Rana",
+    "info": "INDIA · MIDDLE ORDER",
+    "buyers": [
+     "KKR"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 0.95
+   }
+  },
+  {
+   "vo": "Shimron Hetmyer. The big name, with a quiet number. At the death, he strikes at one hundred and thirty-eight point seven, below the league's one hundred and seventy point eight. If he goes big, it is scarcity, not form.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 9 OF 9",
+    "lines": [
+     {
+      "t": "BIG NAME,"
+     },
+     {
+      "t": "QUIET NUMBER",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hetmyer_wi.png",
+    "big": "138.7",
+    "big_sub": "STRIKE RATE · DEATH",
+    "name": "Shimron Hetmyer",
+    "info": "WEST INDIES · BASE ₹2 CR",
+    "buyers": [
+     "KKR",
+     "CSK"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 0.95
    }
   },
   {
@@ -287,8 +498,8 @@
  ],
  "yt": {
   "short": {
-   "title": "Who Could Go Big at the IPL 2027 Auction? | Data Story Ep 20 #Shorts",
-   "description": "Who could go big at the IPL 2027 auction? Trent Boult, Matheesha Pathirana, Deepak Chahar and Wanindu Hasaranga, each at a Rs 2 crore base price, matched to the teams that need them and the purse they hold. Our model from IPL 2025-26 ball-by-ball data: an opinion, not a price prediction.\n\nEconomy is runs per over by phase against the league average. Names and base prices are from the registered lists of 25 November; the final shortlist is not out yet. Small samples: Pathirana 143 death balls, Hasaranga 216 middle-over balls.\n\n#IPL2027 #IPLAuction #Shorts",
+   "title": "IPL 2027 Auction: 9 Players Who Could Go Big | Data Story Ep 20 #Shorts",
+   "description": "Who could go big at the IPL 2027 auction? Trent Boult, Matheesha Pathirana, Deepak Chahar, Wanindu Hasaranga, Ben Stokes, Shahrukh Khan, Pathum Nissanka, Nitish Rana and Shimron Hetmyer, matched to the teams that need them and the purse they hold. Our model from IPL 2025-26 ball-by-ball data: an opinion, not a price prediction.\n\nEconomy is runs per over by phase against the league average. Names and base prices are from the registered lists of 25 November; the final shortlist is not out yet. Small samples: Pathirana 143 death balls, Hasaranga 216 middle-over balls, Shahrukh Khan 51 death balls. Ben Stokes has no IPL numbers since 2023.\n\n#IPL2027 #IPLAuction #Shorts",
    "tags": [
     "IPL 2027",
     "IPL 2027 auction",
@@ -298,6 +509,11 @@
     "Matheesha Pathirana",
     "Deepak Chahar",
     "Wanindu Hasaranga",
+    "Ben Stokes",
+    "Shahrukh Khan",
+    "Pathum Nissanka",
+    "Nitish Rana",
+    "Shimron Hetmyer",
     "IPL base price",
     "IPL auction targets",
     "IPL data",

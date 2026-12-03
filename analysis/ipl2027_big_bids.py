@@ -21,3 +21,17 @@ def ceiling(t): return round(T[t]["purse_cr"] - 0.30 * (T[t]["slots"] - 1), 2)
 out["ceiling"] = {t: ceiling(t) for t in T}
 json.dump(out, open(f"{R}/data/provenance/ipl2027_big_bids.json", "w"), indent=1)
 print(LG); [print(k, v) for k, v in out["players"].items()]; print(out["ceiling"])
+
+# ---- batters (Part 2 folded in): strike rate by phase, IPL 2025-26, vs the league in the same phase
+bat = d[d.legal == 1]; LGB = {ph: round(100 * bat[bat.phase == ph].bat_runs.sum() / len(bat[bat.phase == ph]), 2) for ph in ("powerplay", "middle", "death")}
+bnames = sorted(set(map(str, df.batter.dropna())))
+def bfind(n):
+    c = [x for x in bnames if x == n] or [x for x in bnames if x.split()[-1] == n.split()[-1] and x[:1] == n[:1]]; return c[0] if len(c) == 1 else None
+def sr(q): return [len(q), round(100 * q.bat_runs.sum() / len(q), 1) if len(q) else None, int(q.bat_runs.sum())]
+OB = {"league": LGB, "players": {}}
+for n in ("Ben Stokes", "Shahrukh Khan", "Pathum Nissanka", "Nitish Rana", "Shimron Hetmyer"):
+    f = bfind(n); allb = df[df.batter == f] if f else df.iloc[0:0]; q = bat[bat.batter == f] if f else bat.iloc[0:0]
+    OB["players"][n] = {"found": f, "last_season": int(allb.season.max()) if len(allb) else None, "pp": sr(q[q.phase == "powerplay"]), "mid": sr(q[q.phase == "middle"]), "death": sr(q[q.phase == "death"]), "all": sr(q)}
+out["bat"] = OB
+json.dump(out, open(f"{R}/data/provenance/ipl2027_big_bids.json", "w"), indent=1, default=float)
+print("BAT league", LGB); [print(k, v) for k, v in OB["players"].items()]

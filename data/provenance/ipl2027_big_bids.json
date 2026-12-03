@@ -126,5 +126,134 @@
   "PBKS": 17.1,
   "GT": 8.15,
   "LSG": 45.65
+ },
+ "bat": {
+  "league": {
+   "powerplay": 155.67,
+   "middle": 146.18,
+   "death": 170.78
+  },
+  "players": {
+   "Ben Stokes": {
+    "found": "Ben Stokes",
+    "last_season": 2023,
+    "pp": [
+     0,
+     null,
+     0
+    ],
+    "mid": [
+     0,
+     null,
+     0
+    ],
+    "death": [
+     0,
+     null,
+     0
+    ],
+    "all": [
+     0,
+     null,
+     0
+    ]
+   },
+   "Shahrukh Khan": {
+    "found": "Shahrukh Khan",
+    "last_season": 2026,
+    "pp": [
+     4,
+     0.0,
+     0
+    ],
+    "mid": [
+     76,
+     167.1,
+     127
+    ],
+    "death": [
+     51,
+     180.4,
+     92
+    ],
+    "all": [
+     131,
+     167.2,
+     219
+    ]
+   },
+   "Pathum Nissanka": {
+    "found": "Pathum Nissanka",
+    "last_season": 2026,
+    "pp": [
+     139,
+     169.1,
+     235
+    ],
+    "mid": [
+     36,
+     119.4,
+     43
+    ],
+    "death": [
+     0,
+     null,
+     0
+    ],
+    "all": [
+     175,
+     158.9,
+     278
+    ]
+   },
+   "Nitish Rana": {
+    "found": "Nitish Rana",
+    "last_season": 2026,
+    "pp": [
+     115,
+     135.7,
+     156
+    ],
+    "mid": [
+     152,
+     161.8,
+     246
+    ],
+    "death": [
+     16,
+     250.0,
+     40
+    ],
+    "all": [
+     283,
+     156.2,
+     442
+    ]
+   },
+   "Shimron Hetmyer": {
+    "found": "Shimron Hetmyer",
+    "last_season": 2026,
+    "pp": [
+     11,
+     72.7,
+     8
+    ],
+    "mid": [
+     103,
+     139.8,
+     144
+    ],
+    "death": [
+     119,
+     138.7,
+     165
+    ],
+    "all": [
+     233,
+     136.1,
+     317
+    ]
+   }
+  }
  }
 }

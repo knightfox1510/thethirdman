@@ -32,35 +32,59 @@ assert DB == ["LSG", "KKR", "DC", "CSK"] and PB == ["LSG", "KKR", "DC", "CSK", "
 assert 150 < sum(N[t]["purse_cr"] for t in DB) < 160 and P["Trent Boult"]["death"][1] < LG["death"] and P["Matheesha Pathirana"]["death"][1] < LG["death"] and P["Deepak Chahar"]["pp"][1] < LG["pp"] < P["Trent Boult"]["pp"][1] + .1 + 0
 assert P["Deepak Chahar"]["death"][1] > LG["death"] and P["Wanindu Hasaranga"]["mid"][1] > LG["spin_mid"] and ceil_("LSG") == 45.65
 
-CUT = {"Trent Boult": "data/licensed/cut/boult_mi.png", "Matheesha Pathirana": "data/licensed/cut/pathirana_sl.png", "Deepak Chahar": "data/licensed/cut/chahar_mi.png", "Wanindu Hasaranga": "data/licensed/cut/hasaranga_rr.png"}
-BO, PA, CH, HA = "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga"
+CUT = {"Trent Boult": "data/licensed/cut/boult_mi.png", "Matheesha Pathirana": "data/licensed/cut/pathirana_sl.png", "Deepak Chahar": "data/licensed/cut/chahar_mi.png", "Wanindu Hasaranga": "data/licensed/cut/hasaranga_rr.png",
+       "Ben Stokes": "data/licensed/cut/stokes_eng.png", "Shahrukh Khan": "data/licensed/cut/shahrukh_gt.png", "Pathum Nissanka": "data/licensed/cut/nissanka_sl.png", "Nitish Rana": "data/licensed/cut/rana_kkr.png", "Shimron Hetmyer": "data/licensed/cut/hetmyer_wi.png"}
+BO, PA, CH, HA = "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga"; SK, SH, NI, RA, HE = "Ben Stokes", "Shahrukh Khan", "Pathum Nissanka", "Nitish Rana", "Shimron Hetmyer"
+B = BB["bat"]; BL = B["league"]; BP = B["players"]
+# batter claims: our model (one source, labelled) + the two-source facts
+c.check("Stokes base price (cr)", 2, {KN: 2, MK: 2}); c.check("Hetmyer base price (cr)", 2, {KN: 2, MK: 2})
+c.check("Stokes last IPL season", BP[SK]["last_season"], {"sportmonks": BP[SK]["last_season"], "press (Outlook, 24 Nov 2026: last played April 2023)": 2023})
+for k, v in BL.items(): c.check(f"league batting strike rate {k} (IPL 2025-26)", v, {"sportmonks": v}, scope="archive")
+for n, ph in ((SH, "death"), (NI, "pp"), (RA, "mid"), (HE, "death")):
+    for k in (1, 0): c.check(f"{n} {ph} {'strike rate' if k else 'balls'} (IPL 2025-26)", BP[n][ph][k], {"sportmonks": BP[n][ph][k]}, scope="archive")
+BD = buyers("bat_death", .70); BPP = buyers("bat_powerplay", .65); BM = buyers("bat_middle", .70); RICH = sorted(N, key=lambda t: -ceil_(t))[:4]
+assert BD == ["KKR", "CSK"] and BPP == ["KKR", "SRH", "DC"] and BM == ["KKR"] and RICH == ["LSG", "KKR", "SRH", "DC"], (BD, BPP, BM, RICH)
+assert BP[SH]["death"][1] > BL["death"] and BP[NI]["pp"][1] > BL["powerplay"] and BP[RA]["mid"][1] > BL["middle"] and BP[HE]["death"][1] < BL["death"] and BP[SK]["last_season"] == 2023 and BP[SK]["all"][0] == 0
 def play(n, kick, lines, big, big_sub, info, bl, **kw): return {"type": "photoplay", "kicker": kick, "lines": lines, "img": CUT[n], "big": big, "big_sub": big_sub, "name": n, "info": info, "buyers": bl, "sfx": [{"kind": "whoosh", "at": .02}, {"kind": "stamp", "at": .3}], **kw}
+K = lambda i: f"WHO GOES BIG · {i} OF 9"
 short = [
-    {"vo": f"Sixty-six slots. {w(1220).capitalize()} players. Four names could draw the biggest bids at the IPL auction.", "scene": {"type": "photoquad", "kicker": "IPL 2027 AUCTION · GOA · 16 DEC", "lines": [{"t": "WHO GOES"}, {"t": "BIG?", "c": "gold"}], "foot": "66 SLOTS · 1,220 PLAYERS · OUR MODEL",
-      "items": [{"img": CUT[BO], "name": "BOULT", "scale": 1.0, "dx": -20}, {"img": CUT[PA], "name": "PATHIRANA"}, {"img": CUT[CH], "name": "CHAHAR", "scale": 1.05}, {"img": CUT[HA], "name": "HASARANGA"}], "sfx": [{"kind": "whoosh", "at": .02}]}},
+    {"vo": f"Sixty-six slots. {w(1220).capitalize()} players. Nine names could draw the biggest bids at the IPL auction. Let's go.", "scene": {"type": "photoquad", "kicker": "IPL 2027 AUCTION · GOA · 16 DEC", "lines": [{"t": "WHO GOES"}, {"t": "BIG?", "c": "gold"}], "foot": "66 SLOTS · 1,220 PLAYERS · OUR MODEL",
+      "items": [{"img": CUT[n], "name": nm, "scale": sc} for n, nm, sc in ((BO, "BOULT", 1), (PA, "PATHIRANA", 1), (CH, "CHAHAR", 1.05), (HA, "HASARANGA", 1), (SK, "STOKES", 1), (SH, "SHAHRUKH", 1), (NI, "NISSANKA", 1), (RA, "RANA", 1), (HE, "HETMYER", 1))]}, "sfx": [{"kind": "whoosh", "at": .02}]},
     {"vo": f"Trent Boult. At the death, he gives away {dec(P[BO]['death'][1])} an over. The league gives {dec(LG['death'])}. Four teams are desperate for exactly that, and Lucknow could pay up to forty-five crore.",
-     "scene": play(BO, "WHO GOES BIG · 1 OF 4", [{"t": "THE DEATH"}, {"t": "OVER FIX", "c": "gold"}], f"{P[BO]['death'][1]:.2f}", "AT THE DEATH", "NEW ZEALAND · BASE ₹2 CR", DB, scale=.92, dx=-25)},
+     "scene": play(BO, K(1), [{"t": "THE DEATH"}, {"t": "OVER FIX", "c": "gold"}], f"{P[BO]['death'][1]:.2f}", "AT THE DEATH", "NEW ZEALAND · BASE ₹2 CR", DB, scale=.92, dx=-25)},
     {"vo": f"Matheesha Pathirana. A death-over specialist. {dec(P[PA]['death'][1])} an over, against the league's {dec(LG['death'])}. Same four buyers, and if Boult goes, he is the next call.",
-     "scene": play(PA, "WHO GOES BIG · 2 OF 4", [{"t": "THE NEXT"}, {"t": "CALL", "c": "gold"}], f"{P[PA]['death'][1]:.2f}", "AT THE DEATH", "SRI LANKA · BASE ₹2 CR", DB, scale=.95)},
+     "scene": play(PA, K(2), [{"t": "THE NEXT"}, {"t": "CALL", "c": "gold"}], f"{P[PA]['death'][1]:.2f}", "AT THE DEATH", "SRI LANKA · BASE ₹2 CR", DB, scale=.95)},
     {"vo": f"Deepak Chahar. Indian, so no overseas slot needed. With the new ball, {dec(P[CH]['pp'][1])} an over, against the league's {dec(LG['pp'])}. At the death, the risk: {dec(P[CH]['death'][1])}. Five teams want a new-ball bowler.",
-     "scene": play(CH, "WHO GOES BIG · 3 OF 4", [{"t": "THE NEW-BALL"}, {"t": "MAN", "c": "gold"}], f"{P[CH]['pp'][1]:.2f}", "IN THE POWERPLAY", "INDIA · BASE ₹2 CR", PB, scale=.95)},
-    {"vo": f"Wanindu Hasaranga. Not a bargain, a scarcity. Only Mumbai and Hyderabad are short of spin, and that is what makes him pricey.",
-     "scene": play(HA, "WHO GOES BIG · 4 OF 4", [{"t": "SCARCE,"}, {"t": "NOT CHEAP", "c": "gold"}], "2", "TEAMS NEED SPIN", "SRI LANKA · BASE ₹2 CR", SB, scale=.92)},
+     "scene": play(CH, K(3), [{"t": "THE NEW-BALL"}, {"t": "MAN", "c": "gold"}], f"{P[CH]['pp'][1]:.2f}", "IN THE POWERPLAY", "INDIA · BASE ₹2 CR", PB, scale=.95)},
+    {"vo": "Wanindu Hasaranga. Not a bargain, a scarcity. Only Mumbai and Hyderabad are short of spin, and that is what makes him pricey.",
+     "scene": play(HA, K(4), [{"t": "SCARCE,"}, {"t": "NOT CHEAP", "c": "gold"}], "2", "TEAMS NEED SPIN", "SRI LANKA · BASE ₹2 CR", SB, scale=.92)},
+    {"vo": "Ben Stokes. The wild card. He has not played an IPL season since twenty twenty-three, so there is no recent form to judge him by. Base price, two crore. The four biggest purses can all afford a gamble.",
+     "scene": play(SK, K(5), [{"t": "THE WILD"}, {"t": "CARD", "c": "gold"}], "2023", "LAST IPL SEASON", "ENGLAND · BASE ₹2 CR", RICH, scale=.9, buyers_label="BIGGEST PURSES")},
+    {"vo": f"Shahrukh Khan. An Indian finisher. At the death, he strikes at {dec(BP[SH]['death'][1], 1)}, against the league's {dec(BL['death'], 1)}. Kolkata and Chennai are both thin with the bat at the death.",
+     "scene": play(SH, K(6), [{"t": "THE"}, {"t": "FINISHER", "c": "gold"}], f"{BP[SH]['death'][1]:.1f}", "STRIKE RATE · DEATH", "INDIA · FINISHER", BD, scale=.95)},
+    {"vo": f"Pathum Nissanka. An opener. In the powerplay, he strikes at {dec(BP[NI]['pp'][1], 1)}, against the league's {dec(BL['powerplay'], 1)}. Delhi, Kolkata and Hyderabad are all short of openers.",
+     "scene": play(NI, K(7), [{"t": "THE OPENER"}, {"t": "FIX", "c": "gold"}], f"{BP[NI]['pp'][1]:.1f}", "STRIKE RATE · PP", "SRI LANKA · OPENER", BPP, scale=.95)},
+    {"vo": f"Nitish Rana. The middle-order fix. In the middle overs, he strikes at {dec(BP[RA]['mid'][1], 1)}, against the league's {dec(BL['middle'], 1)}. Kolkata are the one team thin there.",
+     "scene": play(RA, K(8), [{"t": "THE MIDDLE-"}, {"t": "ORDER FIX", "c": "gold"}], f"{BP[RA]['mid'][1]:.1f}", "STRIKE RATE · MIDDLE", "INDIA · MIDDLE ORDER", BM, scale=.95)},
+    {"vo": f"Shimron Hetmyer. The big name, with a quiet number. At the death, he strikes at {dec(BP[HE]['death'][1], 1)}, below the league's {dec(BL['death'], 1)}. If he goes big, it is scarcity, not form.",
+     "scene": play(HE, K(9), [{"t": "BIG NAME,"}, {"t": "QUIET NUMBER", "c": "gold"}], f"{BP[HE]['death'][1]:.1f}", "STRIKE RATE · DEATH", "WEST INDIES · BASE ₹2 CR", BD, scale=.95)},
     {"vo": "That is our model, an opinion, not a price. The final list is not out yet, so names can still drop. Who goes first on the sixteenth of December? Tell us in the comments.", "scene": {"type": "lab_big_text", "kicker": "BEFORE YOU QUOTE THIS", "lines": ["Our model.", "[Not a price.]", "Final list still to come."]}},
     YT_CTA,
 ]
-SRC = ["Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga) and the 1,220 registered players: the registered lists published on 25 Nov 2026 by KhelNow (https://khelnow.com/cricket/ipl-2027-auction-players-2-crore-price-202611) and MyKhel (https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-to-deepak-chahar-full-list-of-rs-2-crore-base-price-players-registered-460025.html). Not the official list: franchises submitted preferred names by 1 Dec and the final shortlist had not been published when this was made.",
+SRC = ["Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga, Stokes, Hetmyer) and the 1,220 registered players: the registered lists published on 25 Nov 2026 by KhelNow (https://khelnow.com/cricket/ipl-2027-auction-players-2-crore-price-202611) and MyKhel (https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-to-deepak-chahar-full-list-of-rs-2-crore-base-price-players-registered-460025.html). Not the official list: franchises submitted preferred names by 1 Dec and the final shortlist had not been published when this was made.",
+       "Ben Stokes last played an IPL season in 2023: the Sportmonks cache has no balls from him after that year, and the Outlook India report of 24 Nov 2026 (https://www.outlookindia.com/sports/cricket/ben-stokes-enters-ipl-2027-auction-after-two-years) puts his last IPL appearance in April 2023; he registered at Rs 2 crore (KhelNow, MyKhel lists).",
+       "Batting: strike rate by phase (powerplay overs 1-6, middle 7-15, death 16-20) for IPL 2025 and 2026, legal balls, super overs excluded, against the league average in the same phase: our own analysis of the Sportmonks ball-by-ball data. Small samples: Shahrukh Khan 51 death balls, Nissanka 139 powerplay balls (all 2026), Rana 152 middle-over balls, Hetmyer 119 death balls. Team gaps from our needs model.",
        "Economy by phase (runs per over, legal balls; powerplay = overs 1-6, death = overs 16-20, pace and spin by bowling style) for IPL 2025 and 2026, super overs excluded, against the league average in the same phase: our own analysis of the Sportmonks ball-by-ball data (analysis/ipl2027_big_bids.py). Small samples (Pathirana 143 death balls, Hasaranga 216 middle-over balls, all 2025).",
        "Purses, slots and the role gaps (capacity index under 0.70 at the death, 0.65 in the powerplay, 0.50 in spin): our needs model (analysis/ipl2027_needs.py); purses as of 17-18 Nov 2026 agree across Sportskeeda, M9 and cricketnews.com (https://www.cricketnews.com/en/cricket/news/ipl-2027-mini-auction-remaining-purse-budget/c9b5bc94e78e3e790531ef50). 'Most a team can pay' = purse minus Rs 30 lakh for each other open slot: our arithmetic.",
        "Team icons: official iplt20.com team assets, used to identify each franchise."]
-TAGS = ["IPL 2027", "IPL 2027 auction", "IPL auction", "IPL mini auction 2026", "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga", "IPL base price", "IPL auction targets", "IPL data", "cricket analysis", "The Third Man"]
-DS = ("Who could go big at the IPL 2027 auction? Trent Boult, Matheesha Pathirana, Deepak Chahar and Wanindu Hasaranga, each at a Rs 2 crore base price, matched to the teams that need them and the purse they hold. Our model from IPL 2025-26 ball-by-ball data: an opinion, not a price prediction.\n\n"
-      "Economy is runs per over by phase against the league average. Names and base prices are from the registered lists of 25 November; the final shortlist is not out yet. Small samples: Pathirana 143 death balls, Hasaranga 216 middle-over balls.\n\n#IPL2027 #IPLAuction #Shorts")
+TAGS = ["IPL 2027", "IPL 2027 auction", "IPL auction", "IPL mini auction 2026", "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga", "Ben Stokes", "Shahrukh Khan", "Pathum Nissanka", "Nitish Rana", "Shimron Hetmyer", "IPL base price", "IPL auction targets", "IPL data", "cricket analysis", "The Third Man"]
+DS = ("Who could go big at the IPL 2027 auction? Trent Boult, Matheesha Pathirana, Deepak Chahar, Wanindu Hasaranga, Ben Stokes, Shahrukh Khan, Pathum Nissanka, Nitish Rana and Shimron Hetmyer, matched to the teams that need them and the purse they hold. Our model from IPL 2025-26 ball-by-ball data: an opinion, not a price prediction.\n\n"
+      "Economy is runs per over by phase against the league average. Names and base prices are from the registered lists of 25 November; the final shortlist is not out yet. Small samples: Pathirana 143 death balls, Hasaranga 216 middle-over balls, Shahrukh Khan 51 death balls. Ben Stokes has no IPL numbers since 2023.\n\n#IPL2027 #IPLAuction #Shorts")
 spec = {"slug": "ipl_big_bids_2027", "theme": "lab", "captions": "lab", "series": "data", "tag": "DATA STORY", "tagsub": "WHO COULD GO BIG",
         "short_gap": {".": .95, "?": 1.0, "!": .95, "default": .6}, "short_lead": .35, "short_duck": {"ratio": 3, "attack": 80, "release": 1500},
         "files": {"long": "_unused", "short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "WHO COULD"}, {"t": "GO BIG?", "c": "gold"}], "hero": "66", "herosize": 520},
         "ig_cover": {"lines": [{"t": "WHO COULD"}, {"t": "GO BIG?", "c": "gold"}], "sub": "IPL 2027 AUCTION", "hero": "66"}, "sources": SRC, "short": short,
-        "yt": {"short": {"title": "Who Could Go Big at the IPL 2027 Auction? | Data Story Ep 20 #Shorts", "description": DS, "tags": TAGS}}}
+        "yt": {"short": {"title": "IPL 2027 Auction: 9 Players Who Could Go Big | Data Story Ep 20 #Shorts", "description": DS, "tags": TAGS}}}
 c.save(spec); voice_lint.fix_spec(spec)
 json.dump(spec, open("specs/ipl_big_bids_2027.json", "w"), ensure_ascii=False, indent=1)
 print("wrote specs/ipl_big_bids_2027.json", voice_lint.check_spec(spec, ("short",)) or "voice lint clean", "|", sum(len(x["vo"].split()) for x in short), "words")

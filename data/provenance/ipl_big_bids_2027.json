@@ -446,10 +446,153 @@
    "scope": "career",
    "status": "OK",
    "conflicts": []
+  },
+  {
+   "claim": "Stokes base price (cr)",
+   "value": 2,
+   "sources": {
+    "khelnow": 2,
+    "mykhel": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hetmyer base price (cr)",
+   "value": 2,
+   "sources": {
+    "khelnow": 2,
+    "mykhel": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes last IPL season",
+   "value": 2023,
+   "sources": {
+    "sportmonks": 2023,
+    "press (Outlook, 24 Nov 2026: last played April 2023)": 2023
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "league batting strike rate powerplay (IPL 2025-26)",
+   "value": 155.67,
+   "sources": {
+    "sportmonks": 155.67
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league batting strike rate middle (IPL 2025-26)",
+   "value": 146.18,
+   "sources": {
+    "sportmonks": 146.18
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league batting strike rate death (IPL 2025-26)",
+   "value": 170.78,
+   "sources": {
+    "sportmonks": 170.78
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh Khan death strike rate (IPL 2025-26)",
+   "value": 180.4,
+   "sources": {
+    "sportmonks": 180.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh Khan death balls (IPL 2025-26)",
+   "value": 51,
+   "sources": {
+    "sportmonks": 51
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka pp strike rate (IPL 2025-26)",
+   "value": 169.1,
+   "sources": {
+    "sportmonks": 169.1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka pp balls (IPL 2025-26)",
+   "value": 139,
+   "sources": {
+    "sportmonks": 139
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana mid strike rate (IPL 2025-26)",
+   "value": 161.8,
+   "sources": {
+    "sportmonks": 161.8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana mid balls (IPL 2025-26)",
+   "value": 152,
+   "sources": {
+    "sportmonks": 152
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shimron Hetmyer death strike rate (IPL 2025-26)",
+   "value": 138.7,
+   "sources": {
+    "sportmonks": 138.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shimron Hetmyer death balls (IPL 2025-26)",
+   "value": 119,
+   "sources": {
+    "sportmonks": 119
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
   }
  ],
  "summary": {
-  "OK": 26,
-  "LABELLED": 15
+  "OK": 29,
+  "LABELLED": 26
  }
 }
