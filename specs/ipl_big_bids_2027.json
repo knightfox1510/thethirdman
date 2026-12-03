@@ -56,183 +56,203 @@
  ],
  "short": [
   {
-   "vo": "twelve hundred and twenty players have registered for the IPL auction. Sixty-six will be bought. Four names could draw the biggest bids.",
+   "vo": "Sixty-six slots. Twelve hundred and twenty players. Four names could draw the biggest bids at the IPL auction.",
    "scene": {
-    "type": "lab_big_text",
+    "type": "photoquad",
     "kicker": "IPL 2027 AUCTION · GOA · 16 DEC",
     "lines": [
-     "1,220 players.",
-     "[66 slots.]",
-     "Four could go big."
+     {
+      "t": "WHO GOES"
+     },
+     {
+      "t": "BIG?",
+      "c": "gold"
+     }
+    ],
+    "foot": "66 SLOTS · 1,220 PLAYERS · OUR MODEL",
+    "items": [
+     {
+      "img": "data/licensed/cut/boult_mi.png",
+      "name": "BOULT",
+      "scale": 1.0,
+      "dx": -20
+     },
+     {
+      "img": "data/licensed/cut/pathirana_sl.png",
+      "name": "PATHIRANA"
+     },
+     {
+      "img": "data/licensed/cut/chahar_mi.png",
+      "name": "CHAHAR",
+      "scale": 1.05
+     },
+     {
+      "img": "data/licensed/cut/hasaranga_rr.png",
+      "name": "HASARANGA"
+     }
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     }
     ]
    }
   },
   {
-   "vo": "Trent Boult. Base price, two crore. At the death, he has conceded nine point one three an over in the last two seasons. The league average is ten point three nine. Four teams are short of death bowling, with over a hundred and fifty crore between them. लखनऊ could pay up to forty-five crore for one player, and still fill every slot.",
+   "vo": "Trent Boult. At the death, he gives away nine point one three an over. The league gives ten point three nine. Four teams are desperate for exactly that, and लखनऊ could pay up to forty-five crore.",
    "scene": {
-    "type": "needs_player",
-    "kicker": "WHO COULD GO BIG · OUR MODEL",
-    "title": "",
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 1 OF 4",
+    "lines": [
+     {
+      "t": "THE DEATH"
+     },
+     {
+      "t": "OVER FIX",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/boult_mi.png",
+    "big": "9.13",
+    "big_sub": "AT THE DEATH",
     "name": "Trent Boult",
-    "info": "NEW ZEALAND · LEFT-ARM PACE",
-    "base": 2,
-    "rows": [
+    "info": "NEW ZEALAND · BASE ₹2 CR",
+    "buyers": [
+     "LSG",
+     "KKR",
+     "DC",
+     "CSK"
+    ],
+    "sfx": [
      {
-      "label": "DEATH OVERS",
-      "balls": 119,
-      "v": 9.13,
-      "lg": 10.39
+      "kind": "whoosh",
+      "at": 0.02
      },
      {
-      "label": "POWERPLAY",
-      "balls": 228,
-      "v": 9.29,
-      "lg": 9.35
+      "kind": "stamp",
+      "at": 0.3
      }
     ],
-    "verdict": "Death bowling is the hole",
-    "need": "TEAMS THIN AT THE DEATH · MOST A TEAM CAN PAY",
-    "buyers": [
-     [
-      "LSG",
-      45.65
-     ],
-     [
-      "KKR",
-      39.55
-     ],
-     [
-      "DC",
-      37.1
-     ],
-     [
-      "CSK",
-      26.55
-     ]
-    ]
+    "scale": 0.92,
+    "dx": -25
    }
   },
   {
-   "vo": "मथीशा पथिराना. Base price, two crore. More than half of his balls come at the death, where he goes for nine point six nine, against the league's ten point three nine. Same four buyers. If Boult is gone, he is the next call.",
+   "vo": "मथीशा पथिराना. A death-over specialist. nine point six nine an over, against the league's ten point three nine. Same four buyers, and if Boult goes, he is the next call.",
    "scene": {
-    "type": "needs_player",
-    "kicker": "WHO COULD GO BIG · OUR MODEL",
-    "title": "",
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 2 OF 4",
+    "lines": [
+     {
+      "t": "THE NEXT"
+     },
+     {
+      "t": "CALL",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/pathirana_sl.png",
+    "big": "9.69",
+    "big_sub": "AT THE DEATH",
     "name": "Matheesha Pathirana",
-    "info": "SRI LANKA · RIGHT-ARM PACE",
-    "base": 2,
-    "rows": [
-     {
-      "label": "DEATH OVERS",
-      "balls": 143,
-      "v": 9.69,
-      "lg": 10.39
-     }
-    ],
-    "verdict": "The death-over specialist",
-    "need": "TEAMS THIN AT THE DEATH · MOST A TEAM CAN PAY",
+    "info": "SRI LANKA · BASE ₹2 CR",
     "buyers": [
-     [
-      "LSG",
-      45.65
-     ],
-     [
-      "KKR",
-      39.55
-     ],
-     [
-      "DC",
-      37.1
-     ],
-     [
-      "CSK",
-      26.55
-     ]
-    ]
-   }
-  },
-  {
-   "vo": "दीपक चाहर. Base price, two crore, and he is Indian, so no overseas slot is needed. In the powerplay he goes for eight point three four, against the league's nine point three five, over three hundred balls. At the death, the risk: twelve. Five teams are thin with the new ball.",
-   "scene": {
-    "type": "needs_player",
-    "kicker": "WHO COULD GO BIG · OUR MODEL",
-    "title": "",
-    "name": "Deepak Chahar",
-    "info": "INDIA · RIGHT-ARM PACE",
-    "base": 2,
-    "rows": [
+     "LSG",
+     "KKR",
+     "DC",
+     "CSK"
+    ],
+    "sfx": [
      {
-      "label": "POWERPLAY",
-      "balls": 300,
-      "v": 8.34,
-      "lg": 9.35
+      "kind": "whoosh",
+      "at": 0.02
      },
      {
-      "label": "DEATH OVERS",
-      "balls": 51,
-      "v": 12.0,
-      "lg": 10.39
+      "kind": "stamp",
+      "at": 0.3
      }
     ],
-    "verdict": "A new-ball bowler, not a death one",
-    "need": "TEAMS THIN WITH THE NEW BALL · MOST A TEAM CAN PAY",
-    "buyers": [
-     [
-      "LSG",
-      45.65
-     ],
-     [
-      "KKR",
-      39.55
-     ],
-     [
-      "DC",
-      37.1
-     ],
-     [
-      "CSK",
-      26.55
-     ],
-     [
-      "PBKS",
-      17.1
-     ]
-    ]
+    "scale": 0.95
    }
   },
   {
-   "vo": "वानिन्दु हसरंगा. Base price, two crore. He is not cheap: eight point eight three an over in the middle overs, against the league's eight point five eight. But मुंबई and हैदराबाद are the two teams short of spin. This is about scarcity, not value.",
+   "vo": "दीपक चाहर. Indian, so no overseas slot needed. With the new ball, eight point three four an over, against the league's nine point three five. At the death, the risk: twelve. Five teams want a new-ball bowler.",
    "scene": {
-    "type": "needs_player",
-    "kicker": "WHO COULD GO BIG · OUR MODEL",
-    "title": "",
-    "name": "Wanindu Hasaranga",
-    "info": "SRI LANKA · LEG-SPIN",
-    "base": 2,
-    "rows": [
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 3 OF 4",
+    "lines": [
      {
-      "label": "MIDDLE OVERS",
-      "balls": 216,
-      "v": 8.83,
-      "lg": 8.58
+      "t": "THE NEW-BALL"
+     },
+     {
+      "t": "MAN",
+      "c": "gold"
      }
     ],
-    "verdict": "Scarcity, not a bargain",
-    "need": "TEAMS THIN ON SPIN · MOST A TEAM CAN PAY",
+    "img": "data/licensed/cut/chahar_mi.png",
+    "big": "8.34",
+    "big_sub": "IN THE POWERPLAY",
+    "name": "Deepak Chahar",
+    "info": "INDIA · BASE ₹2 CR",
     "buyers": [
-     [
-      "SRH",
-      38.35
-     ],
-     [
-      "MI",
-      30.2
-     ]
-    ]
+     "LSG",
+     "KKR",
+     "DC",
+     "CSK",
+     "PBKS"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 0.95
    }
   },
   {
-   "vo": "That is our model, an opinion, not a price prediction. The final list is not out yet, so names can still drop. Who goes first on the sixteenth of December? Tell us in the comments.",
+   "vo": "वानिन्दु हसरंगा. Not a bargain, a scarcity. Only मुंबई and हैदराबाद are short of spin, and that is what makes him pricey.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "WHO GOES BIG · 4 OF 4",
+    "lines": [
+     {
+      "t": "SCARCE,"
+     },
+     {
+      "t": "NOT CHEAP",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hasaranga_rr.png",
+    "big": "2",
+    "big_sub": "TEAMS NEED SPIN",
+    "name": "Wanindu Hasaranga",
+    "info": "SRI LANKA · BASE ₹2 CR",
+    "buyers": [
+     "SRH",
+     "MI"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 0.92
+   }
+  },
+  {
+   "vo": "That is our model, an opinion, not a price. The final list is not out yet, so names can still drop. Who goes first on the sixteenth of December? Tell us in the comments.",
    "scene": {
     "type": "lab_big_text",
     "kicker": "BEFORE YOU QUOTE THIS",

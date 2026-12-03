@@ -66,6 +66,7 @@ A faceless cricket channel ("Cricket from a different angle"). Every video is a 
 - Put the opponent in the frame on "versus" beats: a second avatar in their kit (e.g. NZ for a semi against New Zealand).
 - Show the ball when a moment is about a shot: "ball": {"word": ..., "shot": six|four}, with "hit" on the batter. Use a side view ("view": "side") for shots.
 - Vary the camera from scene to scene: "cam" wide / push / pull / close / drift, and switch between end-on and side-on views.
+- Reels/Shorts are NOT a copy of the long video's charts (owner feedback, 3 Dec 2026: charts and detail make reels boring; viewers see them in the long video). Make them photo-led: a cut-out of the owner's licensed photo (cutout.py, data/licensed/cut) in a disc, a two-line hook, ONE stat sticker per beat, logos only, fast cuts with whoosh/stamp. Scenes `photoplay` / `photoquad` (needs_scenes.py) are the template (make_big_bids.py); keep tables, bars and lists for the long video.
 - Vary the venue for each video: "venue" {"time": night|day|dusk, "crowd": fan colours, "boards": [c1, c2]}; match it to the real ground and time where known.
 - Sound effects come from sfx.py (synthesised): whoosh on panels, crack + crowd on shots, crowd on big numbers and celebrations, stamp on verdicts. Add extra cues with "sfx": [{"kind", "at"|"word"}].
 - Series verdicts use the "verdict" panel stamp (busted / half / confirmed), so the series has a recognisable sign-off.

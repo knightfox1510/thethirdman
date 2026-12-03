@@ -152,7 +152,41 @@ def sc_needs_player(c, g, t, D, s):
     text(c, "ECONOMY = RUNS PER OVER · OUR MODEL, IPL 2025-26 · NOT A PRICE PREDICTION", x0, l["bot"] + 10, 19, "mono", gfx.MUTED, eo(prog(t, D * .6, D * .6 + .6)))
 
 
+def sc_photoplay(c, g, t, D, s):
+    """Reel beat: one player cut-out in a disc, a two-line hook, ONE stat sticker, and the teams that want him (logos only). No charts."""
+    import day1_scenes as DS
+    W = g.W; q = eo(prog(t, .0, .4)); qb = eback(prog(t, .08, .75)); x0 = 80; cx, cy, R = W / 2, 1090, 380
+    text(c, s["kicker"], x0, 275, 26, "monoSB", LK.RED, q, track=2)
+    for k, ln in enumerate(s["lines"]):
+        z = E.fit(ln["t"], W - 2 * x0, 124, "interB", -3); qq = eo(prog(t, .05 + .12 * k, .5 + .12 * k)); dx = (1 - qq) * -60
+        text(c, ln["t"], x0 + dx, 410 + k * 135, z, "interB", LK.RED if ln.get("c") == "gold" else gfx.INK, qq, track=-3)
+    DS._disc(c, cx, cy, R * (.8 + .2 * qb), clamp(qb)); push = 1 + .05 * prog(t, 0, D)
+    DS.draw_cut(c, s["img"], cx + s.get("dx", 0), cy + R * .9, R * 1.8 * s.get("scale", 1) * push * (.9 + .1 * qb), clamp(qb))
+    qs = eback(prog(t, D * .28, D * .28 + .55)); sx, sy, sr = 850, 760, 150 * (.4 + .6 * qs)
+    c.save(); c.translate(sx, sy); c.rotate(-8); c.drawCircle(0, 8, sr, paint((0, 0, 0), .25 * clamp(qs), blur=18)); c.drawCircle(0, 0, sr, paint((255, 214, 0), clamp(qs))); c.drawCircle(0, 0, sr, paint(gfx.INK, clamp(qs), stroke=5))
+    text(c, s["big"], 0, 22, E.fit(s["big"], 250, 110, "interB", -2), "interB", gfx.INK, clamp(qs), "c", track=-2); text(c, s["big_sub"], 0, 78, 22, "monoSB", gfx.INK, clamp(qs), "c"); c.restore()
+    qn = eo(prog(t, .3, .8)); text(c, s["name"].upper(), x0, 1555, E.fit(s["name"].upper(), 520, 76, "interB", -2), "interB", gfx.INK, qn, track=-2)
+    text(c, s["info"], x0, 1600, 26, "monoSB", gfx.MUTED, qn)
+    for j, code in enumerate(s["buyers"]): logo(c, code, 1000 - j * 92, 1560, 78, eo(prog(t, D * .5 + .1 * j, D * .5 + .6 + .1 * j)))
+    if s["buyers"]: text(c, "WHO NEEDS HIM", 1040, 1618, 18, "monoSB", gfx.MUTED, eo(prog(t, D * .5, D * .5 + .6)), "r", track=1)
+
+
+def sc_photoquad(c, g, t, D, s):
+    """Reel opener: four cut-outs popping into a 2x2 grid under a big hook."""
+    import day1_scenes as DS
+    W = g.W; x0 = 80; q = eo(prog(t, .0, .4)); text(c, s["kicker"], x0, 275, 26, "monoSB", LK.RED, q, track=2)
+    for k, ln in enumerate(s["lines"]):
+        z = E.fit(ln["t"], W - 2 * x0, 140, "interB", -3); qq = eo(prog(t, .05 + .12 * k, .5 + .12 * k))
+        text(c, ln["t"], x0 + (1 - qq) * -60, 420 + k * 150, z, "interB", LK.RED if ln.get("c") == "gold" else gfx.INK, qq, track=-3)
+    R = 200
+    for i, it in enumerate(s["items"]):
+        qb = eback(prog(t, .35 + .22 * i, 1.0 + .22 * i)); cx = 300 + (i % 2) * 480; cy = 860 + (i // 2) * 440
+        DS._disc(c, cx, cy, R * (.75 + .25 * qb), clamp(qb), ink=bool(i % 2)); DS.draw_cut(c, it["img"], cx + it.get("dx", 0), cy + R * .9, R * 1.8 * it.get("scale", 1) * (.9 + .1 * qb), clamp(qb))
+        text(c, it["name"], cx, cy + R + 40, 30, "interB", gfx.INK, clamp(qb), "c")
+    text(c, s["foot"], x0, 1640, 34, "monoSB", gfx.MUTED, eo(prog(t, D * .5, D * .5 + .6)), track=1)
+
+
 def install(engine, looks):
     global E, LK
     E = engine; LK = looks
-    E.SCENES.update({"needs_hook": sc_needs_hook, "needs_purse": sc_needs_purse, "needs_map": sc_needs_map, "needs_team": sc_needs_team, "needs_pool": sc_needs_pool, "needs_bids": sc_needs_bids, "needs_player": sc_needs_player})
+    E.SCENES.update({"needs_hook": sc_needs_hook, "needs_purse": sc_needs_purse, "needs_map": sc_needs_map, "needs_team": sc_needs_team, "needs_pool": sc_needs_pool, "needs_bids": sc_needs_bids, "needs_player": sc_needs_player, "photoplay": sc_photoplay, "photoquad": sc_photoquad})

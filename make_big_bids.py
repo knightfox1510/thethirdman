@@ -32,22 +32,21 @@ assert DB == ["LSG", "KKR", "DC", "CSK"] and PB == ["LSG", "KKR", "DC", "CSK", "
 assert 150 < sum(N[t]["purse_cr"] for t in DB) < 160 and P["Trent Boult"]["death"][1] < LG["death"] and P["Matheesha Pathirana"]["death"][1] < LG["death"] and P["Deepak Chahar"]["pp"][1] < LG["pp"] < P["Trent Boult"]["pp"][1] + .1 + 0
 assert P["Deepak Chahar"]["death"][1] > LG["death"] and P["Wanindu Hasaranga"]["mid"][1] > LG["spin_mid"] and ceil_("LSG") == 45.65
 
-BAND = {"kicker": "WHO COULD GO BIG · IPL 2027 AUCTION", "title": ""}
-def card(name, sub, rows, verdict, need, bl):
-    return {"type": "needs_player", "kicker": "WHO COULD GO BIG · OUR MODEL", "title": "", "name": name, "info": sub, "base": 2, "rows": rows, "verdict": verdict, "need": need, "buyers": [[t, ceil_(t)] for t in bl]}
-def row(label, n, ph, lg): return {"label": label, "balls": P[n][ph][0], "v": P[n][ph][1], "lg": lg}
+CUT = {"Trent Boult": "data/licensed/cut/boult_mi.png", "Matheesha Pathirana": "data/licensed/cut/pathirana_sl.png", "Deepak Chahar": "data/licensed/cut/chahar_mi.png", "Wanindu Hasaranga": "data/licensed/cut/hasaranga_rr.png"}
 BO, PA, CH, HA = "Trent Boult", "Matheesha Pathirana", "Deepak Chahar", "Wanindu Hasaranga"
+def play(n, kick, lines, big, big_sub, info, bl, **kw): return {"type": "photoplay", "kicker": kick, "lines": lines, "img": CUT[n], "big": big, "big_sub": big_sub, "name": n, "info": info, "buyers": bl, "sfx": [{"kind": "whoosh", "at": .02}, {"kind": "stamp", "at": .3}], **kw}
 short = [
-    {"vo": f"{w(1220)} players have registered for the IPL auction. {w(66).capitalize()} will be bought. Four names could draw the biggest bids.", "scene": {"type": "lab_big_text", "kicker": "IPL 2027 AUCTION · GOA · 16 DEC", "lines": ["1,220 players.", "[66 slots.]", "Four could go big."]}},
-    {"vo": f"Trent Boult. Base price, two crore. At the death, he has conceded {dec(P[BO]['death'][1])} an over in the last two seasons. The league average is {dec(LG['death'])}. Four teams are short of death bowling, with over a hundred and fifty crore between them. Lucknow could pay up to forty-five crore for one player, and still fill every slot.",
-     "scene": card("Trent Boult", "NEW ZEALAND · LEFT-ARM PACE", [row("DEATH OVERS", BO, "death", LG["death"]), row("POWERPLAY", BO, "pp", LG["pp"])], "Death bowling is the hole", "TEAMS THIN AT THE DEATH · MOST A TEAM CAN PAY", DB)},
-    {"vo": f"Matheesha Pathirana. Base price, two crore. More than half of his balls come at the death, where he goes for {dec(P[PA]['death'][1])}, against the league's {dec(LG['death'])}. Same four buyers. If Boult is gone, he is the next call.",
-     "scene": card("Matheesha Pathirana", "SRI LANKA · RIGHT-ARM PACE", [row("DEATH OVERS", PA, "death", LG["death"])], "The death-over specialist", "TEAMS THIN AT THE DEATH · MOST A TEAM CAN PAY", DB)},
-    {"vo": f"Deepak Chahar. Base price, two crore, and he is Indian, so no overseas slot is needed. In the powerplay he goes for {dec(P[CH]['pp'][1])}, against the league's {dec(LG['pp'])}, over {w(P[CH]['pp'][0])} balls. At the death, the risk: {dec(P[CH]['death'][1])}. Five teams are thin with the new ball.",
-     "scene": card("Deepak Chahar", "INDIA · RIGHT-ARM PACE", [row("POWERPLAY", CH, "pp", LG["pp"]), row("DEATH OVERS", CH, "death", LG["death"])], "A new-ball bowler, not a death one", "TEAMS THIN WITH THE NEW BALL · MOST A TEAM CAN PAY", PB)},
-    {"vo": f"Wanindu Hasaranga. Base price, two crore. He is not cheap: {dec(P[HA]['mid'][1])} an over in the middle overs, against the league's {dec(LG['spin_mid'])}. But Mumbai and Hyderabad are the two teams short of spin. This is about scarcity, not value.",
-     "scene": card("Wanindu Hasaranga", "SRI LANKA · LEG-SPIN", [row("MIDDLE OVERS", HA, "mid", LG["spin_mid"])], "Scarcity, not a bargain", "TEAMS THIN ON SPIN · MOST A TEAM CAN PAY", SB)},
-    {"vo": "That is our model, an opinion, not a price prediction. The final list is not out yet, so names can still drop. Who goes first on the sixteenth of December? Tell us in the comments.", "scene": {"type": "lab_big_text", "kicker": "BEFORE YOU QUOTE THIS", "lines": ["Our model.", "[Not a price.]", "Final list still to come."]}},
+    {"vo": f"Sixty-six slots. {w(1220).capitalize()} players. Four names could draw the biggest bids at the IPL auction.", "scene": {"type": "photoquad", "kicker": "IPL 2027 AUCTION · GOA · 16 DEC", "lines": [{"t": "WHO GOES"}, {"t": "BIG?", "c": "gold"}], "foot": "66 SLOTS · 1,220 PLAYERS · OUR MODEL",
+      "items": [{"img": CUT[BO], "name": "BOULT", "scale": 1.0, "dx": -20}, {"img": CUT[PA], "name": "PATHIRANA"}, {"img": CUT[CH], "name": "CHAHAR", "scale": 1.05}, {"img": CUT[HA], "name": "HASARANGA"}], "sfx": [{"kind": "whoosh", "at": .02}]}},
+    {"vo": f"Trent Boult. At the death, he gives away {dec(P[BO]['death'][1])} an over. The league gives {dec(LG['death'])}. Four teams are desperate for exactly that, and Lucknow could pay up to forty-five crore.",
+     "scene": play(BO, "WHO GOES BIG · 1 OF 4", [{"t": "THE DEATH"}, {"t": "OVER FIX", "c": "gold"}], f"{P[BO]['death'][1]:.2f}", "AT THE DEATH", "NEW ZEALAND · BASE ₹2 CR", DB, scale=.92, dx=-25)},
+    {"vo": f"Matheesha Pathirana. A death-over specialist. {dec(P[PA]['death'][1])} an over, against the league's {dec(LG['death'])}. Same four buyers, and if Boult goes, he is the next call.",
+     "scene": play(PA, "WHO GOES BIG · 2 OF 4", [{"t": "THE NEXT"}, {"t": "CALL", "c": "gold"}], f"{P[PA]['death'][1]:.2f}", "AT THE DEATH", "SRI LANKA · BASE ₹2 CR", DB, scale=.95)},
+    {"vo": f"Deepak Chahar. Indian, so no overseas slot needed. With the new ball, {dec(P[CH]['pp'][1])} an over, against the league's {dec(LG['pp'])}. At the death, the risk: {dec(P[CH]['death'][1])}. Five teams want a new-ball bowler.",
+     "scene": play(CH, "WHO GOES BIG · 3 OF 4", [{"t": "THE NEW-BALL"}, {"t": "MAN", "c": "gold"}], f"{P[CH]['pp'][1]:.2f}", "IN THE POWERPLAY", "INDIA · BASE ₹2 CR", PB, scale=.95)},
+    {"vo": f"Wanindu Hasaranga. Not a bargain, a scarcity. Only Mumbai and Hyderabad are short of spin, and that is what makes him pricey.",
+     "scene": play(HA, "WHO GOES BIG · 4 OF 4", [{"t": "SCARCE,"}, {"t": "NOT CHEAP", "c": "gold"}], "2", "TEAMS NEED SPIN", "SRI LANKA · BASE ₹2 CR", SB, scale=.92)},
+    {"vo": "That is our model, an opinion, not a price. The final list is not out yet, so names can still drop. Who goes first on the sixteenth of December? Tell us in the comments.", "scene": {"type": "lab_big_text", "kicker": "BEFORE YOU QUOTE THIS", "lines": ["Our model.", "[Not a price.]", "Final list still to come."]}},
     YT_CTA,
 ]
 SRC = ["Base prices (Rs 2 crore for Boult, Pathirana, Chahar, Hasaranga) and the 1,220 registered players: the registered lists published on 25 Nov 2026 by KhelNow (https://khelnow.com/cricket/ipl-2027-auction-players-2-crore-price-202611) and MyKhel (https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-to-deepak-chahar-full-list-of-rs-2-crore-base-price-players-registered-460025.html). Not the official list: franchises submitted preferred names by 1 Dec and the final shortlist had not been published when this was made.",
