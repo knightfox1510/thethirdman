@@ -2,6 +2,141 @@
  "slug": "ipl_hope_2027",
  "claims": [
   {
+   "claim": "Hope 102* off 45, Ranchi 9 Oct 2026",
+   "value": true,
+   "sources": {
+    "sportmonks": true,
+    "aljazeera/outlook": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope 102* off 50, Hyderabad 14 Oct 2026",
+   "value": true,
+   "sources": {
+    "sportmonks": true,
+    "aljazeera/outlook": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope innings under ten, last 12 months (5 of 14)",
+   "value": "5/14",
+   "sources": {
+    "sportmonks": "5/14"
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope T20I strike rate spin, last 12 months",
+   "value": 192.2,
+   "sources": {
+    "sportmonks": 192.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope T20I strike rate pace, last 12 months",
+   "value": 142.3,
+   "sources": {
+    "sportmonks": 142.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hope T20I strike rate all, last 12 months",
+   "value": 162.6,
+   "sources": {
+    "sportmonks": 162.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell Oct 2026 T20Is v India: runs",
+   "value": 176,
+   "sources": {
+    "sportmonks": 176,
+    "web report": 176
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell Oct 2026 T20Is v India: strike rate",
+   "value": 174.3,
+   "sources": {
+    "sportmonks": 174.3,
+    "web report": 174.3
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell 89* off 52, Wellington",
+   "value": "89/52",
+   "sources": {
+    "sportmonks": "89/52",
+    "web report": "89/52"
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell fifties in last 12 months T20Is",
+   "value": 1,
+   "sources": {
+    "sportmonks": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell innings under ten, last 12 months",
+   "value": 3,
+   "sources": {
+    "sportmonks": 3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell T20I strike rate pace, last 12 months",
+   "value": 183.4,
+   "sources": {
+    "sportmonks": 183.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Mitchell T20I strike rate spin, last 12 months",
+   "value": 124.0,
+   "sources": {
+    "sportmonks": 124.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
    "claim": "Hope base price (cr)",
    "value": 2,
    "sources": {
@@ -333,7 +468,7 @@
   }
  ],
  "summary": {
-  "OK": 19,
-  "LABELLED": 12
+  "OK": 24,
+  "LABELLED": 20
  }
 }

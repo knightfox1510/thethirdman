@@ -52,7 +52,7 @@
   "Base prices (Rs 2 crore) and the final list: the official IPL auction list of 3 Dec 2026 (TATA_IPL_2027_Auction_List_3rd_December.pdf) and the IPL media advisory (https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced); also the registered lists of 25 Nov 2026 (KhelNow, MyKhel).",
   "Strike rate by phase (powerplay overs 1-6, middle 7-15, death 16-20) and against pace and spin, legal balls, super overs excluded, against the league in the same seasons: our own analysis of the Sportmonks ball-by-ball data (analysis/ipl2027_hope_mitchell.py). Career totals and averages: ESPNcricinfo Statsguru (captured 3 Dec 2026) and Wikipedia. Team gaps and purses: our needs model (analysis/ipl2027_needs.py), purses as of 17-18 Nov 2026.",
   "Team icons: official iplt20.com team assets, used to identify each franchise.",
-  "India series: ESPNcricinfo Statsguru, Outlook India, ESPN."
+  "India ODI series and T20I tour: ESPNcricinfo Statsguru, Outlook India, ESPN, press reports. Last-12-months T20I splits: Sportmonks ball-by-ball (analysis/recent_t20i.py)."
  ],
  "short": [
   {
@@ -99,24 +99,24 @@
    ]
   },
   {
-   "vo": "So why am I not sold? In T-twenty internationals, he averages twenty-seven point eight, with no hundred. In ODIs, fifty-six point seven.",
+   "vo": "His T-twenty record never matched it. Average twenty-seven point eight, no hundred. But in October he hit one hundred and seventy-six runs against India at one hundred and seventy-four point three, with eighty-nine not out in Wellington.",
    "scene": {
     "type": "photoplay",
     "kicker": "DARYL MITCHELL · 2 OF 6",
     "lines": [
      {
-      "t": "WHY I'M NOT"
+      "t": "THE T20"
      },
      {
-      "t": "SOLD YET",
+      "t": "QUESTION",
       "c": "gold"
      }
     ],
     "img": "data/licensed/cut/mitchell_nz.png",
-    "big": "27.8",
-    "big_sub": "T20I AVERAGE",
+    "big": "176",
+    "big_sub": "RUNS V INDIA · OCT 2026",
     "name": "Daryl Mitchell",
-    "info": "VS 56.7 IN ODIS",
+    "info": "STRIKE RATE 174 · CAREER AVG 27.8",
     "buyers": [],
     "sfx": [
      {
@@ -132,10 +132,43 @@
    }
   },
   {
-   "vo": "His IPL: fifteen games, three fifty-one runs, an average of twenty-seven. That grin is his first IPL fifty, चेन्नई against हैदराबाद.",
+   "vo": "Step back a year and it's boom and bust. One fifty in fifteen innings, and three of them under ten.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "DARYL MITCHELL · 3 OF 6",
+    "lines": [
+     {
+      "t": "BOOM,"
+     },
+     {
+      "t": "THEN BUST",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/mitchell_nz.png",
+    "big": "1 / 15",
+    "big_sub": "FIFTIES IN 15 INNINGS",
+    "name": "Daryl Mitchell",
+    "info": "LAST TWELVE MONTHS · T20I",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "His IPL is two years old now. Fifteen games, three fifty-one runs. That grin is his first fifty, चेन्नई against हैदराबाद.",
    "scene": {
     "type": "broll",
-    "kicker": "DARYL MITCHELL · 3 OF 6",
+    "kicker": "DARYL MITCHELL · 4 OF 6",
     "lines": [
      {
       "t": "HIS FIRST"
@@ -169,49 +202,16 @@
    }
   },
   {
-   "vo": "Pace is where it goes wrong. one hundred and twenty-five point two, against a league one hundred and forty-six point two.",
-   "scene": {
-    "type": "photoplay",
-    "kicker": "DARYL MITCHELL · 4 OF 6",
-    "lines": [
-     {
-      "t": "PACE IS"
-     },
-     {
-      "t": "THE ISSUE",
-      "c": "gold"
-     }
-    ],
-    "img": "data/licensed/cut/mitchell_nz.png",
-    "big": "125.2",
-    "big_sub": "STRIKE RATE VS PACE",
-    "name": "Daryl Mitchell",
-    "info": "LEAGUE 146.2",
-    "buyers": [],
-    "sfx": [
-     {
-      "kind": "whoosh",
-      "at": 0.02
-     },
-     {
-      "kind": "stamp",
-      "at": 0.3
-     }
-    ],
-    "scale": 1.0
-   }
-  },
-  {
-   "vo": "Spin is a different story. Those two fours are off शाहबाज़ अहमद. one hundred and forty-three point eight, against the league's one hundred and thirty-three point seven.",
+   "vo": "Back then he was a spin-hitter. one hundred and forty-three point eight against spin, and only one hundred and twenty-five point two against pace. In the last twelve months that has flipped: one hundred and eighty-three point four against pace, one hundred and twenty-four against spin.",
    "scene": {
     "type": "broll",
     "kicker": "DARYL MITCHELL · 5 OF 6",
     "lines": [
      {
-      "t": "SPIN IS A"
+      "t": "THE WEAKNESS"
      },
      {
-      "t": "DIFFERENT STORY",
+      "t": "SWITCHED",
       "c": "gold"
      }
     ],
@@ -221,10 +221,10 @@
     "w": 920,
     "h": 613,
     "tag": "CSK V SRH · CHENNAI · 2024",
-    "big": "143.8",
-    "big_sub": "STRIKE RATE VS SPIN",
+    "big": "183",
+    "big_sub": "STRIKE RATE VS PACE · NOW",
     "name": "Daryl Mitchell",
-    "info": "LEAGUE 133.7",
+    "info": "IPL 2022-24: PACE 125, SPIN 144",
     "buyers": [],
     "sfx": [
      {
@@ -239,7 +239,7 @@
    }
   },
   {
-   "vo": "कोलकाता's middle overs are the thinnest in our model, and they hold more than forty-one crore. A spin-hitter at two crore fits.",
+   "vo": "कोलकाता's middle overs are the thinnest in our model, and they hold more than forty-one crore. Either version of him fits there.",
    "scene": {
     "type": "photoplay",
     "kicker": "DARYL MITCHELL · 6 OF 6",
@@ -274,7 +274,7 @@
    }
   },
   {
-   "vo": "That's our read, from fifteen IPL games. Two crore for a man who struggles against pace in T-twenty: bargain, or trap?",
+   "vo": "So which Mitchell turns up? The IPL one is two years old, and the recent one blows hot and cold. Bargain at two crore, or trap?",
    "scene": {
     "type": "photoplay",
     "kicker": "THE ARGUMENT",
@@ -291,7 +291,7 @@
     "big": "₹2 CR",
     "big_sub": "BASE PRICE",
     "name": "Daryl Mitchell",
-    "info": "STRUGGLES AGAINST PACE IN T20",
+    "info": "WHICH MITCHELL TURNS UP?",
     "buyers": [],
     "sfx": [
      {
@@ -331,7 +331,7 @@
  "yt": {
   "short": {
    "title": "Daryl Mitchell: Does the India Form Work in T20? | IPL 2027 Auction Data Story Ep 22 #Shorts",
-   "description": "Daryl Mitchell at the IPL 2027 auction: 352 runs in the January ODI series against India, but a T-twenty average of 27.8 and 351 runs in 15 IPL games. Why he is a spin-hunter, and which team is thinnest in the middle overs. Our model: an opinion, not a price prediction.\n\nStrike rate is against the league in the same seasons (IPL 2022 and 2024). Small sample: 15 games, 267 balls. Base price Rs 2 crore (official final list, 3 December).\n\n#IPL2027 #IPLAuction #DarylMitchell #Shorts",
+   "description": "Daryl Mitchell at the IPL 2027 auction: 352 runs in the January ODI series against India, a T-twenty average of 27.8, 351 runs in 15 IPL games, and a T-twenty year of boom and bust: 176 runs against India in October, one fifty in 15 innings. How his pace and spin record has flipped since the IPL, and which team is thinnest in the middle overs. Our model: an opinion, not a price prediction.\n\nStrike rate is against the league in the same seasons (IPL 2022 and 2024). IPL sample: 15 games, 267 balls. Recent form: Mitchell's T-twenty international innings from 4 December 2025 to 3 December 2026 (15 innings, 232 balls; Sportmonks ball-by-ball). Base price Rs 2 crore (official final list, 3 December).\n\n#IPL2027 #IPLAuction #DarylMitchell #Shorts",
    "tags": [
     "Daryl Mitchell",
     "New Zealand",

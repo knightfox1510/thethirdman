@@ -56,7 +56,7 @@
  ],
  "short": [
   {
-   "vo": "Five hundred and thirty-nine runs on one tour of India, with four hundreds. Shai Hope is in the auction. Would you pay two crore for that?",
+   "vo": "Five hundred and thirty-nine runs on one tour of India, with four hundreds. Shai Hope is in the auction. Is two crore enough?",
    "scene": {
     "type": "broll",
     "kicker": "IPL 2027 AUCTION · SET 3",
@@ -99,24 +99,24 @@
    ]
   },
   {
-   "vo": "The one I keep replaying: one hundred and sixty-two not out in the third ODI, a record chase against India.",
+   "vo": "Two of them came in T-twenty internationals, five days apart. One hundred and two not out off forty-five balls in रांची, then one hundred and two not out off fifty in हैदराबाद.",
    "scene": {
     "type": "photoplay",
     "kicker": "SHAI HOPE · 2 OF 6",
     "lines": [
      {
-      "t": "THE KNOCK I"
+      "t": "TWO T20I"
      },
      {
-      "t": "KEEP REPLAYING",
+      "t": "HUNDREDS",
       "c": "gold"
      }
     ],
     "img": "data/licensed/cut/hope_wi.png",
-    "big": "162*",
-    "big_sub": "THIRD ODI",
+    "big": "102*",
+    "big_sub": "OFF 45 · OFF 50",
     "name": "Shai Hope",
-    "info": "WEST INDIES · KEEPER",
+    "info": "RANCHI · HYDERABAD · OCT 2026",
     "buyers": [],
     "sfx": [
      {
@@ -132,24 +132,24 @@
    }
   },
   {
-   "vo": "Go back further and it holds up. Twenty-one ODI hundreds, an average of fifty-one point five.",
+   "vo": "It hasn't always looked like that. A duck against England in February. Six, then nought, against Sri Lanka in June. Five of his last fourteen innings ended under ten.",
    "scene": {
     "type": "photoplay",
     "kicker": "SHAI HOPE · 3 OF 6",
     "lines": [
      {
-      "t": "IT GOES BACK"
+      "t": "PEAKS"
      },
      {
-      "t": "FURTHER",
+      "t": "AND SLUMPS",
       "c": "gold"
      }
     ],
     "img": "data/licensed/cut/hope_wi.png",
-    "big": "51.5",
-    "big_sub": "ODI AVERAGE",
+    "big": "5 / 14",
+    "big_sub": "INNINGS UNDER TEN",
     "name": "Shai Hope",
-    "info": "21 ODI HUNDREDS",
+    "info": "LAST TWELVE MONTHS · T20I",
     "buyers": [],
     "sfx": [
      {
@@ -165,49 +165,16 @@
    }
   },
   {
-   "vo": "The IPL is where I hesitate. Nine games for दिल्ली, twenty twenty-four. In the middle overs, he went at one hundred and eighty point eight. The league went at one hundred and forty point seven.",
+   "vo": "Over those twelve months he scores at one hundred and sixty-two point six. Against spin, one hundred and ninety-two point two. Against pace, one hundred and forty-two point three.",
    "scene": {
-    "type": "photoplay",
+    "type": "broll",
     "kicker": "SHAI HOPE · 4 OF 6",
     "lines": [
      {
-      "t": "NINE IPL GAMES."
+      "t": "SPIN IS"
      },
      {
-      "t": "ONE SEASON.",
-      "c": "gold"
-     }
-    ],
-    "img": "data/licensed/cut/hope_wi.png",
-    "big": "180.8",
-    "big_sub": "STRIKE RATE · MIDDLE",
-    "name": "Shai Hope",
-    "info": "DELHI · IPL 2024",
-    "buyers": [],
-    "sfx": [
-     {
-      "kind": "whoosh",
-      "at": 0.02
-     },
-     {
-      "kind": "stamp",
-      "at": 0.3
-     }
-    ],
-    "scale": 1.05
-   }
-  },
-  {
-   "vo": "With the new ball, it's one hundred and thirty against one hundred and forty-eight point six. So I'd use him in the middle overs and leave the opening to someone else.",
-   "scene": {
-    "type": "broll",
-    "kicker": "SHAI HOPE · 5 OF 6",
-    "lines": [
-     {
-      "t": "NEW BALL,"
-     },
-     {
-      "t": "DIFFERENT STORY",
+      "t": "WHERE HE FEASTS",
       "c": "gold"
      }
     ],
@@ -217,10 +184,10 @@
     "w": 700,
     "h": 778,
     "tag": "WEST INDIES V INDIA · T20I",
-    "big": "130.0",
-    "big_sub": "STRIKE RATE · PP",
+    "big": "192",
+    "big_sub": "STRIKE RATE VS SPIN",
     "name": "Shai Hope",
-    "info": "DELHI · IPL 2024",
+    "info": "VS PACE 142",
     "buyers": [],
     "sfx": [
      {
@@ -232,6 +199,39 @@
       "at": 0.3
      }
     ]
+   }
+  },
+  {
+   "vo": "दिल्ली saw the same thing in twenty twenty-four. In the middle overs he went at one hundred and eighty point eight, the league at one hundred and forty point seven. In the powerplay, one hundred and thirty against one hundred and forty-eight point six. Nine games, so a small sample.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHAI HOPE · 5 OF 6",
+    "lines": [
+     {
+      "t": "THE IPL"
+     },
+     {
+      "t": "AGREES",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/hope_wi.png",
+    "big": "181",
+    "big_sub": "STRIKE RATE · MIDDLE",
+    "name": "Shai Hope",
+    "info": "LEAGUE 141 · DELHI 2024",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05
    }
   },
   {
@@ -270,24 +270,24 @@
    }
   },
   {
-   "vo": "That's our read, and nine IPL games is a small sample. So what counts for more: one India tour, or nine games in दिल्ली colours?",
+   "vo": "He's coming off a peak, and he's had slumps before. Do you pay for the two hundreds, or the five innings under ten?",
    "scene": {
     "type": "photoplay",
     "kicker": "THE ARGUMENT",
     "lines": [
      {
-      "t": "WHICH COUNTS"
+      "t": "PEAK, OR"
      },
      {
-      "t": "MORE?",
+      "t": "SLUMP?",
       "c": "gold"
      }
     ],
     "img": "data/licensed/cut/hope_wi.png",
-    "big": "9",
-    "big_sub": "IPL GAMES",
+    "big": "₹2 CR",
+    "big_sub": "BASE PRICE",
     "name": "Shai Hope",
-    "info": "ONE INDIA TOUR OR NINE IPL GAMES",
+    "info": "TWO HUNDREDS OR FIVE SINGLE FIGURES",
     "buyers": [],
     "sfx": [
      {
@@ -327,7 +327,7 @@
  "yt": {
   "short": {
    "title": "Shai Hope: Could He Go Big at the IPL 2027 Auction? | Data Story Ep 21 #Shorts",
-   "description": "Shai Hope at the IPL 2027 auction: 539 runs and four hundreds on West Indies' India tour, 162 not out in a record chase, and what his nine IPL games for Delhi say. Matched to the team that needs a middle-overs bat. Our model: an opinion, not a price prediction.\n\nStrike rate is by phase against the league in IPL 2024. Small sample: nine games, 122 balls. Base price Rs 2 crore (official final list, 3 December).\n\n#IPL2027 #IPLAuction #ShaiHope #Shorts",
+   "description": "Shai Hope at the IPL 2027 auction: 539 runs and four hundreds on West Indies' India tour, two T20I hundreds in a week, a year of peaks and slumps, and what his nine IPL games for Delhi say. Matched to the team that needs a middle-overs bat. Our model: an opinion, not a price prediction.\n\nIPL strike rate by phase is against the league in IPL 2024 (small sample: nine games, 122 balls). Recent form: Hope's T-twenty international innings from 4 December 2025 to 3 December 2026 (14 innings, 318 balls; Sportmonks ball-by-ball). Base price Rs 2 crore (official final list, 3 December).\n\n#IPL2027 #IPLAuction #ShaiHope #Shorts",
    "tags": [
     "Shai Hope",
     "West Indies",

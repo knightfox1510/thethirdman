@@ -1,0 +1,621 @@
+{
+ "hope": {
+  "name": "Shai Hope",
+  "all": {
+   "inns": 31,
+   "runs": 1019,
+   "balls": 695,
+   "sr": 146.6,
+   "outs": 26,
+   "avg": 39.2,
+   "fifties": 9,
+   "hundreds": 3,
+   "ducks_u10": 11
+  },
+  "last12m": {
+   "inns": 14,
+   "runs": 517,
+   "balls": 318,
+   "sr": 162.6,
+   "outs": 11,
+   "avg": 47.0,
+   "fifties": 5,
+   "hundreds": 2,
+   "ducks_u10": 5
+  },
+  "last10": {
+   "inns": 10,
+   "runs": 404,
+   "balls": 239,
+   "sr": 169.0,
+   "outs": 8,
+   "avg": 50.5,
+   "fifties": 4,
+   "hundreds": 2,
+   "ducks_u10": 3
+  },
+  "since_oct2026": {
+   "inns": 4,
+   "runs": 261,
+   "balls": 137,
+   "sr": 190.5,
+   "outs": 2,
+   "avg": 130.5,
+   "fifties": 3,
+   "hundreds": 2,
+   "ducks_u10": 1
+  },
+  "innings": [
+   {
+    "date": "2026-01-29",
+    "fixture": 66046,
+    "bowl_team": "South Africa",
+    "runs": 4,
+    "balls": 7,
+    "sixes": 0,
+    "fours": 1,
+    "out": true
+   },
+   {
+    "date": "2026-01-31",
+    "fixture": 66047,
+    "bowl_team": "South Africa",
+    "runs": 48,
+    "balls": 25,
+    "sixes": 4,
+    "fours": 3,
+    "out": true
+   },
+   {
+    "date": "2026-02-11",
+    "fixture": 68523,
+    "bowl_team": "England",
+    "runs": 0,
+    "balls": 3,
+    "sixes": 0,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-02-15",
+    "fixture": 68533,
+    "bowl_team": "Nepal",
+    "runs": 61,
+    "balls": 44,
+    "sixes": 3,
+    "fours": 5,
+    "out": false
+   },
+   {
+    "date": "2026-02-19",
+    "fixture": 68544,
+    "bowl_team": "Italy",
+    "runs": 75,
+    "balls": 46,
+    "sixes": 4,
+    "fours": 6,
+    "out": true
+   },
+   {
+    "date": "2026-02-23",
+    "fixture": 68551,
+    "bowl_team": "Zimbabwe",
+    "runs": 14,
+    "balls": 12,
+    "sixes": 0,
+    "fours": 2,
+    "out": true
+   },
+   {
+    "date": "2026-02-26",
+    "fixture": 68554,
+    "bowl_team": "South Africa",
+    "runs": 16,
+    "balls": 6,
+    "sixes": 2,
+    "fours": 1,
+    "out": true
+   },
+   {
+    "date": "2026-03-01",
+    "fixture": 68559,
+    "bowl_team": "India",
+    "runs": 32,
+    "balls": 33,
+    "sixes": 1,
+    "fours": 3,
+    "out": true
+   },
+   {
+    "date": "2026-06-14",
+    "fixture": 69772,
+    "bowl_team": "Sri Lanka",
+    "runs": 6,
+    "balls": 4,
+    "sixes": 0,
+    "fours": 1,
+    "out": true
+   },
+   {
+    "date": "2026-06-15",
+    "fixture": 69773,
+    "bowl_team": "Sri Lanka",
+    "runs": 0,
+    "balls": 1,
+    "sixes": 0,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-10-06",
+    "fixture": 71009,
+    "bowl_team": "India",
+    "runs": 52,
+    "balls": 37,
+    "sixes": 2,
+    "fours": 6,
+    "out": true
+   },
+   {
+    "date": "2026-10-09",
+    "fixture": 71010,
+    "bowl_team": "India",
+    "runs": 102,
+    "balls": 45,
+    "sixes": 9,
+    "fours": 6,
+    "out": false
+   },
+   {
+    "date": "2026-10-11",
+    "fixture": 71011,
+    "bowl_team": "India",
+    "runs": 5,
+    "balls": 5,
+    "sixes": 0,
+    "fours": 1,
+    "out": true
+   },
+   {
+    "date": "2026-10-14",
+    "fixture": 71012,
+    "bowl_team": "India",
+    "runs": 102,
+    "balls": 50,
+    "sixes": 9,
+    "fours": 4,
+    "out": false
+   }
+  ],
+  "split12m": {
+   "all": [
+    318,
+    162.6
+   ],
+   "baseline_same_matches": [
+    3094,
+    159.2
+   ],
+   "powerplay": [
+    172,
+    143.6
+   ],
+   "middle": [
+    122,
+    173.0
+   ],
+   "death": [
+    24,
+    245.8
+   ],
+   "pace": [
+    189,
+    142.3
+   ],
+   "spin": [
+    129,
+    192.2
+   ],
+   "matches": 14
+  }
+ },
+ "mitchell": {
+  "name": "Daryl Mitchell",
+  "all": {
+   "inns": 24,
+   "runs": 573,
+   "balls": 363,
+   "sr": 157.9,
+   "outs": 17,
+   "avg": 33.7,
+   "fifties": 1,
+   "hundreds": 0,
+   "ducks_u10": 5
+  },
+  "last12m": {
+   "inns": 15,
+   "runs": 381,
+   "balls": 232,
+   "sr": 164.2,
+   "outs": 12,
+   "avg": 31.8,
+   "fifties": 1,
+   "hundreds": 0,
+   "ducks_u10": 3
+  },
+  "last10": {
+   "inns": 10,
+   "runs": 256,
+   "balls": 165,
+   "sr": 155.2,
+   "outs": 8,
+   "avg": 32.0,
+   "fifties": 1,
+   "hundreds": 0,
+   "ducks_u10": 3
+  },
+  "since_oct2026": {
+   "inns": 5,
+   "runs": 176,
+   "balls": 101,
+   "sr": 174.3,
+   "outs": 4,
+   "avg": 44.0,
+   "fifties": 1,
+   "hundreds": 0,
+   "ducks_u10": 1
+  },
+  "innings": [
+   {
+    "date": "2026-01-23",
+    "fixture": 66540,
+    "bowl_team": "India",
+    "runs": 18,
+    "balls": 11,
+    "sixes": 0,
+    "fours": 3,
+    "out": true
+   },
+   {
+    "date": "2026-01-25",
+    "fixture": 66541,
+    "bowl_team": "India",
+    "runs": 14,
+    "balls": 8,
+    "sixes": 1,
+    "fours": 1,
+    "out": true
+   },
+   {
+    "date": "2026-01-28",
+    "fixture": 66542,
+    "bowl_team": "India",
+    "runs": 39,
+    "balls": 18,
+    "sixes": 3,
+    "fours": 2,
+    "out": false
+   },
+   {
+    "date": "2026-01-31",
+    "fixture": 66543,
+    "bowl_team": "India",
+    "runs": 26,
+    "balls": 12,
+    "sixes": 2,
+    "fours": 2,
+    "out": true
+   },
+   {
+    "date": "2026-02-08",
+    "fixture": 68512,
+    "bowl_team": "Afghanistan",
+    "runs": 25,
+    "balls": 14,
+    "sixes": 1,
+    "fours": 1,
+    "out": false
+   },
+   {
+    "date": "2026-02-14",
+    "fixture": 68532,
+    "bowl_team": "South Africa",
+    "runs": 32,
+    "balls": 24,
+    "sixes": 1,
+    "fours": 2,
+    "out": true
+   },
+   {
+    "date": "2026-02-25",
+    "fixture": 68553,
+    "bowl_team": "Sri Lanka",
+    "runs": 3,
+    "balls": 7,
+    "sixes": 0,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-02-27",
+    "fixture": 68556,
+    "bowl_team": "England",
+    "runs": 3,
+    "balls": 8,
+    "sixes": 0,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-03-08",
+    "fixture": 68562,
+    "bowl_team": "India",
+    "runs": 17,
+    "balls": 11,
+    "sixes": 2,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-10-22",
+    "fixture": 71014,
+    "bowl_team": "India",
+    "runs": 28,
+    "balls": 19,
+    "sixes": 1,
+    "fours": 2,
+    "out": true
+   },
+   {
+    "date": "2026-10-24",
+    "fixture": 71015,
+    "bowl_team": "India",
+    "runs": 6,
+    "balls": 5,
+    "sixes": 0,
+    "fours": 1,
+    "out": true
+   },
+   {
+    "date": "2026-10-27",
+    "fixture": 71016,
+    "bowl_team": "India",
+    "runs": 89,
+    "balls": 52,
+    "sixes": 5,
+    "fours": 5,
+    "out": false
+   },
+   {
+    "date": "2026-10-30",
+    "fixture": 71017,
+    "bowl_team": "India",
+    "runs": 24,
+    "balls": 9,
+    "sixes": 2,
+    "fours": 2,
+    "out": true
+   },
+   {
+    "date": "2026-11-01",
+    "fixture": 71018,
+    "bowl_team": "India",
+    "runs": 29,
+    "balls": 16,
+    "sixes": 4,
+    "fours": 0,
+    "out": true
+   }
+  ],
+  "split12m": {
+   "all": [
+    232,
+    164.2
+   ],
+   "baseline_same_matches": [
+    3425,
+    161.9
+   ],
+   "powerplay": [
+    39,
+    192.3
+   ],
+   "middle": [
+    134,
+    154.5
+   ],
+   "death": [
+    59,
+    167.8
+   ],
+   "pace": [
+    157,
+    183.4
+   ],
+   "spin": [
+    75,
+    124.0
+   ],
+   "matches": 15
+  }
+ },
+ "jacobs": {
+  "name": "Bevon Jacobs",
+  "all": {
+   "inns": 13,
+   "runs": 257,
+   "balls": 190,
+   "sr": 135.3,
+   "outs": 10,
+   "avg": 25.7,
+   "fifties": 1,
+   "hundreds": 0,
+   "ducks_u10": 6
+  },
+  "last12m": {
+   "inns": 10,
+   "runs": 193,
+   "balls": 137,
+   "sr": 140.9,
+   "outs": 8,
+   "avg": 24.1,
+   "fifties": 1,
+   "hundreds": 0,
+   "ducks_u10": 5
+  },
+  "last10": {
+   "inns": 10,
+   "runs": 193,
+   "balls": 137,
+   "sr": 140.9,
+   "outs": 8,
+   "avg": 24.1,
+   "fifties": 1,
+   "hundreds": 0,
+   "ducks_u10": 5
+  },
+  "since_oct2026": {
+   "inns": 5,
+   "runs": 136,
+   "balls": 93,
+   "sr": 146.2,
+   "outs": 3,
+   "avg": 45.3,
+   "fifties": 1,
+   "hundreds": 0,
+   "ducks_u10": 2
+  },
+  "innings": [
+   {
+    "date": "2025-07-16",
+    "fixture": 65936,
+    "bowl_team": "South Africa",
+    "runs": 44,
+    "balls": 30,
+    "sixes": 3,
+    "fours": 1,
+    "out": false
+   },
+   {
+    "date": "2025-07-24",
+    "fixture": 65940,
+    "bowl_team": "Zimbabwe",
+    "runs": 0,
+    "balls": 2,
+    "sixes": 0,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2025-10-01",
+    "fixture": 67096,
+    "bowl_team": "Australia",
+    "runs": 20,
+    "balls": 21,
+    "sixes": 0,
+    "fours": 1,
+    "out": true
+   },
+   {
+    "date": "2026-01-31",
+    "fixture": 66543,
+    "bowl_team": "India",
+    "runs": 7,
+    "balls": 11,
+    "sixes": 0,
+    "fours": 1,
+    "out": true
+   },
+   {
+    "date": "2026-03-15",
+    "fixture": 67085,
+    "bowl_team": "South Africa",
+    "runs": 10,
+    "balls": 7,
+    "sixes": 1,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-03-22",
+    "fixture": 67088,
+    "bowl_team": "South Africa",
+    "runs": 3,
+    "balls": 5,
+    "sixes": 0,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-03-25",
+    "fixture": 67089,
+    "bowl_team": "South Africa",
+    "runs": 36,
+    "balls": 19,
+    "sixes": 3,
+    "fours": 2,
+    "out": true
+   },
+   {
+    "date": "2026-04-27",
+    "fixture": 69605,
+    "bowl_team": "Bangladesh",
+    "runs": 1,
+    "balls": 2,
+    "sixes": 0,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-10-22",
+    "fixture": 71014,
+    "bowl_team": "India",
+    "runs": 31,
+    "balls": 16,
+    "sixes": 3,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-10-24",
+    "fixture": 71015,
+    "bowl_team": "India",
+    "runs": 58,
+    "balls": 46,
+    "sixes": 1,
+    "fours": 5,
+    "out": true
+   },
+   {
+    "date": "2026-10-27",
+    "fixture": 71016,
+    "bowl_team": "India",
+    "runs": 39,
+    "balls": 23,
+    "sixes": 1,
+    "fours": 4,
+    "out": false
+   },
+   {
+    "date": "2026-10-30",
+    "fixture": 71017,
+    "bowl_team": "India",
+    "runs": 7,
+    "balls": 7,
+    "sixes": 0,
+    "fours": 0,
+    "out": true
+   },
+   {
+    "date": "2026-11-01",
+    "fixture": 71018,
+    "bowl_team": "India",
+    "runs": 1,
+    "balls": 1,
+    "sixes": 0,
+    "fours": 0,
+    "out": false
+   }
+  ]
+ }
+}
