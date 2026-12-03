@@ -328,5 +328,11 @@
   "kind": "short",
   "title": "bhogle_never_played",
   "format": "news"
+ },
+ "VPxcoO25sZ0": {
+  "slug": "ipl_big_bids_2027",
+  "kind": "short",
+  "title": "ipl_big_bids_2027",
+  "format": "datastories"
  }
 }
