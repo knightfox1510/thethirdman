@@ -1,0 +1,99 @@
+<!doctype html><meta charset="utf-8"><title>The Third Man host</title>
+<style>
+@font-face{font-family:Big;src:url('../fonts/BigShouldersBlack.ttf')}
+@font-face{font-family:Int;src:url('../fonts/Inter-Bold.otf')}
+*{box-sizing:border-box}body{margin:0;background:#0b1230;color:#f5efe0;font-family:Int,sans-serif;padding:30px 34px;width:1500px}
+h1{font:900 54px Big;margin:0;letter-spacing:1px}h1 span{color:#ffd400}
+.sub{font-size:15px;color:#aab3d6;margin:6px 0 20px;max-width:1100px;line-height:1.45}
+h2{font:900 26px Big;letter-spacing:1px;color:#ffd400;margin:26px 0 10px}
+.row{display:flex;gap:14px}.ex{flex:1;background:radial-gradient(circle at 50% 35%,#27305f,#11173a);border-radius:16px;padding:6px 6px 10px;text-align:center}
+.ex svg{width:100%;display:block}.ex b{font:900 22px Big;letter-spacing:1px}.ex i{display:block;font:12px Int;color:#aab3d6;font-style:normal}
+.vis{display:flex;gap:10px}.vis div{flex:1;background:#11173a;border-radius:12px;text-align:center;padding:4px 0 8px;font-size:12px;color:#aab3d6}.vis svg{width:100%}
+.th{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:linear-gradient(120deg,#0b1230,#1a2150 55%,#a8182a 125%)}
+.th .t{position:absolute;inset:0;transform:rotate(-3deg) scale(1.06)}
+.big{position:absolute;font:900 58px/.9 Big;text-shadow:0 5px 0 rgba(0,0,0,.4)}.big b{color:#ffd400;font-weight:900}
+.st{position:absolute;font:900 28px Big;background:#ffd400;color:#0b1230;padding:0 18px;border-radius:8px;transform:rotate(-6deg)}
+.reel{position:relative;width:100%;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:linear-gradient(170deg,#0b1230,#1d2760 60%,#7d1627)}
+.grid{display:grid;grid-template-columns:1fr 1fr 360px;gap:16px;align-items:start}
+.note{font-size:13px;line-height:1.5;color:#aab3d6;margin-top:8px}
+</style>
+<h1>MEET <span>"THIRD"</span></h1>
+<div class="sub">One recurring host for the whole channel: a hand-drawn man in a fedora and a turned-up coat, lit like the film noir the channel is named after. Illustrated, nobody real, but a real face: eyebrows, eyelids, stubble, a smirk that does the work the voice-over can't. Every expression is a parameter set, so he can react to a number on screen, blink, and talk in sync with the narration.</div>
+<div class="row" id="ex"></div>
+<h2>MOUTH SHAPES FOR LIP-SYNC (driven from the ElevenLabs audio envelope)</h2>
+<div class="vis" id="vis"></div>
+<h2>HOW HE WORKS ON SCREEN</h2>
+<div class="grid"><div class="th" id="t1"></div><div class="th" id="t2"></div><div id="rl"></div></div>
+<script>
+const NAVY='#0b1230',RED='#d6283a',CREAM='#f5efe0',YEL='#ffd400';
+// expression params. brows: [x1,y1,qx,qy,x2,y2] for left and right (right in absolute coords)
+const E={
+smirk:{open:.85,look:[2,1],bl:[134,176,160,168,184,172],br:[216,166,240,150,266,158],mouth:'smirk',cheek:1,lid:.0},
+shock:{open:1.45,look:[0,0],bl:[134,162,160,150,184,158],br:[216,158,240,150,266,162],mouth:'shock',cheek:0,lid:0,iris:.7},
+think:{open:.8,look:[-7,-5],bl:[134,172,160,172,184,182],br:[216,174,240,160,266,158],mouth:'think',cheek:0,lid:.0},
+bust:{open:.55,look:[0,2],bl:[134,168,160,172,184,184],br:[216,184,240,172,266,168],mouth:'flat',cheek:0,lid:.18},
+laugh:{open:.35,look:[0,1],bl:[134,170,160,160,184,168],br:[216,168,240,160,266,170],mouth:'laugh',cheek:1,lid:0}};
+const MOUTH={
+smirk:`<path d="M166 286 Q198 296 228 280 Q238 276 242 268" stroke="#5a2a22" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M170 284 Q198 300 226 284" stroke="#c97b6a" stroke-width="3" fill="none" opacity=".7"/><path d="M243 266 q6 6 2 14" stroke="#7a4332" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+shock:`<path d="M176 278 Q200 270 224 278 Q226 312 200 316 Q174 312 176 278Z" fill="#2a0e12"/><path d="M180 279 Q200 274 220 279 L219 288 Q200 284 181 288Z" fill="#f4eee4"/><path d="M186 306 Q200 298 214 306 Q200 314 186 306Z" fill="#b84a52"/>`,
+think:`<path d="M176 290 Q196 286 218 292" stroke="#5a2a22" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M218 292 q8 -2 12 -8" stroke="#5a2a22" stroke-width="4" fill="none" stroke-linecap="round"/>`,
+flat:`<path d="M170 292 Q200 286 232 296" stroke="#5a2a22" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M232 296 q6 2 8 8" stroke="#5a2a22" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+laugh:`<path d="M166 276 Q200 266 234 276 Q232 318 200 322 Q168 318 166 276Z" fill="#2a0e12"/><path d="M168 277 Q200 268 232 277 L231 291 Q200 284 169 291Z" fill="#f4eee4"/><path d="M180 312 Q200 300 220 312 Q200 322 180 312Z" fill="#b84a52"/>`};
+// viseme mouths
+const VIS={closed:'flat',A:'shock',O:`<ellipse cx="200" cy="294" rx="13" ry="16" fill="#2a0e12"/><ellipse cx="200" cy="294" rx="13" ry="16" fill="none" stroke="#a65a4c" stroke-width="5"/>`,E:`<path d="M172 288 Q200 282 228 288 Q200 306 172 288Z" fill="#2a0e12"/><path d="M175 288 Q200 283 225 288 L224 292 Q200 288 176 292Z" fill="#f4eee4"/>`};
+let uid=0;
+function third(name,o={}){const p=E[name]||E.smirk;const id='u'+(uid++);const mouth=o.mouth||MOUTH[p.mouth];
+const eye=(cx,side)=>{const h=13*p.open,lx=p.look[0],ly=p.look[1],ir=(p.iris||1)*9.5;
+return `<g><clipPath id="${id}e${side}"><path d="M${cx-22} 205 Q${cx} ${205-h*1.9} ${cx+22} 205 Q${cx} ${205+h*1.5} ${cx-22} 205Z"/></clipPath>
+<path d="M${cx-22} 205 Q${cx} ${205-h*1.9} ${cx+22} 205 Q${cx} ${205+h*1.5} ${cx-22} 205Z" fill="#f4efe6"/>
+<g clip-path="url(#${id}e${side})"><circle cx="${cx+lx}" cy="${205+ly}" r="${ir}" fill="#4a3320"/><circle cx="${cx+lx}" cy="${205+ly}" r="${ir*.62}" fill="#120c08"/><circle cx="${cx+lx+3}" cy="${205+ly-3}" r="2.6" fill="#fff"/>
+<rect x="${cx-24}" y="${205-h*2}" width="48" height="${h*2*(.5+p.lid*2)}" fill="#c38a62" opacity="${p.lid?1:0}"/></g>
+<path d="M${cx-23} 205 Q${cx} ${205-h*1.95} ${cx+23} 205" stroke="#1a100c" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<path d="M${cx-18} 208 Q${cx} ${205+h*1.4} ${cx+18} 208" stroke="#8a5a3c" stroke-width="1.6" fill="none" opacity=".6"/></g>`};
+const brow=b=>`<path d="M${b[0]} ${b[1]} Q${b[2]} ${b[3]} ${b[4]} ${b[5]}" stroke="#1a100c" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+return `<svg viewBox="40 60 320 440" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="${id}sh" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".42" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#1a0d1c" stop-opacity=".55"/><stop offset="1" stop-color="#1a0d1c" stop-opacity=".72"/></linearGradient>
+<linearGradient id="${id}br" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05060f" stop-opacity=".8"/><stop offset="1" stop-color="#05060f" stop-opacity="0"/></linearGradient>
+<pattern id="${id}st" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".9" fill="#2a1a14"/><circle cx="4.5" cy="4.5" r=".9" fill="#2a1a14"/></pattern>
+<clipPath id="${id}face"><path d="M132 168 Q128 262 172 316 Q200 338 228 316 Q272 262 268 168 Z"/></clipPath></defs>
+<!-- coat -->
+<path d="M30 500 Q36 372 128 342 L272 342 Q364 372 370 500Z" fill="#222a40"/><path d="M30 500 Q36 372 128 342 L150 342 Q80 380 78 500Z" fill="#2c3652"/>
+<path d="M170 338 L230 338 L200 440Z" fill="${CREAM}"/><path d="M200 346 l-14 14 14 8 14 -8z" fill="${RED}"/><path d="M200 366 l-12 70 12 14 12 -14z" fill="${RED}"/><path d="M200 366 l12 70 -12 14z" fill="#a51c2c"/>
+<!-- neck -->
+<path d="M168 300 L168 344 Q200 362 232 344 L232 300Z" fill="#c38a62"/><path d="M168 300 L168 344 Q200 362 232 344 L232 300 Q200 330 168 300Z" fill="#1a0d1c" opacity=".4"/>
+<!-- collar flaps -->
+<path d="M114 346 Q120 308 158 292 L196 352 Q160 372 114 346Z" fill="#1b2236"/><path d="M286 346 Q280 308 242 292 L204 352 Q240 372 286 346Z" fill="#171d30"/>
+<path d="M158 292 L196 352" stroke="#4a557c" stroke-width="2.5"/><path d="M242 292 L204 352" stroke="#3a4468" stroke-width="2.5"/>
+<!-- ears -->
+<ellipse cx="130" cy="228" rx="9" ry="20" fill="#c38a62"/><ellipse cx="270" cy="228" rx="9" ry="20" fill="#b07751"/><path d="M129 218 q-4 10 0 20" stroke="#8a5a3c" stroke-width="3" fill="none"/>
+<!-- face -->
+<path d="M132 168 Q128 262 172 316 Q200 338 228 316 Q272 262 268 168 Z" fill="#dba67b"/>
+<g clip-path="url(#${id}face)"><rect x="120" y="250" width="160" height="100" fill="url(#${id}st)" opacity=".85"/><rect x="120" y="150" width="160" height="200" fill="url(#${id}sh)"/>
+<path d="M130 190 Q131 172 146 178 L146 214 Q138 224 131 238Z" fill="#1a100c"/><path d="M270 190 Q269 172 254 178 L254 214 Q262 224 269 238Z" fill="#12090a"/>
+<ellipse cx="148" cy="262" rx="${p.cheek?16:0}" ry="10" fill="#e0836c" opacity=".35"/></g>
+<!-- rim light -->
+<path d="M268 190 Q276 262 232 318" stroke="${YEL}" stroke-width="3.5" fill="none" opacity=".7" stroke-linecap="round"/>
+<!-- nose -->
+<path d="M200 210 Q196 250 182 262 Q200 274 220 262 Q208 250 208 212Z" fill="#c68b63"/><path d="M204 214 Q214 250 220 262 Q204 274 198 266Z" fill="#1a0d1c" opacity=".35"/><path d="M186 262 Q200 272 216 262" stroke="#7a4a32" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- eyes + brows -->
+${eye(168,'L')}${eye(232,'R')}${brow(p.bl)}${brow(p.br)}
+${p.cheek?'<path d="M148 252 Q154 276 170 290" stroke="#8a5a3c" stroke-width="2.5" fill="none" opacity=".6"/><path d="M252 252 Q246 274 240 284" stroke="#8a5a3c" stroke-width="2.5" fill="none" opacity=".5"/>':''}
+${mouth}
+<path d="M176 306 Q200 320 224 306" stroke="#8a5a3c" stroke-width="2" fill="none" opacity=".35"/>
+<!-- hat -->
+<rect x="60" y="165" width="280" height="40" fill="url(#${id}br)" clip-path="url(#${id}face)" opacity="0"/>
+<path d="M132 176 L268 176 L268 206 Q200 200 132 206Z" fill="url(#${id}br)" clip-path="url(#${id}face)"/>
+<path d="M126 168 Q118 96 168 84 Q200 78 232 84 Q282 96 274 168Z" fill="#171c3a"/><path d="M168 84 Q200 112 232 84" stroke="#0b0f26" stroke-width="7" fill="none"/>
+<path d="M232 84 Q282 96 274 168 L250 166 Q252 108 232 84Z" fill="#0b0f26" opacity=".6"/>
+<path d="M124 140 Q200 156 276 140 L276 160 Q200 176 124 160Z" fill="${RED}"/><path d="M124 140 Q200 156 276 140" stroke="#ff6b78" stroke-width="2" fill="none" opacity=".6"/>
+<path d="M62 168 Q200 132 338 160 Q352 172 330 180 Q200 206 76 184 Q50 178 62 168Z" fill="#0f1330"/><path d="M62 168 Q200 132 338 160" stroke="#3a4468" stroke-width="2.5" fill="none"/>
+<path d="M76 184 Q200 206 330 180" stroke="#05060f" stroke-width="3" fill="none" opacity=".5"/>
+</svg>`}
+const ex=document.getElementById('ex');
+[['smirk','THE SMIRK','default: states the claim'],['shock','THE SHOCK','a number nobody expected'],['think','THE THINK','before the check'],['bust','BUSTED','the claim fails'],['laugh','THE LAUGH','the punchline']].forEach(([k,n,d])=>ex.insertAdjacentHTML('beforeend',`<div class="ex">${third(k)}<b>${n}</b><i>${d}</i></div>`));
+const vis=document.getElementById('vis');
+[['closed','closed (m, b, p)'],['A','open (a, ah)'],['O','round (o, u)'],['E','wide (e, s, t)']].forEach(([k,d])=>{const m=VIS[k];vis.insertAdjacentHTML('beforeend',`<div>${third('smirk',{mouth:MOUTH[m]||m})}${d}</div>`)});
+document.getElementById('t1').innerHTML=`<div class="t"><div class="big" style="left:4%;top:8%">GAMBHIR<br>SAID IT.<br><b>WE CHECKED.</b></div><div style="position:absolute;right:-2%;bottom:-6%;width:44%">${third('smirk')}</div><div class="st" style="left:6%;top:72%">TRUE? HALF?</div></div>`;
+document.getElementById('t2').innerHTML=`<div class="t"><div class="big" style="left:28%;top:8%">₹<b>2 CR</b><br>FOR BOULT?</div><img src="../data/licensed/cut/boult_mi.png" style="position:absolute;right:-6%;bottom:-3%;height:104%"><div style="position:absolute;left:-4%;bottom:-8%;width:34%">${third('shock')}</div><div class="st" style="left:30%;top:66%">BUY OR PASS</div></div>`;
+document.getElementById('rl').innerHTML=`<div class="reel"><div style="position:absolute;left:6%;right:6%;top:6%;font:900 46px/.9 Big;text-align:center">THE <span style="color:#ffd400">DEATH-OVERS</span><br>TEST</div><img src="../data/licensed/cut/hetmyer_wi.png" style="position:absolute;left:10%;top:18%;width:80%"><div style="position:absolute;left:8%;top:62%;font:900 26px Big;background:#ffd400;color:#0b1230;padding:0 14px;border-radius:6px;transform:rotate(-5deg)">138.7 vs 170.8</div><div style="position:absolute;right:-6%;bottom:-3%;width:50%">${third('think')}</div><div style="position:absolute;left:6%;bottom:6%;width:48%;background:#fff;color:#0b1230;border-radius:14px 14px 14px 2px;padding:10px 12px;font-size:14px;line-height:1.3">"I'd be nervous about Hetmyer."</div></div><div class="note">Reel: Third sits in the corner, reacts to the stat and "says" the opinion line in a speech bubble. His mouth moves with the audio.</div>`;
+</script>
