@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-04",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "India's selectors (chair Pragyan Ojha) meet Friday 4 Dec in Mumbai to pick the ODI and T20I squads for Sri Lanka; ODI squad assembles in Visakhapatnam on 9 Dec",
+   "url": "https://www.dtnext.in/news/sports/siraj-in-focus-as-selectors-meet-to-pick-squad-for-sri-lanka-series",
+   "note": "Squad-day Short as soon as it is out; Siraj's future, Bumrah rest and Rohit (30 runs in 4 innings in NZ) / Kohli (86 in 4) are the talking points"
+  },
+  {
+   "title": "Sri Lanka name two 15-man squads for India; Kusal Mendis captains both; Asia Cup Rising Stars winners Pavan Rathnayake, Sineth Jayawardena, Vijayakanth Viyaskanth and Janith Liyanage called up",
+   "url": "https://thesportstak.com/cricket/story/sri-lanka-announce-odi-t20i-squads-for-series-against-india-with-fresh-faces-from-asia-cup-rising-stars-abste-3565977-2026-12-03",
+   "note": "Corrects our earlier note (Asalanka): Kusal Mendis leads both formats. New faces give a 'who are these players' preview angle"
+  },
+  {
+   "title": "Mayank Yadav ruled out of the Sri Lanka series with a fresh injury; Hardik Pandya not cleared for the ODIs, a conditional T20I option; Nitish Kumar Reddy likely to miss the ODIs for the Vijay Hazare Trophy",
+   "url": "https://particle.news/story/sri-lanka-name-separate-odi-and-t20i-squads-as-india-faces-selection-and-fitness-questions",
+   "note": "Fitness story feeds the with/without Hardik myth and the pace-bowling depth angle"
+  },
+  {
+   "title": "Selection context: Gurnoor Brar has 9 wickets in 4 ODIs (best 4/30); Auqib Nabi 5 in 5; Siraj played only one ODI in New Zealand; Border-Gavaskar Trophy is a little over a month away",
+   "url": "https://www.dtnext.in/news/sports/siraj-in-focus-as-selectors-meet-to-pick-squad-for-sri-lanka-series",
+   "note": "Numbers to verify against Cricinfo before use; Brar is a Rising Star candidate"
+  },
+  {
+   "title": "Priyansh Arya tipped for a first T20I call-up after a 181 in domestic cricket (News18 via Matrix News)",
+   "url": "https://web.matrixnews.in/news/r5vsatbdrar6o/india-selectors-set-to-name-squads-for-sri-lanka-series",
+   "note": "Breakout watch: Rising Star if he is picked"
+  },
+  {
+   "title": "IPL 2027 auction: 1,220 registered (939 Indian, 281 overseas) for 66 slots (25 overseas); preferred lists were due 1 Dec; final list expected 4 Dec; auction 16 Dec, Goa",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-14-capped-indian-players-ishant-sharma-nitish-rana-among-7-indians-in-uncapped-c-460033.html",
+   "note": "Final shortlist not published at research time; build the shortlist Short when it is"
+  },
+  {
+   "title": "India v Sri Lanka schedule confirmed with grounds: ODIs Vizag (ACA-VDCA) 13 Dec, Chinnaswamy 16 Dec, Narendra Modi Stadium 19 Dec (2 pm IST); T20Is Rajkot 22, Cuttack (Barabati) 24, Pune (MCA) 27 Dec (7 pm IST)",
+   "url": "https://khelnow.com/cricket/ind-vs-sl-when-will-india-pick-squads-202612",
+   "note": "Venue-specific previews for each ODI (dew, chasing records)"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India Squad for Sri Lanka ODIs: Who's In, Who's Out | India vs Sri Lanka #Shorts",
+   "format": "news",
+   "why": "Squad named today (4 Dec): open on the one surprise in or out, then the numbers behind it (Siraj, Bumrah, Brar). Replaces yesterday's placeholder now the meeting date is firm.",
+   "timing": "Within hours of the BCCI announcement (today or tomorrow)",
+   "data": "BCCI release; Cricinfo player pages for ODI figures since 2024",
+   "priority": "High"
+  },
+  {
+   "title": "Mohammed Siraj in ODIs: Has He Lost the New Ball? | Stat Check",
+   "format": "statcheck",
+   "why": "Siraj's future is the selection headline (one ODI in NZ). Powerplay wickets and economy since the 2023 World Cup vs Arshdeep, Brar and Harshit Rana answer it with data.",
+   "timing": "Squad day or the day after, before the 13 Dec ODI",
+   "data": "Match capture (Cricinfo/Cricbuzz) for ODIs; Cricinfo Statsguru for totals; verify.py two-source rule",
+   "priority": "High"
+  },
+  {
+   "title": "Hardik Pandya: India Can't Win ODIs Without Him? | Myth or Data",
+   "format": "myth",
+   "why": "Hardik is not cleared for the ODIs; test the claim with India's ODI results and balance (sixth-bowler overs) with and without him since 2023.",
+   "timing": "This week, while his fitness is in the news",
+   "data": "Cricinfo ODI scorecards (match capture); result splits checked against Cricinfo records",
+   "priority": "High"
+  },
+  {
+   "title": "Sri Lanka's New Faces: The Rising Stars Champions Coming for India | Data Story #Shorts",
+   "format": "datastories",
+   "why": "Four Asia Cup Rising Stars winners (Rathnayake, Jayawardena, Viyaskanth, Liyanage) are in the squads under Kusal Mendis; most Indian fans have never seen them. Who they are, in numbers.",
+   "timing": "9-12 Dec, before the 1st ODI",
+   "data": "Cricinfo player pages and the Rising Stars 2026 scorecards; label any single-source figure 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st ODI Preview | Batting Second Under the Vizag Lights",
+   "format": "tactics",
+   "why": "Day-night at the ACA-VDCA: how often the chasing side has won there, and what dew does to Sri Lanka's spin (Hasaranga, Theekshana, Wellalage). Venue-specific, unlike yesterday's series-wide preview.",
+   "timing": "Post 11-12 Dec",
+   "data": "Cricinfo ground records for Visakhapatnam ODIs; match capture for ball-by-ball; Cricsheet ODIs (men's only) for the spin baseline, labelled 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "Gurnoor Brar: Nine Wickets in Four ODIs | Rising Star",
+   "format": "rising",
+   "why": "Debuted in the NZ series and made his Test debut at Hagley; 9 wickets at best 4/30 in his first four ODIs. A trading-card front/back with verified numbers.",
+   "timing": "After the squad, if he is picked (likely)",
+   "data": "Cricinfo player page + ICC scorecards (two sources)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Why ODIs Use Two New Balls, and What Changes After Over 34 | Did You Know",
+   "format": "didyouknow",
+   "why": "Timely before an ODI series: explain the two-new-ball rule, why it was brought in, and the ICC playing-condition change that picks one ball for the last overs; drawn plate with the switch point.",
+   "timing": "Before 13 Dec",
+   "data": "ICC Men's ODI Playing Conditions (clause number from the current version) + MCC Laws; check the 2026 edition",
+   "priority": "Medium"
+  },
+  {
+   "title": "What If It Hadn't Rained at Hagley? India Needed 268 in a Day | What If",
+   "format": "whatif",
+   "why": "India were 150/1 chasing 418 when rain ended the 2nd Test. Use fourth-innings chase history to put a probability on the chase India never got to finish.",
+   "timing": "This week (series still fresh; quiet days before the ODIs)",
+   "data": "Cricinfo records for successful 4th-innings chases and Hagley Oval Tests; Cricsheet men's Tests only (gender filter) for a 268-in-a-day baseline, 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "Rohit and Kohli Keep Their Places? XI Stability Under Gill's ODI Captaincy | The Lab",
+   "format": "lab",
+   "why": "Rohit made 30 in 4 innings and Kohli 86 in 4 matches in NZ. Instead of repeating yesterday's Stat Check, measure how settled India's ODI XI is under Gill compared with past cycles.",
+   "timing": "After the squad is named",
+   "data": "python3 -m dataops.measures team India (XI stability) on captured ODIs; totals from Cricinfo",
+   "priority": "Low"
+  },
+  {
+   "title": "Kusal Mendis vs India in ODIs: Captain's Record in Context | Flip",
+   "format": "flip",
+   "why": "Sri Lanka's new two-format captain against India: his ODI average and strike rate vs India set against his overall numbers, as a benchmark flip.",
+   "timing": "Before 13 Dec",
+   "data": "Cricinfo Statsguru filtered by opposition + ICC profile (two sources)",
+   "priority": "Low"
+  },
+  {
+   "title": "IPL 2027 Auction Final List: The Shortlist in Numbers | Stat Check #Shorts",
+   "format": "statcheck",
+   "why": "Final list was due 4 Dec: how 1,220 names shrank, how many chase 66 slots (25 overseas), and the base-price tiers.",
+   "timing": "The day the final list is published",
+   "data": "BCCI/IPL official release; cross-check with Cricinfo report",
+   "priority": "Medium"
+  },
+  {
+   "title": "Priyansh Arya: From 181 to an India Call-Up? | Rising Star #Shorts",
+   "format": "rising",
+   "why": "Tipped for a first T20I call-up; only make it if he is named, with his domestic and IPL numbers.",
+   "timing": "Only if picked in the T20I squad",
+   "data": "Sportmonks IPL ball-by-ball (Arya's IPL 2025-26) + Cricinfo domestic scorecards",
+   "priority": "Low"
+  }
+ ]
+}
