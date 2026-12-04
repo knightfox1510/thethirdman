@@ -137,7 +137,8 @@
   "fieldmap",
   "stumps",
   "flip",
-  "kinetic"
+  "kinetic",
+  "fieldmap"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -277,6 +278,7 @@
   "ipl_hope_2027": "fieldmap",
   "ipl_hope_2027_sb": "stumps",
   "ipl_mitchell_2027_sb": "flip",
-  "ipl_hope_2027__igshort": "kinetic"
+  "ipl_hope_2027__igshort": "kinetic",
+  "ipl_shashank_2027_sb": "fieldmap"
  }
 }

@@ -1,0 +1,329 @@
+{
+ "slug": "ipl_shashank_2027",
+ "claims": [
+  {
+   "claim": "Shashank base price (Rs lakh)",
+   "value": 20,
+   "sources": {
+    "espncricinfo": 20,
+    "statesman": 20
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Punjab were the only bidder",
+   "value": true,
+   "sources": {
+    "wisden": true,
+    "espncricinfo": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "owners said at the table they had confused him with another player; the hammer had come down",
+   "value": true,
+   "sources": {
+    "wisden": true,
+    "indiatvnews": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "the auctioneer (Mallika Sagar) said the hammer had come down; rules bar a reversal",
+   "value": true,
+   "sources": {
+    "wisden": true,
+    "espncricinfo": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Punjab said next day he was on their target list",
+   "value": true,
+   "sources": {
+    "espncricinfo": true,
+    "wisden": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Preity Zinta's post after the Gujarat match: he took the comments and jokes and never became a victim",
+   "value": true,
+   "sources": {
+    "instagram post (owner capture)": true
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "retained at Rs 5.5 crore for IPL 2025",
+   "value": 5.5,
+   "sources": {
+    "espn": 5.5,
+    "outlook": 5.5
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "retained again before the IPL 2027 auction",
+   "value": true,
+   "sources": {
+    "tribune": true,
+    "mykhel": true
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "68* off 28, Kolkata chase of 262 (26 Apr 2024)",
+   "value": "68/28",
+   "sources": {
+    "sportmonks": "68/28",
+    "iplt20 match report": "68/28"
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "61* off 29 v Gujarat, 4 Apr 2024 (Punjab chasing 200, won with a ball to spare)",
+   "value": "61/29",
+   "sources": {
+    "sportmonks": "61/29",
+    "owner clip scoreboard (50* off 25 then 57 off 27 at the finish)": "61/29"
+   },
+   "scope": "archive",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 final: 61* off 30, Punjab 184 v 190, lost by six",
+   "value": "61/30/6",
+   "sources": {
+    "sportmonks": "61/30/6",
+    "press (clip title: 'Shashank Singh 61 vs RCB in final')": "61/30/6"
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 final entry_over",
+   "value": 13,
+   "sources": {
+    "sportmonks": 13
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 final entry_score",
+   "value": 98,
+   "sources": {
+    "sportmonks": 98
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 final entry_wkts",
+   "value": 4,
+   "sources": {
+    "sportmonks": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 final needed_before_last12",
+   "value": 42,
+   "sources": {
+    "sportmonks": 42
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 final last12_runs",
+   "value": 35,
+   "sources": {
+    "sportmonks": 35
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 final needed_before_last_over",
+   "value": 29,
+   "sources": {
+    "sportmonks": 29
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 final last_over_runs",
+   "value": 22,
+   "sources": {
+    "sportmonks": 22
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "IPL 2024-26: median entry over",
+   "value": 13.0,
+   "sources": {
+    "sportmonks": 13.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "IPL 2024-26: median wickets down at entry",
+   "value": 4.0,
+   "sources": {
+    "sportmonks": 4.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "IPL 2024-26: median score at entry",
+   "value": 111.0,
+   "sources": {
+    "sportmonks": 111.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "IPL 2024-26: median balls faced",
+   "value": 10.0,
+   "sources": {
+    "sportmonks": 10.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "IPL 2024-26: innings under ten",
+   "value": 14,
+   "sources": {
+    "sportmonks": 14
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "IPL 2024-26 strike rate in the last five overs",
+   "value": 202.2,
+   "sources": {
+    "sportmonks": 202.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league strike rate in the last five overs, same seasons",
+   "value": 171.8,
+   "sources": {
+    "sportmonks": 171.8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "rank by last-five-overs strike rate among regulars (150+ balls)",
+   "value": "4 of 22",
+   "sources": {
+    "sportmonks": "4 of 22"
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 strike rate",
+   "value": 153.5,
+   "sources": {
+    "sportmonks": 153.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2025 league strike rate",
+   "value": 152.7,
+   "sources": {
+    "sportmonks": 152.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2026 strike rate",
+   "value": 188.6,
+   "sources": {
+    "sportmonks": 188.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "2026 league strike rate",
+   "value": 156.4,
+   "sources": {
+    "sportmonks": 156.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "IPL 2024-26 innings",
+   "value": 37,
+   "sources": {
+    "sportmonks": 37
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 10,
+  "LABELLED": 21
+ }
+}

@@ -1,0 +1,425 @@
+{
+ "slug": "ipl_shashank_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "SHASHANK SINGH",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep23_Shashank_Singh_Wrong_Man_or_Bargain_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "SHASHANK SINGH:"
+   },
+   {
+    "t": "WRONG MAN?",
+    "c": "gold"
+   }
+  ],
+  "hero": "₹20L",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "SHASHANK SINGH:"
+   },
+   {
+    "t": "WRONG MAN?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "₹20L"
+ },
+ "sources": [
+  "The auction story (20 Dec 2023): reports by Wisden, ESPNcricinfo, India TV and The Statesman; Punjab Kings' statement of 20 December 2023 (the franchise said he was always on its target list). Preity Zinta's Instagram post after the Gujarat match (4 April 2024). Retentions before IPL 2025 and IPL 2027: ESPN, Outlook India, The Tribune, MyKhel.",
+  "Role and strike-rate figures (IPL 2024, 2025, 2026; entry over, last five overs, innings under ten, the final's last 12 balls): our own analysis of the Sportmonks ball-by-ball data (analysis/ipl_shashank.py), legal balls, super overs excluded. These figures rest on that one data set and are sample figures: league comparisons are against all batters in the same seasons; 'regulars' are batters with 150 or more last-five-overs balls in 2024-26 (22 batters).",
+  "68 not out off 28 at Kolkata (26 April 2024): IPL match report and the ball data. The Gujarat chase (61 not out off 29, 4 April 2024) and the 2025 final (61 not out off 30, lost by six runs): ball data and press; match clips and auction photos supplied by the channel owner."
+ ],
+ "short": [
+  {
+   "vo": "पंजाब Kings paid twenty lakh rupees for शशांक सिंह, and their owners tried to hand him back. Since then, only three regulars have hit the last five overs harder.",
+   "scene": {
+    "type": "broll",
+    "kicker": "IPL 2027 AUCTION · KEPT BY PUNJAB",
+    "lines": [
+     {
+      "t": "₹20 LAKH."
+     },
+     {
+      "t": "WRONG MAN?",
+      "c": "gold"
+     }
+    ],
+    "frames": "out/clips_sh/st_table",
+    "n": 1,
+    "fps": 30,
+    "w": 920,
+    "h": 613,
+    "tag": "DUBAI · DEC 2023",
+    "big": "₹20 L",
+    "big_sub": "BASE PRICE",
+    "name": "Shashank Singh",
+    "info": "PUNJAB KINGS · RETAINED FOR 2027",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The auctioneer, मल्लिका सागर, said the hammer had come down, and the rules don't let you undo that. The next day, पंजाब said he was on their list all along. Nobody outside that room knows which story is true.",
+   "scene": {
+    "type": "broll",
+    "kicker": "SHASHANK SINGH · 2 OF 8",
+    "lines": [
+     {
+      "t": "THE HAMMER"
+     },
+     {
+      "t": "HAD FALLEN",
+      "c": "gold"
+     }
+    ],
+    "frames": "out/clips_sh/st_auct",
+    "n": 1,
+    "fps": 30,
+    "w": 920,
+    "h": 613,
+    "tag": "THE AUCTION · DEC 2023",
+    "big": "1",
+    "big_sub": "TEAM BID",
+    "name": "Shashank Singh",
+    "info": "NO RULE ALLOWS A SWAP",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "So look at the player. पंजाब needed two hundred in अहमदाबाद. शशांक walked in at seventy for four, in the ninth over. He made sixty-one not out off twenty-nine balls, and पंजाब won with a ball to spare.",
+   "scene": {
+    "type": "broll",
+    "kicker": "SHASHANK SINGH · 3 OF 8",
+    "lines": [
+     {
+      "t": "FIRST NIGHT,"
+     },
+     {
+      "t": "FIRST PROOF",
+      "c": "gold"
+     }
+    ],
+    "frames": "out/clips_sh/gt_a",
+    "n": 346,
+    "fps": 30,
+    "w": 920,
+    "h": 613,
+    "tag": "GUJARAT V PUNJAB · 2024",
+    "big": "61*",
+    "big_sub": "OFF 29 BALLS",
+    "name": "Shashank Singh",
+    "info": "70 FOR 4 WHEN HE WALKED IN",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "After that match, प्रीति ज़िंटा wrote about the jokes and the brick bats he took after the auction. He backed himself, she said, and never became a victim.",
+   "scene": {
+    "type": "broll",
+    "kicker": "SHASHANK SINGH · 4 OF 8",
+    "lines": [
+     {
+      "t": "SHE POSTED"
+     },
+     {
+      "t": "THAT NIGHT",
+      "c": "gold"
+     }
+    ],
+    "frames": "out/clips_sh/st_post",
+    "n": 1,
+    "fps": 30,
+    "w": 700,
+    "h": 778,
+    "tag": "PREITY ZINTA · INSTAGRAM",
+    "big": "61*",
+    "big_sub": "THE NIGHT OF THE POST",
+    "name": "Shashank Singh",
+    "info": "THE JOKES AND THE BRICK BATS",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Here is the job. On a typical night he walks in during the thirteenth over, four wickets down, one hundred and eleven on the board. He faces about ten balls.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHASHANK SINGH · 5 OF 8",
+    "lines": [
+     {
+      "t": "HIS JOB,"
+     },
+     {
+      "t": "EVERY NIGHT",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/shashank_pbks.png",
+    "big": "13",
+    "big_sub": "OVER HE WALKS IN",
+    "name": "Shashank Singh",
+    "info": "FOUR DOWN · 111 ON THE BOARD",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "In the last five overs he scores at two hundred and two point two. The league scores at one hundred and seventy-one point eight. Only three regulars are faster, and one of them is his own teammate, श्रेयस अय्यर.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHASHANK SINGH · 6 OF 8",
+    "lines": [
+     {
+      "t": "THE LAST"
+     },
+     {
+      "t": "FIVE OVERS",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/shashank_pbks.png",
+    "big": "202",
+    "big_sub": "STRIKE RATE",
+    "name": "Shashank Singh",
+    "info": "LEAGUE 172 · 4TH OF 22 REGULARS",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "The final shows both sides of him. Ninety-eight for four, chasing one hundred and ninety-one, and he made sixty-one not out off thirty balls. Forty-two needed off the last twelve, he scored thirty-five. Two dots to open the last over, then six, four, six, six. He finished six runs short.",
+   "scene": {
+    "type": "broll",
+    "kicker": "SHASHANK SINGH · 7 OF 8",
+    "lines": [
+     {
+      "t": "THE FINAL,"
+     },
+     {
+      "t": "SIX SHORT",
+      "c": "gold"
+     }
+    ],
+    "frames": "out/clips_sh/fin",
+    "n": 408,
+    "fps": 30,
+    "w": 920,
+    "h": 613,
+    "tag": "RCB V PUNJAB · FINAL 2025",
+    "big": "6",
+    "big_sub": "RUNS SHORT",
+    "name": "Shashank Singh",
+    "info": "61* OFF 30 · SIX SIXES",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "The slumps are real, too. Fourteen of his thirty-seven innings ended under ten. In twenty twenty-five he scored at one hundred and fifty-three point five, level with the league. In twenty twenty-six, one hundred and eighty-eight point six, but off just seventy balls.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "SHASHANK SINGH · 8 OF 8",
+    "lines": [
+     {
+      "t": "THE SLUMPS"
+     },
+     {
+      "t": "ARE REAL",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/shashank_pbks.png",
+    "big": "14 / 37",
+    "big_sub": "INNINGS UNDER TEN",
+    "name": "Shashank Singh",
+    "info": "2025: 154 (LEAGUE 153) · 2026: 189 OFF 70 BALLS",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "पंजाब kept him at five and a half crore in twenty twenty-five, and kept him again this winter. So was it a mistake, or the best twenty lakh they ever spent?",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "THE ARGUMENT",
+    "lines": [
+     {
+      "t": "MISTAKE,"
+     },
+     {
+      "t": "OR BARGAIN?",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/shashank_pbks.png",
+    "big": "₹5.5 CR",
+    "big_sub": "TO KEEP HIM · 2025",
+    "name": "Shashank Singh",
+    "info": "KEPT AGAIN FOR 2027",
+    "buyers": [
+     "PBKS"
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "buyers_label": "KEPT BY",
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Shashank Singh: Wrong Man or Bargain? | IPL 2027 Data Story Ep 23 #Shorts",
+   "description": "Shashank Singh, the man Punjab Kings paid Rs 20 lakh for in December 2023: the hammer fell, the owners said they had confused him with another player, and the next day the franchise said he was on its list all along. What the numbers say: he walks in around the 13th over, four down, and hits the last five overs at 202 against a league 172; 61 not out chasing 200, 61 not out in the 2025 final (six runs short), and the slumps in between. Retained again before the IPL 2027 auction. Our read: an opinion, not a prediction.\n\nStrike-rate and role figures are our own analysis of IPL 2024-26 ball-by-ball data (37 innings, 513 balls): small sample, from one data set.\n\n#IPL2027 #IPLAuction #ShashankSingh #PunjabKings #Shorts",
+   "tags": [
+    "Shashank Singh",
+    "Punjab Kings",
+    "PBKS",
+    "Preity Zinta",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "IPL 2025 final",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}
