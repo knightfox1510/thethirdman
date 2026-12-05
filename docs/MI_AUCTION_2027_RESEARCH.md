@@ -27,3 +27,11 @@ Status: research only, nothing built. Facts below come from the web (Yahoo/Crick
 - Batters 2024-26 SR: Porel 149.2 (spin 128.7, pp 150.4); Wadhera 137.8 (spin 142.0, mid 137.9); Shahrukh 168.0 (spin 159.1, death 175.8); Nitish Rana 152.7 (spin 163.8); Karun Nair 163.6.
 - Boult is the data's best fit for the powerplay slot and was released by MI; Pathirana the best death fit.
 - Not in cache: Rehan Ahmed, Bevon Jacobs, Uday Saharan, Ben Stokes (no IPL since 2023).
+
+## Official auction list check (BCCI list dated 3 Dec 2026, owner-supplied PDF; 282 players)
+Columns read as: Test/ODI/T20I caps, career IPL matches, 2026 IPL team, 2026 IPL matches, base price (lakh).
+- NOT in the pool (do not name as targets): Akash Madhwal, Rehan Ahmed, Abdul Samad, Sameer Rizvi, Suyash Sharma, DS Rathi, MP Yadav (Delhi), SK Rasheed, A Tomar.
+- In the pool: Hasaranga (Set 2, 2 cr, 37 IPL games, 0 IPL matches in 2026), Stokes (Set 2, 2 cr, 45 IPL games, no 2026 team), Pathirana (Set 4, 2 cr, 33 games, 1 match in 2026), Boult (Set 4, 2 cr, 125 games, 5 matches in 2026), Nortje (Set 4, 2 cr, 49 games, 1 in 2026), Chahar (Set 4, 2 cr, 8 in 2026), Deshpande (Set 4, 1 cr, 7 in 2026), Avesh (Set 4, 2 cr), Coetzee (Set 19, 2 cr, 0 in 2026), Ghazanfar (Set 5, 1.5 cr, 11 in 2026), Arab Gul (Set 5, 0.75 cr, leg spin, capped).
+- Uncapped Indians in the pool: Porel (UWK1 Set 8, 0.40 cr, 35 IPL games), Dahiya (UWK1 Set 8, 24, WK, 0.30), Ravi Singh (WK, LHB, 0.30), Azharuddeen (WK, 33, 0.30), Dhull (Set 6, 0.30), Saharan (Set 6, 0.30), Nitish Rana (Set 6, 0.50, 129 IPL games), Shahrukh Khan (Set 6, 0.30), Lomror (Set 6, 0.40), Wadhera (Set 7 all-rounder, 0.30, 44 IPL games), Prashant Veer (Set 7, 21), Manvanth Kumar (Set 7), Himateja (Set 13), Yeswanth (USP1 Set 10, leg spin, 22), Shivam Shukla (Set 10, leg spin), Satvik Deswal (Set 10), Markande (Set 10, 0.30), Limbani (UFA1 Set 9, 0.30), SN Raju (Set 9), Puthur (Set 17), Praveen Dubey (Set 35), Mangesh Yadav (RCB 2026, Set 14).
+- Set order matters: Set 4 (pace) and Set 5 (spin) come before the uncapped sets 6 to 10.
+- Availability caveat: Hasaranga, Pathirana, Nortje, Coetzee played 0 or 1 IPL matches in 2026, so our 2021-25 numbers are not recent form.
