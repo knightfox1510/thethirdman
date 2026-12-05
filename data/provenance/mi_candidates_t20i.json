@@ -1,0 +1,392 @@
+{
+ "league_econ": {
+  "death": 10.03,
+  "middle": 8.69,
+  "powerplay": 8.94
+ },
+ "bowlers": {
+  "Wanindu Hasaranga": {
+   "matches": 11,
+   "last_date": "2026-09-19",
+   "all": {
+    "balls": 240,
+    "econ": 8.32,
+    "wkts": 18
+   },
+   "since_jun26": {
+    "balls": 126,
+    "econ": 8.38,
+    "wkts": 10
+   },
+   "powerplay": {
+    "balls": 18,
+    "econ": 7.33,
+    "wkts": 2
+   },
+   "middle": {
+    "balls": 204,
+    "econ": 8.41,
+    "wkts": 13
+   },
+   "death": {
+    "balls": 18,
+    "econ": 8.33,
+    "wkts": 3
+   }
+  },
+  "Matheesha Pathirana": {
+   "matches": 7,
+   "last_date": "2026-02-16",
+   "all": {
+    "balls": 129,
+    "econ": 8.0,
+    "wkts": 9
+   },
+   "since_jun26": {
+    "balls": 0,
+    "econ": null,
+    "wkts": 0
+   },
+   "powerplay": {
+    "balls": 52,
+    "econ": 7.62,
+    "wkts": 4
+   },
+   "middle": {
+    "balls": 54,
+    "econ": 8.67,
+    "wkts": 3
+   },
+   "death": {
+    "balls": 23,
+    "econ": 7.3,
+    "wkts": 2
+   }
+  },
+  "Anrich Nortje": {
+   "matches": 5,
+   "last_date": "2026-03-01",
+   "all": {
+    "balls": 108,
+    "econ": 9.78,
+    "wkts": 3
+   },
+   "since_jun26": {
+    "balls": 0,
+    "econ": null,
+    "wkts": 0
+   },
+   "powerplay": {
+    "balls": 18,
+    "econ": 10.33,
+    "wkts": 1
+   },
+   "middle": {
+    "balls": 66,
+    "econ": 9.73,
+    "wkts": 1
+   },
+   "death": {
+    "balls": 24,
+    "econ": 9.5,
+    "wkts": 1
+   }
+  },
+  "Gerald Coetzee": {
+   "matches": 5,
+   "last_date": "2026-03-25",
+   "all": {
+    "balls": 114,
+    "econ": 6.16,
+    "wkts": 8
+   },
+   "since_jun26": {
+    "balls": 0,
+    "econ": null,
+    "wkts": 0
+   },
+   "powerplay": {
+    "balls": 72,
+    "econ": 5.75,
+    "wkts": 3
+   },
+   "middle": {
+    "balls": 13,
+    "econ": 9.23,
+    "wkts": 0
+   },
+   "death": {
+    "balls": 29,
+    "econ": 5.79,
+    "wkts": 5
+   }
+  },
+  "Spencer Johnson": {
+   "matches": 5,
+   "last_date": "2026-12-02",
+   "all": {
+    "balls": 93,
+    "econ": 7.74,
+    "wkts": 8
+   },
+   "since_jun26": {
+    "balls": 93,
+    "econ": 7.74,
+    "wkts": 8
+   },
+   "powerplay": {
+    "balls": 67,
+    "econ": 8.78,
+    "wkts": 7
+   },
+   "middle": {
+    "balls": 20,
+    "econ": 6.0,
+    "wkts": 1
+   },
+   "death": {
+    "balls": 6,
+    "econ": 2.0,
+    "wkts": 0
+   }
+  },
+  "Sonny Baker": {
+   "matches": 3,
+   "last_date": "2026-09-19",
+   "all": {
+    "balls": 71,
+    "econ": 4.31,
+    "wkts": 6
+   },
+   "since_jun26": {
+    "balls": 71,
+    "econ": 4.31,
+    "wkts": 6
+   },
+   "powerplay": {
+    "balls": 48,
+    "econ": 5.38,
+    "wkts": 3
+   },
+   "middle": {
+    "balls": 6,
+    "econ": 3.0,
+    "wkts": 1
+   },
+   "death": {
+    "balls": 17,
+    "econ": 1.76,
+    "wkts": 2
+   }
+  },
+  "Mahli Beardman": {
+   "matches": 1,
+   "last_date": "2026-01-29",
+   "all": {
+    "balls": 25,
+    "econ": 8.4,
+    "wkts": 2
+   },
+   "since_jun26": {
+    "balls": 0,
+    "econ": null,
+    "wkts": 0
+   },
+   "powerplay": {
+    "balls": 6,
+    "econ": 13.0,
+    "wkts": 0
+   },
+   "middle": {
+    "balls": 6,
+    "econ": 9.0,
+    "wkts": 0
+   },
+   "death": {
+    "balls": 13,
+    "econ": 6.0,
+    "wkts": 2
+   }
+  },
+  "Adam Milne": {
+   "matches": 4,
+   "last_date": "2026-11-01",
+   "all": {
+    "balls": 78,
+    "econ": 10.23,
+    "wkts": 6
+   },
+   "since_jun26": {
+    "balls": 78,
+    "econ": 10.23,
+    "wkts": 6
+   },
+   "powerplay": {
+    "balls": 48,
+    "econ": 11.5,
+    "wkts": 3
+   },
+   "middle": {
+    "balls": 0,
+    "econ": null,
+    "wkts": 0
+   },
+   "death": {
+    "balls": 30,
+    "econ": 8.2,
+    "wkts": 3
+   }
+  },
+  "Duan Jansen": {
+   "matches": 4,
+   "last_date": "2026-09-06",
+   "all": {
+    "balls": 90,
+    "econ": 9.13,
+    "wkts": 12
+   },
+   "since_jun26": {
+    "balls": 90,
+    "econ": 9.13,
+    "wkts": 12
+   },
+   "powerplay": {
+    "balls": 42,
+    "econ": 9.14,
+    "wkts": 4
+   },
+   "middle": {
+    "balls": 24,
+    "econ": 5.25,
+    "wkts": 3
+   },
+   "death": {
+    "balls": 24,
+    "econ": 13.0,
+    "wkts": 5
+   }
+  },
+  "Maheesh Theekshana": {
+   "matches": 17,
+   "last_date": "2026-10-11",
+   "all": {
+    "balls": 376,
+    "econ": 8.15,
+    "wkts": 20
+   },
+   "since_jun26": {
+    "balls": 133,
+    "econ": 9.02,
+    "wkts": 6
+   },
+   "powerplay": {
+    "balls": 144,
+    "econ": 9.0,
+    "wkts": 5
+   },
+   "middle": {
+    "balls": 151,
+    "econ": 7.27,
+    "wkts": 10
+   },
+   "death": {
+    "balls": 81,
+    "econ": 8.3,
+    "wkts": 5
+   }
+  },
+  "Mujeeb Ur Rahman": {
+   "matches": 12,
+   "last_date": "2026-10-29",
+   "all": {
+    "balls": 264,
+    "econ": 8.16,
+    "wkts": 13
+   },
+   "since_jun26": {
+    "balls": 102,
+    "econ": 10.0,
+    "wkts": 2
+   },
+   "powerplay": {
+    "balls": 156,
+    "econ": 7.08,
+    "wkts": 6
+   },
+   "middle": {
+    "balls": 96,
+    "econ": 10.0,
+    "wkts": 5
+   },
+   "death": {
+    "balls": 12,
+    "econ": 7.5,
+    "wkts": 2
+   }
+  },
+  "Rachin Ravindra": {
+   "matches": 7,
+   "last_date": "2026-03-08",
+   "all": {
+    "balls": 114,
+    "econ": 7.84,
+    "wkts": 12
+   },
+   "since_jun26": {
+    "balls": 0,
+    "econ": null,
+    "wkts": 0
+   },
+   "powerplay": {
+    "balls": 0,
+    "econ": null,
+    "wkts": 0
+   },
+   "middle": {
+    "balls": 96,
+    "econ": 7.75,
+    "wkts": 10
+   },
+   "death": {
+    "balls": 18,
+    "econ": 8.33,
+    "wkts": 2
+   }
+  },
+  "Dunith Wellalage": {
+   "matches": 13,
+   "last_date": "2026-10-09",
+   "all": {
+    "balls": 276,
+    "econ": 8.39,
+    "wkts": 14
+   },
+   "since_jun26": {
+    "balls": 72,
+    "econ": 10.67,
+    "wkts": 4
+   },
+   "powerplay": {
+    "balls": 84,
+    "econ": 9.07,
+    "wkts": 5
+   },
+   "middle": {
+    "balls": 168,
+    "econ": 8.68,
+    "wkts": 8
+   },
+   "death": {
+    "balls": 24,
+    "econ": 4.0,
+    "wkts": 1
+   }
+  }
+ },
+ "no_t20i_in_window": [
+  "Ben Stokes",
+  "Trent Boult",
+  "AM Ghazanfar",
+  "Arab Gul"
+ ]
+}
