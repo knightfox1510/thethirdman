@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-05",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "India name squads for Sri Lanka (4 Dec): Gill captains the ODIs with KL Rahul vice-captain; Rohit, Kohli, Bumrah, Jadeja, Washington and Siraj in the ODI 15; Gurnoor Brar keeps his place",
+   "url": "https://crickettimes.com/2026/12/bcci-announces-indias-odi-and-t20i-squads-for-sri-lanka-series/",
+   "note": "Settles yesterday's open questions; Rohit-Kohli-Bumrah-Jadeja together again is the hook for the ODI preview and a Lab piece"
+  },
+  {
+   "title": "T20I squad: Shreyas Iyer captain, Tilak Varma vice-captain; Sooryavanshi, Abhishek, Prabhsimran, Naman Dhir, Prince Yadav, Shahbaz Ahmed in; Sanju Samson left out with no reason given; Bumrah rested from T20Is",
+   "url": "https://www.oneindia.com/sports/sanju-samson-dropped-bumrah-returns-indias-odi-and-t20i-squads-for-sri-lanka-series-announced-8279559.html",
+   "note": "Samson's omission is the trending debate (myth); Hardik and Suryakumar absent from both squads"
+  },
+  {
+   "title": "ETV Bharat confirms both squads and the schedule (ODIs 13/16/19 Dec, 2 pm IST; T20Is 22/24/27 Dec, 7 pm IST)",
+   "url": "https://www.etvbharat.com/en/sports/indian-squads-for-sri-lanka-tour-announced-enn26120405679",
+   "note": "Second source for the squad lists; fixture times"
+  },
+  {
+   "title": "IPL 2027 auction list published (3 Dec): 282 players for 66 slots (25 overseas); 208 Indian, 74 overseas incl. two Associates; 196 uncapped Indians; 25 players at the Rs 2 crore reserve; Goa, 16 Dec",
+   "url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced",
+   "note": "Official numbers for a Stat Check before the auction; 1,220 registered cut to 282"
+  },
+  {
+   "title": "England's Test tour of South Africa: Wanderers 17-21 Dec, Centurion 26-30 Dec, Newlands 3-7 Jan; ODIs from 10 Jan",
+   "url": "https://www.ecb.co.uk/news/4455456/fixtures-for-england-mens-202627-tour-to-south-africa-announced",
+   "note": "Big non-India cricket over Christmas; WTC angle for a Short"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India Squad for Sri Lanka: Rohit, Kohli, Bumrah Back, Samson Out | India vs Sri Lanka #Shorts",
+   "format": "news",
+   "why": "The squad is out: hook on the four big names back together and the one notable omission, with each player's last ODI on screen.",
+   "timing": "Today or tomorrow (5-6 Dec), while the squad news is fresh",
+   "data": "BCCI release via Cricket Times / Oneindia / ETV Bharat; last-appearance dates from Cricinfo",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: 282 Players, 66 Slots, 196 Uncapped Indians | Stat Check #Shorts",
+   "format": "statcheck",
+   "why": "The official list is out: about four players per slot, and 196 of 282 are uncapped Indians at the Rs 30 lakh base. Who the 25 Rs 2 crore names are and which teams have the purse to chase them.",
+   "timing": "6-10 Dec, before the 16 Dec auction; follow with a long auction-day preview on 14-15 Dec",
+   "data": "IPL media advisory (3 Dec) and the auction list PDF; purses from the retention reports; past auction prices from official IPL results",
+   "priority": "High"
+  },
+  {
+   "title": "Sanju Samson: Dropped Despite the Numbers? | Myth or Data",
+   "format": "myth",
+   "why": "Samson is out of the T20I squad with no reason given. Test the claim that his record earns a place: his T20I strike rate and output by batting position, compared with Ishan Kishan and Prabhsimran, the two keepers picked.",
+   "timing": "Within 2-3 days (by 8 Dec) while the debate trends",
+   "data": "Sportmonks T20I ball-by-ball (filter men's T20Is, by position); totals checked against Cricinfo",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st ODI Preview | Bumrah, Siraj and Arshdeep With the New Ball at Vizag",
+   "format": "tactics",
+   "why": "Bumrah returns to ODIs alongside Siraj, Arshdeep and Brar: which two take the new ball, and what Visakhapatnam scores look like for the side batting second under lights.",
+   "timing": "11-12 Dec, one to two days before the 1st ODI (13 Dec, 2 pm IST)",
+   "data": "Match capture of India's recent ODIs (Cricinfo + Cricbuzz) for new-ball spells; Vizag ODI history from Cricinfo ground records",
+   "priority": "Medium"
+  },
+  {
+   "title": "Rohit, Kohli, Bumrah and Jadeja Together Again: Does India Win More? | The Lab",
+   "format": "lab",
+   "why": "The four are in one ODI squad again. Compare India's ODI results and margins with all four in the XI versus without them, with the sample size stated.",
+   "timing": "Before the series (8-12 Dec); quiet days until 13 Dec",
+   "data": "Cricsheet ODIs ('in our archive', men only) for the split; result totals checked against Cricinfo team records",
+   "priority": "Medium"
+  },
+  {
+   "title": "Gurnoor Brar's First ODIs vs Bumrah's First ODIs | Flip",
+   "format": "flip",
+   "why": "Brar keeps his place with nine wickets in four ODIs. Flip his opening numbers against Bumrah's first four ODIs, now that they share a squad.",
+   "timing": "Before the 1st ODI (by 12 Dec)",
+   "data": "Cricinfo player pages (Tier A) for both; Cricsheet as the second source",
+   "priority": "Medium"
+  },
+  {
+   "title": "Shreyas Iyer, T20I Captain: The Record So Far Before Sri Lanka | Stat Check",
+   "format": "statcheck",
+   "why": "Iyer leads the T20I side at home for the first time in this series; set out his results, his own batting since taking over, and how that compares with his IPL captaincy.",
+   "timing": "Before the 1st T20I (by 21 Dec)",
+   "data": "Sportmonks T20Is + IPL ball-by-ball; results checked against Cricinfo",
+   "priority": "Low"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi: Six Months as an India International | Rising Star #Shorts",
+   "format": "rising",
+   "why": "Kept in the T20I squad at fifteen: what his India numbers look like since his June debut, against Abhishek Sharma's first months.",
+   "timing": "Before the T20Is (by 21 Dec)",
+   "data": "Sportmonks T20Is; debut and age claims verified twice (Cricinfo + BCCI)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Can a Concussion Substitute Bowl? The Akash Deep to Prasidh Swap Explained | Did You Know",
+   "format": "didyouknow",
+   "why": "Hagley's concussion swap is fresh: define the like-for-like replacement rule, who approves it, and the twist on what the substitute may do.",
+   "timing": "Any day this week (quiet before 13 Dec)",
+   "data": "ICC Men's Test Playing Conditions (concussion replacement clause) and the MCC Laws 2026 edition; incident from the 2nd Test reports",
+   "priority": "Medium"
+  },
+  {
+   "title": "Sri Lanka's ODI Attack: Hasaranga and Theekshana vs India's Batters | Data Story #Shorts",
+   "format": "datastories",
+   "why": "Sri Lanka's spin pair against Rohit, Kohli and Gill: dismissals and scoring rates head to head in ODIs.",
+   "timing": "10-12 Dec, before the 1st ODI",
+   "data": "Cricsheet ODIs ('in our archive'); head-to-head checked against Cricinfo",
+   "priority": "Low"
+  },
+  {
+   "title": "What If Bumrah Had Played Every ODI Since 2023? | What If",
+   "format": "whatif",
+   "why": "Bumrah returns to ODIs: count the ODIs he missed and model India's bowling with his economy and strike rate in place of the bowlers who played, clearly labelled as a model.",
+   "timing": "Quiet window before 13 Dec",
+   "data": "Cricinfo for his appearances; Cricsheet ODIs for replacement bowlers ('in our archive'); model assumptions stated on screen",
+   "priority": "Low"
+  },
+  {
+   "title": "South Africa vs England - 1st Test Preview | Wanderers Pace Test | Tactics Board #Shorts",
+   "format": "tactics",
+   "why": "England start a three-Test tour at the Wanderers on 17 Dec; a pace-pitch Short on how Tests there are decided.",
+   "timing": "15-16 Dec, before the 1st Test",
+   "data": "Cricsheet Tests (men only, 'in our archive'); results from Cricinfo ground records",
+   "priority": "Low"
+  }
+ ]
+}
