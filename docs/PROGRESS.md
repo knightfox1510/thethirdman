@@ -3,7 +3,7 @@
 Last updated: 5 Dec 2026. Plan: docs/IPL2027_ALL_TEAMS_PLAN.md. Rules: CLAUDE.md. Restart: `./bootstrap.sh ipl_mi_auction_2027`.
 
 ## Done
-- Mumbai Ep24 reel: built, IG version, Drive, tracker; private upload https://youtu.be/sD_IkqpXOJ0 (Yeswanth: twelve wickets, economy under seven; sources disagree on overs).
+- Mumbai Ep24 reel: built, IG version, Drive, tracker; private upload https://youtu.be/h_vqAEk4apA (Yeswanth: twelve wickets, economy under seven; sources disagree on overs).
 - Squads/purses (data/ipl2027), pool, per-team stats, T20I fit, SMAT site data (data/provenance).
 - 261 IPL-site headshots in data/licensed/in/ipl_all (fetch_ipl_all.py; backed up with datasync push raw).
 - Rules: photo rights + picture selection added to CLAUDE.md.

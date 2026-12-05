@@ -55,13 +55,14 @@ def rows(ph): return [{"s": {"Jasprit Bumrah": "BUMRAH", "Deepak Chahar": "CHAHA
 CUT = "data/licensed/cut/"
 RET = [("BUMRAH", "JB", "BOWLER", 0), ("ARSHDEEP", "AS", "BOWLER", 0), ("SURYA", "SY", "BATTER", 0), ("ROHIT", "RS", "BATTER", 0), ("TILAK", "TV", "BATTER", 0), ("DHIR", "ND", "ALL-ROUND", 0), ("JACKS", "WJ", "ALL-ROUND", 1), ("RUTHERFORD", "SR", "ALL-ROUND", 1),
        ("SANTNER", "MS", "ALL-ROUND", 1), ("THAKUR", "ST", "ALL-ROUND", 0), ("RICKELTON", "RR", "KEEPER", 1), ("DE KOCK", "QD", "KEEPER", 1), ("BOSCH", "CB", "ALL-ROUND", 1), ("BAWA", "RB", "ALL-ROUND", 0), ("ASHWANI", "AK", "BOWLER", 0), ("RAGHU", "RS", "BOWLER", 0)]
+HS = {'BUMRAH': 'jasprit_bumrah', 'ARSHDEEP': 'arshdeep_singh', 'SURYA': 'suryakumar_yadav', 'ROHIT': 'rohit_sharma', 'TILAK': 'tilak_varma', 'DHIR': 'naman_dhir', 'JACKS': 'will_jacks', 'RUTHERFORD': 'sherfane_rutherford', 'SANTNER': 'mitch_santner', 'THAKUR': 'shardul_thakur', 'RICKELTON': 'ryan_rickelton', 'DE KOCK': 'quinton_de_kock', 'BOSCH': 'corbin_bosch', 'BAWA': 'raj_bawa', 'ASHWANI': 'ashwani_kumar', 'RAGHU': 'raghu_sharma'}
 assert len(RET) == 16 and sum(r[3] for r in RET) == 6
 bt = BA; K = lambda **k: k
 short = [
     {"vo": f"Mumbai finished ninth. Now they have {dec(30.25)} crore, {w(9)} places to fill, and one big question. Can a single auction patch it up?",
      "scene": {"type": "ap_purse", "backdrop": "dusk", "kicker": "THE PURSE", "from": 32.60, "to": 30.25, "sub": "TO SPEND", "chips": [["9", "PLACES TO FILL"], ["2", "OVERSEAS SPOTS"]], "lines": [{"t": "CAN MUMBAI"}, {"t": "PATCH IT UP?", "c": "gold"}]}, "sfx": [{"kind": "whoosh", "at": .02}, {"kind": "stamp", "at": 1.4}]},
     {"vo": f"{w(16).capitalize()} players are kept. {w(9).capitalize()} places are open, and only two can go to overseas players.",
-     "scene": {"type": "ap_slots", "retained": [{"n": n, "i": i, "r": r, "o": o} for n, i, r, o in RET], "open": 9, "overseas_open": 2}, "sfx": [{"kind": "whoosh", "at": .02}]},
+     "scene": {"type": "ap_slots", "retained": [{"n": n, "i": i, "r": r, "o": o, "img": f"data/licensed/cut/{HS[n]}_ipl.png"} for n, i, r, o in RET], "open": 9, "overseas_open": 2}, "sfx": [{"kind": "whoosh", "at": .02}]},
     {"vo": f"Here is the problem. With the ball, Mumbai were eighth in the powerplay and seventh at the death. With the bat, eighth in both.",
      "scene": {"type": "ap_phase", "lines": [{"t": "WHERE IT"}, {"t": "WENT WRONG", "c": "gold"}], "ov": ["1-6", "7-15", "16-20"],
                "bowl": {k: {"mi": B[k]["mi"], "rank": B[k]["rank"], "lg": B[k]["lg"]} for k in B}, "bat": {k: {"mi": BA[k]["mi"], "rank": BA[k]["rank"], "lg": B[k]["lg"]} for k in BA}}, "sfx": [{"kind": "whoosh", "at": .02}]},

@@ -630,6 +630,17 @@
   "uploaded": "2026-12-05T22:13:12+00:00",
   "privacy": "private",
   "publish_at": null,
+  "captions": true,
+  "deleted": "2026-12-05T22:52:59+00:00"
+ },
+ {
+  "slug": "ipl_mi_auction_2027",
+  "fmt": "short",
+  "video_id": "h_vqAEk4apA",
+  "title": "Mumbai Indians: Can They Fix It at the IPL 2027 Auction? | Data Story Ep 24 #Shorts",
+  "uploaded": "2026-12-05T22:53:02+00:00",
+  "privacy": "private",
+  "publish_at": null,
   "captions": true
  }
 ]

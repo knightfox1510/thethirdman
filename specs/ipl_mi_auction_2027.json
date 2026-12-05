@@ -105,97 +105,113 @@
       "n": "BUMRAH",
       "i": "JB",
       "r": "BOWLER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/jasprit_bumrah_ipl.png"
      },
      {
       "n": "ARSHDEEP",
       "i": "AS",
       "r": "BOWLER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/arshdeep_singh_ipl.png"
      },
      {
       "n": "SURYA",
       "i": "SY",
       "r": "BATTER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/suryakumar_yadav_ipl.png"
      },
      {
       "n": "ROHIT",
       "i": "RS",
       "r": "BATTER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/rohit_sharma_ipl.png"
      },
      {
       "n": "TILAK",
       "i": "TV",
       "r": "BATTER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/tilak_varma_ipl.png"
      },
      {
       "n": "DHIR",
       "i": "ND",
       "r": "ALL-ROUND",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/naman_dhir_ipl.png"
      },
      {
       "n": "JACKS",
       "i": "WJ",
       "r": "ALL-ROUND",
-      "o": 1
+      "o": 1,
+      "img": "data/licensed/cut/will_jacks_ipl.png"
      },
      {
       "n": "RUTHERFORD",
       "i": "SR",
       "r": "ALL-ROUND",
-      "o": 1
+      "o": 1,
+      "img": "data/licensed/cut/sherfane_rutherford_ipl.png"
      },
      {
       "n": "SANTNER",
       "i": "MS",
       "r": "ALL-ROUND",
-      "o": 1
+      "o": 1,
+      "img": "data/licensed/cut/mitch_santner_ipl.png"
      },
      {
       "n": "THAKUR",
       "i": "ST",
       "r": "ALL-ROUND",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/shardul_thakur_ipl.png"
      },
      {
       "n": "RICKELTON",
       "i": "RR",
       "r": "KEEPER",
-      "o": 1
+      "o": 1,
+      "img": "data/licensed/cut/ryan_rickelton_ipl.png"
      },
      {
       "n": "DE KOCK",
       "i": "QD",
       "r": "KEEPER",
-      "o": 1
+      "o": 1,
+      "img": "data/licensed/cut/quinton_de_kock_ipl.png"
      },
      {
       "n": "BOSCH",
       "i": "CB",
       "r": "ALL-ROUND",
-      "o": 1
+      "o": 1,
+      "img": "data/licensed/cut/corbin_bosch_ipl.png"
      },
      {
       "n": "BAWA",
       "i": "RB",
       "r": "ALL-ROUND",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/raj_bawa_ipl.png"
      },
      {
       "n": "ASHWANI",
       "i": "AK",
       "r": "BOWLER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/ashwani_kumar_ipl.png"
      },
      {
       "n": "RAGHU",
       "i": "RS",
       "r": "BOWLER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/raghu_sharma_ipl.png"
      }
     ],
     "open": 9,

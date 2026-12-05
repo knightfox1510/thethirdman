@@ -216,8 +216,13 @@ def sc_ap_purse(c, g, t, D, s):
 
 
 def _plane(c, cx, cy, sz, col, a):
-    p = skia.Path(); p.moveTo(cx - sz, cy + sz * .1); p.lineTo(cx + sz * .1, cy - sz * .1); p.lineTo(cx + sz * .5, cy - sz * .75); p.lineTo(cx + sz * .72, cy - sz * .7); p.lineTo(cx + sz * .45, cy - sz * .05)
-    p.lineTo(cx + sz, cy + sz * .05); p.lineTo(cx + sz, cy + sz * .3); p.lineTo(cx + sz * .3, cy + sz * .25); p.lineTo(cx + sz * .1, cy + sz * .75); p.lineTo(cx - sz * .15, cy + sz * .75); p.lineTo(cx - sz * .05, cy + sz * .2); p.lineTo(cx - sz * .6, cy + sz * .3); p.lineTo(cx - sz, cy + sz * .1); c.drawPath(p, paint(col, a))
+    """Airliner silhouette (top view), nose up-right: fuselage, swept wings, tailplane."""
+    pts = [(0, -1), (.11, -.82), (.12, -.3), (.98, .22), (.98, .42), (.12, .16), (.1, .6), (.38, .84), (.38, .98), (0, .88)]
+    full = pts + [(-x, y) for x, y in reversed(pts[1:-1])]
+    p = skia.Path(); p.moveTo(*full[0])
+    for x, y in full[1:]: p.lineTo(x, y)
+    p.close(); pa = paint(col, a); pa.setStrokeJoin(skia.Paint.kRound_Join); pa.setStrokeWidth(.07); pa.setStyle(skia.Paint.kStrokeAndFill_Style)
+    c.save(); c.translate(cx, cy); c.rotate(45); c.scale(sz, sz); c.drawPath(p, pa); c.restore()
 
 
 def sc_ap_slots(c, g, t, D, s):
@@ -232,7 +237,12 @@ def sc_ap_slots(c, g, t, D, s):
             q = eback(prog(t, .3 + (D * .5 / n) * i, .65 + (D * .5 / n) * i)); p = ret[i]; ov = p.get("o")
             c.save(); c.translate(x + cw / 2, y + ch / 2); sc = .7 + .3 * q; c.scale(sc, sc); c.translate(-cw / 2, -ch / 2)
             rrect(c, 0, 0, cw, ch, 16, CARD2, clamp(q), stroke=2, scol=GOLD if ov else LINE, sa=clamp(q)); dashed(c, 8, 8, cw - 16, ch - 16, 10, (255, 255, 255), .22 * clamp(q), 2, 6, 5)
-            c.drawCircle(cw / 2, 70, 38, paint((20, 60, 150), clamp(q))); text(c, p["i"], cw / 2, 86, 52, "bebas", WHT, clamp(q), "c")
+            c.drawCircle(cw / 2, 70, 44, paint((20, 60, 150), clamp(q)))
+            if p.get("img"):
+                im = _img(p["img"]); R_ = 44; k = (R_ * 2.1) / im.width(); hh = im.height() * k; c.save(); c.clipRRect(skia.RRect.MakeOval(skia.Rect.MakeXYWH(cw / 2 - R_, 70 - R_, 2 * R_, 2 * R_)), doAntiAlias=True)
+                c.drawImageRect(im, skia.Rect.MakeXYWH(0, 0, im.width(), im.height()), skia.Rect.MakeXYWH(cw / 2 - R_ * 1.05, 70 - R_ - 2, R_ * 2.1, hh), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), paint((255, 255, 255), clamp(q))); c.restore()
+                c.drawCircle(cw / 2, 70, 44, paint(GOLD if ov else (110, 160, 240), .9 * clamp(q), stroke=2.5))
+            else: text(c, p["i"], cw / 2, 86, 52, "bebas", WHT, clamp(q), "c")
             text(c, p["n"], cw / 2, 146, E.fit(p["n"], cw - 22, 30, "interB", 0), "interB", WHT, clamp(q), "c"); text(c, p["r"], cw / 2, 176, 17, "monoSB", GOLD if ov else MUT, clamp(q), "c", track=1)
             if ov: _plane(c, cw - 22, 20, 11, GOLD, clamp(q))
             c.restore()
