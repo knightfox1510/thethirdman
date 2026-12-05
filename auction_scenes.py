@@ -3,6 +3,7 @@ Scenes: ap_purse, ap_slots, ap_phase, ap_who, ap_myth, ap_cards, ap_split, ap_se
 import os, math
 import skia
 import gfx
+import auction_landmarks as AL
 from gfx import text, rrect, paint, prog, eo, eback, clamp, twidth
 E = None; LK = None
 ROOT = os.path.dirname(os.path.abspath(__file__)); _IM = {}
@@ -106,18 +107,21 @@ def _sealink(c, x0, base, t, a, scale=1.0):
         c.drawLine(x, deck(x) + 10, x + 3 * math.sin(t * 2 + i), deck(x) + 70 + (i % 4) * 14, paint((255, 226, 160), a * .22, stroke=2))
 
 
-def scenery(c, W, H, t, kind, a=1.0):
-    rng = random.Random(11); base = H - 70
+def scenery(c, W, H, t, kind, a=1.0, team=None):
+    rng = random.Random(11); base = H - 70; th = AL.TH.get(team) if team and team != "MI" else None
     if kind in ("dusk", "night"):
         top, mid, hor = ((22, 28, 92), (92, 70, 150), (255, 150, 96)) if kind == "dusk" else ((3, 10, 38), (10, 34, 110), (36, 96, 190))
+        if th: top, mid, hor = th[kind]
         sh = skia.GradientShader.MakeLinear([(0, 0), (0, H)], [skia.ColorSetRGB(*top), skia.ColorSetRGB(*mid), skia.ColorSetRGB(*hor), skia.ColorSetRGB(*top)], [0, .52, .8, 1.0]); p = skia.Paint(AntiAlias=True); p.setShader(sh); c.drawRect(skia.Rect.MakeWH(W, H), p)
         if kind == "dusk": c.drawCircle(W * .5, base - 250, 200, paint((255, 190, 120), .35, blur=60)); c.drawCircle(W * .5, base - 250, 96, paint((255, 215, 160), .85))
         else:
             for _ in range(70): c.drawCircle(rng.random() * W, rng.random() * H * .5, rng.choice((1, 1.5, 2)), paint((220, 235, 255), .25 + .4 * (.5 + .5 * math.sin(t * 2 + rng.random() * 9))))
-        fr = (9, 24, 76) if kind == "dusk" else (5, 18, 62)
-        _towers(c, W, base - 20, rng, (60, 60, 130) if kind == "dusk" else (18, 44, 110), .75, lo=90, hi=300, la=.35)
-        _towers(c, W, base, random.Random(5), fr, .98, lo=50, hi=190, la=.6)
-        _gateway(c, 250, base, .95, (6, 18, 58), 1.0); _sealink(c, 720, base, t, 1.0, .7)
+        fr = (9, 24, 76) if kind == "dusk" else (5, 18, 62); tw0 = (60, 60, 130) if kind == "dusk" else (18, 44, 110); lit = (255, 214, 140)
+        if th: fr = th["fr"]; tw0 = th["tow"]; lit = th["glow"]
+        _towers(c, W, base - 20, rng, tw0, .75, lo=90, hi=300, la=.35, lit=lit)
+        _towers(c, W, base, random.Random(5), fr, .98, lo=50, hi=190, la=.6, lit=lit)
+        if th: AL.LM[team](c, W, base, t, fr, 1.0, random.Random(3), th["glow"])
+        else: _gateway(c, 250, base, .95, (6, 18, 58), 1.0); _sealink(c, 720, base, t, 1.0, .7)
         for k in range(5):
             bx = (t * 40 + k * 260) % (W + 200) - 100; by = 360 + 80 * math.sin(k * 2.1) - 20 * k
             pa = skia.Path(); pa.moveTo(bx - 16, by - 8); pa.quadTo(bx - 7, by - 16, bx, by); pa.quadTo(bx + 7, by - 16, bx + 16, by - 8); c.drawPath(pa, paint((20, 20, 60), .7, stroke=3))
@@ -161,10 +165,10 @@ def scenery(c, W, H, t, kind, a=1.0):
         grad(c, 0, 0, W, H, N1, N0)
 
 
-def bg(c, g, t, sky=True, a=.14, kind=None):
+def bg(c, g, t, sky=True, a=.14, kind=None, team=None):
     W, H = g.W, g.H
     if kind in ("dusk", "night", "marine", "stadium"):
-        scenery(c, W, H, t, kind); c.drawRect(skia.Rect.MakeXYWH(0, 0, W, H), paint((3, 12, 44), .0))
+        scenery(c, W, H, t, kind, team=team); c.drawRect(skia.Rect.MakeXYWH(0, 0, W, H), paint((3, 12, 44), .0))
         sh = skia.GradientShader.MakeLinear([(0, 0), (0, H)], [skia.ColorSetARGB(int(255 * (a_ := (.55 if sky else .8))), 3, 12, 44), skia.ColorSetARGB(0, 3, 12, 44), skia.ColorSetARGB(0, 3, 12, 44), skia.ColorSetARGB(int(255 * .35), 3, 12, 44)], [0, .32, .7, 1]); pp = skia.Paint(AntiAlias=True); pp.setShader(sh); c.drawRect(skia.Rect.MakeWH(W, H), pp)   # darken under the type
         return
     grad(c, 0, 0, W, H, N1, N0)
@@ -176,7 +180,7 @@ def bg(c, g, t, sky=True, a=.14, kind=None):
 
 def hdr(c, g, t, s):
     q = eo(prog(t, 0, .35)); W = g.W
-    rrect(c, 60, 170, 470, 52, 26, (10, 40, 120), q, stroke=2, scol=(90, 140, 230), sa=q); c.drawCircle(92, 196, 11, paint(GOLD, q))
+    rrect(c, 60, 170, 470, 52, 26, (10, 40, 120), q, stroke=2, scol=(90, 140, 230), sa=q); c.drawCircle(92, 196, 11, paint((AL.TH.get(s.get('team'), {}).get('acc') or GOLD), q))
     text(c, s.get("pill", "MI AUCTION PREVIEW"), 118, 206, 24, "monoSB", WHT, q, track=2)
     text(c, "THE THIRD MAN", W - 60, 206, 24, "monoSB", MUT, q, "r", track=2)
 
@@ -200,15 +204,18 @@ def pill(c, x, y, txt, col, a=1.0, size=24, fg=(255, 255, 255), align="l"):
 
 # ---------------------------------------------------------------------------------------------------------------- scenes
 def sc_ap_purse(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.17); hdr(c, g, t, s)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.17); hdr(c, g, t, s)
     text(c, s.get("kicker", "THE PURSE"), 60, 330, 62, "bebas", GOLD, eo(prog(t, 0, .4)), track=3)
     v = cnt(s["from"], s["to"], t, D * .22, D * .5); dropped = prog(t, D * .22, D * .5)
-    z = 250; sc = 1 + .06 * math.sin(math.pi * clamp(dropped)) * (dropped < 1)
+    sc = 1 + .06 * math.sin(math.pi * clamp(dropped)) * (dropped < 1)
+    fin = f"{s['to']:.2f}"; z = 250
+    while z > 120 and twidth(fin, z, "bebas", 0) + twidth("₹", z * .62, "bebas", 0) + twidth(" CR", z * .5, "bebas", 0) + 24 > W - 110: z -= 6
     c.save(); c.translate(W / 2, 700); c.scale(sc, sc)
-    big = f"{v:.2f}"; w1 = twidth(big, z, "bebas", 0); w0 = twidth("₹", z * .62, "bebas", 0); w2 = twidth(" CR", z * .5, "bebas", 0); x0 = -(w0 + w1 + w2) / 2
+    big = f"{v:.2f}"; w1 = twidth(fin, z, "bebas", 0); w0 = twidth("₹", z * .62, "bebas", 0); w2 = twidth(" CR", z * .5, "bebas", 0); x0 = -(w0 + w1 + w2 + 12) / 2
     text(c, "₹", x0, 0, z * .62, "bebas", GOLD, eo(prog(t, 0, .4)), glow=22); text(c, big, x0 + w0 + 6, 0, z, "bebas", WHT, eo(prog(t, 0, .4)), glow=26); text(c, " CR", x0 + w0 + w1 + 6, 0, z * .5, "bebas", GOLD, eo(prog(t, 0, .4))); c.restore()
-    qd = eback(prog(t, D * .3, D * .5)); pill(c, W / 2, 780, f"▼ {s['from'] - s['to']:.2f} CR  BCCI RULE", RED, clamp(qd), 30, align="c")
-    text(c, s.get("sub", "TO SPEND"), W / 2, 905, 56, "bebas", MUT, eo(prog(t, .3, .7)), "c", track=6)
+    qd = eback(prog(t, D * .3, D * .5))
+    if s['from'] > s['to']: pill(c, W / 2, 780, f"▼ {s['from'] - s['to']:.2f} CR  BCCI RULE", RED, clamp(qd), 30, align="c")
+    _sb = s.get("sub", "TO SPEND"); text(c, _sb, W / 2, 905, E.fit(_sb, W - 140, 56, "bebas", 6), "bebas", MUT, eo(prog(t, .3, .7)), "c", track=6)
     for i, ch in enumerate(s.get("chips", [])):
         q = eback(prog(t, D * .5 + .15 * i, D * .5 + .6 + .15 * i)); cx = 60 + 470 * i + (i * 0); w_ = 470
         rrect(c, cx, 1010, w_, 150, 24, CARD2, clamp(q), stroke=2, scol=LINE, sa=clamp(q)); text(c, ch[0], cx + w_ / 2, 1100, 110, "bebas", WHT, clamp(q), "c"); text(c, ch[1], cx + w_ / 2, 1146, 24, "monoSB", MUT, clamp(q), "c", track=2)
@@ -226,24 +233,24 @@ def _plane(c, cx, cy, sz, col, a):
 
 
 def sc_ap_slots(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.08); hdr(c, g, t, s); ret = s["retained"]; n = len(ret); opn = s["open"]; ovs = s["overseas_open"]
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.08); hdr(c, g, t, s); ret = s["retained"]; n = len(ret); opn = s["open"]; ovs = s["overseas_open"]
     qn = min(n, max(0, int(cnt(0, n, t, .3, D * .55)))); q = eo(prog(t, 0, .35))
     text(c, str(opn), 60, 400, 190, "bebas", GOLD, q, glow=18); text(c, "PLACES TO FILL", 60 + twidth(str(opn), 190, "bebas") + 26, 400, 70, "bebas", WHT, q, track=2)
     text(c, f"{qn} KEPT · {ovs} OPEN FOR OVERSEAS", 62, 458, 26, "monoSB", MUT, q, track=2)
-    cols = 5; cw = 180; gap = 15; x0 = (W - (cols * cw + (cols - 1) * gap)) / 2; y0 = 520; ch = 196
+    cols = 5; cw = 180; gap = 12; x0 = (W - (cols * cw + (cols - 1) * gap)) / 2; y0 = 500; ch = 222
     for i in range(n + opn):
         r, k = divmod(i, cols); x = x0 + k * (cw + gap); y = y0 + r * (ch + gap)
         if i < n:
             q = eback(prog(t, .3 + (D * .5 / n) * i, .65 + (D * .5 / n) * i)); p = ret[i]; ov = p.get("o")
             c.save(); c.translate(x + cw / 2, y + ch / 2); sc = .7 + .3 * q; c.scale(sc, sc); c.translate(-cw / 2, -ch / 2)
             rrect(c, 0, 0, cw, ch, 16, CARD2, clamp(q), stroke=2, scol=GOLD if ov else LINE, sa=clamp(q)); dashed(c, 8, 8, cw - 16, ch - 16, 10, (255, 255, 255), .22 * clamp(q), 2, 6, 5)
-            c.drawCircle(cw / 2, 70, 44, paint((20, 60, 150), clamp(q)))
+            c.drawCircle(cw / 2, 80, 58, paint((20, 60, 150), clamp(q)))
             if p.get("img"):
-                im = _img(p["img"]); R_ = 44; k = (R_ * 2.1) / im.width(); hh = im.height() * k; c.save(); c.clipRRect(skia.RRect.MakeOval(skia.Rect.MakeXYWH(cw / 2 - R_, 70 - R_, 2 * R_, 2 * R_)), doAntiAlias=True)
-                c.drawImageRect(im, skia.Rect.MakeXYWH(0, 0, im.width(), im.height()), skia.Rect.MakeXYWH(cw / 2 - R_ * 1.05, 70 - R_ - 2, R_ * 2.1, hh), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), paint((255, 255, 255), clamp(q))); c.restore()
-                c.drawCircle(cw / 2, 70, 44, paint(GOLD if ov else (110, 160, 240), .9 * clamp(q), stroke=2.5))
+                im = _img(p["img"]); R_ = 58; k = (R_ * 2.1) / im.width(); hh = im.height() * k; c.save(); c.clipRRect(skia.RRect.MakeOval(skia.Rect.MakeXYWH(cw / 2 - R_, 80 - R_, 2 * R_, 2 * R_)), doAntiAlias=True)
+                c.drawImageRect(im, skia.Rect.MakeXYWH(0, 0, im.width(), im.height()), skia.Rect.MakeXYWH(cw / 2 - R_ * 1.05, 80 - R_ - 2, R_ * 2.1, hh), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), paint((255, 255, 255), clamp(q))); c.restore()
+                c.drawCircle(cw / 2, 80, 58, paint(GOLD if ov else (110, 160, 240), .9 * clamp(q), stroke=3))
             else: text(c, p["i"], cw / 2, 86, 52, "bebas", WHT, clamp(q), "c")
-            text(c, p["n"], cw / 2, 146, E.fit(p["n"], cw - 22, 30, "interB", 0), "interB", WHT, clamp(q), "c"); text(c, p["r"], cw / 2, 176, 17, "monoSB", GOLD if ov else MUT, clamp(q), "c", track=1)
+            text(c, p["n"], cw / 2, 170, E.fit(p["n"], cw - 22, 30, "interB", 0), "interB", WHT, clamp(q), "c"); text(c, p["r"], cw / 2, 201, 17, "monoSB", GOLD if ov else MUT, clamp(q), "c", track=1)
             if ov: _plane(c, cw - 22, 20, 11, GOLD, clamp(q))
             c.restore()
         else:
@@ -251,7 +258,7 @@ def sc_ap_slots(c, g, t, D, s):
             dashed(c, x, y, cw, ch, 16, GOLD if j < ovs else (255, 255, 255), .35 * q + .25 * pulse * q, 3)
             if j < ovs: _plane(c, x + cw / 2, y + ch / 2, 34, GOLD, q * (.7 + .3 * pulse))
             else: text(c, "+", x + cw / 2, y + ch / 2 + 30, 90, "bebas", (255, 255, 255), .35 * q, "c")
-    text(c, "PLANE = OVERSEAS PLAYER", 60, y0 + 5 * (ch + gap) + 24, 22, "monoSB", MUT, eo(prog(t, D * .6, D * .6 + .5)), track=2)
+    text(c, "PLANE = OVERSEAS PLAYER", 60, y0 + 5 * (ch + gap) + 22, 22, "monoSB", MUT, eo(prog(t, D * .6, D * .6 + .5)), track=2)
 
 
 def _rankpill(c, x, y, rank, a, n=10):
@@ -263,7 +270,7 @@ def s_bad(rank): return rank >= 7
 
 
 def sc_ap_phase(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 360, 150, t)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 360, 150, t)
     ph = [("POWERPLAY", "powerplay"), ("MIDDLE", "middle"), ("DEATH", "death")]; y0 = 560; rh = 360
     for i, (lab, k) in enumerate(ph):
         q = eo(prog(t, .3 + .5 * i, .9 + .5 * i)); y = y0 + i * rh
@@ -281,7 +288,7 @@ def sc_ap_phase(c, g, t, D, s):
 
 
 def sc_ap_who(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t)
     bw = W - 120; cols = [(110, 170, 255), (80, 130, 230), (60, 100, 200), (110, 150, 220), (90, 120, 190), (70, 100, 170), (60, 80, 140)]
     for bi, ph in enumerate(s["bars"]):
         y = 600 + bi * 300; q = eo(prog(t, .25 + .5 * bi, .8 + .5 * bi)); text(c, ph["label"], 60, y, 48, "bebas", GOLD, q, track=3); text(c, f"{ph['balls']} BALLS", W - 60, y, 24, "monoSB", MUT, q, "r", track=1)
@@ -300,13 +307,13 @@ def sc_ap_who(c, g, t, D, s):
     q = eo(prog(t, D * .5, D * .5 + .5)); v = cnt(0, s["pct"], t, D * .5, D * .8); pw_ = twidth(f"{s['pct']:.0f}%", 200, "bebas")
     rrect(c, 60, 1220, W - 120, 340, 28, CARD2, q, stroke=2, scol=RED, sa=q)
     text(c, f"{v:.0f}%", 96, 1440, 200, "bebas", RED, q, glow=18); x2 = 96 + pw_ + 28
-    text(c, "OF MI'S OVERS LAST YEAR", x2, 1348, E.fit("OF MI'S OVERS LAST YEAR", W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WERE BOWLED BY MEN", x2, 1392, E.fit("WERE BOWLED BY MEN", W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WHO ARE GONE", x2, 1436, 38, "bebas", GOLD, q)
+    _wo = s.get("of_line", "OF MI'S OVERS LAST YEAR"); text(c, _wo, x2, 1348, E.fit(_wo, W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WERE BOWLED BY MEN", x2, 1392, E.fit("WERE BOWLED BY MEN", W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WHO ARE GONE", x2, 1436, 38, "bebas", GOLD, q)
     text(c, s["gone_names"], 96, 1486, 22, "monoSB", MUT, q, track=1)
     text(c, s["arsh"], 96, 1530, 22, "monoSB", WHT, eo(prog(t, D * .75, D * .75 + .5)), track=1)
 
 
 def sc_ap_myth(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t)
     for i, m in enumerate(s["myths"]):
         y = 540 + i * 560; q = eo(prog(t, .3 + D * .38 * i, .9 + D * .38 * i)); st = eback(prog(t, D * .2 + D * .38 * i, D * .2 + .45 + D * .38 * i))
         rrect(c, 60, y, W - 120, 520, 30, CARD, q, stroke=2, scol=LINE, sa=q); text(c, "THE MYTH", 100, y + 62, 24, "monoSB", RED, q, track=3); text(c, m["claim"], 100, y + 130, E.fit(m["claim"], 480, 64, "bebas", 0), "bebas", WHT, q)
@@ -328,7 +335,7 @@ def stampcard(c, x, y, w, h, a, hot=False):
 
 
 def sc_ap_cards(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 130, t); cards = s["cards"]; n = len(cards); ch = 370 if n == 3 else 470; gap = 24; y0 = 520
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 130, t); cards = s["cards"]; n = len(cards); ch = 370 if n == 3 else 470; gap = 24; y0 = 520
     for i, d in enumerate(cards):
         q = eback(prog(t, .35 + D * .22 * i, .95 + D * .22 * i)); qa = clamp(q); y = y0 + i * (ch + gap) + (1 - qa) * 60
         stampcard(c, 60, y, W - 120, ch, qa, hot=i == 0)
@@ -349,7 +356,7 @@ def sc_ap_cards(c, g, t, D, s):
 
 
 def sc_ap_split(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t); P = s["purse"]; bw = W - 120
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t); P = s["purse"]; bw = W - 120
     for i, sc in enumerate(s["scenarios"]):
         y = 560 + i * 360; q = eo(prog(t, .35 + D * .25 * i, .9 + D * .25 * i)); text(c, sc["name"], 60, y, 50, "bebas", GOLD, q, track=2); text(c, sc["sub"], 60 + twidth(sc["name"], 50, "bebas", 2) + 24, y - 4, 20, "monoSB", MUT, q, track=1)
         rrect(c, 60, y + 24, bw, 112, 18, (8, 30, 92), q, stroke=2, scol=LINE, sa=q); x = 60; gr = eo(prog(t, .6 + D * .25 * i, 1.6 + D * .25 * i))
@@ -364,7 +371,7 @@ def sc_ap_split(c, g, t, D, s):
 
 
 def sc_ap_sets(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t); sets = s["sets"]; N = 39
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t); sets = s["sets"]; N = 39
     tx0 = 70; tw = W - 140; ty = 640
     for k in range(1, N + 1): c.drawRect(skia.Rect.MakeXYWH(tx0 + tw * (k - 1) / (N - 1) - 1.5, ty, 3, 34), paint(LINE, .8))
     cur = clamp(t / max(D * .86, .1)); head = 1 + (N - 1) * cur; hx = tx0 + tw * (head - 1) / (N - 1)
@@ -381,7 +388,7 @@ def sc_ap_sets(c, g, t, D, s):
 
 
 def sc_ap_wild(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); qa = eo(prog(t, 0, .4))
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.06); hdr(c, g, t, s); qa = eo(prog(t, 0, .4))
     text(c, "THE WILD CARD", 60, 330, 66, "bebas", GOLD, qa, track=4)
     rv = prog(t, D * .12, D * .12 + .6); cx, cy, R = W / 2, 790, 340
     c.drawCircle(cx, cy, R + 14, paint(GOLD, .9 * qa)); c.drawCircle(cx, cy, R, paint((16, 54, 140), qa))
@@ -403,7 +410,7 @@ def sc_ap_wild(c, g, t, D, s):
 
 
 def sc_ap_verdict(c, g, t, D, s):
-    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.2); hdr(c, g, t, s); title(c, s["lines"], 60, 420, 170, t)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.2); hdr(c, g, t, s); title(c, s["lines"], 60, 420, 170, t)
     for i, it in enumerate(s["items"]):
         y = 700 + i * 220; q = eo(prog(t, .5 + D * .17 * i, 1.0 + D * .17 * i)); tk = eback(prog(t, .9 + D * .17 * i, 1.4 + D * .17 * i))
         rrect(c, 60, y, W - 120, 190, 26, CARD2, q, stroke=2, scol=LINE, sa=q)

@@ -1,0 +1,987 @@
+{
+ "slug": "ipl_lsg_auction_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "LSG AUCTION PREVIEW",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep25_Lucknow_Super_Giants_Auction_Preview_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHERE DOES"
+   },
+   {
+    "t": "LSG'S MONEY GO?",
+    "c": "gold"
+   }
+  ],
+  "hero": "47.45",
+  "herosize": 400
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHERE DOES"
+   },
+   {
+    "t": "LSG'S MONEY GO?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "47.45"
+ },
+ "sources": [
+  "Retentions, purse (Rs 47.45 crore, the biggest), 7 open places and 3 overseas places, releases (Avesh Khan, Anrich Nortje, others) and the Pant-for-Kuldeep trade: Outlook India, Khel Now, MyKhel, Devdiscourse, Oneindia (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com. Shami's move to Rajasthan is reported by one outlet and appears in the retention lists.",
+  "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
+  "Lucknow's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those overs, strike rate against spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams.",
+  "Men's T20I economy for the last 12 months (4 Dec 2025 to 3 Dec 2026): our analysis of the Sportmonks T20I data (analysis/ipl2027_pool_t20i.py). Small sample: Muzarabani 217 powerplay balls.",
+  "Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Kolkata, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026)."
+ ],
+ "short": [
+  {
+   "vo": "लखनऊ have the biggest purse in the auction. forty-seven point four five crore. Seven places to fill. So where does the money go?",
+   "scene": {
+    "type": "ap_purse",
+    "backdrop": "dusk",
+    "kicker": "THE PURSE",
+    "from": 0,
+    "to": 47.45,
+    "sub": "BIGGEST OF ALL TEAMS",
+    "chips": [
+     [
+      "7",
+      "PLACES TO FILL"
+     ],
+     [
+      "3",
+      "OVERSEAS SPOTS"
+     ]
+    ],
+    "lines": [
+     {
+      "t": "WHERE DOES"
+     },
+     {
+      "t": "THE MONEY GO?",
+      "c": "gold"
+     }
+    ],
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "vo": "Eighteen players are kept. Seven places are open, and three can go to overseas players.",
+   "scene": {
+    "type": "ap_slots",
+    "retained": [
+     {
+      "n": "SAMAD",
+      "i": "AS",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/abdul_samad_ipl.png"
+     },
+     {
+      "n": "RATHI",
+      "i": "DR",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/digvesh_singh_rathi_ipl.png"
+     },
+     {
+      "n": "POORAN",
+      "i": "NP",
+      "r": "KEEPER",
+      "o": 1,
+      "img": "data/licensed/cut/nicholas_pooran_ipl.png"
+     },
+     {
+      "n": "MARKRAM",
+      "i": "AM",
+      "r": "BATTER",
+      "o": 1,
+      "img": "data/licensed/cut/aiden_markram_ipl.png"
+     },
+     {
+      "n": "INGLIS",
+      "i": "JI",
+      "r": "KEEPER",
+      "o": 1,
+      "img": "data/licensed/cut/josh_inglis_ipl.png"
+     },
+     {
+      "n": "PRINCE",
+      "i": "PY",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/prince_yadav_ipl.png"
+     },
+     {
+      "n": "AKASH",
+      "i": "AS",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/akash_singh_ipl.png"
+     },
+     {
+      "n": "KULDEEP",
+      "i": "KY",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/kuldeep_yadav_ipl.png"
+     },
+     {
+      "n": "CURRAN",
+      "i": "SC",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/curran_lsg.png"
+     },
+     {
+      "n": "AKSHAT",
+      "i": "AR",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/akshat_raghuwanshi_ipl.png"
+     },
+     {
+      "n": "MAYANK",
+      "i": "MY",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/mayank_yadav_ipl.png"
+     },
+     {
+      "n": "SHAHBAZ",
+      "i": "SA",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/shahbaz_ahmed_ipl.png"
+     },
+     {
+      "n": "ARJUN",
+      "i": "AT",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/arjun_tendulkar_ipl.png"
+     },
+     {
+      "n": "MARSH",
+      "i": "MM",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/mitch_marsh_ipl.png"
+     },
+     {
+      "n": "ARSHIN",
+      "i": "AK",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/arshin_kulkarni_ipl.png"
+     },
+     {
+      "n": "MOHSIN",
+      "i": "MK",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/mohsin_khan_ipl.png"
+     },
+     {
+      "n": "BADONI",
+      "i": "AB",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/ayush_badoni_ipl.png"
+     },
+     {
+      "n": "MUKUL",
+      "i": "MC",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/mukul_choudhary_ipl.png"
+     }
+    ],
+    "open": 7,
+    "overseas_open": 3,
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Here is the strange part. With the ball, लखनऊ were first in the powerplay. Then ninth in the middle, and ninth at the death. With the bat, tenth in the middle overs.",
+   "scene": {
+    "type": "ap_phase",
+    "lines": [
+     {
+      "t": "FIRST, THEN"
+     },
+     {
+      "t": "NINTH, NINTH",
+      "c": "gold"
+     }
+    ],
+    "ov": [
+     "1-6",
+     "7-15",
+     "16-20"
+    ],
+    "bowl": {
+     "powerplay": {
+      "mi": 8.89,
+      "rank": 1,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.86,
+      "rank": 9,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 11.37,
+      "rank": 9,
+      "lg": 10.72
+     }
+    },
+    "bat": {
+     "powerplay": {
+      "mi": 10.26,
+      "rank": 5,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 7.93,
+      "rank": 10,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 10.22,
+      "rank": 9,
+      "lg": 10.72
+     }
+    },
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The best powerplay in the league has left. शमी and आवेश bowled forty-three percent of those overs, and thirty-eight percent at the death. Now the new ball is empty.",
+   "scene": {
+    "type": "ap_who",
+    "lines": [
+     {
+      "t": "THE NEW BALL"
+     },
+     {
+      "t": "LEFT THE BUILDING",
+      "c": "gold"
+     }
+    ],
+    "pct": 38.0,
+    "bars": [
+     {
+      "label": "POWERPLAY · IPL 2026",
+      "balls": 504,
+      "rows": [
+       {
+        "s": "SHAMI",
+        "b": 180,
+        "e": 7.93,
+        "gone": true
+       },
+       {
+        "s": "PRINCE",
+        "b": 114,
+        "e": 8.68,
+        "gone": false
+       },
+       {
+        "s": "MOHSIN",
+        "b": 84,
+        "e": 8.21,
+        "gone": false
+       },
+       {
+        "s": "RATHI",
+        "b": 48,
+        "e": 11.12,
+        "gone": false
+       },
+       {
+        "s": "AKASH",
+        "b": 24,
+        "e": 9.75,
+        "gone": false
+       },
+       {
+        "s": "AVESH",
+        "b": 24,
+        "e": 16.75,
+        "gone": true
+       },
+       {
+        "s": "MAYANK",
+        "b": 18,
+        "e": 6.0,
+        "gone": false
+       },
+       {
+        "s": "SIDDHARTH",
+        "b": 12,
+        "e": 8.0,
+        "gone": true
+       }
+      ]
+     },
+     {
+      "label": "DEATH · IPL 2026",
+      "balls": 331,
+      "rows": [
+       {
+        "s": "PRINCE",
+        "b": 102,
+        "e": 10.18,
+        "gone": false
+       },
+       {
+        "s": "SHAMI",
+        "b": 54,
+        "e": 13.44,
+        "gone": true
+       },
+       {
+        "s": "AVESH",
+        "b": 40,
+        "e": 10.2,
+        "gone": true
+       },
+       {
+        "s": "MOHSIN",
+        "b": 30,
+        "e": 8.6,
+        "gone": false
+       },
+       {
+        "s": "RATHI",
+        "b": 24,
+        "e": 12.75,
+        "gone": false
+       },
+       {
+        "s": "SIDDHARTH",
+        "b": 24,
+        "e": 10.75,
+        "gone": true
+       },
+       {
+        "s": "MAYANK",
+        "b": 18,
+        "e": 11.33,
+        "gone": false
+       },
+       {
+        "s": "SHAHBAZ",
+        "b": 13,
+        "e": 17.08,
+        "gone": false
+       }
+      ]
+     }
+    ],
+    "of_line": "OF LSG'S OVERS LAST YEAR",
+    "gone_names": "SHAMI · AVESH · SIDDHARTH · NORTJE",
+    "arsh": "POWERPLAY ECONOMY 8.89 · LEAGUE 10.09",
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "vo": "Two myths. They cannot play spin? True. They scored at one twenty-nine against it, the lowest of all ten teams. League average, one fifty-one. And पंत was the finisher? At the death, he struck at two ten. Pooran, one ninety-two. Samad, one eighty-seven. पंत has gone to दिल्ली.",
+   "scene": {
+    "type": "ap_myth",
+    "lines": [
+     {
+      "t": "TWO MYTHS"
+     },
+     {
+      "t": "TESTED",
+      "c": "gold"
+     }
+    ],
+    "myths": [
+     {
+      "kind": "bars",
+      "claim": "THEY CAN'T PLAY SPIN",
+      "stamp": "CONFIRMED",
+      "scol": "amber",
+      "rows": [
+       {
+        "n": "VS SPIN",
+        "v": 128.6,
+        "lg": 151.0
+       },
+       {
+        "n": "VS PACE",
+        "v": 153.5,
+        "lg": 158.7
+       }
+      ],
+      "foot": "STRIKE RATE · IPL 2026 · TICK = LEAGUE (151 SPIN, 159 PACE)"
+     },
+     {
+      "kind": "bars",
+      "claim": "PANT WAS THE FINISHER",
+      "stamp": "TRUE, GONE",
+      "rows": [
+       {
+        "n": "PANT",
+        "v": 210.3
+       },
+       {
+        "n": "POORAN",
+        "v": 192.5
+       },
+       {
+        "n": "SAMAD",
+        "v": 187.3
+       }
+      ],
+      "foot": "STRIKE RATE AT THE DEATH · IPL 2024-26"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    },
+    {
+     "kind": "stamp",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "vo": "So, the shopping list. A new-ball bowler: Boult, eight point four one an over in the powerplay, league nine point seven. A cheap second option: Muzarabani, six point four seven in T-twenty internationals this year. And a spin-hitter: नितीश राणा, strike rate one sixty-four against spin.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "SHOPPING LIST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/boult_mi_tight.png",
+      "name": "BOULT",
+      "tag": "NEW ZEALAND · NEW BALL · SET 4",
+      "v": 8.41,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹2 CR",
+      "note": "22 WICKETS · 456 BALLS",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/blessing_muzarabani_ipl.png",
+      "name": "MUZARABANI",
+      "tag": "ZIMBABWE · NEW BALL · SET 19",
+      "v": 6.47,
+      "vl": "T20I POWERPLAY ECONOMY · LAST 12 MONTHS · 217 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "note": "2 IPL MATCHES IN 2026",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/rana_kkr.png",
+      "name": "NITISH RANA",
+      "tag": "INDIA · LEFT-HANDER · SET 6",
+      "v": 163.8,
+      "dec": 1,
+      "vl": "STRIKE RATE VS SPIN · IPL 2024-26 · 94 BALLS",
+      "price": "BASE ₹50 LAKH",
+      "note": "UNCAPPED · LEAGUE 145"
+     }
+    ],
+    "foot": "T20I = MEN'S INTERNATIONALS · BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Money is not the problem. A big plan puts Boult and पथिराना at the top, and still leaves almost thirty crore. Add Stokes, and all three overseas places are gone.",
+   "scene": {
+    "type": "ap_split",
+    "lines": [
+     {
+      "t": "ONE PURSE,"
+     },
+     {
+      "t": "THREE PLANS",
+      "c": "gold"
+     }
+    ],
+    "purse": 47.45,
+    "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · THREE OVERSEAS PLACES",
+    "scenarios": [
+     {
+      "name": "THE NEW-BALL PLAN",
+      "sub": "BOULT + MUZARABANI + RANA",
+      "seg": [
+       {
+        "l": "BOULT",
+        "cr": 7.0
+       },
+       {
+        "l": "MUZARABANI",
+        "cr": 2.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "RANA",
+        "cr": 1.5,
+        "col": [
+         240,
+         190,
+         70
+        ]
+       }
+      ],
+      "slots": 4
+     },
+     {
+      "name": "THE BIG TWO",
+      "sub": "BOULT + PATHIRANA",
+      "seg": [
+       {
+        "l": "BOULT",
+        "cr": 7.0
+       },
+       {
+        "l": "PATHIRANA",
+        "cr": 12.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 5
+     },
+     {
+      "name": "THE STOKES ROUTE",
+      "sub": "IF STOKES GOES FOR ₹10 CR",
+      "seg": [
+       {
+        "l": "STOKES",
+        "cr": 10.0,
+        "col": [
+         255,
+         130,
+         140
+        ]
+       },
+       {
+        "l": "BOULT",
+        "cr": 7.0
+       },
+       {
+        "l": "PATHIRANA",
+        "cr": 12.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 4,
+      "flag": "NO OVERSEAS LEFT"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two long shots. पथिराना, ten point three three at the death, league ten point nine two, but one IPL match last year. And चाहर, a proven powerplay bowler, eight matches.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "LONG SHOTS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/pathirana_sl.png",
+      "name": "PATHIRANA",
+      "tag": "SRI LANKA · DEATH BOWLER · SET 4",
+      "v": 10.33,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹2 CR",
+      "note": "1 IPL MATCH IN 2026",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/chahar_mi.png",
+      "name": "CHAHAR",
+      "tag": "INDIA · NEW BALL · SET 4",
+      "v": 8.74,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · 423 BALLS",
+      "price": "BASE ₹2 CR",
+      "note": "8 IPL MATCHES IN 2026",
+      "sc": 1.0
+     }
+    ],
+    "foot": "SMALL SAMPLES IN 2026 · PREVIOUS SEASONS SHOWN",
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Three cheap bets. शाहरुख़ खान, thirty lakh, one fifty-nine against spin. सत्यनारायण राजू, a bowler with more than twenty wickets in the domestic season. And उमेश यादव, the old hand, a lakh base.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THREE CHEAP"
+     },
+     {
+      "t": "BETS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/shahrukh_gt.png",
+      "name": "SHAHRUKH KHAN",
+      "tag": "INDIA · FINISHER · SET 6",
+      "v": 159.1,
+      "dec": 1,
+      "vl": "STRIKE RATE VS SPIN · IPL 2024-26 · 66 BALLS",
+      "price": "BASE ₹30 LAKH",
+      "note": "DEATH OVERS 175.8"
+     },
+     {
+      "ini": "SR",
+      "full": true,
+      "name": "SATYANARAYANA RAJU",
+      "tag": "PACE · UNCAPPED · SET 9",
+      "v": 20,
+      "dec": 0,
+      "vl": "DOMESTIC T20 WICKETS · MORE THAN",
+      "price": "BASE ₹30 LAKH"
+     },
+     {
+      "ini": "UY",
+      "full": true,
+      "name": "UMESH YADAV",
+      "tag": "INDIA · NEW BALL · SET 19",
+      "v": 8.82,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · 102 BALLS",
+      "price": "BASE ₹1 CR"
+     }
+    ],
+    "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Order matters. Stokes comes in set two. Pace is set four. राणा and शाहरुख़ arrive in set six. राजू, set nine. And the old new-ball hands, set nineteen.",
+   "scene": {
+    "type": "ap_sets",
+    "lines": [
+     {
+      "t": "WHEN THEY"
+     },
+     {
+      "t": "COME UP",
+      "c": "gold"
+     }
+    ],
+    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
+    "sets": [
+     {
+      "n": 2,
+      "label": "ALL-ROUNDERS",
+      "who": "STOKES"
+     },
+     {
+      "n": 4,
+      "label": "CAPPED PACE",
+      "who": "BOULT · PATHIRANA · CHAHAR"
+     },
+     {
+      "n": 6,
+      "label": "UNCAPPED BATTERS",
+      "who": "RANA · SHAHRUKH"
+     },
+     {
+      "n": 9,
+      "label": "UNCAPPED PACE",
+      "who": "RAJU"
+     },
+     {
+      "n": 19,
+      "label": "PACE",
+      "who": "MUZARABANI · UMESH"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The wild card is Ben Stokes. Two crore base, forty-five IPL games, none since twenty twenty-three. लखनऊ have the biggest purse and three overseas places. Who can afford him more? Probably लखनऊ.",
+   "scene": {
+    "type": "ap_wild",
+    "img": "data/licensed/cut/stokes_ball.png",
+    "name": "BEN STOKES",
+    "sc": 1.0,
+    "chips": [
+     "BASE ₹2 CR",
+     "45 IPL GAMES",
+     "LAST IPL: 2023"
+    ],
+    "foot": "LSG: 5 OVERSEAS KEPT · 3 PLACES LEFT",
+    "purses": [
+     {
+      "t": "LSG",
+      "cr": 47.45,
+      "me": true
+     },
+     {
+      "t": "KKR",
+      "cr": 41.65
+     },
+     {
+      "t": "SRH",
+      "cr": 40.15
+     },
+     {
+      "t": "MI",
+      "cr": 30.25
+     }
+    ],
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "So लखनऊ's list, in order. A new-ball bowler. A spin-hitter. A finisher. Do you agree? Tell us in the comments.",
+   "scene": {
+    "type": "ap_verdict",
+    "lines": [
+     {
+      "t": "LSG'S AUCTION"
+     },
+     {
+      "t": "IN ONE LIST",
+      "c": "gold"
+     }
+    ],
+    "items": [
+     {
+      "t": "A NEW-BALL BOWLER",
+      "s": "BOULT · CHAHAR · MUZARABANI"
+     },
+     {
+      "t": "A SPIN-HITTER",
+      "s": "RANA · SHAHRUKH"
+     },
+     {
+      "t": "A DEATH FINISHER",
+      "s": "SHAHRUKH · STOKES"
+     }
+    ],
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG"
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Lucknow Super Giants: Where Does the Biggest IPL 2027 Purse Go? | Data Story Ep 25 #Shorts",
+   "description": "Lucknow Super Giants IPL 2027 auction preview: Rs 47.45 crore, seven places, three overseas spots. Best powerplay in the league in 2026, ninth in the middle and at the death, and the worst against spin. Who they lost, what they can afford, and the shopping list: Boult, Muzarabani, Nitish Rana, and three cheap bets.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players); T20I economy covers the last 12 months. Small samples: Muzarabani 217 T20I powerplay balls, Pathirana one IPL match in 2026. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 47.45 crore, the biggest), 7 open places and 3 overseas places, releases (Avesh Khan, Anrich Nortje, others) and the Pant-for-Kuldeep trade: Outlook India, Khel Now, MyKhel, Devdiscourse, Oneindia (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com. Shami's move to Rajasthan is reported by one outlet and appears in the retention lists.\n- Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.\n- Lucknow's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those overs, strike rate against spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams.\n- Men's T20I economy for the last 12 months (4 Dec 2025 to 3 Dec 2026): our analysis of the Sportmonks T20I data (analysis/ipl2027_pool_t20i.py). Small sample: Muzarabani 217 powerplay balls.\n- Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Kolkata, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).\n\n#LSG #IPL2027 #IPLAuction #LucknowSuperGiants #Cricket",
+   "tags": [
+    "Lucknow Super Giants",
+    "LSG",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "LSG auction",
+    "LSG auction preview",
+    "Trent Boult",
+    "Matheesha Pathirana",
+    "Ben Stokes",
+    "Nitish Rana",
+    "Shahrukh Khan",
+    "Blessing Muzarabani",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}

@@ -1,0 +1,525 @@
+{
+ "team": "LSG",
+ "bowl": {
+  "powerplay": {
+   "mi": 8.89,
+   "rank": 1,
+   "lg": 10.09
+  },
+  "middle": {
+   "mi": 9.86,
+   "rank": 9,
+   "lg": 9.28
+  },
+  "death": {
+   "mi": 11.37,
+   "rank": 9,
+   "lg": 10.72
+  }
+ },
+ "bat": {
+  "powerplay": {
+   "mi": 10.26,
+   "rank": 5
+  },
+  "middle": {
+   "mi": 7.93,
+   "rank": 10
+  },
+  "death": {
+   "mi": 10.22,
+   "rank": 9
+  }
+ },
+ "gone": [
+  "Anrich Nortje",
+  "Avesh Khan",
+  "George Linde",
+  "Manimaran Siddharth",
+  "Mohammed Shami"
+ ],
+ "who": {
+  "powerplay": {
+   "balls": 504,
+   "rows": [
+    {
+     "n": "Mohammed Shami",
+     "b": 180,
+     "e": 7.93,
+     "w": 9,
+     "gone": true
+    },
+    {
+     "n": "Prince Yadav",
+     "b": 114,
+     "e": 8.68,
+     "w": 7,
+     "gone": false
+    },
+    {
+     "n": "Mohsin Khan",
+     "b": 84,
+     "e": 8.21,
+     "w": 4,
+     "gone": false
+    },
+    {
+     "n": "Digvesh Rathi",
+     "b": 48,
+     "e": 11.12,
+     "w": 2,
+     "gone": false
+    },
+    {
+     "n": "Akash Maharaj Singh",
+     "b": 24,
+     "e": 9.75,
+     "w": 2,
+     "gone": false
+    },
+    {
+     "n": "Avesh Khan",
+     "b": 24,
+     "e": 16.75,
+     "w": 0,
+     "gone": true
+    },
+    {
+     "n": "Mayank Yadav",
+     "b": 18,
+     "e": 6.0,
+     "w": 0,
+     "gone": false
+    },
+    {
+     "n": "Manimaran Siddharth",
+     "b": 12,
+     "e": 8.0,
+     "w": 0,
+     "gone": true
+    }
+   ],
+   "gone_pct": 42.9
+  },
+  "death": {
+   "balls": 331,
+   "rows": [
+    {
+     "n": "Prince Yadav",
+     "b": 102,
+     "e": 10.18,
+     "w": 6,
+     "gone": false
+    },
+    {
+     "n": "Mohammed Shami",
+     "b": 54,
+     "e": 13.44,
+     "w": 2,
+     "gone": true
+    },
+    {
+     "n": "Avesh Khan",
+     "b": 40,
+     "e": 10.2,
+     "w": 3,
+     "gone": true
+    },
+    {
+     "n": "Mohsin Khan",
+     "b": 30,
+     "e": 8.6,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Digvesh Rathi",
+     "b": 24,
+     "e": 12.75,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Manimaran Siddharth",
+     "b": 24,
+     "e": 10.75,
+     "w": 3,
+     "gone": true
+    },
+    {
+     "n": "Mayank Yadav",
+     "b": 18,
+     "e": 11.33,
+     "w": 0,
+     "gone": false
+    },
+    {
+     "n": "Shahbaz Ahmed",
+     "b": 13,
+     "e": 17.08,
+     "w": 2,
+     "gone": false
+    }
+   ],
+   "gone_pct": 37.8
+  }
+ },
+ "balls_total": 1591,
+ "balls_gone": 605,
+ "balls_gone_pct": 38.0,
+ "vs_spin": {
+  "mi": 128.6,
+  "rank": 10,
+  "lg": 151.0
+ },
+ "vs_pace": {
+  "mi": 153.5,
+  "rank": 7,
+  "lg": 158.7
+ },
+ "death_bat_2026": [
+  {
+   "n": "Mukul DChoudhary",
+   "b": 77,
+   "sr": 149.4,
+   "gone": false
+  },
+  {
+   "n": "Rishabh Pant",
+   "b": 45,
+   "sr": 211.1,
+   "gone": true
+  },
+  {
+   "n": "Himmat Singh",
+   "b": 39,
+   "sr": 166.7,
+   "gone": true
+  },
+  {
+   "n": "Abdul Samad",
+   "b": 33,
+   "sr": 163.6,
+   "gone": false
+  },
+  {
+   "n": "Shahbaz Ahmed",
+   "b": 31,
+   "sr": 158.1,
+   "gone": false
+  },
+  {
+   "n": "Aiden Markram",
+   "b": 28,
+   "sr": 192.9,
+   "gone": false
+  }
+ ],
+ "league_econ_2024_26": {
+  "powerplay": 9.7,
+  "middle": 9.03,
+  "death": 10.92
+ },
+ "league_sr_2024_26": {
+  "powerplay": 153.3,
+  "middle": 144.4,
+  "death": 171.8
+ },
+ "players": {
+  "Trent Boult": {
+   "powerplay": [
+    456,
+    8.41,
+    22
+   ],
+   "middle": [
+    132,
+    10.73,
+    2
+   ],
+   "death": [
+    175,
+    9.63,
+    17
+   ]
+  },
+  "Matheesha Pathirana": {
+   "powerplay": [
+    8,
+    6.75,
+    0
+   ],
+   "middle": [
+    175,
+    8.4,
+    11
+   ],
+   "death": [
+    209,
+    10.33,
+    17
+   ]
+  },
+  "Deepak Chahar": {
+   "powerplay": [
+    423,
+    8.74,
+    19
+   ],
+   "middle": [
+    66,
+    10.73,
+    1
+   ],
+   "death": [
+    53,
+    13.02,
+    5
+   ]
+  },
+  "Umesh Yadav": {
+   "powerplay": [
+    102,
+    8.82,
+    6
+   ],
+   "middle": [
+    12,
+    15.0,
+    1
+   ],
+   "death": [
+    12,
+    15.5,
+    2
+   ]
+  },
+  "Blessing Muzarabani": {
+   "powerplay": [
+    18,
+    13.33,
+    0
+   ],
+   "middle": [
+    12,
+    7.0,
+    2
+   ],
+   "death": [
+    12,
+    12.5,
+    3
+   ]
+  },
+  "Avesh Khan": {
+   "powerplay": [
+    185,
+    12.0,
+    6
+   ],
+   "middle": [
+    295,
+    9.27,
+    13
+   ],
+   "death": [
+    282,
+    10.04,
+    21
+   ]
+  },
+  "Tushar Deshpande": {
+   "powerplay": [
+    264,
+    9.5,
+    9
+   ],
+   "middle": [
+    157,
+    10.39,
+    4
+   ],
+   "death": [
+    199,
+    11.13,
+    19
+   ]
+  },
+  "Mohammed Shami": {
+   "powerplay": [
+    313,
+    9.11,
+    14
+   ],
+   "middle": [
+    108,
+    10.06,
+    2
+   ],
+   "death": [
+    66,
+    14.55,
+    2
+   ]
+  },
+  "Sam Curran": {
+   "powerplay": [
+    132,
+    9.05,
+    3
+   ],
+   "middle": [
+    108,
+    10.11,
+    7
+   ],
+   "death": [
+    79,
+    13.37,
+    7
+   ]
+  }
+ },
+ "players_bat": {
+  "Shimron Hetmyer": {
+   "powerplay": [
+    11,
+    72.7
+   ],
+   "middle": [
+    122,
+    132.0
+   ],
+   "death": [
+    169,
+    154.4
+   ]
+  },
+  "Shahrukh Khan": {
+   "powerplay": [
+    9,
+    88.9
+   ],
+   "middle": [
+    131,
+    169.5
+   ],
+   "death": [
+    66,
+    175.8
+   ]
+  },
+  "Nitish Rana": {
+   "powerplay": [
+    129,
+    130.2
+   ],
+   "middle": [
+    172,
+    160.5
+   ],
+   "death": [
+    16,
+    250.0
+   ]
+  },
+  "Rishabh Pant": {
+   "powerplay": [
+    123,
+    101.6
+   ],
+   "middle": [
+    447,
+    133.6
+   ],
+   "death": [
+    145,
+    210.3
+   ]
+  },
+  "Nicholas Pooran": {
+   "powerplay": [
+    113,
+    165.5
+   ],
+   "middle": [
+    417,
+    164.3
+   ],
+   "death": [
+    200,
+    192.5
+   ]
+  },
+  "Abdul Samad": {
+   "powerplay": [
+    0,
+    null
+   ],
+   "middle": [
+    139,
+    130.2
+   ],
+   "death": [
+    150,
+    187.3
+   ]
+  },
+  "Ayush Badoni": {
+   "powerplay": [
+    78,
+    147.4
+   ],
+   "middle": [
+    280,
+    132.1
+   ],
+   "death": [
+    176,
+    167.0
+   ]
+  },
+  "Aiden Markram": {
+   "powerplay": [
+    308,
+    143.8
+   ],
+   "middle": [
+    273,
+    126.4
+   ],
+   "death": [
+    62,
+    174.2
+   ]
+  },
+  "Mitchell Marsh": {
+   "powerplay": [
+    404,
+    163.1
+   ],
+   "middle": [
+    322,
+    161.2
+   ],
+   "death": [
+    40,
+    180.0
+   ]
+  },
+  "Josh Inglis": {
+   "powerplay": [
+    155,
+    198.1
+   ],
+   "middle": [
+    137,
+    150.4
+   ],
+   "death": [
+    16,
+    125.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,530 @@
+{
+ "slug": "ipl_lsg_auction_2027",
+ "claims": [
+  {
+   "claim": "LSG purse (cr)",
+   "value": 47.45,
+   "sources": {
+    "sportskeeda": 47.45,
+    "m9": 47.45,
+    "cricketnews": 47.45,
+    "oneindia": 47.45
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG open places",
+   "value": 7,
+   "sources": {
+    "squad_list": 7,
+    "arith": 7,
+    "oneindia": 7
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG open overseas places",
+   "value": 3,
+   "sources": {
+    "oneindia": 3,
+    "squad_list": 3
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG retained",
+   "value": 18,
+   "sources": {
+    "outlook": 18,
+    "squad_list": 18
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Pant to Delhi for Kuldeep Yadav",
+   "value": 1,
+   "sources": {
+    "press": 1,
+    "squad_list": 1
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG bowling rank powerplay IPL 2026",
+   "value": 1,
+   "sources": {
+    "sportmonks": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG batting rank powerplay",
+   "value": 5,
+   "sources": {
+    "sportmonks": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG bowling rank middle IPL 2026",
+   "value": 9,
+   "sources": {
+    "sportmonks": 9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG batting rank middle",
+   "value": 10,
+   "sources": {
+    "sportmonks": 10
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG bowling rank death IPL 2026",
+   "value": 9,
+   "sources": {
+    "sportmonks": 9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG batting rank death",
+   "value": 9,
+   "sources": {
+    "sportmonks": 9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "share of LSG powerplay overs by departed bowlers (%)",
+   "value": 42.9,
+   "sources": {
+    "sportmonks": 42.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "share of LSG death overs by departed bowlers (%)",
+   "value": 37.8,
+   "sources": {
+    "sportmonks": 37.8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG vs spin strike rate",
+   "value": 128.6,
+   "sources": {
+    "sportmonks": 128.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG vs spin rank",
+   "value": 10,
+   "sources": {
+    "sportmonks": 10
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nicholas Pooran death strike rate 2024-26",
+   "value": 192.5,
+   "sources": {
+    "sportmonks": 192.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Abdul Samad death strike rate 2024-26",
+   "value": 187.3,
+   "sources": {
+    "sportmonks": 187.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Ayush Badoni death strike rate 2024-26",
+   "value": 167.0,
+   "sources": {
+    "sportmonks": 167.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Rishabh Pant death strike rate 2024-26",
+   "value": 210.3,
+   "sources": {
+    "sportmonks": 210.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult IPL powerplay economy 2024-26",
+   "value": 8.41,
+   "sources": {
+    "sportmonks": 8.41
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league powerplay economy 2024-26",
+   "value": 9.7,
+   "sources": {
+    "sportmonks": 9.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana IPL death economy 2024-26",
+   "value": 10.33,
+   "sources": {
+    "sportmonks": 10.33
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league death economy 2024-26",
+   "value": 10.92,
+   "sources": {
+    "sportmonks": 10.92
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Rana strike rate vs spin 2024-26",
+   "value": 163.8,
+   "sources": {
+    "sportmonks": 163.8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh strike rate vs spin 2024-26",
+   "value": 159.1,
+   "sources": {
+    "sportmonks": 159.1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league strike rate vs spin 2024-26",
+   "value": 145.0,
+   "sources": {
+    "sportmonks": 145.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Muzarabani T20I powerplay economy",
+   "value": 6.47,
+   "sources": {
+    "sportmonks": 6.47
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Muzarabani T20I powerplay balls",
+   "value": 217,
+   "sources": {
+    "sportmonks": 217
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Chahar base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Chahar auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes auction set",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Muzarabani base price (lakh)",
+   "value": 75,
+   "sources": {
+    "iplt20_list": 75
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Muzarabani auction set",
+   "value": 19,
+   "sources": {
+    "iplt20_list": 19
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Rana base price (lakh)",
+   "value": 50,
+   "sources": {
+    "iplt20_list": 50
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Rana auction set",
+   "value": 6,
+   "sources": {
+    "iplt20_list": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh auction set",
+   "value": 19,
+   "sources": {
+    "iplt20_list": 19
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh base price (lakh)",
+   "value": 30,
+   "sources": {
+    "iplt20_list": 30
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh auction set",
+   "value": 6,
+   "sources": {
+    "iplt20_list": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Raju base price (lakh)",
+   "value": 30,
+   "sources": {
+    "iplt20_list": 30
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Raju auction set",
+   "value": 9,
+   "sources": {
+    "iplt20_list": 9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana IPL matches in 2026",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Chahar IPL matches in 2026",
+   "value": 8,
+   "sources": {
+    "iplt20_list": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Raju SMAT wickets above twenty",
+   "value": 1,
+   "sources": {
+    "smat.com.in": 1,
+    "cricinfo_article": 1
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes IPL matches",
+   "value": 45,
+   "sources": {
+    "iplt20_list": 45,
+    "press": 45
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes last IPL season",
+   "value": 2023,
+   "sources": {
+    "sportmonks": 2023,
+    "press": 2023
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 8,
+  "LABELLED": 43
+ }
+}
