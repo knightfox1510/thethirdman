@@ -654,33 +654,47 @@
    "conflicts": []
   },
   {
-   "claim": "Dahiya SMAT strike rate",
-   "value": 202.36,
+   "claim": "Dahiya SMAT strike rate (1dp)",
+   "value": 202.4,
    "sources": {
-    "cricinfo": 202.36
+    "cricinfo": 202.4,
+    "smat.com.in": 202.4
    },
-   "scope": "archive",
-   "status": "LABELLED",
+   "scope": "career",
+   "status": "OK",
    "conflicts": []
   },
   {
    "claim": "Dhull SMAT runs",
    "value": 447,
    "sources": {
-    "cricinfo": 447
+    "cricinfo": 447,
+    "smat.com.in": 447
    },
-   "scope": "archive",
-   "status": "LABELLED",
+   "scope": "career",
+   "status": "OK",
    "conflicts": []
   },
   {
-   "claim": "Yeswanth SMAT economy",
-   "value": 6.15,
+   "claim": "Yeswanth SMAT wickets",
+   "value": 12,
    "sources": {
-    "cricinfo": 6.15
+    "cricinfo": 12,
+    "smat.com.in": 12
    },
-   "scope": "archive",
-   "status": "LABELLED",
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Yeswanth SMAT runs conceded",
+   "value": 246,
+   "sources": {
+    "cricinfo": 246,
+    "smat.com.in": 246
+   },
+   "scope": "career",
+   "status": "OK",
    "conflicts": []
   },
   {
@@ -721,7 +735,7 @@
   }
  ],
  "summary": {
-  "OK": 34,
-  "LABELLED": 34
+  "OK": 38,
+  "LABELLED": 31
  }
 }

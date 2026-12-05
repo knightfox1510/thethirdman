@@ -53,7 +53,7 @@
   "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (TATA_IPL_2027_Auction_List_3rd_December.pdf; 282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
   "Mumbai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those overs, strike rate against spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/mi_auction.py); legal balls, super overs excluded, ranks among the ten teams.",
   "Men's T20I economy for the last 12 months (4 Dec 2025 to 3 Dec 2026): our analysis of the Sportmonks T20I data for matches involving Sri Lanka, South Africa, New Zealand, England, Australia, Afghanistan, West Indies and Zimbabwe (analysis/mi_candidates_t20i.py). Small samples: Hasaranga 240 balls, Coetzee 114 balls (none since June 2026).",
-  "Domestic form (Dahiya 342 runs at 202.4, Dhull 447 runs at 178.1, Yeswanth 12 wickets at 6.15 an over): Syed Mushtaq Ali Trophy 2026 leaderboards from ESPNcricinfo Statsguru; single source, small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Hyderabad: our needs model (analysis/ipl2027_needs.py), agreeing across Sportskeeda, M9 and cricketnews.com. Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026)."
+  "Domestic form (Dahiya 342 runs at 202.4, Dhull 447 runs at 178.1, Yeswanth 12 wickets, economy under seven: the two sources differ on his overs, so no exact economy is quoted): Syed Mushtaq Ali Trophy 2026 leaderboards from ESPNcricinfo and smat.com.in; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Hyderabad: our needs model (analysis/ipl2027_needs.py), agreeing across Sportskeeda, M9 and cricketnews.com. Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026)."
  ],
  "short": [
   {
@@ -685,7 +685,7 @@
    ]
   },
   {
-   "vo": "Three cheap bets, thirty lakh each. दहिया, a keeper, two hundred and two in domestic cricket. ढुल, four hundred and forty-seven runs. येश्वंत, a leg-spinner at six an over.",
+   "vo": "Three cheap bets, thirty lakh each. दहिया, a keeper, two hundred and two in domestic cricket. ढुल, four hundred and forty-seven runs. येश्वंत, a leg-spinner with twelve wickets.",
    "scene": {
     "type": "ap_cards",
     "lines": [
@@ -726,8 +726,9 @@
       "full": true,
       "name": "YESWANTH",
       "tag": "LEG-SPINNER · UNCAPPED · SET 10",
-      "v": 6.15,
-      "vl": "DOMESTIC T20 ECONOMY · 12 WICKETS",
+      "v": 12,
+      "dec": 0,
+      "vl": "DOMESTIC T20 WICKETS · ECONOMY UNDER 7",
       "price": "BASE ₹30 LAKH"
      }
     ],
