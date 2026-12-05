@@ -60,6 +60,7 @@
    "vo": "मुंबई finished ninth. Now they have thirty point two five crore, nine places to fill, and one big question. Can a single auction patch it up?",
    "scene": {
     "type": "ap_purse",
+    "backdrop": "dusk",
     "kicker": "THE PURSE",
     "from": 32.6,
     "to": 30.25,
@@ -198,7 +199,8 @@
      }
     ],
     "open": 9,
-    "overseas_open": 2
+    "overseas_open": 2,
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -258,7 +260,8 @@
       "rank": 8,
       "lg": 10.72
      }
-    }
+    },
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -392,7 +395,8 @@
      }
     ],
     "gone_names": "CHAHAR · GHAZANFAR · HARDIK · BOULT",
-    "arsh": "ARSHDEEP AT THE DEATH 2024-26: 11.14 · LEAGUE 10.92"
+    "arsh": "ARSHDEEP AT THE DEATH 2024-26: 11.14 · LEAGUE 10.92",
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -458,7 +462,8 @@
       ],
       "foot": "STRIKE RATE AT THE DEATH · IPL 2024-26"
      }
-    ]
+    ],
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -511,7 +516,9 @@
       "full": true
      },
      {
+      "img": "data/licensed/cut/porel_dc.png",
       "ini": "AP",
+      "full": true,
       "name": "ABISHEK POREL",
       "tag": "INDIA · KEEPER · LEFT-HANDER · SET 8",
       "v": 149.2,
@@ -521,7 +528,8 @@
       "note": "UNCAPPED"
      }
     ],
-    "foot": "T20I = MEN'S INTERNATIONALS · BASE PRICES FROM THE OFFICIAL LIST"
+    "foot": "T20I = MEN'S INTERNATIONALS · BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -621,7 +629,8 @@
       "slots": 7,
       "flag": "NO OVERSEAS PACER"
      }
-    ]
+    ],
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -655,7 +664,7 @@
       "sc": 1.0
      },
      {
-      "img": "data/licensed/cut/boult_mi.png",
+      "img": "data/licensed/cut/boult_mi_tight.png",
       "name": "BOULT",
       "tag": "NEW ZEALAND · NEW BALL · SET 4",
       "v": 8.41,
@@ -665,7 +674,8 @@
       "sc": 1.0
      }
     ],
-    "foot": "SMALL SAMPLES: SEE DESCRIPTION"
+    "foot": "SMALL SAMPLES: SEE DESCRIPTION",
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -689,7 +699,9 @@
     ],
     "cards": [
      {
+      "img": "data/licensed/cut/dahiya_kkr.png",
       "ini": "TD",
+      "full": true,
       "name": "TEJASVI DAHIYA",
       "tag": "KEEPER · UNCAPPED · SET 8",
       "v": 202.4,
@@ -698,7 +710,9 @@
       "price": "BASE ₹30 LAKH"
      },
      {
+      "img": "data/licensed/cut/dhull_india2.png",
       "ini": "YD",
+      "full": true,
       "name": "YASH DHULL",
       "tag": "BATTER · UNCAPPED · SET 6",
       "v": 447,
@@ -707,7 +721,9 @@
       "price": "BASE ₹30 LAKH"
      },
      {
+      "img": "data/licensed/cut/yeswanth_andhra_tight.png",
       "ini": "BY",
+      "full": true,
       "name": "YESWANTH",
       "tag": "LEG-SPINNER · UNCAPPED · SET 10",
       "v": 6.15,
@@ -715,7 +731,8 @@
       "price": "BASE ₹30 LAKH"
      }
     ],
-    "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES"
+    "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES",
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -769,7 +786,8 @@
       "label": "PACE",
       "who": "COETZEE"
      }
-    ]
+    ],
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -809,7 +827,8 @@
       "cr": 30.25,
       "me": true
      }
-    ]
+    ],
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -849,7 +868,8 @@
       "s": "POREL · DAHIYA"
      }
     ],
-    "ask": "WHO WOULD YOU BUY?"
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night"
    },
    "sfx": [
     {
@@ -880,7 +900,8 @@
      "handle": "@thethirdman_angle",
      "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
      "bio": null
-    }
+    },
+    "backdrop": "night"
    }
   }
  ],

@@ -328,7 +328,8 @@ def sc_ap_cards(c, g, t, D, s):
         if d.get("img"): cut(c, d["img"], px + pw / 2 + 28, y + ch - 20, ch * (.96 if d.get("full") else .86) * d.get("sc", 1), qa, maxw=320)
         else: text(c, d["ini"], px + pw / 2 + 28, y + ch * .52 + 56, 150, "bebas", (120, 170, 255), qa, "c")
         tx = 500; text(c, d["name"], tx, y + 92, E.fit(d["name"], 480, 84, "bebas", 0), "bebas", WHT, qa); text(c, d["tag"], tx, y + 128, 21, "monoSB", GOLD, qa, track=1)
-        v = d["v"] * eo(prog(t, .7 + D * .22 * i, 1.5 + D * .22 * i)) if isinstance(d["v"], (int, float)) else None
+        pr_ = prog(t, .7 + D * .22 * i, 1.9 + D * .22 * i); v = d["v"] * eo(pr_) if isinstance(d["v"], (int, float)) else None
+        if v is not None and pr_ < 1: rrect(c, tx, y + (262 if n == 3 else 312), 380 * pr_, 5, 2.5, GOLD, qa * .85)
         if v is not None: text(c, f"{v:.{d.get('dec', 2)}f}", tx, y + (250 if n == 3 else 300), 120 if n == 3 else 140, "bebas", GOLD, qa, glow=12)
         else: text(c, d["v"], tx, y + (250 if n == 3 else 300), 120 if n == 3 else 140, "bebas", GOLD, qa)
         text(c, d["vl"], tx, y + (282 if n == 3 else 340), E.fit(d["vl"], 500, 22, "monoSB", 1), "monoSB", MUT, qa, track=1)
@@ -386,7 +387,8 @@ def sc_ap_wild(c, g, t, D, s):
     for i, p in enumerate(s["purses"]):
         q = eback(prog(t, D * .58 + .12 * i, D * .58 + .6 + .12 * i)); w_ = 225; x = 60 + i * (w_ + 20); hot = p.get("me")
         rrect(c, x, 1500, w_, 150, 20, CARD2, clamp(q), stroke=3 if hot else 2, scol=GOLD if hot else LINE, sa=clamp(q)); text(c, p["t"], x + w_ / 2, 1550, 38, "bebas", GOLD if hot else MUT, clamp(q), "c", track=2)
-        text(c, f"₹{p['cr']:g}", x + w_ / 2, 1618, E.fit(f"₹{p['cr']:g}", w_ - 24, 62, "bebas", 0), "bebas", WHT, clamp(q), "c")
+        pv = p['cr'] * eo(prog(t, D * .6 + .12 * i, D * .6 + 1.2 + .12 * i)); ptx = f"₹{pv:.2f}" if pv < p['cr'] - .004 else f"₹{p['cr']:g}"
+        text(c, ptx, x + w_ / 2, 1618, E.fit(f"₹{p['cr']:g}", w_ - 24, 62, "bebas", 0), "bebas", WHT, clamp(q), "c")
     text(c, s["foot"], 60, 1700, 19, "monoSB", MUT, eo(prog(t, D * .75, D * .75 + .5)), track=1)
 
 
