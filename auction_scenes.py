@@ -56,8 +56,118 @@ def skyline(c, W, H, t, a=.14):
         pa.lineTo(W, H); pa.close(); c.drawPath(pa, paint(LINE, aa * a * 2.2))
 
 
-def bg(c, g, t, sky=True, a=.14):
-    W, H = g.W, g.H; grad(c, 0, 0, W, H, N1, N0)
+import random
+
+
+def _glow(c, x, y, r, col, a):
+    c.drawCircle(x, y, r * 3.2, paint(col, a * .18, blur=r * 2)); c.drawCircle(x, y, r, paint(col, a))
+
+
+def _gateway(c, x, base, sc, col, a):
+    """Gateway of India, silhouette with its arch cut out: central arch, two side bays, four turrets with domes."""
+    w, h = 360 * sc, 200 * sc; p = skia.Path(); p.setFillType(skia.PathFillType.kEvenOdd)
+    p.addRect(skia.Rect.MakeXYWH(x - w / 2, base - h, w, h))
+    aw = 96 * sc; ah = 150 * sc; p.moveTo(x - aw / 2, base); p.lineTo(x - aw / 2, base - ah + aw / 2); p.arcTo(skia.Rect.MakeXYWH(x - aw / 2, base - ah, aw, aw), 180, 180, False); p.lineTo(x + aw / 2, base); p.close()
+    for dx in (-118, 118):
+        sw = 54 * sc; sh_ = 86 * sc; p.moveTo(x + dx * sc - sw / 2, base); p.lineTo(x + dx * sc - sw / 2, base - sh_ + sw / 2); p.arcTo(skia.Rect.MakeXYWH(x + dx * sc - sw / 2, base - sh_, sw, sw), 180, 180, False); p.lineTo(x + dx * sc + sw / 2, base); p.close()
+    c.drawPath(p, paint(col, a))
+    for dx in (-w / 2 + 18 * sc, -w / 6, w / 6, w / 2 - 18 * sc):
+        tw = 30 * sc; th = 64 * sc; c.drawRect(skia.Rect.MakeXYWH(x + dx - tw / 2, base - h - th, tw, th), paint(col, a)); c.drawCircle(x + dx, base - h - th, tw * .62, paint(col, a)); c.drawRect(skia.Rect.MakeXYWH(x + dx - 2, base - h - th - tw * .62 - 18 * sc, 4, 18 * sc), paint(col, a))
+    c.drawRect(skia.Rect.MakeXYWH(x - w * .5 - 8 * sc, base - h - 10 * sc, w + 16 * sc, 12 * sc), paint(col, a))
+
+
+def _towers(c, W, base, rng, col, a, n=34, lo=70, hi=360, lit=(255, 214, 140), la=.55, x0=0, x1=None):
+    x = x0; x1 = x1 or W
+    while x < x1:
+        bw = rng.randint(34, 78); bh = rng.randint(lo, hi); c.drawRect(skia.Rect.MakeXYWH(x, base - bh, bw, bh), paint(col, a))
+        if rng.random() < .35: c.drawRect(skia.Rect.MakeXYWH(x + bw * .3, base - bh - rng.randint(14, 40), bw * .4, 40), paint(col, a))
+        for wy in range(int(base - bh + 14), int(base - 10), 22):
+            for wx in range(int(x + 8), int(x + bw - 10), 16):
+                if rng.random() < .22: c.drawRect(skia.Rect.MakeXYWH(wx, wy, 6, 9), paint(lit, la))
+        x += bw + rng.randint(2, 10)
+
+
+def _sealink(c, x0, base, t, a, scale=1.0):
+    """Bandra-Worli Sea Link: two pylons, a gently arched deck, fanned cables, lit and reflected."""
+    tw = [x0, x0 + 330 * scale]; top = base - 560 * scale; deck = lambda x: base - 64 * scale - 18 * math.sin((x - x0 + 280) / 900)
+    for tx in tw:
+        for d in (-18, 18): c.drawLine(tx + d * scale, base, tx + d * .35 * scale, top, paint((8, 26, 80), a, stroke=9 * scale))
+        c.drawLine(tx - 14 * scale, top + 150 * scale, tx + 14 * scale, top + 150 * scale, paint((8, 26, 80), a, stroke=7))
+    xs = list(range(int(x0 - 330 * scale), int(x0 + 700 * scale), 22))
+    pa = skia.Path(); pa.moveTo(xs[0], deck(xs[0]));
+    for x in xs[1:]: pa.lineTo(x, deck(x))
+    c.drawPath(pa, paint((8, 26, 80), a, stroke=8))
+    for tx in tw:
+        for x in xs:
+            if abs(x - tx) < 330 * scale and abs(x - tx) > 16:
+                ty = top + 14 * scale + abs(x - tx) * .03; c.drawLine(tx, ty + (abs(x - tx) % 66) * .6, x, deck(x), paint((150, 190, 255), a * .55, stroke=1.6))
+    for i, x in enumerate(xs):
+        tw_ = .6 + .4 * math.sin(t * 2.2 + i); _glow(c, x, deck(x) - 4, 3.2, (255, 226, 160), a * (.55 + .4 * tw_))
+        c.drawLine(x, deck(x) + 10, x + 3 * math.sin(t * 2 + i), deck(x) + 70 + (i % 4) * 14, paint((255, 226, 160), a * .22, stroke=2))
+
+
+def scenery(c, W, H, t, kind, a=1.0):
+    rng = random.Random(11); base = H - 70
+    if kind in ("dusk", "night"):
+        top, mid, hor = ((22, 28, 92), (92, 70, 150), (255, 150, 96)) if kind == "dusk" else ((3, 10, 38), (10, 34, 110), (36, 96, 190))
+        sh = skia.GradientShader.MakeLinear([(0, 0), (0, H)], [skia.ColorSetRGB(*top), skia.ColorSetRGB(*mid), skia.ColorSetRGB(*hor), skia.ColorSetRGB(*top)], [0, .52, .8, 1.0]); p = skia.Paint(AntiAlias=True); p.setShader(sh); c.drawRect(skia.Rect.MakeWH(W, H), p)
+        if kind == "dusk": c.drawCircle(W * .5, base - 250, 200, paint((255, 190, 120), .35, blur=60)); c.drawCircle(W * .5, base - 250, 96, paint((255, 215, 160), .85))
+        else:
+            for _ in range(70): c.drawCircle(rng.random() * W, rng.random() * H * .5, rng.choice((1, 1.5, 2)), paint((220, 235, 255), .25 + .4 * (.5 + .5 * math.sin(t * 2 + rng.random() * 9))))
+        fr = (9, 24, 76) if kind == "dusk" else (5, 18, 62)
+        _towers(c, W, base - 20, rng, (60, 60, 130) if kind == "dusk" else (18, 44, 110), .75, lo=90, hi=300, la=.35)
+        _towers(c, W, base, random.Random(5), fr, .98, lo=50, hi=190, la=.6)
+        _gateway(c, 250, base, .95, (6, 18, 58), 1.0); _sealink(c, 720, base, t, 1.0, .7)
+        for k in range(5):
+            bx = (t * 40 + k * 260) % (W + 200) - 100; by = 360 + 80 * math.sin(k * 2.1) - 20 * k
+            pa = skia.Path(); pa.moveTo(bx - 16, by - 8); pa.quadTo(bx - 7, by - 16, bx, by); pa.quadTo(bx + 7, by - 16, bx + 16, by - 8); c.drawPath(pa, paint((20, 20, 60), .7, stroke=3))
+    elif kind == "marine":
+        sh = skia.GradientShader.MakeLinear([(0, 0), (0, H)], [skia.ColorSetRGB(2, 8, 34), skia.ColorSetRGB(8, 34, 112), skia.ColorSetRGB(30, 82, 170), skia.ColorSetRGB(4, 14, 52)], [0, .55, .78, 1]); p = skia.Paint(AntiAlias=True); p.setShader(sh); c.drawRect(skia.Rect.MakeWH(W, H), p)
+        for _ in range(80): c.drawCircle(rng.random() * W, rng.random() * H * .45, rng.choice((1, 1.5, 2)), paint((220, 235, 255), .2 + .35 * (.5 + .5 * math.sin(t * 2 + rng.random() * 9))))
+        by0 = base - 40; x = 0
+        while x < W:   # art-deco blocks with stepped tops behind the curve
+            bw = rng.randint(70, 120); bh = rng.randint(100, 230); col = (6, 20, 70)
+            c.drawRect(skia.Rect.MakeXYWH(x, by0 - bh, bw, bh), paint(col, .98)); c.drawRect(skia.Rect.MakeXYWH(x + 10, by0 - bh - 22, bw - 20, 22), paint(col, .98)); c.drawRect(skia.Rect.MakeXYWH(x + 26, by0 - bh - 40, bw - 52, 18), paint(col, .98))
+            for wy in range(int(by0 - bh + 16), int(by0 - 16), 26):
+                for wx in range(int(x + 12), int(x + bw - 12), 18):
+                    if rng.random() < .3: c.drawRect(skia.Rect.MakeXYWH(wx, wy, 7, 11), paint((255, 214, 140), .55))
+            x += bw + rng.randint(4, 14)
+        curve = skia.Path(); curve.moveTo(-40, by0 + 20); curve.cubicTo(W * .3, by0 + 70, W * .62, by0 - 20, W + 40, by0 - 110)
+        c.drawPath(curve, paint((255, 220, 150), .22, stroke=3)); pm = skia.PathMeasure(curve, False); L = pm.getLength()
+        for i in range(int(L / 17)):
+            pt, tg = pm.getPosTan(i * 17)
+            if pt is not None:
+                tw_ = .65 + .35 * math.sin(t * 2.6 + i * .7); _glow(c, pt.x(), pt.y(), 4.2, (255, 222, 160), .9 * tw_)
+                c.drawLine(pt.x(), pt.y() + 10, pt.x() + 4 * math.sin(t * 1.8 + i), pt.y() + 70 + (i % 5) * 16, paint((255, 222, 160), .16 * tw_, stroke=3))
+        for k in (0, 1):
+            pa = skia.Path(); pa.moveTo(0, H)
+            for xx in range(0, int(W) + 40, 40): pa.lineTo(xx, base + 60 + k * 36 + 8 * math.sin(xx / 100 + t * 1.2 + k))
+            pa.lineTo(W, H); pa.close(); c.drawPath(pa, paint((60, 120, 220), .18))
+    elif kind == "stadium":
+        sh = skia.GradientShader.MakeLinear([(0, 0), (0, H)], [skia.ColorSetRGB(2, 8, 34), skia.ColorSetRGB(8, 30, 100), skia.ColorSetRGB(20, 70, 160), skia.ColorSetRGB(4, 14, 52)], [0, .5, .8, 1]); p = skia.Paint(AntiAlias=True); p.setShader(sh); c.drawRect(skia.Rect.MakeWH(W, H), p)
+        cy = base - 20
+        for fx in (140, 400, 680, 940):   # floodlight towers with beams
+            c.drawLine(fx, cy, fx, cy - 300, paint((8, 22, 70), 1, stroke=7))
+            for k in range(3):
+                for j in range(5): _glow(c, fx - 30 + j * 15, cy - 310 - k * 17, 5, (255, 244, 210), .95)
+            beam = skia.Path(); beam.moveTo(fx - 40, cy - 280); beam.lineTo(fx + 40, cy - 280); beam.lineTo(W / 2 + (fx - W / 2) * .25 + 220, cy + 120); beam.lineTo(W / 2 + (fx - W / 2) * .25 - 220, cy + 120); beam.close(); c.drawPath(beam, paint((220, 235, 255), .045 + .01 * math.sin(t * 2 + fx)))
+        for k, (ry, col) in enumerate(((cy - 40, (10, 30, 100)), (cy + 10, (14, 44, 126)), (cy + 60, (20, 60, 150)))):   # tiered stands
+            pa = skia.Path(); pa.moveTo(-60, cy + 160); pa.quadTo(W / 2, ry - 160 - k * 10, W + 60, cy + 160); pa.lineTo(W + 60, H); pa.lineTo(-60, H); pa.close(); c.drawPath(pa, paint(col, .96))
+            for _ in range(240):
+                x = rng.random() * W; yy = ry + 30 + (1 - ((x - W / 2) / (W / 2)) ** 2) * -100 + rng.random() * 40; c.drawCircle(x, yy + 100 - k * 30, 2.2, paint(rng.choice([(255, 214, 140), (255, 255, 255), (130, 190, 255)]), .5 * (.6 + .4 * math.sin(t * 3 + x))))
+        pit = skia.Path(); pit.addOval(skia.Rect.MakeXYWH(W * .1, cy + 120, W * .8, 150)); c.drawPath(pit, paint((40, 120, 80), .55)); c.drawRect(skia.Rect.MakeXYWH(W / 2 - 14, cy + 140, 28, 100), paint((210, 190, 140), .75))
+        c.drawRect(skia.Rect.MakeXYWH(0, cy + 190, W, 10), paint((255, 255, 255), .0))
+    else:
+        grad(c, 0, 0, W, H, N1, N0)
+
+
+def bg(c, g, t, sky=True, a=.14, kind=None):
+    W, H = g.W, g.H
+    if kind in ("dusk", "night", "marine", "stadium"):
+        scenery(c, W, H, t, kind); c.drawRect(skia.Rect.MakeXYWH(0, 0, W, H), paint((3, 12, 44), .0))
+        sh = skia.GradientShader.MakeLinear([(0, 0), (0, H)], [skia.ColorSetARGB(int(255 * (a_ := (.55 if sky else .8))), 3, 12, 44), skia.ColorSetARGB(0, 3, 12, 44), skia.ColorSetARGB(0, 3, 12, 44), skia.ColorSetARGB(int(255 * .35), 3, 12, 44)], [0, .32, .7, 1]); pp = skia.Paint(AntiAlias=True); pp.setShader(sh); c.drawRect(skia.Rect.MakeWH(W, H), pp)   # darken under the type
+        return
+    grad(c, 0, 0, W, H, N1, N0)
     for k in range(3):
         x = 240 + 300 * k + 40 * math.sin(t * .35 + k * 2); p = paint((120, 170, 255), .035)
         pa = skia.Path(); pa.moveTo(x, 0); pa.lineTo(x + 120, 0); pa.lineTo(x + 380, H); pa.lineTo(x + 180, H); pa.close(); c.drawPath(pa, p)
@@ -90,7 +200,7 @@ def pill(c, x, y, txt, col, a=1.0, size=24, fg=(255, 255, 255), align="l"):
 
 # ---------------------------------------------------------------------------------------------------------------- scenes
 def sc_ap_purse(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.17); hdr(c, g, t, s)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.17); hdr(c, g, t, s)
     text(c, s.get("kicker", "THE PURSE"), 60, 330, 62, "bebas", GOLD, eo(prog(t, 0, .4)), track=3)
     v = cnt(s["from"], s["to"], t, D * .22, D * .5); dropped = prog(t, D * .22, D * .5)
     z = 250; sc = 1 + .06 * math.sin(math.pi * clamp(dropped)) * (dropped < 1)
@@ -111,7 +221,7 @@ def _plane(c, cx, cy, sz, col, a):
 
 
 def sc_ap_slots(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.08); hdr(c, g, t, s); ret = s["retained"]; n = len(ret); opn = s["open"]; ovs = s["overseas_open"]
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.08); hdr(c, g, t, s); ret = s["retained"]; n = len(ret); opn = s["open"]; ovs = s["overseas_open"]
     qn = min(n, max(0, int(cnt(0, n, t, .3, D * .55)))); q = eo(prog(t, 0, .35))
     text(c, str(opn), 60, 400, 190, "bebas", GOLD, q, glow=18); text(c, "PLACES TO FILL", 60 + twidth(str(opn), 190, "bebas") + 26, 400, 70, "bebas", WHT, q, track=2)
     text(c, f"{qn} KEPT · {ovs} OPEN FOR OVERSEAS", 62, 458, 26, "monoSB", MUT, q, track=2)
@@ -143,7 +253,7 @@ def s_bad(rank): return rank >= 7
 
 
 def sc_ap_phase(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 360, 150, t)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 360, 150, t)
     ph = [("POWERPLAY", "powerplay"), ("MIDDLE", "middle"), ("DEATH", "death")]; y0 = 560; rh = 360
     for i, (lab, k) in enumerate(ph):
         q = eo(prog(t, .3 + .5 * i, .9 + .5 * i)); y = y0 + i * rh
@@ -161,7 +271,7 @@ def sc_ap_phase(c, g, t, D, s):
 
 
 def sc_ap_who(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t)
     bw = W - 120; cols = [(110, 170, 255), (80, 130, 230), (60, 100, 200), (110, 150, 220), (90, 120, 190), (70, 100, 170), (60, 80, 140)]
     for bi, ph in enumerate(s["bars"]):
         y = 600 + bi * 300; q = eo(prog(t, .25 + .5 * bi, .8 + .5 * bi)); text(c, ph["label"], 60, y, 48, "bebas", GOLD, q, track=3); text(c, f"{ph['balls']} BALLS", W - 60, y, 24, "monoSB", MUT, q, "r", track=1)
@@ -186,7 +296,7 @@ def sc_ap_who(c, g, t, D, s):
 
 
 def sc_ap_myth(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t)
     for i, m in enumerate(s["myths"]):
         y = 540 + i * 560; q = eo(prog(t, .3 + D * .38 * i, .9 + D * .38 * i)); st = eback(prog(t, D * .2 + D * .38 * i, D * .2 + .45 + D * .38 * i))
         rrect(c, 60, y, W - 120, 520, 30, CARD, q, stroke=2, scol=LINE, sa=q); text(c, "THE MYTH", 100, y + 62, 24, "monoSB", RED, q, track=3); text(c, m["claim"], 100, y + 130, E.fit(m["claim"], 480, 64, "bebas", 0), "bebas", WHT, q)
@@ -208,7 +318,7 @@ def stampcard(c, x, y, w, h, a, hot=False):
 
 
 def sc_ap_cards(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 130, t); cards = s["cards"]; n = len(cards); ch = 370 if n == 3 else 470; gap = 24; y0 = 520
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 130, t); cards = s["cards"]; n = len(cards); ch = 370 if n == 3 else 470; gap = 24; y0 = 520
     for i, d in enumerate(cards):
         q = eback(prog(t, .35 + D * .22 * i, .95 + D * .22 * i)); qa = clamp(q); y = y0 + i * (ch + gap) + (1 - qa) * 60
         stampcard(c, 60, y, W - 120, ch, qa, hot=i == 0)
@@ -228,7 +338,7 @@ def sc_ap_cards(c, g, t, D, s):
 
 
 def sc_ap_split(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t); P = s["purse"]; bw = W - 120
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t); P = s["purse"]; bw = W - 120
     for i, sc in enumerate(s["scenarios"]):
         y = 560 + i * 360; q = eo(prog(t, .35 + D * .25 * i, .9 + D * .25 * i)); text(c, sc["name"], 60, y, 50, "bebas", GOLD, q, track=2); text(c, sc["sub"], 60 + twidth(sc["name"], 50, "bebas", 2) + 24, y - 4, 20, "monoSB", MUT, q, track=1)
         rrect(c, 60, y + 24, bw, 112, 18, (8, 30, 92), q, stroke=2, scol=LINE, sa=q); x = 60; gr = eo(prog(t, .6 + D * .25 * i, 1.6 + D * .25 * i))
@@ -243,7 +353,7 @@ def sc_ap_split(c, g, t, D, s):
 
 
 def sc_ap_sets(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t); sets = s["sets"]; N = 39
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t); sets = s["sets"]; N = 39
     tx0 = 70; tw = W - 140; ty = 640
     for k in range(1, N + 1): c.drawRect(skia.Rect.MakeXYWH(tx0 + tw * (k - 1) / (N - 1) - 1.5, ty, 3, 34), paint(LINE, .8))
     cur = clamp(t / max(D * .86, .1)); head = 1 + (N - 1) * cur; hx = tx0 + tw * (head - 1) / (N - 1)
@@ -260,7 +370,7 @@ def sc_ap_sets(c, g, t, D, s):
 
 
 def sc_ap_wild(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); qa = eo(prog(t, 0, .4))
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.06); hdr(c, g, t, s); qa = eo(prog(t, 0, .4))
     text(c, "THE WILD CARD", 60, 330, 66, "bebas", GOLD, qa, track=4)
     rv = prog(t, D * .12, D * .12 + .6); cx, cy, R = W / 2, 790, 340
     c.drawCircle(cx, cy, R + 14, paint(GOLD, .9 * qa)); c.drawCircle(cx, cy, R, paint((16, 54, 140), qa))
@@ -281,7 +391,7 @@ def sc_ap_wild(c, g, t, D, s):
 
 
 def sc_ap_verdict(c, g, t, D, s):
-    W = g.W; bg(c, g, t, a=.2); hdr(c, g, t, s); title(c, s["lines"], 60, 420, 170, t)
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), a=.2); hdr(c, g, t, s); title(c, s["lines"], 60, 420, 170, t)
     for i, it in enumerate(s["items"]):
         y = 700 + i * 220; q = eo(prog(t, .5 + D * .17 * i, 1.0 + D * .17 * i)); tk = eback(prog(t, .9 + D * .17 * i, 1.4 + D * .17 * i))
         rrect(c, 60, y, W - 120, 190, 26, CARD2, q, stroke=2, scol=LINE, sa=q)
