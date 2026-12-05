@@ -1,0 +1,1218 @@
+{
+ "league": {
+  "bat_pp": {
+   "balls_per_team": 1040,
+   "q": 155.67
+  },
+  "bat_mid": {
+   "balls_per_team": 1535,
+   "q": 146.18
+  },
+  "bat_death": {
+   "balls_per_team": 720,
+   "q": 170.78
+  },
+  "pace_pp": {
+   "balls_per_team": 866,
+   "q": 9.87
+  },
+  "spin_mid": {
+   "balls_per_team": 822,
+   "q": 8.86
+  },
+  "pace_death": {
+   "balls_per_team": 562,
+   "q": 10.93
+  }
+ },
+ "teams": {
+  "CSK": {
+   "open": {
+    "purse_cr": 28.05,
+    "slots": 6,
+    "overseas_slots": 2
+   },
+   "squad": [
+    "Ruturaj Gaikwad",
+    "Sanju Samson",
+    "Kartik Sharma",
+    "Urvil Patel",
+    "Sarfaraz Khan",
+    "Ayush Mhatre",
+    "Dewald Brevis",
+    "Noor Ahmad",
+    "Akeal Hosein",
+    "Mukesh Choudhary",
+    "Jamie Overton",
+    "Shivam Dube",
+    "Ramakrishna Ghosh",
+    "Gurjapneet Singh",
+    "Anshul Kamboj",
+    "Shreyas Gopal",
+    "Rahul Chahar",
+    "Liam Livingstone",
+    "Jack Edwards"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 9.85,
+     "bowl_rank": 4,
+     "bat_rr": 9.92,
+     "bat_rank": 6
+    },
+    "middle": {
+     "bowl_econ": 8.76,
+     "bowl_rank": 2,
+     "bat_rr": 8.56,
+     "bat_rank": 9
+    },
+    "death": {
+     "bowl_econ": 10.76,
+     "bowl_rank": 6,
+     "bat_rr": 10.33,
+     "bat_rank": 6
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 35.5,
+     "top_gone": {
+      "Khaleel Ahmed": 78,
+      "Spencer Johnson": 42,
+      "Matt Henry": 36,
+      "Matthew Short": 18
+     }
+    },
+    "death_bowl": {
+     "gone_pct": 7.2,
+     "top_gone": {
+      "Khaleel Ahmed": 11,
+      "Spencer Johnson": 7,
+      "Matt Henry": 6
+     }
+    },
+    "pp_bat": {
+     "gone_pct": 4.9,
+     "top_gone": {
+      "Matthew Short": 25
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 7.9,
+     "top_gone": {
+      "Prashant Veer": 28,
+      "Matthew Short": 25,
+      "Matt Henry": 5
+     }
+    },
+    "death_bat": {
+     "gone_pct": 12.5,
+     "top_gone": {
+      "Prashant Veer": 39,
+      "Matt Henry": 5,
+      "Matthew Short": 1
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 0.76,
+     "q": 155.9,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 0.78,
+     "q": 138.8,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 0.67,
+     "q": 165.4,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 0.48,
+     "q": 9.63,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 0.75,
+     "q": 8.34,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 0.43,
+     "q": 10.79,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": [
+    "Jack Edwards"
+   ]
+  },
+  "MI": {
+   "open": {
+    "purse_cr": 32.6,
+    "slots": 9,
+    "overseas_slots": 2
+   },
+   "squad": [
+    "Arshdeep Singh",
+    "Ashwani Kumar",
+    "Corbin Bosch",
+    "Jasprit Bumrah",
+    "Mitchell Santner",
+    "Naman Dhir",
+    "Quinton de Kock",
+    "Raghu Sharma",
+    "Raj Angad Bawa",
+    "Rohit Sharma",
+    "Ryan Rickelton",
+    "Shardul Thakur",
+    "Sherfane Rutherford",
+    "Suryakumar Yadav",
+    "Tilak Varma",
+    "Will Jacks"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 10.77,
+     "bowl_rank": 8,
+     "bat_rr": 9.26,
+     "bat_rank": 8
+    },
+    "middle": {
+     "bowl_econ": 9.38,
+     "bowl_rank": 5,
+     "bat_rr": 9.34,
+     "bat_rank": 5
+    },
+    "death": {
+     "bowl_econ": 11.0,
+     "bowl_rank": 7,
+     "bat_rr": 10.24,
+     "bat_rank": 8
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 54.6,
+     "top_gone": {
+      "Deepak Chahar": 102,
+      "AM Ghazanfar": 60,
+      "Hardik Pandya": 49,
+      "Trent Boult": 48
+     }
+    },
+    "death_bowl": {
+     "gone_pct": 40.9,
+     "top_gone": {
+      "AM Ghazanfar": 35,
+      "Deepak Chahar": 33,
+      "Trent Boult": 25,
+      "Krish Bhagat": 18
+     }
+    },
+    "pp_bat": {
+     "gone_pct": 2.8,
+     "top_gone": {
+      "Hardik Pandya": 9,
+      "Danish Malewar": 5
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 13.1,
+     "top_gone": {
+      "Hardik Pandya": 81,
+      "Krish Bhagat": 8,
+      "Deepak Chahar": 5
+     }
+    },
+    "death_bat": {
+     "gone_pct": 25.6,
+     "top_gone": {
+      "Hardik Pandya": 59,
+      "Deepak Chahar": 14,
+      "Krish Bhagat": 13
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 1.07,
+     "q": 147.1,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 1.0,
+     "q": 149.0,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 0.93,
+     "q": 176.6,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 0.88,
+     "q": 9.51,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 0.42,
+     "q": 7.45,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 1.03,
+     "q": 10.14,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": []
+  },
+  "RCB": {
+   "open": {
+    "purse_cr": 14.15,
+    "slots": 5,
+    "overseas_slots": 1
+   },
+   "squad": [
+    "Abhinandan Singh",
+    "Kanishk Chouhan",
+    "Suyash Sharma",
+    "Bhuvneshwar Kumar",
+    "Krunal Pandya",
+    "Tim David",
+    "Devdutt Padikkal",
+    "Nuwan Thushara",
+    "Venkatesh Iyer",
+    "Jacob Duffy",
+    "Phil Salt",
+    "Vicky Ostwal",
+    "Jitesh Sharma",
+    "Rajat Patidar",
+    "Virat Kohli",
+    "Jordan Cox",
+    "Rasikh Dar",
+    "Yash Dayal",
+    "Josh Hazlewood",
+    "Romario Shepherd"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 9.3,
+     "bowl_rank": 2,
+     "bat_rr": 10.42,
+     "bat_rank": 4
+    },
+    "middle": {
+     "bowl_econ": 9.28,
+     "bowl_rank": 4,
+     "bat_rr": 9.98,
+     "bat_rank": 2
+    },
+    "death": {
+     "bowl_econ": 10.18,
+     "bowl_rank": 4,
+     "bat_rr": 11.47,
+     "bat_rank": 2
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 0.0,
+     "top_gone": {}
+    },
+    "death_bowl": {
+     "gone_pct": 0.0,
+     "top_gone": {}
+    },
+    "pp_bat": {
+     "gone_pct": 10.6,
+     "top_gone": {
+      "Jacob Bethell": 61
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 2.0,
+     "top_gone": {
+      "Jacob Bethell": 16
+     }
+    },
+    "death_bat": {
+     "gone_pct": 0.0,
+     "top_gone": {}
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 0.97,
+     "q": 160.3,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 1.01,
+     "q": 152.9,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 0.95,
+     "q": 181.1,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 1.22,
+     "q": 8.95,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 1.2,
+     "q": 8.69,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 1.17,
+     "q": 10.68,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": [
+    "Kanishk Chouhan",
+    "Vicky Ostwal",
+    "Jordan Cox"
+   ]
+  },
+  "KKR": {
+   "open": {
+    "purse_cr": 41.65,
+    "slots": 8,
+    "overseas_slots": 3
+   },
+   "squad": [
+    "Angkrish Raghuvanshi",
+    "Anukul Roy",
+    "Cameron Green",
+    "Finn Allen",
+    "Harshit Rana",
+    "Kartik Tyagi",
+    "Manish Pandey",
+    "Prashant Solanki",
+    "Ramandeep Singh",
+    "Rinku Singh",
+    "Rovman Powell",
+    "Sarthak Ranjan",
+    "Saurabh Dubey",
+    "Sunil Narine",
+    "Tim Seifert",
+    "Vaibhav Arora",
+    "Varun Chakaravarthy"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 10.38,
+     "bowl_rank": 6,
+     "bat_rr": 8.91,
+     "bat_rank": 9
+    },
+    "middle": {
+     "bowl_econ": 8.04,
+     "bowl_rank": 1,
+     "bat_rr": 8.92,
+     "bat_rank": 8
+    },
+    "death": {
+     "bowl_econ": 10.1,
+     "bowl_rank": 2,
+     "bat_rr": 10.59,
+     "bat_rank": 5
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 6.8,
+     "top_gone": {
+      "Blessing Muzarabani": 18,
+      "Matheesha Pathirana": 8,
+      "Navdeep Saini": 6
+     }
+    },
+    "death_bowl": {
+     "gone_pct": 3.2,
+     "top_gone": {
+      "Blessing Muzarabani": 12
+     }
+    },
+    "pp_bat": {
+     "gone_pct": 32.1,
+     "top_gone": {
+      "Ajinkya Rahane": 150
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 13.6,
+     "top_gone": {
+      "Ajinkya Rahane": 92,
+      "Tejasvi Dahiya": 3
+     }
+    },
+    "death_bat": {
+     "gone_pct": 3.9,
+     "top_gone": {
+      "Tejasvi Dahiya": 12
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 0.46,
+     "q": 154.5,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 0.61,
+     "q": 137.5,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 0.65,
+     "q": 164.8,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 0.62,
+     "q": 10.09,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 1.07,
+     "q": 7.71,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 0.68,
+     "q": 10.47,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": [
+    "Sarthak Ranjan"
+   ]
+  },
+  "SRH": {
+   "open": {
+    "purse_cr": 40.15,
+    "slots": 7,
+    "overseas_slots": 3
+   },
+   "squad": [
+    "Pat Cummins",
+    "Abhishek Sharma",
+    "Ishan Kishan",
+    "Heinrich Klaasen",
+    "Nitish Kumar Reddy",
+    "Brydon Carse",
+    "Salil Arora",
+    "Aniket Verma",
+    "Harsh Dubey",
+    "Smaran Ravichandran",
+    "Praful Hinge",
+    "Sakib Hussain",
+    "Shivang Kumar",
+    "Krans Fuletra",
+    "Eshan Malinga",
+    "Khaleel Ahmed",
+    "Nathan Ellis",
+    "T Natarajan"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 11.04,
+     "bowl_rank": 10,
+     "bat_rr": 11.06,
+     "bat_rank": 2
+    },
+    "middle": {
+     "bowl_econ": 9.53,
+     "bowl_rank": 7,
+     "bat_rr": 10.12,
+     "bat_rank": 1
+    },
+    "death": {
+     "bowl_econ": 9.99,
+     "bowl_rank": 1,
+     "bat_rr": 10.64,
+     "bat_rank": 4
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 13.3,
+     "top_gone": {
+      "Jaydev Unadkat": 42,
+      "David Payne": 12,
+      "Dilshan Madushanka": 12,
+      "Harshal Patel": 6
+     }
+    },
+    "death_bowl": {
+     "gone_pct": 11.9,
+     "top_gone": {
+      "Jaydev Unadkat": 23,
+      "Harshal Patel": 16,
+      "Travis Head": 6
+     }
+    },
+    "pp_bat": {
+     "gone_pct": 39.6,
+     "top_gone": {
+      "Travis Head": 198,
+      "Liam Livingstone": 16
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 5.8,
+     "top_gone": {
+      "Travis Head": 43,
+      "Liam Livingstone": 4
+     }
+    },
+    "death_bat": {
+     "gone_pct": 5.7,
+     "top_gone": {
+      "Harshal Patel": 9,
+      "David Payne": 5,
+      "Liam Livingstone": 5
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 0.6,
+     "q": 163.2,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 0.86,
+     "q": 160.2,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 0.84,
+     "q": 184.2,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 1.02,
+     "q": 9.96,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 0.45,
+     "q": 9.85,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 1.0,
+     "q": 10.57,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": [
+    "Brydon Carse",
+    "Krans Fuletra"
+   ]
+  },
+  "RR": {
+   "open": {
+    "purse_cr": 27.05,
+    "slots": 6,
+    "overseas_slots": 3
+   },
+   "squad": [
+    "Riyan Parag",
+    "Yashasvi Jaiswal",
+    "Vaibhav Sooryavanshi",
+    "Ravindra Jadeja",
+    "Dhruv Jurel",
+    "Jofra Archer",
+    "Aman Rao Perala",
+    "Brijesh Sharma",
+    "Nandre Burger",
+    "Dasun Shanaka",
+    "Donovan Ferreira",
+    "Lhuan-dre Pretorius",
+    "Ravi Bishnoi",
+    "Sandeep Sharma",
+    "Shubham Dubey",
+    "Sushant Mishra",
+    "Yash Punja",
+    "Mohammed Shami",
+    "M Siddharth"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 10.39,
+     "bowl_rank": 7,
+     "bat_rr": 11.67,
+     "bat_rank": 1
+    },
+    "middle": {
+     "bowl_econ": 9.58,
+     "bowl_rank": 8,
+     "bat_rr": 9.56,
+     "bat_rank": 4
+    },
+    "death": {
+     "bowl_econ": 10.59,
+     "bowl_rank": 5,
+     "bat_rr": 10.28,
+     "bat_rank": 7
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 10.4,
+     "top_gone": {
+      "Tushar Deshpande": 48,
+      "Adam Milne": 12
+     }
+    },
+    "death_bowl": {
+     "gone_pct": 13.7,
+     "top_gone": {
+      "Tushar Deshpande": 48,
+      "Adam Milne": 8
+     }
+    },
+    "pp_bat": {
+     "gone_pct": 1.7,
+     "top_gone": {
+      "Shimron Hetmyer": 10
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 5.2,
+     "top_gone": {
+      "Shimron Hetmyer": 40,
+      "Ravi Singh": 2,
+      "Tushar Deshpande": 1
+     }
+    },
+    "death_bat": {
+     "gone_pct": 9.1,
+     "top_gone": {
+      "Shimron Hetmyer": 19,
+      "Tushar Deshpande": 13,
+      "Adam Milne": 2
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 0.9,
+     "q": 187.1,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 0.9,
+     "q": 147.1,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 0.95,
+     "q": 164.4,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 1.19,
+     "q": 9.5,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 1.11,
+     "q": 9.29,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 1.0,
+     "q": 11.41,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": [
+    "Aman Rao Perala"
+   ]
+  },
+  "DC": {
+   "open": {
+    "purse_cr": 39.5,
+    "slots": 9,
+    "overseas_slots": 4
+   },
+   "squad": [
+    "Ashutosh Sharma",
+    "Auqib Nabi",
+    "Axar Patel",
+    "David Miller",
+    "KL Rahul",
+    "Kyle Jamieson",
+    "Lungi Ngidi",
+    "Madhav Tiwari",
+    "Mukesh Kumar",
+    "Prithvi Shaw",
+    "Rishabh Pant",
+    "Sameer Rizvi",
+    "Tripurana Vijay",
+    "Tristan Stubbs",
+    "Vipraj Nigam",
+    "Zeeshan Ansari"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 10.3,
+     "bowl_rank": 5,
+     "bat_rr": 8.63,
+     "bat_rank": 10
+    },
+    "middle": {
+     "bowl_econ": 9.95,
+     "bowl_rank": 10,
+     "bat_rr": 9.15,
+     "bat_rank": 7
+    },
+    "death": {
+     "bowl_econ": 10.16,
+     "bowl_rank": 3,
+     "bat_rr": 11.28,
+     "bat_rank": 3
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 20.1,
+     "top_gone": {
+      "Mitchell Starc": 66,
+      "Dushmantha Chameera": 12,
+      "Nitish Rana": 12,
+      "Thangarasu Natarajan": 12
+     }
+    },
+    "death_bowl": {
+     "gone_pct": 45.3,
+     "top_gone": {
+      "Thangarasu Natarajan": 74,
+      "Kuldeep Yadav": 36,
+      "Mitchell Starc": 36
+     }
+    },
+    "pp_bat": {
+     "gone_pct": 55.3,
+     "top_gone": {
+      "Pathum Nissanka": 139,
+      "Nitish Rana": 67,
+      "Abishek Porel": 51
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 23.7,
+     "top_gone": {
+      "Nitish Rana": 74,
+      "Pathum Nissanka": 36,
+      "Abishek Porel": 34
+     }
+    },
+    "death_bat": {
+     "gone_pct": 8.6,
+     "top_gone": {
+      "Kuldeep Yadav": 13,
+      "Nitish Rana": 8,
+      "Dushmantha Chameera": 3
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 0.46,
+     "q": 127.5,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 0.88,
+     "q": 140.9,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 1.05,
+     "q": 183.4,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 0.32,
+     "q": 9.87,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 0.79,
+     "q": 9.64,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 0.27,
+     "q": 9.63,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": []
+  },
+  "PBKS": {
+   "open": {
+    "purse_cr": 18.6,
+    "slots": 6,
+    "overseas_slots": 2
+   },
+   "squad": [
+    "Shreyas Iyer",
+    "Marco Jansen",
+    "Marcus Stoinis",
+    "Hardik Pandya",
+    "Shashank Singh",
+    "Prabhsimran Singh",
+    "Harpreet Brar",
+    "Priyansh Arya",
+    "Yuzvendra Chahal",
+    "Harnoor Pannu",
+    "Azmatullah Omarzai",
+    "Yash Thakur",
+    "V Vyshak",
+    "Vishnu Vinod",
+    "Ben Dwarshuis",
+    "Cooper Connolly",
+    "Musheer Khan",
+    "Xavier Bartlett",
+    "Suryansh Shedge"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 10.84,
+     "bowl_rank": 9,
+     "bat_rr": 10.83,
+     "bat_rank": 3
+    },
+    "middle": {
+     "bowl_econ": 9.49,
+     "bowl_rank": 6,
+     "bat_rr": 9.95,
+     "bat_rank": 3
+    },
+    "death": {
+     "bowl_econ": 11.87,
+     "bowl_rank": 10,
+     "bat_rr": 12.51,
+     "bat_rank": 1
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 39.7,
+     "top_gone": {
+      "Arshdeep Singh": 156,
+      "Lockie Ferguson": 30
+     }
+    },
+    "death_bowl": {
+     "gone_pct": 27.0,
+     "top_gone": {
+      "Arshdeep Singh": 79,
+      "Lockie Ferguson": 24
+     }
+    },
+    "pp_bat": {
+     "gone_pct": 0.8,
+     "top_gone": {
+      "Nehal Wadhera": 4
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 5.5,
+     "top_gone": {
+      "Nehal Wadhera": 39
+     }
+    },
+    "death_bat": {
+     "gone_pct": 4.5,
+     "top_gone": {
+      "Nehal Wadhera": 14,
+      "Arshdeep Singh": 1
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 0.92,
+     "q": 164.8,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 0.86,
+     "q": 152.6,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 1.07,
+     "q": 193.7,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 0.66,
+     "q": 11.17,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 0.78,
+     "q": 8.95,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 0.81,
+     "q": 12.32,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": [
+    "Harnoor Pannu"
+   ]
+  },
+  "GT": {
+   "open": {
+    "purse_cr": 8.75,
+    "slots": 3,
+    "overseas_slots": 2
+   },
+   "squad": [
+    "Shubman Gill",
+    "Sai Sudharsan",
+    "Jos Buttler",
+    "Gurnoor Brar",
+    "R Sai Kishore",
+    "Mohammed Siraj",
+    "Washington Sundar",
+    "Rashid Khan",
+    "Kumar Kushagra",
+    "Jayant Yadav",
+    "Arshad Khan",
+    "Kagiso Rabada",
+    "Prasidh Krishna",
+    "Jason Holder",
+    "Nishant Sindhu",
+    "Manav Suthar",
+    "Rahul Tewatia",
+    "Anuj Rawat",
+    "Glenn Phillips",
+    "Ashok Sharma",
+    "Harshal Patel",
+    "Tom Banton"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 9.33,
+     "bowl_rank": 3,
+     "bat_rr": 9.63,
+     "bat_rank": 7
+    },
+    "middle": {
+     "bowl_econ": 8.93,
+     "bowl_rank": 3,
+     "bat_rr": 9.21,
+     "bat_rank": 6
+    },
+    "death": {
+     "bowl_econ": 11.25,
+     "bowl_rank": 8,
+     "bat_rr": 9.96,
+     "bat_rank": 10
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 0.0,
+     "top_gone": {}
+    },
+    "death_bowl": {
+     "gone_pct": 0.0,
+     "top_gone": {}
+    },
+    "pp_bat": {
+     "gone_pct": 0.0,
+     "top_gone": {}
+    },
+    "mid_bat": {
+     "gone_pct": 2.7,
+     "top_gone": {
+      "Shahrukh Khan": 25
+     }
+    },
+    "death_bat": {
+     "gone_pct": 1.4,
+     "top_gone": {
+      "Shahrukh Khan": 6
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 1.09,
+     "q": 149.3,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 1.02,
+     "q": 152.0,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 0.98,
+     "q": 159.1,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 1.3,
+     "q": 9.59,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 1.04,
+     "q": 9.13,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 1.16,
+     "q": 10.77,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": []
+  },
+  "LSG": {
+   "open": {
+    "purse_cr": 47.45,
+    "slots": 7,
+    "overseas_slots": 3
+   },
+   "squad": [
+    "Abdul Samad",
+    "Digvesh Rathi",
+    "Nicholas Pooran",
+    "Aiden Markram",
+    "Josh Inglis",
+    "Prince Yadav",
+    "Akash Singh",
+    "Kuldeep Yadav",
+    "Sam Curran",
+    "Akshat Raghuvanshi",
+    "Mayank Yadav",
+    "Shahbaz Ahmed",
+    "Arjun Tendulkar",
+    "Mitchell Marsh",
+    "Arshin Kulkarni",
+    "Mohsin Khan",
+    "Ayush Badoni",
+    "Mukul Choudhary"
+   ],
+   "rank2026": {
+    "powerplay": {
+     "bowl_econ": 8.89,
+     "bowl_rank": 1,
+     "bat_rr": 10.26,
+     "bat_rank": 5
+    },
+    "middle": {
+     "bowl_econ": 9.86,
+     "bowl_rank": 9,
+     "bat_rr": 7.93,
+     "bat_rank": 10
+    },
+    "death": {
+     "bowl_econ": 11.37,
+     "bowl_rank": 9,
+     "bat_rr": 10.22,
+     "bat_rank": 9
+    }
+   },
+   "left": {
+    "pp_bowl": {
+     "gone_pct": 42.9,
+     "top_gone": {
+      "Mohammed Shami": 180,
+      "Avesh Khan": 24,
+      "Manimaran Siddharth": 12
+     }
+    },
+    "death_bowl": {
+     "gone_pct": 37.8,
+     "top_gone": {
+      "Mohammed Shami": 54,
+      "Avesh Khan": 40,
+      "Manimaran Siddharth": 24,
+      "Anrich Nortje": 6
+     }
+    },
+    "pp_bat": {
+     "gone_pct": 10.1,
+     "top_gone": {
+      "Rishabh Pant": 51
+     }
+    },
+    "mid_bat": {
+     "gone_pct": 24.5,
+     "top_gone": {
+      "Rishabh Pant": 130,
+      "Himmat Singh": 30,
+      "Akshat Raghuwanshi": 25
+     }
+    },
+    "death_bat": {
+     "gone_pct": 35.3,
+     "top_gone": {
+      "Rishabh Pant": 45,
+      "Himmat Singh": 39,
+      "George Linde": 21
+     }
+    }
+   },
+   "cap": {
+    "bat_pp": {
+     "idx": 1.09,
+     "q": 158.3,
+     "lg_q": 155.7
+    },
+    "bat_mid": {
+     "idx": 1.03,
+     "q": 144.7,
+     "lg_q": 146.2
+    },
+    "bat_death": {
+     "idx": 0.87,
+     "q": 163.9,
+     "lg_q": 170.8
+    },
+    "pace_pp": {
+     "idx": 0.4,
+     "q": 8.85,
+     "lg_q": 9.87
+    },
+    "spin_mid": {
+     "idx": 1.13,
+     "q": 8.95,
+     "lg_q": 8.86
+    },
+    "pace_death": {
+     "idx": 0.37,
+     "q": 10.71,
+     "lg_q": 10.93
+    }
+   },
+   "no_ipl_data": []
+  }
+ }
+}
