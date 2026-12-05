@@ -1,0 +1,117 @@
+{
+ "source": "ESPNcricinfo Statsguru, Syed Mushtaq Ali Trophy 2026 leaderboards, pasted by the owner 5 Dec 2026; single source, labelled in YouTube description only; tournament leaderboards only, no phase or spin/pace splits",
+ "rows": {
+  "bat": {
+   "Yash Dhull (DEL)": {
+    "inns": 10,
+    "runs": 447,
+    "avg": 49.66,
+    "sr": 178.08,
+    "balls": 251,
+    "sixes": 21,
+    "hs": 125
+   },
+   "Tejasvi Dahiya (DEL)": {
+    "inns": 10,
+    "runs": 342,
+    "avg": 38.0,
+    "sr": 202.36,
+    "balls": 169,
+    "sixes": 30,
+    "hs": 95
+   },
+   "Ravi Singh (RAI)": {
+    "inns": 7,
+    "runs": 308,
+    "avg": 51.33,
+    "sr": 194.93,
+    "balls": 158,
+    "sixes": 25,
+    "hs": "112*"
+   },
+   "Mohammed Azharuddeen (KER)": {
+    "inns": 8,
+    "runs": 448,
+    "avg": 64.0,
+    "sr": 172.3,
+    "balls": 260,
+    "sixes": 30,
+    "hs": 101
+   },
+   "Abdul Samad (J&K)": {
+    "inns": 7,
+    "runs": 306,
+    "avg": 76.5,
+    "sr": 183.23,
+    "balls": 167,
+    "sixes": 27,
+    "hs": "77*"
+   },
+   "Sameer Rizvi (UP)": {
+    "inns": 7,
+    "runs": 318,
+    "avg": 79.5,
+    "sr": 178.65,
+    "balls": 178,
+    "sixes": 27,
+    "hs": "100*"
+   },
+   "Mahipal Lomror (RAJ)": {
+    "inns": 10,
+    "runs": 320,
+    "avg": 53.33,
+    "sr": 157.63,
+    "balls": 203,
+    "sixes": 18,
+    "hs": 74
+   }
+  },
+  "bowl": {
+   "B Yeswanth (AP)": {
+    "inns": 10,
+    "balls": 240,
+    "wkts": 12,
+    "econ": 6.15,
+    "bbi": "3/32"
+   },
+   "MP Yadav (DEL)": {
+    "inns": 6,
+    "balls": 110,
+    "wkts": 13,
+    "econ": 6.43,
+    "bbi": "5/14"
+   },
+   "Suyash Sharma (DEL)": {
+    "inns": 10,
+    "balls": 233,
+    "wkts": 15,
+    "econ": 7.0,
+    "bbi": "3/14"
+   },
+   "DS Rathi (DEL)": {
+    "inns": 10,
+    "balls": 224,
+    "wkts": 17,
+    "econ": 7.31,
+    "bbi": "4/37"
+   },
+   "PVSN Raju (AP)": {
+    "inns": 10,
+    "balls": 229,
+    "wkts": 23,
+    "econ": 7.51,
+    "bbi": "4/14"
+   },
+   "Raj Limbani (BRO)": {
+    "inns": 10,
+    "balls": 210,
+    "wkts": 13,
+    "econ": 7.97,
+    "bbi": "4/25"
+   },
+   "L Manvanth Kumar (KAR)": {
+    "note": "5/25 v Mizoram at Wankhede, econ 6.25 in that spell"
+   }
+  }
+ }
+}
