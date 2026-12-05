@@ -1,0 +1,727 @@
+{
+ "slug": "ipl_mi_auction_2027",
+ "claims": [
+  {
+   "claim": "MI purse after BCCI valuation (cr)",
+   "value": 30.25,
+   "sources": {
+    "crex": 30.25,
+    "yahoo": 30.25
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI purse before the rule (cr)",
+   "value": 32.6,
+   "sources": {
+    "yahoo": 32.6,
+    "sportskeeda": 32.6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "purse cut (cr)",
+   "value": 2.35,
+   "sources": {
+    "yahoo": 2.35,
+    "arith": 2.35
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI open places",
+   "value": 9,
+   "sources": {
+    "crex": 9,
+    "yahoo": 9
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI open overseas places",
+   "value": 2,
+   "sources": {
+    "crex": 2,
+    "yahoo": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI retained",
+   "value": 16,
+   "sources": {
+    "crex": 16,
+    "yahoo": 16
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI overseas retained",
+   "value": 6,
+   "sources": {
+    "yahoo": 6,
+    "crex": 6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI IPL 2026 wins",
+   "value": 4,
+   "sources": {
+    "yahoo": 4,
+    "wisden": 4
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI IPL 2026 matches",
+   "value": 14,
+   "sources": {
+    "yahoo": 14,
+    "sportmonks": 14,
+    "wisden": 14
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "MI bowling economy powerplay IPL 2026",
+   "value": 10.77,
+   "sources": {
+    "sportmonks": 10.77
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI bowling rank powerplay",
+   "value": 8,
+   "sources": {
+    "sportmonks": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI batting rate powerplay",
+   "value": 9.26,
+   "sources": {
+    "sportmonks": 9.26
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI batting rank powerplay",
+   "value": 8,
+   "sources": {
+    "sportmonks": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI bowling economy middle IPL 2026",
+   "value": 9.38,
+   "sources": {
+    "sportmonks": 9.38
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI bowling rank middle",
+   "value": 5,
+   "sources": {
+    "sportmonks": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI batting rate middle",
+   "value": 9.34,
+   "sources": {
+    "sportmonks": 9.34
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI batting rank middle",
+   "value": 5,
+   "sources": {
+    "sportmonks": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI bowling economy death IPL 2026",
+   "value": 11.0,
+   "sources": {
+    "sportmonks": 11.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI bowling rank death",
+   "value": 7,
+   "sources": {
+    "sportmonks": 7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI batting rate death",
+   "value": 10.24,
+   "sources": {
+    "sportmonks": 10.24
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI batting rank death",
+   "value": 8,
+   "sources": {
+    "sportmonks": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "share of MI overs by released bowlers (%)",
+   "value": 39.9,
+   "sources": {
+    "sportmonks": 39.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "vs spin strike rate",
+   "value": 148.0,
+   "sources": {
+    "sportmonks": 148.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "vs spin rank",
+   "value": 7,
+   "sources": {
+    "sportmonks": 7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league vs spin",
+   "value": 151.0,
+   "sources": {
+    "sportmonks": 151.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "MI vs pace",
+   "value": 155.3,
+   "sources": {
+    "sportmonks": 155.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league vs pace",
+   "value": 158.7,
+   "sources": {
+    "sportmonks": 158.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hardik Pandya death strike rate 2024-26",
+   "value": 154.3,
+   "sources": {
+    "sportmonks": 154.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Naman Dhir death strike rate 2024-26",
+   "value": 193.5,
+   "sources": {
+    "sportmonks": 193.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Tilak Varma death strike rate 2024-26",
+   "value": 211.3,
+   "sources": {
+    "sportmonks": 211.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Arshdeep death economy 2024-26",
+   "value": 11.14,
+   "sources": {
+    "sportmonks": 11.14
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league death economy 2024-26",
+   "value": 10.92,
+   "sources": {
+    "sportmonks": 10.92
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hasaranga T20I economy, last 12 months",
+   "value": 8.32,
+   "sources": {
+    "sportmonks": 8.32
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hasaranga T20I wickets",
+   "value": 18,
+   "sources": {
+    "sportmonks": 18
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Coetzee T20I economy, last 12 months",
+   "value": 6.16,
+   "sources": {
+    "sportmonks": 6.16
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana IPL death economy 2024-26",
+   "value": 10.33,
+   "sources": {
+    "sportmonks": 10.33
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult IPL powerplay economy 2024-26",
+   "value": 8.41,
+   "sources": {
+    "sportmonks": 8.41
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league powerplay economy 2024-26",
+   "value": 9.7,
+   "sources": {
+    "sportmonks": 9.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hasaranga base price (cr)",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "khelnow": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Coetzee base price (cr)",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "khelnow": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes base price (cr)",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "khelnow": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana base price (cr)",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "khelnow": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult base price (cr)",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "khelnow": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Porel base price (lakh)",
+   "value": 40,
+   "sources": {
+    "iplt20_list": 40,
+    "cricketnews": 40
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Dahiya base price (lakh)",
+   "value": 30,
+   "sources": {
+    "iplt20_list": 30,
+    "cricketnews": 30
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Dhull base price (lakh)",
+   "value": 30,
+   "sources": {
+    "iplt20_list": 30,
+    "cricketnews": 30
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Yeswanth base price (lakh)",
+   "value": 30,
+   "sources": {
+    "iplt20_list": 30,
+    "cricketnews": 30
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Hasaranga auction set",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "cricketnews": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes auction set",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2,
+    "cricketnews": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4,
+    "cricketnews": 4
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4,
+    "cricketnews": 4
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Deshpande auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4,
+    "cricketnews": 4
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Ghazanfar auction set",
+   "value": 5,
+   "sources": {
+    "iplt20_list": 5,
+    "cricketnews": 5
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Porel auction set",
+   "value": 8,
+   "sources": {
+    "iplt20_list": 8,
+    "cricketnews": 8
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Dahiya auction set",
+   "value": 8,
+   "sources": {
+    "iplt20_list": 8,
+    "cricketnews": 8
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Dhull auction set",
+   "value": 6,
+   "sources": {
+    "iplt20_list": 6,
+    "cricketnews": 6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Yeswanth auction set",
+   "value": 10,
+   "sources": {
+    "iplt20_list": 10,
+    "cricketnews": 10
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Coetzee auction set",
+   "value": 19,
+   "sources": {
+    "iplt20_list": 19,
+    "cricketnews": 19
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes IPL matches",
+   "value": 45,
+   "sources": {
+    "iplt20_list": 45,
+    "press": 45
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes last IPL season",
+   "value": 2023,
+   "sources": {
+    "sportmonks": 2023,
+    "press": 2023
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana IPL matches in 2026",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult IPL matches in 2026",
+   "value": 5,
+   "sources": {
+    "iplt20_list": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Dahiya SMAT strike rate",
+   "value": 202.36,
+   "sources": {
+    "cricinfo": 202.36
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Dhull SMAT runs",
+   "value": 447,
+   "sources": {
+    "cricinfo": 447
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Yeswanth SMAT economy",
+   "value": 6.15,
+   "sources": {
+    "cricinfo": 6.15
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG purse (cr)",
+   "value": 47.45,
+   "sources": {
+    "sportskeeda": 47.45,
+    "m9": 47.45,
+    "cricketnews": 47.45
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR purse (cr)",
+   "value": 41.65,
+   "sources": {
+    "sportskeeda": 41.65,
+    "m9": 41.65,
+    "cricketnews": 41.65
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH purse (cr)",
+   "value": 40.15,
+   "sources": {
+    "sportskeeda": 40.15,
+    "m9": 40.15,
+    "cricketnews": 40.15
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 34,
+  "LABELLED": 34
+ }
+}

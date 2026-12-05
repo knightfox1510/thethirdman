@@ -89,6 +89,7 @@ EPISODES = {
     "ipl_hope_2027": ("data", "21", "Shai Hope, Could He Go Big"),
     "ipl_mitchell_2027": ("data", "22", "Daryl Mitchell, T20 Test"),
     "ipl_shashank_2027": ("data", "23", "Shashank Singh, Wrong Man or Bargain"),
+    "ipl_mi_auction_2027": ("data", "24", "Mumbai Indians, Auction Preview"),
     "bhogle_never_played": ("channel", "04", "Harsha Bhogle, The Man Who Never Played for India"),
     "dyk_third_man": ("didyouknow", "01", "Third Man, Position and the Name Mystery"),
     "dyk_fielding_positions": ("didyouknow", "02", "Fielding Positions, Reading the Names"),

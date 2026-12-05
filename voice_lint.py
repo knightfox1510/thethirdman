@@ -8,6 +8,8 @@ import os, json, os, re, sys, glob
 
 # Latin -> Devanagari (longest first when applied). Add new names here AND their parts to engine.SHOW (done automatically below).
 NAMES = {
+    "Abishek Porel": "अभिषेक पोरेल", "Porel": "पोरेल", "Tejasvi Dahiya": "तेजस्वी दहिया", "Dahiya": "दहिया", "Yash Dhull": "यश ढुल", "Dhull": "ढुल", "Bailapudi Yeswanth": "बैलापुडी येश्वंत", "Yeswanth": "येश्वंत",
+    "Tushar Deshpande": "तुषार देशपांडे", "Deshpande": "देशपांडे", "AM Ghazanfar": "ग़ज़नफ़र", "Ghazanfar": "ग़ज़नफ़र", "Shardul Thakur": "शार्दुल ठाकुर", "Shardul": "शार्दुल",
     "Shahbaz Ahmed": "शाहबाज़ अहमद", "Shahbaz": "शाहबाज़", "Shashank Singh": "शशांक सिंह", "Shashank": "शशांक", "Preity Zinta": "प्रीति ज़िंटा", "Preity": "प्रीति", "Mallika Sagar": "मल्लिका सागर", "Mallika": "मल्लिका",
     "Harsha Bhogle": "हर्षा भोगले", "Bhogle": "भोगले", "Harsha": "हर्षा", "Hyderabad": "हैदराबाद", "Osmania": "ओस्मानिया", "Ahmedabad": "अहमदाबाद",
     "Mahendra Singh Dhoni": "महेंद्र सिंह धोनी", "Dhoni": "धोनी", "Mahendra": "महेंद्र", "Singh": "सिंह", "Sourav Ganguly": "सौरव गांगुली", "Ganguly": "गांगुली", "Sourav": "सौरव", "Ravi Shastri": "रवि शास्त्री", "Shastri": "शास्त्री", "Ravi": "रवि", "Anil Kumble": "अनिल कुंबले", "Kumble": "कुंबले", "Anil": "अनिल",

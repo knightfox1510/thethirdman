@@ -1,0 +1,300 @@
+"""Auction-preview look ("Cricket auction explainer"): deep-blue city backdrop with line-art skyline, Bebas display type in white and gold, animated counters, stamp cards.
+Scenes: ap_purse, ap_slots, ap_phase, ap_who, ap_myth, ap_cards, ap_split, ap_sets, ap_wild, ap_verdict. Vertical 1080x1920 only (Shorts/Reels). Installed by looks.install."""
+import os, math
+import skia
+import gfx
+from gfx import text, rrect, paint, prog, eo, eback, clamp, twidth
+E = None; LK = None
+ROOT = os.path.dirname(os.path.abspath(__file__)); _IM = {}
+N0 = (3, 12, 44); N1 = (9, 44, 132); CARD = (8, 30, 92); CARD2 = (14, 44, 120); GOLD = (240, 190, 70); WHT = (255, 255, 255); MUT = (150, 176, 226)
+RED = (255, 92, 104); GRN = (74, 214, 150); LINE = (70, 110, 190)
+
+
+def _img(p):
+    if p not in _IM: _IM[p] = skia.Image.open(p if os.path.isabs(p) else os.path.join(ROOT, p))
+    return _IM[p]
+
+
+def cut(c, path, cx, bottom, hh, a=1.0, rot=0, maxw=None):
+    im = _img(path); k = hh / im.height(); ww = im.width() * k
+    if maxw and ww > maxw: k = maxw / im.width(); ww = maxw; hh = im.height() * k
+    c.save(); c.translate(cx, bottom); c.rotate(rot)
+    c.drawImageRect(im, skia.Rect.MakeXYWH(0, 0, im.width(), im.height()), skia.Rect.MakeXYWH(-ww / 2, -hh, ww, hh), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), paint((255, 255, 255), a)); c.restore()
+
+
+def grad(c, x, y, w, h, c0, c1, a=1.0, r=0):
+    sh = skia.GradientShader.MakeLinear([(x, y), (x, y + h)], [skia.ColorSetARGB(int(255 * a), *c0), skia.ColorSetARGB(int(255 * a), *c1)])
+    p = skia.Paint(AntiAlias=True); p.setShader(sh)
+    if r: c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x, y, w, h), r, r), p)
+    else: c.drawRect(skia.Rect.MakeXYWH(x, y, w, h), p)
+
+
+def dashed(c, x, y, w, h, r, col, a=1.0, sw=3, on=12, off=9):
+    p = paint(col, a, stroke=sw); p.setPathEffect(skia.DashPathEffect.Make([on, off], 0))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x, y, w, h), r, r), p)
+
+
+def skyline(c, W, H, t, a=.14):
+    """Line-art Gateway of India (left) and sea-link cables (right) above two slow waves."""
+    base = H - 130; p = paint(LINE, a, stroke=3); f = paint(LINE, a * .35)
+    gx = 150; gw = 330; gh = 250
+    c.drawRect(skia.Rect.MakeXYWH(gx, base - gh, gw, gh), f); c.drawRect(skia.Rect.MakeXYWH(gx, base - gh, gw, gh), p)
+    arch = skia.Path(); arch.moveTo(gx + gw / 2 - 55, base); arch.lineTo(gx + gw / 2 - 55, base - 120); arch.arcTo(skia.Rect.MakeXYWH(gx + gw / 2 - 55, base - 175, 110, 110), 180, 180, False); arch.lineTo(gx + gw / 2 + 55, base); c.drawPath(arch, paint(N0, a * 3.2)); c.drawPath(arch, p)
+    for dx in (0, gw - 56):
+        c.drawRect(skia.Rect.MakeXYWH(gx + dx, base - gh - 62, 56, 62), p); c.drawCircle(gx + dx + 28, base - gh - 62, 28, p)
+    c.drawRect(skia.Rect.MakeXYWH(gx + gw / 2 - 90, base - gh - 28, 180, 28), p)
+    tx = 790; top = base - 520
+    for k, dx in enumerate((0, 150)):
+        c.drawLine(tx + dx, base, tx + dx, top, p); c.drawLine(tx + dx - 14, base, tx + dx + 14, top, p)
+    for i in range(1, 9):
+        y = top + 40 + i * 52; c.drawLine(tx, top + 8, tx - 150 + i * 6 - 70, y + 60, paint(LINE, a * .7, stroke=2)); c.drawLine(tx + 150, top + 8, tx + 150 + 150 - i * 6 + 20, y + 60, paint(LINE, a * .7, stroke=2))
+        c.drawLine(tx, top + 8, tx + 75 - (9 - i) * 8, base - 60 - (8 - i) * 6, paint(LINE, a * .5, stroke=2)) if i % 2 == 0 else None
+    c.drawLine(tx - 260, base - 60, tx + 400, base - 60, p)
+    for k, (amp, ph, aa) in enumerate(((10, 0, .25), (14, 1.8, .18))):
+        pa = skia.Path(); pa.moveTo(0, H)
+        for x in range(0, int(W) + 40, 40): pa.lineTo(x, base + 40 + k * 34 + amp * math.sin(x / 120 + t * 1.3 + ph))
+        pa.lineTo(W, H); pa.close(); c.drawPath(pa, paint(LINE, aa * a * 2.2))
+
+
+def bg(c, g, t, sky=True, a=.14):
+    W, H = g.W, g.H; grad(c, 0, 0, W, H, N1, N0)
+    for k in range(3):
+        x = 240 + 300 * k + 40 * math.sin(t * .35 + k * 2); p = paint((120, 170, 255), .035)
+        pa = skia.Path(); pa.moveTo(x, 0); pa.lineTo(x + 120, 0); pa.lineTo(x + 380, H); pa.lineTo(x + 180, H); pa.close(); c.drawPath(pa, p)
+    if sky: skyline(c, W, H, t, a)
+
+
+def hdr(c, g, t, s):
+    q = eo(prog(t, 0, .35)); W = g.W
+    rrect(c, 60, 170, 470, 52, 26, (10, 40, 120), q, stroke=2, scol=(90, 140, 230), sa=q); c.drawCircle(92, 196, 11, paint(GOLD, q))
+    text(c, s.get("pill", "MI AUCTION PREVIEW"), 118, 206, 24, "monoSB", WHT, q, track=2)
+    text(c, "THE THIRD MAN", W - 60, 206, 24, "monoSB", MUT, q, "r", track=2)
+
+
+def title(c, lines, x, y, size, t, t0=.05, step=.1, align="l", W=960):
+    for k, ln in enumerate(lines):
+        tx = ln["t"] if isinstance(ln, dict) else ln; col = GOLD if isinstance(ln, dict) and ln.get("c") == "gold" else WHT
+        z = E.fit(tx, W, size, "bebas", 0); qq = eo(prog(t, t0 + step * k, t0 + .4 + step * k))
+        text(c, tx, x + (0 if align == "c" else (1 - qq) * -50), y + k * size * .98, z, "bebas", col, qq, align, track=0)
+
+
+def cnt(v0, v1, t, t0, t1): return v0 + (v1 - v0) * eo(prog(t, t0, t1))
+
+
+def pill(c, x, y, txt, col, a=1.0, size=24, fg=(255, 255, 255), align="l"):
+    wd = twidth(txt, size, "monoSB", 1) + 34
+    if align == "r": x -= wd
+    elif align == "c": x -= wd / 2
+    rrect(c, x, y, wd, size + 22, (size + 22) / 2, col, a); text(c, txt, x + 17, y + size + 5, size, "monoSB", fg, a, track=1); return wd
+
+
+# ---------------------------------------------------------------------------------------------------------------- scenes
+def sc_ap_purse(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.17); hdr(c, g, t, s)
+    text(c, s.get("kicker", "THE PURSE"), 60, 330, 62, "bebas", GOLD, eo(prog(t, 0, .4)), track=3)
+    v = cnt(s["from"], s["to"], t, D * .22, D * .5); dropped = prog(t, D * .22, D * .5)
+    z = 250; sc = 1 + .06 * math.sin(math.pi * clamp(dropped)) * (dropped < 1)
+    c.save(); c.translate(W / 2, 700); c.scale(sc, sc)
+    big = f"{v:.2f}"; w1 = twidth(big, z, "bebas", 0); w0 = twidth("₹", z * .62, "bebas", 0); w2 = twidth(" CR", z * .5, "bebas", 0); x0 = -(w0 + w1 + w2) / 2
+    text(c, "₹", x0, 0, z * .62, "bebas", GOLD, eo(prog(t, 0, .4)), glow=22); text(c, big, x0 + w0 + 6, 0, z, "bebas", WHT, eo(prog(t, 0, .4)), glow=26); text(c, " CR", x0 + w0 + w1 + 6, 0, z * .5, "bebas", GOLD, eo(prog(t, 0, .4))); c.restore()
+    qd = eback(prog(t, D * .3, D * .5)); pill(c, W / 2, 780, f"▼ {s['from'] - s['to']:.2f} CR  BCCI RULE", RED, clamp(qd), 30, align="c")
+    text(c, s.get("sub", "TO SPEND"), W / 2, 905, 56, "bebas", MUT, eo(prog(t, .3, .7)), "c", track=6)
+    for i, ch in enumerate(s.get("chips", [])):
+        q = eback(prog(t, D * .5 + .15 * i, D * .5 + .6 + .15 * i)); cx = 60 + 470 * i + (i * 0); w_ = 470
+        rrect(c, cx, 1010, w_, 150, 24, CARD2, clamp(q), stroke=2, scol=LINE, sa=clamp(q)); text(c, ch[0], cx + w_ / 2, 1100, 110, "bebas", WHT, clamp(q), "c"); text(c, ch[1], cx + w_ / 2, 1146, 24, "monoSB", MUT, clamp(q), "c", track=2)
+    title(c, s.get("lines", []), 60, 1340, 128, t, t0=D * .55)
+
+
+def _plane(c, cx, cy, sz, col, a):
+    p = skia.Path(); p.moveTo(cx - sz, cy + sz * .1); p.lineTo(cx + sz * .1, cy - sz * .1); p.lineTo(cx + sz * .5, cy - sz * .75); p.lineTo(cx + sz * .72, cy - sz * .7); p.lineTo(cx + sz * .45, cy - sz * .05)
+    p.lineTo(cx + sz, cy + sz * .05); p.lineTo(cx + sz, cy + sz * .3); p.lineTo(cx + sz * .3, cy + sz * .25); p.lineTo(cx + sz * .1, cy + sz * .75); p.lineTo(cx - sz * .15, cy + sz * .75); p.lineTo(cx - sz * .05, cy + sz * .2); p.lineTo(cx - sz * .6, cy + sz * .3); p.lineTo(cx - sz, cy + sz * .1); c.drawPath(p, paint(col, a))
+
+
+def sc_ap_slots(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.08); hdr(c, g, t, s); ret = s["retained"]; n = len(ret); opn = s["open"]; ovs = s["overseas_open"]
+    qn = min(n, max(0, int(cnt(0, n, t, .3, D * .55)))); q = eo(prog(t, 0, .35))
+    text(c, str(opn), 60, 400, 190, "bebas", GOLD, q, glow=18); text(c, "PLACES TO FILL", 60 + twidth(str(opn), 190, "bebas") + 26, 400, 70, "bebas", WHT, q, track=2)
+    text(c, f"{qn} KEPT · {ovs} OPEN FOR OVERSEAS", 62, 458, 26, "monoSB", MUT, q, track=2)
+    cols = 5; cw = 180; gap = 15; x0 = (W - (cols * cw + (cols - 1) * gap)) / 2; y0 = 520; ch = 196
+    for i in range(n + opn):
+        r, k = divmod(i, cols); x = x0 + k * (cw + gap); y = y0 + r * (ch + gap)
+        if i < n:
+            q = eback(prog(t, .3 + (D * .5 / n) * i, .65 + (D * .5 / n) * i)); p = ret[i]; ov = p.get("o")
+            c.save(); c.translate(x + cw / 2, y + ch / 2); sc = .7 + .3 * q; c.scale(sc, sc); c.translate(-cw / 2, -ch / 2)
+            rrect(c, 0, 0, cw, ch, 16, CARD2, clamp(q), stroke=2, scol=GOLD if ov else LINE, sa=clamp(q)); dashed(c, 8, 8, cw - 16, ch - 16, 10, (255, 255, 255), .22 * clamp(q), 2, 6, 5)
+            c.drawCircle(cw / 2, 70, 38, paint((20, 60, 150), clamp(q))); text(c, p["i"], cw / 2, 86, 52, "bebas", WHT, clamp(q), "c")
+            text(c, p["n"], cw / 2, 146, E.fit(p["n"], cw - 22, 30, "interB", 0), "interB", WHT, clamp(q), "c"); text(c, p["r"], cw / 2, 176, 17, "monoSB", GOLD if ov else MUT, clamp(q), "c", track=1)
+            if ov: _plane(c, cw - 22, 20, 11, GOLD, clamp(q))
+            c.restore()
+        else:
+            j = i - n; q = eo(prog(t, D * .58 + .07 * j, D * .58 + .5 + .07 * j)); pulse = .5 + .5 * math.sin(t * 4 + j)
+            dashed(c, x, y, cw, ch, 16, GOLD if j < ovs else (255, 255, 255), .35 * q + .25 * pulse * q, 3)
+            if j < ovs: _plane(c, x + cw / 2, y + ch / 2, 34, GOLD, q * (.7 + .3 * pulse))
+            else: text(c, "+", x + cw / 2, y + ch / 2 + 30, 90, "bebas", (255, 255, 255), .35 * q, "c")
+    text(c, "PLANE = OVERSEAS PLAYER", 60, y0 + 5 * (ch + gap) + 24, 22, "monoSB", MUT, eo(prog(t, D * .6, D * .6 + .5)), track=2)
+
+
+def _rankpill(c, x, y, rank, a, n=10):
+    ords = {1: "1ST", 2: "2ND", 3: "3RD"}; txt = f"{ords.get(rank, str(rank) + 'TH')} OF {n}"; bad = rank >= 7 if False else s_bad(rank)
+    return pill(c, x, y, txt, RED if bad else (60, 90, 160), a, 22)
+
+
+def s_bad(rank): return rank >= 7
+
+
+def sc_ap_phase(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 360, 150, t)
+    ph = [("POWERPLAY", "powerplay"), ("MIDDLE", "middle"), ("DEATH", "death")]; y0 = 560; rh = 360
+    for i, (lab, k) in enumerate(ph):
+        q = eo(prog(t, .3 + .5 * i, .9 + .5 * i)); y = y0 + i * rh
+        rrect(c, 60, y, W - 120, rh - 26, 26, CARD, q, stroke=2, scol=LINE, sa=q); text(c, lab, 96, y + 62, 54, "bebas", GOLD, q, track=3); text(c, "OVERS " + s["ov"][i], 96, y + 96, 20, "monoSB", MUT, q, track=2)
+        for j, (nm, key, hi) in enumerate((("BOWLING · RUNS PER OVER", "bowl", True), ("BATTING · RUNS PER OVER", "bat", False))):
+            d = s[key][k]; yy = y + 128 + j * 100; bx = 96; bw = 500
+            text(c, nm, bx, yy - 8, 19, "monoSB", MUT, q, track=1); mxv = 12.5
+            rrect(c, bx, yy, bw, 30, 15, (10, 36, 100), q); fillv = d["mi"] * eo(prog(t, .5 + .5 * i, 1.3 + .5 * i)); bad = d["rank"] >= 7
+            rrect(c, bx, yy, max(10, bw * fillv / mxv), 30, 15, RED if bad else (110, 170, 255), q)
+            lgv = d.get("lg")
+            if lgv: c.drawRect(skia.Rect.MakeXYWH(bx + bw * lgv / mxv - 2, yy - 6, 4, 42), paint(WHT, q))
+            text(c, f"{d['mi'] * eo(prog(t, .5 + .5 * i, 1.3 + .5 * i)):.2f}", bx + bw + 20, yy + 30, 50, "bebas", WHT, q)
+            pill(c, W - 96, yy - 2, f"{['1ST','2ND','3RD'][d['rank']-1] if d['rank']<4 else str(d['rank'])+'TH'} OF 10", RED if bad else (60, 90, 160), q, 21, align="r")
+    text(c, "WHITE TICK = LEAGUE AVERAGE · IPL 2026", 60, 1690, 20, "monoSB", MUT, eo(prog(t, D * .7, D * .7 + .5)), track=1)
+
+
+def sc_ap_who(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t)
+    bw = W - 120; cols = [(110, 170, 255), (80, 130, 230), (60, 100, 200), (110, 150, 220), (90, 120, 190), (70, 100, 170), (60, 80, 140)]
+    for bi, ph in enumerate(s["bars"]):
+        y = 600 + bi * 300; q = eo(prog(t, .25 + .5 * bi, .8 + .5 * bi)); text(c, ph["label"], 60, y, 48, "bebas", GOLD, q, track=3); text(c, f"{ph['balls']} BALLS", W - 60, y, 24, "monoSB", MUT, q, "r", track=1)
+        x = 60; grow = eo(prog(t, .35 + .5 * bi, 1.3 + .5 * bi))
+        for k, r in enumerate(ph["rows"]):
+            wv = bw * r["b"] / ph["balls"] * grow
+            if r["gone"]:
+                rrect(c, x, y + 20, wv - 3, 120, 8, (150, 40, 54), q); c.save(); c.clipRect(skia.Rect.MakeXYWH(x, y + 20, wv - 3, 120))
+                for hx in range(-120, int(wv) + 120, 22): c.drawLine(x + hx, y + 140, x + hx + 120, y + 20, paint((255, 130, 140), .32 * q, stroke=4))
+                c.restore()
+            else: rrect(c, x, y + 20, wv - 3, 120, 8, (50, 120, 225) if k == 0 else (38, 72, 150), q)
+            if wv > 70:
+                text(c, r["s"], x + wv / 2, y + 74, E.fit(r["s"], wv - 12, 30, "bebas", 0), "bebas", WHT, q, "c"); text(c, f"{r['e']:.1f}", x + wv / 2, y + 118, 28, "monoSB", (255, 225, 150) if not r["gone"] else (255, 220, 220), q, "c")
+            x += wv
+        text(c, "ECONOMY UNDER EACH NAME", 60, y + 172, 18, "monoSB", MUT, q, track=1)
+    q = eo(prog(t, D * .5, D * .5 + .5)); v = cnt(0, s["pct"], t, D * .5, D * .8); pw_ = twidth(f"{s['pct']:.0f}%", 200, "bebas")
+    rrect(c, 60, 1220, W - 120, 340, 28, CARD2, q, stroke=2, scol=RED, sa=q)
+    text(c, f"{v:.0f}%", 96, 1440, 200, "bebas", RED, q, glow=18); x2 = 96 + pw_ + 28
+    text(c, "OF MI'S OVERS LAST YEAR", x2, 1348, E.fit("OF MI'S OVERS LAST YEAR", W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WERE BOWLED BY MEN", x2, 1392, E.fit("WERE BOWLED BY MEN", W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WHO ARE GONE", x2, 1436, 38, "bebas", GOLD, q)
+    text(c, s["gone_names"], 96, 1486, 22, "monoSB", MUT, q, track=1)
+    text(c, s["arsh"], 96, 1530, 22, "monoSB", WHT, eo(prog(t, D * .75, D * .75 + .5)), track=1)
+
+
+def sc_ap_myth(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t)
+    for i, m in enumerate(s["myths"]):
+        y = 540 + i * 560; q = eo(prog(t, .3 + D * .38 * i, .9 + D * .38 * i)); st = eback(prog(t, D * .2 + D * .38 * i, D * .2 + .45 + D * .38 * i))
+        rrect(c, 60, y, W - 120, 520, 30, CARD, q, stroke=2, scol=LINE, sa=q); text(c, "THE MYTH", 100, y + 62, 24, "monoSB", RED, q, track=3); text(c, m["claim"], 100, y + 130, E.fit(m["claim"], 480, 64, "bebas", 0), "bebas", WHT, q)
+        c.save(); c.translate(W - 190, y + 66); c.rotate(-10); sz = .5 + .5 * clamp(st); sk = (255, 190, 70) if m.get("scol") == "amber" else GRN; stw = max(240, twidth(m.get("stamp", "BUSTED"), 46, "bebas", 2) + 36); rrect(c, -stw / 2 * sz, -36 * sz, stw * sz, 72 * sz, 10, N0, clamp(st) * .6, stroke=5, scol=sk, sa=clamp(st)); text(c, m.get("stamp", "BUSTED"), 0, 15 * sz, 46 * sz, "bebas", sk, clamp(st), "c", track=2); c.restore()
+        if m["kind"] == "one":
+            v = cnt(0, m["v"], t, .6 + D * .38 * i, 1.5 + D * .38 * i); text(c, f"{v:.1f}", 100, y + 330, 210, "bebas", GOLD, q, glow=16); text(c, m["label"], 100 + twidth(f"{m['v']:.1f}", 210, "bebas") + 30, y + 270, 40, "bebas", WHT, q); pill(c, 100 + twidth(f"{m['v']:.1f}", 210, "bebas") + 30, y + 300, m["rank"], (60, 90, 160), q, 24)
+            text(c, m["foot"], 100, y + 470, 23, "monoSB", MUT, q, track=1)
+        else:
+            mx = max(r["v"] for r in m["rows"]) * 1.05
+            for j, r in enumerate(m["rows"]):
+                yy = y + 190 + j * 90; fv = r["v"] * eo(prog(t, .8 + D * .38 * i + .15 * j, 1.6 + D * .38 * i + .15 * j))
+                text(c, r["n"], 100, yy + 42, 40, "bebas", WHT if (j or m.get("stamp") != "BUSTED") else RED, q); rrect(c, 330, yy, 480, 54, 14, (10, 36, 100), q); rrect(c, 330, yy, max(8, 480 * fv / mx), 54, 14, RED if (j == 0 and m.get("stamp") == "BUSTED") else (110, 170, 255), q); text(c, f"{fv:.1f}", 830, yy + 44, 56, "bebas", WHT, q)
+                if r.get("lg"): c.drawRect(skia.Rect.MakeXYWH(330 + 480 * r["lg"] / mx - 2, yy - 6, 4, 66), paint(WHT, q))
+            text(c, m["foot"], 100, y + 480, E.fit(m["foot"], 880, 21, "monoSB", 1), "monoSB", MUT, q, track=1)
+
+
+def stampcard(c, x, y, w, h, a, hot=False):
+    rrect(c, x, y, w, h, 26, CARD2, a, stroke=3, scol=GOLD if hot else LINE, sa=a); dashed(c, x + 10, y + 10, w - 20, h - 20, 18, (255, 255, 255), .2 * a, 2, 7, 6)
+
+
+def sc_ap_cards(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 130, t); cards = s["cards"]; n = len(cards); ch = 370 if n == 3 else 470; gap = 24; y0 = 520
+    for i, d in enumerate(cards):
+        q = eback(prog(t, .35 + D * .22 * i, .95 + D * .22 * i)); qa = clamp(q); y = y0 + i * (ch + gap) + (1 - qa) * 60
+        stampcard(c, 60, y, W - 120, ch, qa, hot=i == 0)
+        c.drawCircle(120, y + 60, 38, paint(GOLD, qa)); text(c, str(i + 1), 120, y + 82, 58, "bebas", N0, qa, "c")
+        px = 130; pw = 330
+        c.drawCircle(px + pw / 2 + 28, y + ch * .52, 150, paint((20, 58, 150), qa))
+        if d.get("img"): cut(c, d["img"], px + pw / 2 + 28, y + ch - 20, ch * (.96 if d.get("full") else .86) * d.get("sc", 1), qa, maxw=320)
+        else: text(c, d["ini"], px + pw / 2 + 28, y + ch * .52 + 56, 150, "bebas", (120, 170, 255), qa, "c")
+        tx = 500; text(c, d["name"], tx, y + 92, E.fit(d["name"], 480, 84, "bebas", 0), "bebas", WHT, qa); text(c, d["tag"], tx, y + 128, 21, "monoSB", GOLD, qa, track=1)
+        v = d["v"] * eo(prog(t, .7 + D * .22 * i, 1.5 + D * .22 * i)) if isinstance(d["v"], (int, float)) else None
+        if v is not None: text(c, f"{v:.{d.get('dec', 2)}f}", tx, y + (250 if n == 3 else 300), 120 if n == 3 else 140, "bebas", GOLD, qa, glow=12)
+        else: text(c, d["v"], tx, y + (250 if n == 3 else 300), 120 if n == 3 else 140, "bebas", GOLD, qa)
+        text(c, d["vl"], tx, y + (282 if n == 3 else 340), E.fit(d["vl"], 500, 22, "monoSB", 1), "monoSB", MUT, qa, track=1)
+        pill(c, tx, y + (298 if n == 3 else 372), d["price"], (60, 90, 160), qa, 20 if n == 3 else 22)
+        if d.get("note"): text(c, d["note"], tx, y + (360 if n == 3 else 452), E.fit(d["note"], 500, 20, "monoSB", 1), "monoSB", WHT, qa, track=1)
+    if s.get("foot"): text(c, s["foot"], 60, 1712, 19, "monoSB", MUT, eo(prog(t, D * .7, D * .7 + .5)), track=1)
+
+
+def sc_ap_split(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t); P = s["purse"]; bw = W - 120
+    for i, sc in enumerate(s["scenarios"]):
+        y = 560 + i * 360; q = eo(prog(t, .35 + D * .25 * i, .9 + D * .25 * i)); text(c, sc["name"], 60, y, 50, "bebas", GOLD, q, track=2); text(c, sc["sub"], 60 + twidth(sc["name"], 50, "bebas", 2) + 24, y - 4, 20, "monoSB", MUT, q, track=1)
+        rrect(c, 60, y + 24, bw, 112, 18, (8, 30, 92), q, stroke=2, scol=LINE, sa=q); x = 60; gr = eo(prog(t, .6 + D * .25 * i, 1.6 + D * .25 * i))
+        for k, sg in enumerate(sc["seg"]):
+            wv = bw * sg["cr"] / P * gr; col = sg.get("col", (110, 170, 255))
+            rrect(c, x + 3, y + 30, max(2, wv - 6), 100, 12, col, q);
+            if wv > 100: text(c, sg["l"], x + wv / 2, y + 74, E.fit(sg["l"], wv - 14, 34, "bebas", 0), "bebas", N0 if col != (110, 170, 255) else N0, q, "c"); text(c, f"{sg['cr']:g}", x + wv / 2, y + 112, 28, "monoSB", N0, q, "c")
+            x += wv
+        left = P - sum(sg["cr"] for sg in sc["seg"]); text(c, f"₹{left:.2f} CR LEFT FOR {sc['slots']} PLACES", 60, y + 176, 28, "monoSB", WHT, q, track=1)
+        if sc.get("flag"): pill(c, W - 60, y + 152, sc["flag"], RED, q, 20, align="r")
+    text(c, s["foot"], 60, 1700, 19, "monoSB", MUT, eo(prog(t, D * .7, D * .7 + .5)), track=1)
+
+
+def sc_ap_sets(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.07); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 140, t); sets = s["sets"]; N = 39
+    tx0 = 70; tw = W - 140; ty = 640
+    for k in range(1, N + 1): c.drawRect(skia.Rect.MakeXYWH(tx0 + tw * (k - 1) / (N - 1) - 1.5, ty, 3, 34), paint(LINE, .8))
+    cur = clamp(t / max(D * .86, .1)); head = 1 + (N - 1) * cur; hx = tx0 + tw * (head - 1) / (N - 1)
+    c.drawRect(skia.Rect.MakeXYWH(tx0, ty + 14, hx - tx0, 6), paint(GOLD, .9)); c.drawCircle(hx, ty + 17, 15, paint(WHT)); c.drawCircle(hx, ty + 17, 30, paint(GOLD, .3))
+    text(c, f"SET {int(head)}", hx, ty - 24, 34, "bebas", WHT, 1, "c" if 120 < hx < W - 120 else ("l" if hx <= 120 else "r"), track=2)
+    for i, st in enumerate(sets):
+        x = tx0 + tw * (st["n"] - 1) / (N - 1); hit = head >= st["n"] - .02; qa = eback(prog(t, (st["n"] - 1) / (N - 1) * D * .86 - .1, (st["n"] - 1) / (N - 1) * D * .86 + .4)) if hit else 0
+        c.drawCircle(x, ty + 17, 12, paint(GOLD if hit else LINE, 1))
+        y = 760 + i * 150; yy = y
+        rrect(c, 60, yy, W - 120, 128, 22, CARD2 if hit else CARD, clamp(.35 + qa * .65), stroke=2, scol=GOLD if hit else LINE, sa=clamp(.5 + qa))
+        text(c, f"SET {st['n']}", 92, yy + 66, 64, "bebas", GOLD, clamp(.4 + qa)); text(c, st["label"], 92, yy + 104, E.fit(st["label"], 270, 20, "monoSB", 1), "monoSB", MUT, clamp(.4 + qa), track=1)
+        text(c, st["who"], 380, yy + 82, E.fit(st["who"], 610, 58, "bebas", 0), "bebas", WHT, clamp(.35 + qa))
+    text(c, s["foot"], 60, 1700, 19, "monoSB", MUT, eo(prog(t, D * .7, D * .7 + .5)), track=1)
+
+
+def sc_ap_wild(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.06); hdr(c, g, t, s); qa = eo(prog(t, 0, .4))
+    text(c, "THE WILD CARD", 60, 330, 66, "bebas", GOLD, qa, track=4)
+    rv = prog(t, D * .12, D * .12 + .6); cx, cy, R = W / 2, 790, 340
+    c.drawCircle(cx, cy, R + 14, paint(GOLD, .9 * qa)); c.drawCircle(cx, cy, R, paint((16, 54, 140), qa))
+    if rv < 1:
+        c.save(); c.clipRect(skia.Rect.MakeXYWH(0, 400, W, 800))
+        cut(c, s["img"], cx, cy + R * .95, R * 1.9 * s.get("sc", 1), qa * .0)
+        c.restore(); text(c, "?", cx, cy + 120, 420, "bebas", (90, 140, 230), qa * (1 - rv), "c")
+    qb = eback(rv); cut(c, s["img"], cx, cy + R * .95, R * 1.9 * s.get("sc", 1) * (.88 + .12 * clamp(qb)), clamp(rv))
+    text(c, s["name"], W / 2, 1230, 120, "bebas", WHT, eo(prog(t, D * .2, D * .2 + .4)), "c", track=2)
+    chips = s["chips"]; wtot = sum(twidth(x, 24, "monoSB", 1) + 54 for x in chips) + 14 * (len(chips) - 1); x = (W - wtot) / 2
+    for i, ch in enumerate(chips): x += pill(c, x, 1290, ch, (60, 90, 160), eo(prog(t, D * .28 + .1 * i, D * .28 + .5 + .1 * i)), 24) + 14
+    qq = eo(prog(t, D * .5, D * .5 + .5)); text(c, "WHO NEEDS HIM MORE?", W / 2, 1450, E.fit("WHO NEEDS HIM MORE?", 940, 92, "bebas", 2), "bebas", GOLD, qq, "c", track=2)
+    for i, p in enumerate(s["purses"]):
+        q = eback(prog(t, D * .58 + .12 * i, D * .58 + .6 + .12 * i)); w_ = 225; x = 60 + i * (w_ + 20); hot = p.get("me")
+        rrect(c, x, 1500, w_, 150, 20, CARD2, clamp(q), stroke=3 if hot else 2, scol=GOLD if hot else LINE, sa=clamp(q)); text(c, p["t"], x + w_ / 2, 1550, 38, "bebas", GOLD if hot else MUT, clamp(q), "c", track=2)
+        text(c, f"₹{p['cr']:g}", x + w_ / 2, 1618, E.fit(f"₹{p['cr']:g}", w_ - 24, 62, "bebas", 0), "bebas", WHT, clamp(q), "c")
+    text(c, s["foot"], 60, 1700, 19, "monoSB", MUT, eo(prog(t, D * .75, D * .75 + .5)), track=1)
+
+
+def sc_ap_verdict(c, g, t, D, s):
+    W = g.W; bg(c, g, t, a=.2); hdr(c, g, t, s); title(c, s["lines"], 60, 420, 170, t)
+    for i, it in enumerate(s["items"]):
+        y = 700 + i * 220; q = eo(prog(t, .5 + D * .17 * i, 1.0 + D * .17 * i)); tk = eback(prog(t, .9 + D * .17 * i, 1.4 + D * .17 * i))
+        rrect(c, 60, y, W - 120, 190, 26, CARD2, q, stroke=2, scol=LINE, sa=q)
+        c.drawCircle(150, y + 95, 48, paint(GRN if it.get("ok", True) else (60, 90, 160), clamp(tk)))
+        pth = skia.Path()
+        if it.get("ok", True): pth.moveTo(126, y + 96); pth.lineTo(144, y + 118); pth.lineTo(176, y + 72); c.drawPath(pth, paint(N0, clamp(tk), stroke=11))
+        else: text(c, "?", 150, y + 128, 90, "bebas", WHT, clamp(tk), "c")
+        text(c, it["t"], 240, y + 90, E.fit(it["t"], 740, 82, "bebas", 0), "bebas", WHT, q); text(c, it["s"], 240, y + 140, 26, "monoSB", GOLD if it.get("ok", True) else MUT, q, track=1)
+    text(c, s["ask"], W / 2, 1620, E.fit(s["ask"], 900, 72, "bebas", 0), "bebas", GOLD, eo(prog(t, D * .75, D * .75 + .5)), "c", track=2)
+
+
+def install(engine, looks):
+    global E, LK
+    E = engine; LK = looks
+    E.SCENES.update({"ap_purse": sc_ap_purse, "ap_slots": sc_ap_slots, "ap_phase": sc_ap_phase, "ap_who": sc_ap_who, "ap_myth": sc_ap_myth, "ap_cards": sc_ap_cards, "ap_split": sc_ap_split, "ap_sets": sc_ap_sets, "ap_wild": sc_ap_wild, "ap_verdict": sc_ap_verdict})
+    E.NO_CAPTION |= set(E.SCENES) & {k for k in E.SCENES if k.startswith("ap_")}
