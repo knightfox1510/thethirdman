@@ -32,7 +32,7 @@ def find(name):
 for name in sys.argv[1:]:
     url, why = find(name)
     if not url: print("MISSING", name); continue
-    ext = url.rsplit(".", 1)[-1].lower(); fn = f"{slug(name)}_web.{ext}"; time.sleep(1.5); r = _get(url)
+    ext = url.split("?")[0].rsplit(".", 1)[-1].lower(); fn = f"{slug(name)}_web.{ext}"; time.sleep(1.5); r = _get(url)
     if r.status_code != 200: print("FAIL", name, r.status_code); continue
     open(f"{IN}/{fn}", "wb").write(r.content); src[fn] = {"player": name, "url": url, "from": why}; print("OK", name, fn, len(r.content) // 1024, "KB", why)
 json.dump(src, open(SRC, "w"), indent=1, ensure_ascii=False)
