@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-06",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "Sri Lanka name ODI and T20I squads for the India tour: Kusal Mendis captains both; Wanindu Hasaranga picked for the ODIs only (left out of the T20Is); Pathum Nissanka returns; uncapped Sonal Dinusha in after the Rising Stars event",
+   "url": "https://www.icc-cricket.com/news/sri-lanka-name-white-ball-squads-for-india-tour",
+   "note": "Defines the opposition for the 1st ODI preview (13 Dec, Vizag) and gives a T20I myth angle on Hasaranga's omission. Also: https://www.newswire.lk/z49c, https://www.ap7am.com/en/140726/mendis-to-lead-sl-on-white-ball-tour-of-india-nissanka-returns-hasaranga-left-out-of-t20is"
+  },
+  {
+   "title": "India squads confirmed (4 Dec): Gill ODI captain with KL Rahul vice-captain (replacing Shreyas Iyer as ODI vc); Shreyas Iyer leads the T20Is",
+   "url": "https://khelnow.com/cricket/india-squad-sri-lanka-odis-announced-202612",
+   "note": "Squads unchanged since yesterday; preview and Lab ideas can build on them. Also: https://crickettimes.com/2026/12/bcci-announces-indias-odi-and-t20i-squads-for-sri-lanka-series/"
+  },
+  {
+   "title": "1st ODI moved from Delhi to Visakhapatnam (13 Dec)",
+   "url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-1st-odi-venue-shifted-delhi-to-visakhapatnam",
+   "note": "Vizag ground guide is the natural preview Short a week out."
+  },
+  {
+   "title": "IPL 2027 auction: 282 players under the hammer, 16 Dec, Goa",
+   "url": "https://news24online.com/sports/ipl-2027-auction-list-revealed-282-players-set-to-go-under-the-hammer-on-december-16/959441/",
+   "note": "Ten days to the auction: Stat Check angles on base prices and overseas slots."
+  },
+  {
+   "title": "England's Test squad for South Africa: Joe Root captain under head coach Stephen Fleming (first Test series), uncapped spinner Liam Patterson-White preferred to Shoaib Bashir, Jacob Bethell returns",
+   "url": "https://wisden.com/cricket-news/england-name-test-squad-vs-south-africa-uncapped-spinner-liam-patterson-white-preferred-to-shoaib-bashir",
+   "note": "Root's second captaincy stint starts at the Wanderers on 17 Dec: a Lab angle on Root as captain vs not. Also: https://www.outlookindia.com/sports/cricket/south-africa-vs-england-test-series-2026-squad-announced, https://www.skysports.com/cricket/news/12123/13568100/joe-root-reappointed-england-test-captain-as-stephen-fleming-named-head-coach-following-brendon-mccullums-departure"
+  },
+  {
+   "title": "Syed Mushtaq Ali Trophy 2026-27: Mumbai and Vidarbha into the knockouts from Group D (26 Nov)",
+   "url": "https://www.theweek.in/wire-updates/sports/2026/11/26/mumbai-vidarbha-qualify-for-knockouts-from-group-d.amp.html",
+   "note": "Domestic T20 form feeds the auction's uncapped Indians; check knockout results before using any name."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 1st ODI Preview | What Wins ODIs at Vizag",
+   "format": "tactics",
+   "why": "The opener moved from Delhi to Visakhapatnam: a ground guide (toss, chase record, first-innings par, pace vs spin share) gives a search-first preview distinct from yesterday's new-ball idea.",
+   "timing": "Post 11-12 Dec, one to two days before the 13 Dec 1st ODI",
+   "data": "Cricinfo ground records for ACA-VDCA men's ODIs (Tier A) checked against Cricsheet ODIs ('in our archive' for ball-level splits); squads from the BCCI/ICC announcements",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: Do Rs 2 Crore Base-Price Players Actually Play? | Stat Check",
+   "format": "statcheck",
+   "why": "25 players sit at the top reserve price: how many top-reserve buys from past mini auctions played most of their season, and what they returned per game.",
+   "timing": "12-15 Dec, before the 16 Dec auction",
+   "data": "Past auction results (IPL official site / news, Tier A) joined to Sportmonks IPL ball-by-ball 2013-2026 for appearances and impact",
+   "priority": "High"
+  },
+  {
+   "title": "Wanindu Hasaranga: Is His T20I Form Really in Decline? | Myth or Data",
+   "format": "myth",
+   "why": "Sri Lanka kept him for the ODIs but left him out of the T20Is: test the 'he's lost it' claim with economy, wicket rate and dot-ball share by year, defined clearly.",
+   "timing": "Within 2-3 days (by 9 Dec), while the omission is fresh and before the T20Is (22 Dec)",
+   "data": "Sportmonks T20Is (in plan); career totals checked against Cricinfo",
+   "priority": "High"
+  },
+  {
+   "title": "Sri Lanka's Squad for India: Mendis Captain, Hasaranga ODIs Only | India vs Sri Lanka #Shorts",
+   "format": "news",
+   "why": "Quick explainer of who India face: Kusal Mendis captaining both formats, Nissanka back, uncapped Sonal Dinusha, Hasaranga's split role.",
+   "timing": "Today or tomorrow (6-7 Dec)",
+   "data": "Sri Lanka Cricket / ICC squad announcement; no numbers beyond squad facts",
+   "priority": "Medium"
+  },
+  {
+   "title": "Joe Root as England Captain: Did It Cost Him Runs? | The Lab",
+   "format": "lab",
+   "why": "Root starts a second captaincy stint under Fleming at the Wanderers: compare his Test batting as captain vs not, controlling for venue and opposition.",
+   "timing": "Before the 17 Dec 1st Test (post 14-16 Dec)",
+   "data": "Cricsheet men's Tests (filter info.gender == male; no Tests before 2001-02) labelled 'in our archive', with headline averages from Cricinfo Statsguru (Tier A)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Virat Kohli vs Sri Lanka vs Kohli vs Everyone in ODIs | Flip",
+   "format": "flip",
+   "why": "Benchmark flip: Kohli's ODI numbers against Sri Lanka against his overall record, ahead of a home series where any milestone within reach becomes the hook.",
+   "timing": "10-12 Dec, before the 1st ODI; run the official record check for milestones first",
+   "data": "Cricinfo Statsguru (Tier A) and a second source (Cricsheet ODIs, 'in our archive' if it differs)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Why Do ODIs Use Two New Balls? | Did You Know",
+   "format": "didyouknow",
+   "why": "Explanatory Short timed for the ODI series: what the ICC playing conditions say about the new ball(s) in men's ODIs today, how it changed, and why it matters for reverse swing and spin late.",
+   "timing": "Week of the ODI series (10-16 Dec)",
+   "data": "ICC Men's ODI Playing Conditions (current clause, verify the latest version) and MCC Laws 2026 edition (Law 4); no single-outlet incidents",
+   "priority": "Medium"
+  },
+  {
+   "title": "Liam Patterson-White Picked Over Shoaib Bashir: What England Want From a Spinner in South Africa | Data Story #Shorts",
+   "format": "datastories",
+   "why": "England's surprise selection under Fleming: how much Test cricket in South Africa has gone to spin, and what a holding left-armer offers.",
+   "timing": "Before 17 Dec",
+   "data": "Cricsheet men's Tests in South Africa ('in our archive'), spin share checked against Cricinfo; selection facts from the ECB announcement",
+   "priority": "Low"
+  },
+  {
+   "title": "Sonal Dinusha: Sri Lanka's Uncapped Pick for India | Rising Star #Shorts",
+   "format": "rising",
+   "why": "The uncapped name in Sri Lanka's squads after the Rising Stars event; a card-style intro if he debuts.",
+   "timing": "Only if he plays in the ODIs or T20Is (13-27 Dec)",
+   "data": "Sri Lanka Cricket and Cricinfo player page; verify any debut/record claim twice",
+   "priority": "Low"
+  },
+  {
+   "title": "What If Joe Root Had Never Given Up the Captaincy? | What If",
+   "format": "whatif",
+   "why": "Counterfactual on England's Bazball years, using Root's batting and results as captain vs the 2022-26 record, sharpened by his return now.",
+   "timing": "Any quiet day before the SA Tests",
+   "data": "Cricinfo results tables (Tier A); Cricsheet men's Tests for ball-level splits ('in our archive')",
+   "priority": "Low"
+  }
+ ]
+}
