@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gauth import api, resumable
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT_ID = "1pHAKlG4kKtXbIS5JK6zj7UcVcsWIKuj7"   # owner rule (6 Dec 2026): ALL files go under this "The Third Man" folder, never anywhere else
 DELIVER = os.path.join(ROOT, "deliver")
 FOLDER = "application/vnd.google-apps.folder"
 D = "https://www.googleapis.com/drive/v3/files"
@@ -127,13 +128,16 @@ def sync(slug, root_id, stamp, keep=False):
     vf = video_folder(slug, root_id)
     for plat in ("YouTube", "Instagram"):        # one sub folder per platform inside the episode folder
         if any(platform(n, os.path.isdir(os.path.join(src, n))) == plat for n in os.listdir(src)):
-            sync_dir(src, folder(plat, vf), folder(plat, folder(slug, arch_root)), stamp, label=plat + "/", keep=keep,
+            pf = folder(plat, vf)
+            sync_dir(src, pf, folder(plat, folder(slug, arch_root)), stamp, label=plat + "/", keep=keep,
                      pick=lambda n, d, p=plat: platform(n, d) == p)
+            print(f"  {plat} folder: https://drive.google.com/drive/folders/{pf}")
+    print(f"  Episode folder: https://drive.google.com/drive/folders/{vf}")
 
 
 def mark_published(slug):
     """After a YouTube upload: tag the episode folder " [posted]" (the series layout has no Videos/Published split)."""
-    root_id = folder("The Third Man")
+    root_id = ROOT_ID
     f = by_slug(slug)
     if not f:
         pub = folder("Published_YT", root_id); vids = folder("Videos", root_id); cur = find_child(slug, vids)     # legacy folders
@@ -169,13 +173,13 @@ def pull(slug, root_id):
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["pull"]:
-        rid = folder("The Third Man")
+        rid = ROOT_ID
         for s in sys.argv[2:]: print(f"== pull {s}"); pull(s, rid)
         sys.exit(0)
     keep = "--keep" in sys.argv                      # add/replace only: leave Drive files that are not in deliver/<slug> untouched
     slugs = [a for a in sys.argv[1:] if a != "--keep"] or ["all"]
     if slugs == ["all"]: slugs = sorted(d for d in os.listdir(DELIVER) if os.path.isdir(os.path.join(DELIVER, d)))
-    root_id = folder("The Third Man")
+    root_id = ROOT_ID
     stamp = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d %H%M")
     for s in slugs:
         print(f"== {s}"); sync(s, root_id, stamp, keep)

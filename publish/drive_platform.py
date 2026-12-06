@@ -7,7 +7,7 @@ import drive as Dr
 from gauth import api
 
 apply = "--apply" in sys.argv
-root = Dr.folder("The Third Man"); sroot = Dr.find_child("Series", root)
+root = Dr.ROOT_ID; sroot = Dr.find_child("Series", root)
 n = 0
 for sf in Dr.children(sroot):
     if sf["mimeType"] != Dr.FOLDER: continue

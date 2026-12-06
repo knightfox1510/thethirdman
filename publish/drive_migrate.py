@@ -27,7 +27,7 @@ def new_name(n, pairs):
 
 
 def main():
-    root = Dr.folder("The Third Man")
+    root = Dr.ROOT_ID
     pub = Dr.find_child("Published_YT", root); vids = Dr.find_child("Videos", root)
     sroot = Dr.folder("Series", root) if APPLY else (Dr.find_child("Series", root) or "(new)")
     for slug in series.EPISODES:
