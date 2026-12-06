@@ -8,6 +8,7 @@ import os, json, os, re, sys, glob
 
 # Latin -> Devanagari (longest first when applied). Add new names here AND their parts to engine.SHOW (done automatically below).
 NAMES = {
+    "Karun Nair": "करुण नायर", "Karun": "करुण",
     "Umesh Yadav": "उमेश यादव", "Umesh": "उमेश", "Satyanarayana Raju": "सत्यनारायण राजू", "Satyanarayana": "सत्यनारायण", "Raju": "राजू", "Prince Yadav": "प्रिंस यादव", "Prince": "प्रिंस", "Digvesh Rathi": "दिग्वेश राठी", "Digvesh": "दिग्वेश", "Rathi": "राठी",
     "Abishek Porel": "अभिषेक पोरेल", "Porel": "पोरेल", "Tejasvi Dahiya": "तेजस्वी दहिया", "Dahiya": "दहिया", "Yash Dhull": "यश ढुल", "Dhull": "ढुल", "Bailapudi Yeswanth": "बैलापुडी येश्वंत", "Yeswanth": "येश्वंत",
     "Tushar Deshpande": "तुषार देशपांडे", "Deshpande": "देशपांडे", "AM Ghazanfar": "ग़ज़नफ़र", "Ghazanfar": "ग़ज़नफ़र", "Shardul Thakur": "शार्दुल ठाकुर", "Shardul": "शार्दुल",

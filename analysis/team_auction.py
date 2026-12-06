@@ -26,6 +26,10 @@ out["vs_spin"] = vs(["off-spin", "leg-spin", "left-arm spin"], 0); out["vs_pace"
 a = d[d.season >= 2024]
 mbat = m[m.bat_team == TEAM]; bg = mbat[(mbat.legal == 1) & (mbat.phase == "death")].groupby("batter").agg(b=("legal", "sum"), r=("bat_runs", "sum")).sort_values("b", ascending=False)
 out["death_bat_2026"] = [{"n": n, "b": int(r.b), "sr": round(r.r / r.b * 100, 1), "gone": n not in keep} for n, r in bg.head(6).iterrows()]
+out["bat_who"] = {}
+for ph in PH:
+    s_ = mbat[(mbat.phase == ph) & (mbat.legal == 1)]; tot = len(s_); g = s_.groupby("batter").agg(b=("legal", "sum"), r=("bat_runs", "sum")).sort_values("b", ascending=False)
+    out["bat_who"][ph] = {"balls": tot, "gone_pct": round(100 * float(s_[~s_.batter.isin(keep)].shape[0]) / tot, 1), "rows": [{"n": n, "b": int(r.b), "e": round(r.r / r.b * 100, 1), "gone": n not in keep} for n, r in g.head(8).iterrows()]}
 def bowl(n):
     s = a[a.bowler == n]; o = {}
     for ph in PH:

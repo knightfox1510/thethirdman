@@ -91,6 +91,7 @@ EPISODES = {
     "ipl_shashank_2027": ("data", "23", "Shashank Singh, Wrong Man or Bargain"),
     "ipl_mi_auction_2027": ("data", "24", "Mumbai Indians, Auction Preview"),
     "ipl_lsg_auction_2027": ("data", "25", "Lucknow Super Giants, Auction Preview"),
+    "ipl_kkr_auction_2027": ("data", "26", "Kolkata Knight Riders, Auction Preview"),
     "bhogle_never_played": ("channel", "04", "Harsha Bhogle, The Man Who Never Played for India"),
     "dyk_third_man": ("didyouknow", "01", "Third Man, Position and the Name Mystery"),
     "dyk_fielding_positions": ("didyouknow", "02", "Fielding Positions, Reading the Names"),

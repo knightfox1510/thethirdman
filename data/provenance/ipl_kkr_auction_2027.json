@@ -1,0 +1,516 @@
+{
+ "slug": "ipl_kkr_auction_2027",
+ "claims": [
+  {
+   "claim": "KKR purse (cr)",
+   "value": 41.65,
+   "sources": {
+    "sportskeeda": 41.65,
+    "m9": 41.65,
+    "cricketnews": 41.65
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR open places",
+   "value": 8,
+   "sources": {
+    "squad_list": 8,
+    "arith": 8
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR open overseas places",
+   "value": 3,
+   "sources": {
+    "squad_list": 3,
+    "press": 3
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR retained",
+   "value": 17,
+   "sources": {
+    "squad_list": 17,
+    "press": 17
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR bowling rank powerplay IPL 2026",
+   "value": 6,
+   "sources": {
+    "sportmonks": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR batting rank powerplay",
+   "value": 9,
+   "sources": {
+    "sportmonks": 9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR bowling rank middle IPL 2026",
+   "value": 1,
+   "sources": {
+    "sportmonks": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR batting rank middle",
+   "value": 8,
+   "sources": {
+    "sportmonks": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR bowling rank death IPL 2026",
+   "value": 2,
+   "sources": {
+    "sportmonks": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR batting rank death",
+   "value": 5,
+   "sources": {
+    "sportmonks": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "share of KKR powerplay balls faced by departed batters (%)",
+   "value": 32.1,
+   "sources": {
+    "sportmonks": 32.1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR vs pace strike rate",
+   "value": 144.7,
+   "sources": {
+    "sportmonks": 144.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR vs pace rank",
+   "value": 10,
+   "sources": {
+    "sportmonks": 10
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "KKR vs spin strike rate",
+   "value": 150.9,
+   "sources": {
+    "sportmonks": 150.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk powerplay strike rate 2024-26",
+   "value": 206.9,
+   "sources": {
+    "sportmonks": 206.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk strike rate vs pace 2024-26",
+   "value": 184.2,
+   "sources": {
+    "sportmonks": 184.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka powerplay strike rate 2024-26",
+   "value": 169.1,
+   "sources": {
+    "sportmonks": 169.1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka strike rate vs pace 2024-26",
+   "value": 178.9,
+   "sources": {
+    "sportmonks": 178.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Abishek Porel powerplay strike rate 2024-26",
+   "value": 150.4,
+   "sources": {
+    "sportmonks": 150.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Abishek Porel strike rate vs pace 2024-26",
+   "value": 160.0,
+   "sources": {
+    "sportmonks": 160.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair powerplay strike rate 2024-26",
+   "value": 159.7,
+   "sources": {
+    "sportmonks": 159.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair strike rate vs pace 2024-26",
+   "value": 166.3,
+   "sources": {
+    "sportmonks": 166.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana powerplay strike rate 2024-26",
+   "value": 130.2,
+   "sources": {
+    "sportmonks": 130.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana strike rate vs pace 2024-26",
+   "value": 148.6,
+   "sources": {
+    "sportmonks": 148.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Rana middle-overs strike rate 2024-26",
+   "value": 160.5,
+   "sources": {
+    "sportmonks": 160.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league pace strike rate 2024-26",
+   "value": 157.2,
+   "sources": {
+    "sportmonks": 157.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult IPL powerplay economy 2024-26",
+   "value": 8.41,
+   "sources": {
+    "sportmonks": 8.41
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league powerplay economy 2024-26",
+   "value": 9.7,
+   "sources": {
+    "sportmonks": 9.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana IPL death economy 2024-26",
+   "value": 10.33,
+   "sources": {
+    "sportmonks": 10.33
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league death economy 2024-26",
+   "value": 10.92,
+   "sources": {
+    "sportmonks": 10.92
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka base price (lakh)",
+   "value": 75,
+   "sources": {
+    "iplt20_list": 75
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Abishek Porel base price (lakh)",
+   "value": 40,
+   "sources": {
+    "iplt20_list": 40
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Abishek Porel auction set",
+   "value": 8,
+   "sources": {
+    "iplt20_list": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair base price (lakh)",
+   "value": 75,
+   "sources": {
+    "iplt20_list": 75
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana base price (lakh)",
+   "value": 50,
+   "sources": {
+    "iplt20_list": 50
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana auction set",
+   "value": 6,
+   "sources": {
+    "iplt20_list": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Ben Stokes base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Ben Stokes auction set",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana IPL matches in 2026",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Boult IPL matches in 2026",
+   "value": 5,
+   "sources": {
+    "iplt20_list": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes IPL matches",
+   "value": 45,
+   "sources": {
+    "iplt20_list": 45,
+    "press": 45
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Stokes last IPL season",
+   "value": 2023,
+   "sources": {
+    "sportmonks": 2023,
+    "press": 2023
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 6,
+  "LABELLED": 44
+ }
+}

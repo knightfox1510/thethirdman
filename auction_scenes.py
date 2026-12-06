@@ -291,7 +291,7 @@ def sc_ap_who(c, g, t, D, s):
     W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 138, t)
     bw = W - 120; cols = [(110, 170, 255), (80, 130, 230), (60, 100, 200), (110, 150, 220), (90, 120, 190), (70, 100, 170), (60, 80, 140)]
     for bi, ph in enumerate(s["bars"]):
-        y = 600 + bi * 300; q = eo(prog(t, .25 + .5 * bi, .8 + .5 * bi)); text(c, ph["label"], 60, y, 48, "bebas", GOLD, q, track=3); text(c, f"{ph['balls']} BALLS", W - 60, y, 24, "monoSB", MUT, q, "r", track=1)
+        y = 600 + bi * 300; q = eo(prog(t, .25 + .5 * bi, .8 + .5 * bi)); text(c, ph["label"], 60, y, 48, "bebas", GOLD, q, track=3); text(c, f"{ph['balls']} {s.get('word', 'BALLS')}", W - 60, y, 24, "monoSB", MUT, q, "r", track=1)
         x = 60; grow = eo(prog(t, .35 + .5 * bi, 1.3 + .5 * bi))
         for k, r in enumerate(ph["rows"]):
             wv = bw * r["b"] / ph["balls"] * grow
@@ -303,11 +303,11 @@ def sc_ap_who(c, g, t, D, s):
             if wv > 70:
                 text(c, r["s"], x + wv / 2, y + 74, E.fit(r["s"], wv - 12, 30, "bebas", 0), "bebas", WHT, q, "c"); text(c, f"{r['e']:.1f}", x + wv / 2, y + 118, 28, "monoSB", (255, 225, 150) if not r["gone"] else (255, 220, 220), q, "c")
             x += wv
-        text(c, "ECONOMY UNDER EACH NAME", 60, y + 172, 18, "monoSB", MUT, q, track=1)
+        text(c, s.get("unit", "ECONOMY UNDER EACH NAME"), 60, y + 172, 18, "monoSB", MUT, q, track=1)
     q = eo(prog(t, D * .5, D * .5 + .5)); v = cnt(0, s["pct"], t, D * .5, D * .8); pw_ = twidth(f"{s['pct']:.0f}%", 200, "bebas")
     rrect(c, 60, 1220, W - 120, 340, 28, CARD2, q, stroke=2, scol=RED, sa=q)
     text(c, f"{v:.0f}%", 96, 1440, 200, "bebas", RED, q, glow=18); x2 = 96 + pw_ + 28
-    _wo = s.get("of_line", "OF MI'S OVERS LAST YEAR"); text(c, _wo, x2, 1348, E.fit(_wo, W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WERE BOWLED BY MEN", x2, 1392, E.fit("WERE BOWLED BY MEN", W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WHO ARE GONE", x2, 1436, 38, "bebas", GOLD, q)
+    _wo = s.get("of_line", "OF MI'S OVERS LAST YEAR"); text(c, _wo, x2, 1348, E.fit(_wo, W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); _by = s.get("by_line", "WERE BOWLED BY MEN"); text(c, _by, x2, 1392, E.fit(_by, W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WHO ARE GONE", x2, 1436, 38, "bebas", GOLD, q)
     text(c, s["gone_names"], 96, 1486, 22, "monoSB", MUT, q, track=1)
     text(c, s["arsh"], 96, 1530, 22, "monoSB", WHT, eo(prog(t, D * .75, D * .75 + .5)), track=1)
 

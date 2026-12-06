@@ -1,0 +1,985 @@
+{
+ "slug": "ipl_kkr_auction_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "KKR AUCTION PREVIEW",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep26_Kolkata_Knight_Riders_Auction_Preview_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHERE DOES"
+   },
+   {
+    "t": "KKR HURT?",
+    "c": "gold"
+   }
+  ],
+  "hero": "41.65",
+  "herosize": 400
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHERE DOES"
+   },
+   {
+    "t": "KKR HURT?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "41.65"
+ },
+ "sources": [
+  "Retentions, purse (Rs 41.65 crore, second biggest), 8 open places and 3 overseas places: press retention lists (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com.",
+  "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
+  "Kolkata's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against pace and spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls, Karun Nair 86 balls against pace.",
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026)."
+ ],
+ "short": [
+  {
+   "vo": "कोलकाता have the second biggest purse in the auction. forty-one point six five crore. Eight places to fill. But their bowling was not the problem. So where does it hurt?",
+   "scene": {
+    "type": "ap_purse",
+    "backdrop": "dusk",
+    "kicker": "THE PURSE",
+    "from": 0,
+    "to": 41.65,
+    "sub": "SECOND BIGGEST OF ALL",
+    "chips": [
+     [
+      "8",
+      "PLACES TO FILL"
+     ],
+     [
+      "3",
+      "OVERSEAS SPOTS"
+     ]
+    ],
+    "lines": [
+     {
+      "t": "WHERE DOES"
+     },
+     {
+      "t": "IT HURT?",
+      "c": "gold"
+     }
+    ],
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "vo": "Seventeen players are kept. Eight places are open, and three can go to overseas players.",
+   "scene": {
+    "type": "ap_slots",
+    "retained": [
+     {
+      "n": "ANGKRISH",
+      "i": "AR",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/angkrish_raghuvanshi_ipl.png"
+     },
+     {
+      "n": "ANUKUL",
+      "i": "AR",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/anukul_roy_ipl.png"
+     },
+     {
+      "n": "GREEN",
+      "i": "CG",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/cameron_green_ipl.png"
+     },
+     {
+      "n": "ALLEN",
+      "i": "FA",
+      "r": "BATTER",
+      "o": 1,
+      "img": "data/licensed/cut/finn_allen_ipl.png"
+     },
+     {
+      "n": "HARSHIT",
+      "i": "HR",
+      "r": "BOWLER",
+      "o": 0
+     },
+     {
+      "n": "TYAGI",
+      "i": "KT",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/kartik_tyagi_ipl.png"
+     },
+     {
+      "n": "PANDEY",
+      "i": "MP",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/manish_pandey_ipl.png"
+     },
+     {
+      "n": "SOLANKI",
+      "i": "PS",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/prashant_solanki_ipl.png"
+     },
+     {
+      "n": "RAMANDEEP",
+      "i": "RS",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/ramandeep_singh_ipl.png"
+     },
+     {
+      "n": "RINKU",
+      "i": "RS",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/rinku_singh_ipl.png"
+     },
+     {
+      "n": "POWELL",
+      "i": "RP",
+      "r": "BATTER",
+      "o": 1,
+      "img": "data/licensed/cut/rovman_powell_ipl.png"
+     },
+     {
+      "n": "RANJAN",
+      "i": "SR",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/sarthak_ranjan_ipl.png"
+     },
+     {
+      "n": "DUBEY",
+      "i": "SD",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/saurabh_dubey_ipl.png"
+     },
+     {
+      "n": "NARINE",
+      "i": "SN",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/sunil_narine_ipl.png"
+     },
+     {
+      "n": "SEIFERT",
+      "i": "TS",
+      "r": "KEEPER",
+      "o": 1,
+      "img": "data/licensed/cut/tim_seifert_ipl.png"
+     },
+     {
+      "n": "ARORA",
+      "i": "VA",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/vaibhav_arora_ipl.png"
+     },
+     {
+      "n": "VARUN",
+      "i": "VC",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/varun_chakravarthy_ipl.png"
+     }
+    ],
+    "open": 8,
+    "overseas_open": 3,
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Look at the split. With the ball, कोलकाता were first in the middle overs and second at the death. With the bat, ninth in the powerplay, and eighth in the middle.",
+   "scene": {
+    "type": "ap_phase",
+    "lines": [
+     {
+      "t": "GREAT BALL,"
+     },
+     {
+      "t": "WEAK START",
+      "c": "gold"
+     }
+    ],
+    "ov": [
+     "1-6",
+     "7-15",
+     "16-20"
+    ],
+    "bowl": {
+     "powerplay": {
+      "mi": 10.38,
+      "rank": 6,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 8.04,
+      "rank": 1,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 10.1,
+      "rank": 2,
+      "lg": 10.72
+     }
+    },
+    "bat": {
+     "powerplay": {
+      "mi": 8.91,
+      "rank": 9,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 8.92,
+      "rank": 8,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 10.59,
+      "rank": 5,
+      "lg": 10.72
+     }
+    },
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "And the opener has gone. रहाणे faced one hundred and fifty powerplay balls last year. That is thirty-two percent of कोलकाता's powerplay, gone.",
+   "scene": {
+    "type": "ap_who",
+    "lines": [
+     {
+      "t": "THE OPENER"
+     },
+     {
+      "t": "IS GONE",
+      "c": "gold"
+     }
+    ],
+    "pct": 32.1,
+    "word": "BALLS FACED",
+    "unit": "STRIKE RATE UNDER EACH NAME",
+    "of_line": "OF KKR'S POWERPLAY BALLS",
+    "by_line": "WERE FACED BY MEN",
+    "bars": [
+     {
+      "label": "POWERPLAY · IPL 2026",
+      "balls": 468,
+      "rows": [
+       {
+        "s": "RAHANE",
+        "b": 150,
+        "e": 129.3,
+        "gone": true
+       },
+       {
+        "s": "ALLEN",
+        "b": 106,
+        "e": 189.6,
+        "gone": false
+       },
+       {
+        "s": "ANGKRISH",
+        "b": 95,
+        "e": 128.4,
+        "gone": false
+       },
+       {
+        "s": "GREEN",
+        "b": 49,
+        "e": 116.3,
+        "gone": false
+       },
+       {
+        "s": "PANDEY",
+        "b": 20,
+        "e": 145.0,
+        "gone": false
+       },
+       {
+        "s": "SEIFERT",
+        "b": 18,
+        "e": 105.6,
+        "gone": false
+       },
+       {
+        "s": "NARINE",
+        "b": 17,
+        "e": 141.2,
+        "gone": false
+       },
+       {
+        "s": "POWELL",
+        "b": 13,
+        "e": 115.4,
+        "gone": false
+       }
+      ]
+     },
+     {
+      "label": "MIDDLE OVERS · IPL 2026",
+      "balls": 701,
+      "rows": [
+       {
+        "s": "ANGKRISH",
+        "b": 146,
+        "e": 146.6,
+        "gone": false
+       },
+       {
+        "s": "GREEN",
+        "b": 128,
+        "e": 156.2,
+        "gone": false
+       },
+       {
+        "s": "RINKU",
+        "b": 103,
+        "e": 108.7,
+        "gone": false
+       },
+       {
+        "s": "RAHANE",
+        "b": 92,
+        "e": 144.6,
+        "gone": true
+       },
+       {
+        "s": "POWELL",
+        "b": 87,
+        "e": 118.4,
+        "gone": false
+       },
+       {
+        "s": "ALLEN",
+        "b": 50,
+        "e": 284.0,
+        "gone": false
+       },
+       {
+        "s": "RAMANDEEP",
+        "b": 40,
+        "e": 77.5,
+        "gone": false
+       },
+       {
+        "s": "PANDEY",
+        "b": 29,
+        "e": 141.4,
+        "gone": false
+       }
+      ]
+     }
+    ],
+    "gone_names": "RAHANE",
+    "arsh": "POWERPLAY RUN RATE 8.91 · 9TH OF 10",
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "vo": "Two myths. The bowling needs repair? Mostly not. Economy eight point zero four in the middle overs, league nine point two eight. ten point one at the death, league ten point seven two. And they cannot hit pace? True. They scored at one forty-five against it, the lowest of all ten teams. League average, one fifty-nine. Against spin, level with the league.",
+   "scene": {
+    "type": "ap_myth",
+    "lines": [
+     {
+      "t": "TWO MYTHS"
+     },
+     {
+      "t": "TESTED",
+      "c": "gold"
+     }
+    ],
+    "myths": [
+     {
+      "kind": "bars",
+      "claim": "THE BOWLING NEEDS REPAIR",
+      "stamp": "NOT REALLY",
+      "scol": "amber",
+      "rows": [
+       {
+        "n": "MIDDLE",
+        "v": 8.04,
+        "lg": 9.28
+       },
+       {
+        "n": "DEATH",
+        "v": 10.1,
+        "lg": 10.72
+       }
+      ],
+      "foot": "ECONOMY · IPL 2026 · TICK = LEAGUE · LOWER IS BETTER"
+     },
+     {
+      "kind": "bars",
+      "claim": "THEY CAN'T HIT PACE",
+      "stamp": "CONFIRMED",
+      "rows": [
+       {
+        "n": "VS PACE",
+        "v": 144.7,
+        "lg": 158.7
+       },
+       {
+        "n": "VS SPIN",
+        "v": 150.9,
+        "lg": 151.0
+       }
+      ],
+      "foot": "STRIKE RATE · IPL 2026 · TICK = LEAGUE (159 PACE, 151 SPIN)"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    },
+    {
+     "kind": "stamp",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "vo": "So, the shopping list. An opener: Fraser-McGurk, strike rate two oh seven in the powerplay. A steadier one: निसंका, one sixty-nine. And a cheap keeper: पोरेल, one fifty.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "SHOPPING LIST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "ini": "JF",
+      "full": true,
+      "name": "FRASER-McGURK",
+      "tag": "AUSTRALIA · OPENER · SET 1",
+      "v": 206.9,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 144 BALLS",
+      "price": "BASE ₹2 CR",
+      "note": "VS PACE 184 · LEAGUE 157"
+     },
+     {
+      "img": "data/licensed/cut/nissanka_sl.png",
+      "name": "NISSANKA",
+      "tag": "SRI LANKA · OPENER · SET 1",
+      "v": 169.1,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 139 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "note": "VS PACE 179 · 10 MATCHES IN 2026",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/porel_dc.png",
+      "ini": "AP",
+      "full": true,
+      "name": "ABISHEK POREL",
+      "tag": "INDIA · KEEPER · LEFT-HANDER · SET 8",
+      "v": 150.4,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 248 BALLS",
+      "price": "BASE ₹40 LAKH",
+      "note": "UNCAPPED · VS PACE 160"
+     }
+    ],
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Money is not the problem. Two openers and a keeper take a small slice of the purse. A new-ball bowler on top uses all three overseas places. And a Stokes bid leaves no room for the second opener.",
+   "scene": {
+    "type": "ap_split",
+    "lines": [
+     {
+      "t": "ONE PURSE,"
+     },
+     {
+      "t": "THREE PLANS",
+      "c": "gold"
+     }
+    ],
+    "purse": 41.65,
+    "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · THREE OVERSEAS PLACES",
+    "scenarios": [
+     {
+      "name": "THE OPENER PLAN",
+      "sub": "FRASER-McGURK + NISSANKA + POREL",
+      "seg": [
+       {
+        "l": "FRASER-McGURK",
+        "cr": 7.0
+       },
+       {
+        "l": "NISSANKA",
+        "cr": 4.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "POREL",
+        "cr": 1.5,
+        "col": [
+         240,
+         190,
+         70
+        ]
+       }
+      ],
+      "slots": 5
+     },
+     {
+      "name": "THE NEW-BALL ADD-ON",
+      "sub": "OPENER + NISSANKA + BOULT",
+      "seg": [
+       {
+        "l": "FRASER-McGURK",
+        "cr": 7.0
+       },
+       {
+        "l": "NISSANKA",
+        "cr": 4.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "BOULT",
+        "cr": 7.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 5,
+      "flag": "NO OVERSEAS LEFT"
+     },
+     {
+      "name": "THE STOKES ROUTE",
+      "sub": "IF STOKES GOES FOR ₹10 CR",
+      "seg": [
+       {
+        "l": "STOKES",
+        "cr": 10.0,
+        "col": [
+         255,
+         130,
+         140
+        ]
+       },
+       {
+        "l": "FRASER-McGURK",
+        "cr": 7.0
+       },
+       {
+        "l": "BOULT",
+        "cr": 7.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 5,
+      "flag": "NO OVERSEAS LEFT"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two long shots. Boult, eight point four one in the powerplay, league nine point seven, but five IPL matches last year. And पथिराना, their own release, ten point three three at the death, one match.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "LONG SHOTS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/boult_mi_tight.png",
+      "name": "BOULT",
+      "tag": "NEW ZEALAND · NEW BALL · SET 4",
+      "v": 8.41,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹2 CR",
+      "note": "5 IPL MATCHES IN 2026",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/pathirana_sl.png",
+      "name": "PATHIRANA",
+      "tag": "SRI LANKA · DEATH BOWLER · SET 4",
+      "v": 10.33,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹2 CR",
+      "note": "1 IPL MATCH IN 2026 · KKR RELEASE",
+      "sc": 1.0
+     }
+    ],
+    "foot": "SMALL SAMPLES IN 2026 · PREVIOUS SEASONS SHOWN",
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two cheap bets. करुण नायर, seventy-five lakh, one sixty-six against pace. And नितीश राणा, fifty lakh, one sixty in the middle overs.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "TWO CHEAP"
+     },
+     {
+      "t": "BETS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/karun_nair_ipl.png",
+      "name": "KARUN NAIR",
+      "tag": "INDIA · BATTER · SET 1",
+      "v": 166.3,
+      "dec": 1,
+      "vl": "STRIKE RATE VS PACE · IPL 2024-26 · 86 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "note": "2 IPL MATCHES IN 2026"
+     },
+     {
+      "img": "data/licensed/cut/rana_kkr.png",
+      "name": "NITISH RANA",
+      "tag": "INDIA · LEFT-HANDER · SET 6",
+      "v": 160.5,
+      "dec": 1,
+      "vl": "MIDDLE-OVERS STRIKE RATE · IPL 2024-26 · 172 BALLS",
+      "price": "BASE ₹50 LAKH",
+      "note": "UNCAPPED · 9 IPL MATCHES IN 2026"
+     }
+    ],
+    "foot": "SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Order matters. The openers all come in set one, first thing. Pace is set four. राणा is set six. पोरेल, set eight.",
+   "scene": {
+    "type": "ap_sets",
+    "lines": [
+     {
+      "t": "WHEN THEY"
+     },
+     {
+      "t": "COME UP",
+      "c": "gold"
+     }
+    ],
+    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
+    "sets": [
+     {
+      "n": 1,
+      "label": "CAPPED BATTERS",
+      "who": "FRASER-McGURK · NISSANKA · KARUN"
+     },
+     {
+      "n": 2,
+      "label": "ALL-ROUNDERS",
+      "who": "STOKES"
+     },
+     {
+      "n": 4,
+      "label": "CAPPED PACE",
+      "who": "BOULT · PATHIRANA"
+     },
+     {
+      "n": 6,
+      "label": "UNCAPPED BATTERS",
+      "who": "RANA"
+     },
+     {
+      "n": 8,
+      "label": "UNCAPPED KEEPERS",
+      "who": "POREL"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The wild card is Ben Stokes. Two crore base, forty-five IPL games, none since twenty twenty-three. कोलकाता hold five overseas players, and three places are left. Would he open?",
+   "scene": {
+    "type": "ap_wild",
+    "img": "data/licensed/cut/stokes_ball.png",
+    "name": "BEN STOKES",
+    "sc": 1.0,
+    "chips": [
+     "BASE ₹2 CR",
+     "45 IPL GAMES",
+     "LAST IPL: 2023"
+    ],
+    "foot": "KKR: 5 OVERSEAS KEPT · 3 PLACES LEFT",
+    "purses": [
+     {
+      "t": "LSG",
+      "cr": 47.45
+     },
+     {
+      "t": "KKR",
+      "cr": 41.65,
+      "me": true
+     },
+     {
+      "t": "SRH",
+      "cr": 40.15
+     },
+     {
+      "t": "MI",
+      "cr": 30.25
+     }
+    ],
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "So कोलकाता's list, in order. An opener. A steady second. A keeper. Do you agree? Tell us in the comments.",
+   "scene": {
+    "type": "ap_verdict",
+    "lines": [
+     {
+      "t": "KKR'S AUCTION"
+     },
+     {
+      "t": "IN ONE LIST",
+      "c": "gold"
+     }
+    ],
+    "items": [
+     {
+      "t": "A POWERPLAY OPENER",
+      "s": "FRASER-McGURK · NISSANKA"
+     },
+     {
+      "t": "A PACE-HITTER",
+      "s": "KARUN NAIR · RANA"
+     },
+     {
+      "t": "A KEEPER",
+      "s": "POREL"
+     }
+    ],
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR"
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Kolkata Knight Riders: Where Does the IPL 2027 Auction Hurt? | Data Story Ep 26 #Shorts",
+   "description": "Kolkata Knight Riders IPL 2027 auction preview: Rs 41.65 crore, eight places, three overseas spots. The best middle-overs bowling in the league in 2026, second at the death, but ninth in the batting powerplay and the worst against pace. Who left, what they can afford, and the shopping list: Fraser-McGurk, Nissanka, Porel, plus Boult and Pathirana as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples: Fraser-McGurk 144 powerplay balls, Pathirana one IPL match in 2026. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 41.65 crore, second biggest), 8 open places and 3 overseas places: press retention lists (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com.\n- Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.\n- Kolkata's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against pace and spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls, Karun Nair 86 balls against pace.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).\n\n#KKR #IPL2027 #IPLAuction #KolkataKnightRiders #Cricket",
+   "tags": [
+    "Kolkata Knight Riders",
+    "KKR",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "KKR auction",
+    "KKR auction preview",
+    "Jake Fraser-McGurk",
+    "Pathum Nissanka",
+    "Abishek Porel",
+    "Karun Nair",
+    "Nitish Rana",
+    "Trent Boult",
+    "Ben Stokes",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}
