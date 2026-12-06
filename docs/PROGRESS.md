@@ -21,5 +21,6 @@ Last updated: 5 Dec 2026. Plan: docs/IPL2027_ALL_TEAMS_PLAN.md. Rules: CLAUDE.md
 - Each new video: register in publish/series.py, voice_lint.NAMES, Drive sync, tracker row. No public upload unless asked.
 
 ## Notes
+- Drive quota (15 GB) filled up on 6 Dec 2026 and drive.py uploads failed silently behind `| tail`; always read the full drive.py output. Fixed by permanently deleting 37 superseded trashed raw.zip backup versions (3.5 GB); datasync keeps creating a trashed version per push, so empty those again when usage nears the limit (about 12.5 GB used now).
 - Long jobs: run as separate steps with logs and check results (the Mumbai chain once stopped silently).
 - End of session: datasync push raw, commit, push.
