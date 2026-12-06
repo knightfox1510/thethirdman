@@ -1,0 +1,990 @@
+{
+ "slug": "ipl_dc_auction_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "DC AUCTION PREVIEW",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep27_Delhi_Capitals_Auction_Preview_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHO OPENS"
+   },
+   {
+    "t": "FOR DELHI?",
+    "c": "gold"
+   }
+  ],
+  "hero": "39.50",
+  "herosize": 400
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHO OPENS"
+   },
+   {
+    "t": "FOR DELHI?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "39.50"
+ },
+ "sources": [
+  "Retentions, purse (Rs 39.50 crore), 9 open places and 4 overseas places: press retention lists (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com.",
+  "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
+  "Delhi's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled and faced those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls and 48 balls against spin.",
+  "Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Mumbai: our needs model (analysis/ipl2027_needs.py)."
+ ],
+ "short": [
+  {
+   "vo": "दिल्ली have thirty-nine point five crore, nine places to fill, and four overseas spots. But their powerplay was the worst in the league. And it just lost its openers.",
+   "scene": {
+    "type": "ap_purse",
+    "backdrop": "dusk",
+    "kicker": "THE PURSE",
+    "from": 0,
+    "to": 39.5,
+    "sub": "MOST OVERSEAS SPOTS OF ALL",
+    "chips": [
+     [
+      "9",
+      "PLACES TO FILL"
+     ],
+     [
+      "4",
+      "OVERSEAS SPOTS"
+     ]
+    ],
+    "lines": [
+     {
+      "t": "WHO OPENS"
+     },
+     {
+      "t": "FOR DELHI?",
+      "c": "gold"
+     }
+    ],
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "vo": "Sixteen players are kept. Nine places are open, and four can go to overseas players.",
+   "scene": {
+    "type": "ap_slots",
+    "retained": [
+     {
+      "n": "ASHUTOSH",
+      "i": "AS",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/ashutosh_sharma_ipl.png"
+     },
+     {
+      "n": "AUQIB",
+      "i": "AN",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/auqib_nabi_dar_ipl.png"
+     },
+     {
+      "n": "AXAR",
+      "i": "AP",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/axar_patel_ipl.png"
+     },
+     {
+      "n": "MILLER",
+      "i": "DM",
+      "r": "BATTER",
+      "o": 1,
+      "img": "data/licensed/cut/david_miller_ipl.png"
+     },
+     {
+      "n": "RAHUL",
+      "i": "KR",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/kl_rahul_ipl.png"
+     },
+     {
+      "n": "JAMIESON",
+      "i": "KJ",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/kyle_jamieson_ipl.png"
+     },
+     {
+      "n": "NGIDI",
+      "i": "LN",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/lungi_ngidi_ipl.png"
+     },
+     {
+      "n": "MADHAV",
+      "i": "MT",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/madhav_tiwari_ipl.png"
+     },
+     {
+      "n": "MUKESH",
+      "i": "MK",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/mukesh_kumar_ipl.png"
+     },
+     {
+      "n": "SHAW",
+      "i": "PS",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/prithvi_shaw_ipl.png"
+     },
+     {
+      "n": "PANT",
+      "i": "RP",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/rishabh_pant_ipl.png"
+     },
+     {
+      "n": "RIZVI",
+      "i": "SR",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/sameer_rizvi_ipl.png"
+     },
+     {
+      "n": "VIJAY",
+      "i": "TV",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/tripurana_vijay_ipl.png"
+     },
+     {
+      "n": "STUBBS",
+      "i": "TS",
+      "r": "BATTER",
+      "o": 1,
+      "img": "data/licensed/cut/tristan_stubbs_ipl.png"
+     },
+     {
+      "n": "VIPRAJ",
+      "i": "VN",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/vipraj_nigam_ipl.png"
+     },
+     {
+      "n": "ZEESHAN",
+      "i": "ZA",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/zeeshan_ansari_ipl.png"
+     }
+    ],
+    "open": 9,
+    "overseas_open": 4,
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Here is the split. With the ball, fifth in the powerplay, last in the middle overs, third at the death. With the bat, last in the powerplay, seventh in the middle, third at the death.",
+   "scene": {
+    "type": "ap_phase",
+    "lines": [
+     {
+      "t": "LAST IN THE"
+     },
+     {
+      "t": "POWERPLAY",
+      "c": "gold"
+     }
+    ],
+    "ov": [
+     "1-6",
+     "7-15",
+     "16-20"
+    ],
+    "bowl": {
+     "powerplay": {
+      "mi": 10.3,
+      "rank": 5,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.95,
+      "rank": 10,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 10.16,
+      "rank": 3,
+      "lg": 10.72
+     }
+    },
+    "bat": {
+     "powerplay": {
+      "mi": 8.63,
+      "rank": 10,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.15,
+      "rank": 7,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 11.28,
+      "rank": 3,
+      "lg": 10.72
+     }
+    },
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "And the powerplay is thinner now. निसंका, राणा and पोरेल faced fifty-five percent of दिल्ली's powerplay balls. All three are gone.",
+   "scene": {
+    "type": "ap_who",
+    "lines": [
+     {
+      "t": "THE OPENERS"
+     },
+     {
+      "t": "ARE GONE",
+      "c": "gold"
+     }
+    ],
+    "pct": 55.3,
+    "word": "BALLS FACED",
+    "unit": "STRIKE RATE UNDER EACH NAME",
+    "of_line": "OF DC'S POWERPLAY BALLS",
+    "by_line": "WERE FACED BY MEN",
+    "bars": [
+     {
+      "label": "POWERPLAY · IPL 2026",
+      "balls": 506,
+      "rows": [
+       {
+        "s": "RAHUL",
+        "b": 160,
+        "e": 150.6,
+        "gone": false
+       },
+       {
+        "s": "NISSANKA",
+        "b": 139,
+        "e": 169.1,
+        "gone": true
+       },
+       {
+        "s": "RANA",
+        "b": 67,
+        "e": 106.0,
+        "gone": true
+       },
+       {
+        "s": "POREL",
+        "b": 51,
+        "e": 129.4,
+        "gone": true
+       },
+       {
+        "s": "STUBBS",
+        "b": 28,
+        "e": 100.0,
+        "gone": false
+       },
+       {
+        "s": "RIZVI",
+        "b": 21,
+        "e": 42.9,
+        "gone": false
+       },
+       {
+        "s": "PARAKH",
+        "b": 14,
+        "e": 171.4,
+        "gone": true
+       },
+       {
+        "s": "AXAR",
+        "b": 9,
+        "e": 88.9,
+        "gone": false
+       }
+      ]
+     },
+     {
+      "label": "MIDDLE OVERS · IPL 2026",
+      "balls": 758,
+      "rows": [
+       {
+        "s": "RAHUL",
+        "b": 150,
+        "e": 189.3,
+        "gone": false
+       },
+       {
+        "s": "RIZVI",
+        "b": 116,
+        "e": 155.2,
+        "gone": false
+       },
+       {
+        "s": "STUBBS",
+        "b": 113,
+        "e": 123.9,
+        "gone": false
+       },
+       {
+        "s": "AXAR",
+        "b": 94,
+        "e": 127.7,
+        "gone": false
+       },
+       {
+        "s": "RANA",
+        "b": 74,
+        "e": 182.4,
+        "gone": true
+       },
+       {
+        "s": "MILLER",
+        "b": 68,
+        "e": 116.2,
+        "gone": false
+       },
+       {
+        "s": "NISSANKA",
+        "b": 36,
+        "e": 119.4,
+        "gone": true
+       },
+       {
+        "s": "POREL",
+        "b": 34,
+        "e": 111.8,
+        "gone": true
+       }
+      ]
+     }
+    ],
+    "gone_names": "NISSANKA · RANA · POREL",
+    "arsh": "POWERPLAY RUN RATE 8.63 · 10TH OF 10",
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "vo": "Two myths. They cannot play spin? True. They scored at one thirty-three against it, ninth of ten. League average, one fifty-one. And the death bowling is safe? It was. Economy ten point one six, third in the league. But नटराजन, कुलदीप and Starc bowled forty-five percent of those overs. All gone.",
+   "scene": {
+    "type": "ap_myth",
+    "lines": [
+     {
+      "t": "TWO MYTHS"
+     },
+     {
+      "t": "TESTED",
+      "c": "gold"
+     }
+    ],
+    "myths": [
+     {
+      "kind": "bars",
+      "claim": "THEY CAN'T PLAY SPIN",
+      "stamp": "CONFIRMED",
+      "rows": [
+       {
+        "n": "VS SPIN",
+        "v": 132.6,
+        "lg": 151.0
+       },
+       {
+        "n": "VS PACE",
+        "v": 157.5,
+        "lg": 158.7
+       }
+      ],
+      "foot": "STRIKE RATE · IPL 2026 · TICK = LEAGUE (151 SPIN, 159 PACE)"
+     },
+     {
+      "kind": "bars",
+      "claim": "THE DEATH BOWLING IS SAFE",
+      "stamp": "WAS FINE",
+      "scol": "amber",
+      "rows": [
+       {
+        "n": "DEATH",
+        "v": 10.16,
+        "lg": 10.72
+       },
+       {
+        "n": "PP",
+        "v": 10.3,
+        "lg": 10.09
+       }
+      ],
+      "foot": "ECONOMY · IPL 2026 · TICK = LEAGUE · 45% OF DEATH OVERS NOW GONE"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    },
+    {
+     "kind": "stamp",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "vo": "So, the shopping list. An opener: निसंका, one sixty-nine in the powerplay, a दिल्ली man already. A new-ball bowler: Boult, eight point four one an over. And a spinner: Theekshana, seven point nine in the middle overs.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "SHOPPING LIST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/nissanka_sl.png",
+      "name": "NISSANKA",
+      "tag": "SRI LANKA · OPENER · SET 1",
+      "v": 169.1,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 139 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "note": "DELHI'S OWN · 10 MATCHES IN 2026",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/boult_mi_tight.png",
+      "name": "BOULT",
+      "tag": "NEW ZEALAND · NEW BALL · SET 4",
+      "v": 8.41,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹2 CR",
+      "note": "22 WICKETS · 456 BALLS",
+      "sc": 1.0
+     },
+     {
+      "ini": "MT",
+      "full": true,
+      "name": "THEEKSHANA",
+      "tag": "SRI LANKA · SPIN · SET 5",
+      "v": 7.9,
+      "vl": "IPL MIDDLE-OVERS ECONOMY 2024-26 · LEAGUE 9.03",
+      "price": "BASE ₹1 CR",
+      "note": "180 BALLS · 8 WICKETS"
+     }
+    ],
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Money is not the problem. With nine places and four overseas spots, दिल्ली can chase an opener and two bowlers and still hold at least seventeen crore. A spin-first plan leaves one overseas place.",
+   "scene": {
+    "type": "ap_split",
+    "lines": [
+     {
+      "t": "ONE PURSE,"
+     },
+     {
+      "t": "THREE PLANS",
+      "c": "gold"
+     }
+    ],
+    "purse": 39.5,
+    "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · FOUR OVERSEAS PLACES",
+    "scenarios": [
+     {
+      "name": "THE BIG OPENER",
+      "sub": "FRASER-McGURK + BOULT + THEEKSHANA",
+      "seg": [
+       {
+        "l": "FRASER-McGURK",
+        "cr": 7.0
+       },
+       {
+        "l": "BOULT",
+        "cr": 7.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "THEEKSHANA",
+        "cr": 4.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       }
+      ],
+      "slots": 6
+     },
+     {
+      "name": "THE BUY-BACK",
+      "sub": "NISSANKA + BOULT + PATHIRANA",
+      "seg": [
+       {
+        "l": "NISSANKA",
+        "cr": 3.5,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "BOULT",
+        "cr": 7.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "PATHIRANA",
+        "cr": 12.0
+       }
+      ],
+      "slots": 6
+     },
+     {
+      "name": "THE SPIN ROUTE",
+      "sub": "HASARANGA + THEEKSHANA + BOULT",
+      "seg": [
+       {
+        "l": "HASARANGA",
+        "cr": 6.0,
+        "col": [
+         255,
+         130,
+         140
+        ]
+       },
+       {
+        "l": "THEEKSHANA",
+        "cr": 4.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "BOULT",
+        "cr": 7.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 6,
+      "flag": "ONE OVERSEAS LEFT"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two long shots. Fraser-McGurk, two oh seven in the powerplay, and two forty-eight against spin, on only forty-eight balls. And पथिराना, ten point three three at the death, but one match last year.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "LONG SHOTS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "ini": "JF",
+      "full": true,
+      "name": "FRASER-McGURK",
+      "tag": "AUSTRALIA · OPENER · SET 1",
+      "v": 206.9,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 144 BALLS",
+      "price": "BASE ₹2 CR",
+      "note": "VS SPIN 248 · ONLY 48 BALLS"
+     },
+     {
+      "img": "data/licensed/cut/pathirana_sl.png",
+      "name": "PATHIRANA",
+      "tag": "SRI LANKA · DEATH BOWLER · SET 4",
+      "v": 10.33,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹2 CR",
+      "note": "1 IPL MATCH IN 2026",
+      "sc": 1.0
+     }
+    ],
+    "foot": "SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Three cheap bets. नितीश राणा, fifty lakh, one sixty-four against spin. शाहरुख़ खान, thirty lakh, one fifty-nine. And सत्यनारायण राजू, a pace bowler with more than twenty wickets in the domestic season.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THREE CHEAP"
+     },
+     {
+      "t": "BETS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/rana_kkr.png",
+      "name": "NITISH RANA",
+      "tag": "INDIA · LEFT-HANDER · SET 6",
+      "v": 163.8,
+      "dec": 1,
+      "vl": "STRIKE RATE VS SPIN · IPL 2024-26 · 94 BALLS",
+      "price": "BASE ₹50 LAKH",
+      "note": "DELHI'S OWN · LEAGUE 145"
+     },
+     {
+      "img": "data/licensed/cut/shahrukh_gt.png",
+      "name": "SHAHRUKH KHAN",
+      "tag": "INDIA · FINISHER · SET 6",
+      "v": 159.1,
+      "dec": 1,
+      "vl": "STRIKE RATE VS SPIN · IPL 2024-26 · 66 BALLS",
+      "price": "BASE ₹30 LAKH",
+      "note": "DEATH OVERS 175.8"
+     },
+     {
+      "ini": "SR",
+      "full": true,
+      "name": "SATYANARAYANA RAJU",
+      "tag": "PACE · UNCAPPED · SET 9",
+      "v": 20,
+      "dec": 0,
+      "vl": "DOMESTIC T20 WICKETS · MORE THAN",
+      "price": "BASE ₹30 LAKH"
+     }
+    ],
+    "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Order matters. The openers come first, in set one. Pace is set four. Theekshana is set five. राणा and शाहरुख़, set six. राजू, set nine.",
+   "scene": {
+    "type": "ap_sets",
+    "lines": [
+     {
+      "t": "WHEN THEY"
+     },
+     {
+      "t": "COME UP",
+      "c": "gold"
+     }
+    ],
+    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
+    "sets": [
+     {
+      "n": 1,
+      "label": "CAPPED BATTERS",
+      "who": "FRASER-McGURK · NISSANKA"
+     },
+     {
+      "n": 4,
+      "label": "CAPPED PACE",
+      "who": "BOULT · PATHIRANA"
+     },
+     {
+      "n": 5,
+      "label": "CAPPED SPIN",
+      "who": "THEEKSHANA"
+     },
+     {
+      "n": 6,
+      "label": "UNCAPPED BATTERS",
+      "who": "RANA · SHAHRUKH"
+     },
+     {
+      "n": 9,
+      "label": "UNCAPPED PACE",
+      "who": "RAJU"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The wild card is हसरंगा. Two crore base, set two, and not one IPL match last season. दिल्ली's spin was last in the middle overs, and four overseas places make him easy to fit. Who needs him more?",
+   "scene": {
+    "type": "ap_wild",
+    "img": "data/licensed/cut/hasaranga_rr.png",
+    "name": "HASARANGA",
+    "sc": 1.0,
+    "chips": [
+     "BASE ₹2 CR",
+     "SET 2",
+     "0 IPL MATCHES IN 2026"
+    ],
+    "foot": "DC: 4 OVERSEAS KEPT · 4 PLACES LEFT",
+    "purses": [
+     {
+      "t": "LSG",
+      "cr": 47.45
+     },
+     {
+      "t": "KKR",
+      "cr": 41.65
+     },
+     {
+      "t": "DC",
+      "cr": 39.5,
+      "me": true
+     },
+     {
+      "t": "MI",
+      "cr": 30.25
+     }
+    ],
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "So दिल्ली's list, in order. An opener. A new-ball bowler. A spinner. Do you agree? Tell us in the comments.",
+   "scene": {
+    "type": "ap_verdict",
+    "lines": [
+     {
+      "t": "DC'S AUCTION"
+     },
+     {
+      "t": "IN ONE LIST",
+      "c": "gold"
+     }
+    ],
+    "items": [
+     {
+      "t": "AN OPENER",
+      "s": "NISSANKA · FRASER-McGURK"
+     },
+     {
+      "t": "A NEW-BALL BOWLER",
+      "s": "BOULT · PATHIRANA"
+     },
+     {
+      "t": "A SPINNER",
+      "s": "THEEKSHANA · RANA"
+     }
+    ],
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Delhi Capitals: Who Opens at the IPL 2027 Auction? | Data Story Ep 27 #Shorts",
+   "description": "Delhi Capitals IPL 2027 auction preview: Rs 39.50 crore, nine places, four overseas spots. The worst batting powerplay in the league in 2026, and 55 percent of it has now left. Where Delhi hurts, what they can afford, and the shopping list: Nissanka, Boult and Theekshana, with Fraser-McGurk and Pathirana as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples: Fraser-McGurk 144 powerplay balls, Pathirana one IPL match in 2026. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 39.50 crore), 9 open places and 4 overseas places: press retention lists (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com.\n- Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.\n- Delhi's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled and faced those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls and 48 balls against spin.\n- Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Mumbai: our needs model (analysis/ipl2027_needs.py).\n\n#DC #IPL2027 #IPLAuction #DelhiCapitals #Cricket",
+   "tags": [
+    "Delhi Capitals",
+    "DC",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "DC auction",
+    "DC auction preview",
+    "Pathum Nissanka",
+    "Jake Fraser-McGurk",
+    "Trent Boult",
+    "Maheesh Theekshana",
+    "Wanindu Hasaranga",
+    "Nitish Rana",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}
