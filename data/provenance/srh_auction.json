@@ -1,0 +1,591 @@
+{
+ "team": "SRH",
+ "bowl": {
+  "powerplay": {
+   "mi": 11.04,
+   "rank": 10,
+   "lg": 10.09
+  },
+  "middle": {
+   "mi": 9.53,
+   "rank": 7,
+   "lg": 9.28
+  },
+  "death": {
+   "mi": 9.99,
+   "rank": 1,
+   "lg": 10.72
+  }
+ },
+ "bat": {
+  "powerplay": {
+   "mi": 11.06,
+   "rank": 2
+  },
+  "middle": {
+   "mi": 10.12,
+   "rank": 1
+  },
+  "death": {
+   "mi": 10.64,
+   "rank": 4
+  }
+ },
+ "gone": [
+  "David Payne",
+  "Dilshan Madushanka",
+  "Harshal Patel",
+  "Jaydev Unadkat",
+  "Travis Head"
+ ],
+ "who": {
+  "powerplay": {
+   "balls": 543,
+   "rows": [
+    {
+     "n": "Eshan Malinga",
+     "b": 120,
+     "e": 9.0,
+     "w": 6,
+     "gone": false
+    },
+    {
+     "n": "Pat Cummins",
+     "b": 91,
+     "e": 11.67,
+     "w": 3,
+     "gone": false
+    },
+    {
+     "n": "Nitish Kumar Reddy",
+     "b": 67,
+     "e": 10.39,
+     "w": 3,
+     "gone": false
+    },
+    {
+     "n": "Praful Hinge",
+     "b": 66,
+     "e": 11.45,
+     "w": 6,
+     "gone": false
+    },
+    {
+     "n": "Sakib Hussain",
+     "b": 61,
+     "e": 10.82,
+     "w": 3,
+     "gone": false
+    },
+    {
+     "n": "Harsh Dubey",
+     "b": 42,
+     "e": 10.0,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Jaydev Unadkat",
+     "b": 42,
+     "e": 12.57,
+     "w": 2,
+     "gone": true
+    },
+    {
+     "n": "Abhishek Sharma",
+     "b": 18,
+     "e": 9.67,
+     "w": 0,
+     "gone": false
+    }
+   ],
+   "gone_pct": 13.3
+  },
+  "death": {
+   "balls": 377,
+   "rows": [
+    {
+     "n": "Eshan Malinga",
+     "b": 98,
+     "e": 10.71,
+     "w": 8,
+     "gone": false
+    },
+    {
+     "n": "Sakib Hussain",
+     "b": 78,
+     "e": 9.08,
+     "w": 8,
+     "gone": false
+    },
+    {
+     "n": "Praful Hinge",
+     "b": 55,
+     "e": 10.58,
+     "w": 5,
+     "gone": false
+    },
+    {
+     "n": "Pat Cummins",
+     "b": 42,
+     "e": 9.29,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Harsh Dubey",
+     "b": 30,
+     "e": 8.6,
+     "w": 5,
+     "gone": false
+    },
+    {
+     "n": "Jaydev Unadkat",
+     "b": 23,
+     "e": 10.96,
+     "w": 2,
+     "gone": true
+    },
+    {
+     "n": "Harshal Patel",
+     "b": 16,
+     "e": 11.62,
+     "w": 0,
+     "gone": true
+    },
+    {
+     "n": "Shivang Kumar",
+     "b": 12,
+     "e": 12.5,
+     "w": 2,
+     "gone": false
+    }
+   ],
+   "gone_pct": 11.9
+  }
+ },
+ "balls_total": 1733,
+ "balls_gone": 219,
+ "balls_gone_pct": 12.6,
+ "vs_spin": {
+  "mi": 167.2,
+  "rank": 2,
+  "lg": 151.0
+ },
+ "vs_pace": {
+  "mi": 167.0,
+  "rank": 4,
+  "lg": 158.7
+ },
+ "death_bat_2026": [
+  {
+   "n": "Heinrich Klaasen",
+   "b": 104,
+   "sr": 177.9,
+   "gone": false
+  },
+  {
+   "n": "Nitish Kumar Reddy",
+   "b": 63,
+   "sr": 215.9,
+   "gone": false
+  },
+  {
+   "n": "Salil Arora",
+   "b": 48,
+   "sr": 183.3,
+   "gone": false
+  },
+  {
+   "n": "Aniket Verma",
+   "b": 33,
+   "sr": 190.9,
+   "gone": false
+  },
+  {
+   "n": "Ishan Kishan",
+   "b": 32,
+   "sr": 193.8,
+   "gone": false
+  },
+  {
+   "n": "Shivang Kumar",
+   "b": 29,
+   "sr": 141.4,
+   "gone": false
+  }
+ ],
+ "bat_who": {
+  "powerplay": {
+   "balls": 541,
+   "gone_pct": 39.6,
+   "rows": [
+    {
+     "n": "Travis Head",
+     "b": 198,
+     "e": 170.2,
+     "gone": true
+    },
+    {
+     "n": "Abhishek Sharma",
+     "b": 172,
+     "e": 214.5,
+     "gone": false
+    },
+    {
+     "n": "Ishan Kishan",
+     "b": 104,
+     "e": 179.8,
+     "gone": false
+    },
+    {
+     "n": "Heinrich Klaasen",
+     "b": 21,
+     "e": 100.0,
+     "gone": false
+    },
+    {
+     "n": "Ravichandran Smaran",
+     "b": 19,
+     "e": 52.6,
+     "gone": false
+    },
+    {
+     "n": "Liam Livingstone",
+     "b": 16,
+     "e": 75.0,
+     "gone": true
+    },
+    {
+     "n": "Nitish Kumar Reddy",
+     "b": 10,
+     "e": 40.0,
+     "gone": false
+    },
+    {
+     "n": "Salil Arora",
+     "b": 1,
+     "e": 200.0,
+     "gone": false
+    }
+   ]
+  },
+  "middle": {
+   "balls": 809,
+   "gone_pct": 5.8,
+   "rows": [
+    {
+     "n": "Heinrich Klaasen",
+     "b": 265,
+     "e": 157.7,
+     "gone": false
+    },
+    {
+     "n": "Ishan Kishan",
+     "b": 194,
+     "e": 182.0,
+     "gone": false
+    },
+    {
+     "n": "Nitish Kumar Reddy",
+     "b": 103,
+     "e": 157.3,
+     "gone": false
+    },
+    {
+     "n": "Abhishek Sharma",
+     "b": 86,
+     "e": 202.3,
+     "gone": false
+    },
+    {
+     "n": "Salil Arora",
+     "b": 49,
+     "e": 134.7,
+     "gone": false
+    },
+    {
+     "n": "Travis Head",
+     "b": 43,
+     "e": 169.8,
+     "gone": true
+    },
+    {
+     "n": "Aniket Verma",
+     "b": 21,
+     "e": 76.2,
+     "gone": false
+    },
+    {
+     "n": "Shivang Kumar",
+     "b": 17,
+     "e": 70.6,
+     "gone": false
+    }
+   ]
+  },
+  "death": {
+   "balls": 388,
+   "gone_pct": 5.7,
+   "rows": [
+    {
+     "n": "Heinrich Klaasen",
+     "b": 104,
+     "e": 177.9,
+     "gone": false
+    },
+    {
+     "n": "Nitish Kumar Reddy",
+     "b": 63,
+     "e": 215.9,
+     "gone": false
+    },
+    {
+     "n": "Salil Arora",
+     "b": 48,
+     "e": 183.3,
+     "gone": false
+    },
+    {
+     "n": "Aniket Verma",
+     "b": 33,
+     "e": 190.9,
+     "gone": false
+    },
+    {
+     "n": "Ishan Kishan",
+     "b": 32,
+     "e": 193.8,
+     "gone": false
+    },
+    {
+     "n": "Shivang Kumar",
+     "b": 29,
+     "e": 141.4,
+     "gone": false
+    },
+    {
+     "n": "Abhishek Sharma",
+     "b": 17,
+     "e": 117.6,
+     "gone": false
+    },
+    {
+     "n": "Eshan Malinga",
+     "b": 13,
+     "e": 46.2,
+     "gone": false
+    }
+   ]
+  }
+ },
+ "league_econ_2024_26": {
+  "powerplay": 9.7,
+  "middle": 9.03,
+  "death": 10.92
+ },
+ "league_sr_2024_26": {
+  "powerplay": 153.3,
+  "middle": 144.4,
+  "death": 171.8
+ },
+ "players": {
+  "Trent Boult": {
+   "powerplay": [
+    456,
+    8.41,
+    22
+   ],
+   "middle": [
+    132,
+    10.73,
+    2
+   ],
+   "death": [
+    175,
+    9.63,
+    17
+   ]
+  },
+  "Deepak Chahar": {
+   "powerplay": [
+    423,
+    8.74,
+    19
+   ],
+   "middle": [
+    66,
+    10.73,
+    1
+   ],
+   "death": [
+    53,
+    13.02,
+    5
+   ]
+  },
+  "Maheesh Theekshana": {
+   "powerplay": [
+    140,
+    8.83,
+    1
+   ],
+   "middle": [
+    180,
+    7.9,
+    8
+   ],
+   "death": [
+    54,
+    12.78,
+    4
+   ]
+  },
+  "Wanindu Hasaranga": {
+   "powerplay": [
+    0,
+    null,
+    0
+   ],
+   "middle": [
+    216,
+    9.0,
+    8
+   ],
+   "death": [
+    30,
+    10.4,
+    3
+   ]
+  },
+  "Tushar Deshpande": {
+   "powerplay": [
+    264,
+    9.5,
+    9
+   ],
+   "middle": [
+    157,
+    10.39,
+    4
+   ],
+   "death": [
+    199,
+    11.13,
+    19
+   ]
+  },
+  "Umesh Yadav": {
+   "powerplay": [
+    102,
+    8.82,
+    6
+   ],
+   "middle": [
+    12,
+    15.0,
+    1
+   ],
+   "death": [
+    12,
+    15.5,
+    2
+   ]
+  },
+  "Akash Deep": {
+   "powerplay": [
+    78,
+    11.92,
+    2
+   ],
+   "middle": [
+    36,
+    13.67,
+    1
+   ],
+   "death": [
+    21,
+    13.71,
+    1
+   ]
+  },
+  "Jaydev Unadkat": {
+   "powerplay": [
+    114,
+    10.84,
+    5
+   ],
+   "middle": [
+    180,
+    9.03,
+    8
+   ],
+   "death": [
+    89,
+    10.31,
+    11
+   ]
+  },
+  "Anrich Nortje": {
+   "powerplay": [
+    54,
+    12.22,
+    2
+   ],
+   "middle": [
+    72,
+    9.0,
+    3
+   ],
+   "death": [
+    73,
+    16.93,
+    3
+   ]
+  }
+ },
+ "players_bat": {
+  "Pathum Nissanka": {
+   "powerplay": [
+    139,
+    169.1
+   ],
+   "middle": [
+    36,
+    119.4
+   ],
+   "death": [
+    0,
+    null
+   ]
+  },
+  "Jake Fraser-McGurk": {
+   "powerplay": [
+    144,
+    206.9
+   ],
+   "middle": [
+    49,
+    177.6
+   ],
+   "death": [
+    0,
+    null
+   ]
+  },
+  "Travis Head": {
+   "powerplay": [
+    551,
+    181.5
+   ],
+   "middle": [
+    216,
+    162.5
+   ],
+   "death": [
+    0,
+    null
+   ]
+  }
+ }
+}

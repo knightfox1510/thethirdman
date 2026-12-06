@@ -784,6 +784,25 @@
    ]
   },
   {
+   "slug": "ipl_srh_auction_2027",
+   "title": "Sunrisers Hyderabad: Who Replaces Travis Head at the IPL 2027 Auction? | Data Story Ep 28",
+   "format": "datastories",
+   "series": "Data Stories",
+   "ep": "28",
+   "long": null,
+   "short": "2:38",
+   "status": "Ready",
+   "link": null,
+   "planned": "2026-12-06",
+   "recheck": null,
+   "sources": [
+    "Retentions, purse (Rs 40.15 crore), 7 open places, 3 overseas places and the release of Travis Head: mykhel.com, Khel Now and newkerala.com (Nov-Dec 2026); one outlet gave a different purse figure, so the official list governs.",
+    "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+    "Sunrisers' 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls.",
+    "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py)."
+   ]
+  },
+  {
    "slug": "ipl_trades_2027",
    "title": "IPL 2027 Trades: Every Deal So Far | Hardik, Pant, Shami, Curran",
    "format": "news",

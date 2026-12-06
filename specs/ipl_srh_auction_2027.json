@@ -1,0 +1,959 @@
+{
+ "slug": "ipl_srh_auction_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "SRH AUCTION PREVIEW",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep28_Sunrisers_Hyderabad_Auction_Preview_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHO REPLACES"
+   },
+   {
+    "t": "TRAVIS HEAD?",
+    "c": "gold"
+   }
+  ],
+  "hero": "40.15",
+  "herosize": 400
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHO REPLACES"
+   },
+   {
+    "t": "TRAVIS HEAD?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "40.15"
+ },
+ "sources": [
+  "Retentions, purse (Rs 40.15 crore), 7 open places, 3 overseas places and the release of Travis Head: mykhel.com, Khel Now and newkerala.com (Nov-Dec 2026); one outlet gave a different purse figure, so the official list governs.",
+  "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+  "Sunrisers' 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls.",
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py)."
+ ],
+ "short": [
+  {
+   "vo": "Sunrisers have forty point one five crore, seven places to fill, and three overseas spots. Their batting is among the best in the league. But Travis Head is gone. And their new ball was the worst of all ten.",
+   "scene": {
+    "type": "ap_purse",
+    "backdrop": "dusk",
+    "kicker": "THE PURSE",
+    "from": 0,
+    "to": 40.15,
+    "sub": "TOP-TWO BATTING IN TWO PHASES",
+    "chips": [
+     [
+      "7",
+      "PLACES TO FILL"
+     ],
+     [
+      "3",
+      "OVERSEAS SPOTS"
+     ]
+    ],
+    "lines": [
+     {
+      "t": "WHO REPLACES"
+     },
+     {
+      "t": "TRAVIS HEAD?",
+      "c": "gold"
+     }
+    ],
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "vo": "Eighteen players are kept. Seven places are open, and three can go to overseas players.",
+   "scene": {
+    "type": "ap_slots",
+    "retained": [
+     {
+      "n": "CUMMINS",
+      "i": "PC",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/pat_cummins_ipl.png"
+     },
+     {
+      "n": "ABHISHEK",
+      "i": "AS",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/abhishek_sharma_ipl.png"
+     },
+     {
+      "n": "KISHAN",
+      "i": "IK",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/ishan_kishan_ipl.png"
+     },
+     {
+      "n": "KLAASEN",
+      "i": "HK",
+      "r": "KEEPER",
+      "o": 1,
+      "img": "data/licensed/cut/heinrich_klaasen_ipl.png"
+     },
+     {
+      "n": "NITISH",
+      "i": "NR",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/nitish_kumar_reddy_ipl.png"
+     },
+     {
+      "n": "CARSE",
+      "i": "BC",
+      "r": "BOWLER",
+      "o": 1
+     },
+     {
+      "n": "SALIL",
+      "i": "SA",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/salil_arora_ipl.png"
+     },
+     {
+      "n": "ANIKET",
+      "i": "AV",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/aniket_verma_ipl.png"
+     },
+     {
+      "n": "DUBEY",
+      "i": "HD",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/harsh_dubey_ipl.png"
+     },
+     {
+      "n": "SMARAN",
+      "i": "SR",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/ravichandran_smaran_ipl.png"
+     },
+     {
+      "n": "HINGE",
+      "i": "PH",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/praful_hinge_ipl.png"
+     },
+     {
+      "n": "SAKIB",
+      "i": "SH",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/sakib_hussain_ipl.png"
+     },
+     {
+      "n": "SHIVANG",
+      "i": "SK",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/shivang_kumar_ipl.png"
+     },
+     {
+      "n": "FULETRA",
+      "i": "KF",
+      "r": "BOWLER",
+      "o": 0
+     },
+     {
+      "n": "MALINGA",
+      "i": "EM",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/eshan_malinga_ipl.png"
+     },
+     {
+      "n": "KHALEEL",
+      "i": "KA",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/khaleel_ahmed_ipl.png"
+     },
+     {
+      "n": "ELLIS",
+      "i": "NE",
+      "r": "BOWLER",
+      "o": 1
+     },
+     {
+      "n": "NATARAJAN",
+      "i": "TN",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/thangarasu_natarajan_ipl.png"
+     }
+    ],
+    "open": 7,
+    "overseas_open": 3,
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Here is the split. With the bat, second in the powerplay, first in the middle overs, fourth at the death. With the ball, last in the powerplay, seventh in the middle, first at the death.",
+   "scene": {
+    "type": "ap_phase",
+    "lines": [
+     {
+      "t": "THE NEW BALL"
+     },
+     {
+      "t": "LEAKS",
+      "c": "gold"
+     }
+    ],
+    "ov": [
+     "1-6",
+     "7-15",
+     "16-20"
+    ],
+    "bowl": {
+     "powerplay": {
+      "mi": 11.04,
+      "rank": 10,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.53,
+      "rank": 7,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 9.99,
+      "rank": 1,
+      "lg": 10.72
+     }
+    },
+    "bat": {
+     "powerplay": {
+      "mi": 11.06,
+      "rank": 2,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 10.12,
+      "rank": 1,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 10.64,
+      "rank": 4,
+      "lg": 10.72
+     }
+    },
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "And the best of that batting leaves. Head and Livingstone faced forty percent of Sunrisers' powerplay balls. Both are gone.",
+   "scene": {
+    "type": "ap_who",
+    "lines": [
+     {
+      "t": "THE OPENER"
+     },
+     {
+      "t": "IS GONE",
+      "c": "gold"
+     }
+    ],
+    "pct": 39.6,
+    "word": "BALLS FACED",
+    "unit": "STRIKE RATE UNDER EACH NAME",
+    "of_line": "OF SRH'S POWERPLAY BALLS",
+    "by_line": "WERE FACED BY MEN",
+    "bars": [
+     {
+      "label": "POWERPLAY · IPL 2026",
+      "balls": 541,
+      "rows": [
+       {
+        "s": "HEAD",
+        "b": 198,
+        "e": 170.2,
+        "gone": true
+       },
+       {
+        "s": "SHARMA",
+        "b": 172,
+        "e": 214.5,
+        "gone": false
+       },
+       {
+        "s": "KISHAN",
+        "b": 104,
+        "e": 179.8,
+        "gone": false
+       },
+       {
+        "s": "KLAASEN",
+        "b": 21,
+        "e": 100.0,
+        "gone": false
+       },
+       {
+        "s": "SMARAN",
+        "b": 19,
+        "e": 52.6,
+        "gone": false
+       },
+       {
+        "s": "LIVINGSTONE",
+        "b": 16,
+        "e": 75.0,
+        "gone": true
+       }
+      ]
+     },
+     {
+      "label": "MIDDLE OVERS · IPL 2026",
+      "balls": 809,
+      "rows": [
+       {
+        "s": "KLAASEN",
+        "b": 265,
+        "e": 157.7,
+        "gone": false
+       },
+       {
+        "s": "KISHAN",
+        "b": 194,
+        "e": 182.0,
+        "gone": false
+       },
+       {
+        "s": "REDDY",
+        "b": 103,
+        "e": 157.3,
+        "gone": false
+       },
+       {
+        "s": "SHARMA",
+        "b": 86,
+        "e": 202.3,
+        "gone": false
+       },
+       {
+        "s": "ARORA",
+        "b": 49,
+        "e": 134.7,
+        "gone": false
+       },
+       {
+        "s": "HEAD",
+        "b": 43,
+        "e": 169.8,
+        "gone": true
+       }
+      ]
+     }
+    ],
+    "gone_names": "HEAD · LIVINGSTONE",
+    "arsh": "POWERPLAY RUN RATE 11.06 · 2ND OF 10",
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "vo": "Two myths. They cannot bowl with the new ball? True. Economy eleven point zero four in the powerplay, last of ten. League average, ten point zero nine. And the death bowling is broken? No. Economy nine point nine nine, the best in the league.",
+   "scene": {
+    "type": "ap_myth",
+    "lines": [
+     {
+      "t": "TWO MYTHS"
+     },
+     {
+      "t": "TESTED",
+      "c": "gold"
+     }
+    ],
+    "myths": [
+     {
+      "kind": "bars",
+      "claim": "THEY CAN'T BOWL AT THE START",
+      "stamp": "CONFIRMED",
+      "rows": [
+       {
+        "n": "PP",
+        "v": 11.04,
+        "lg": 10.09
+       },
+       {
+        "n": "MIDDLE",
+        "v": 9.53,
+        "lg": 9.28
+       }
+      ],
+      "foot": "ECONOMY · IPL 2026 · TICK = LEAGUE (10.09 PP, 9.28 MIDDLE)"
+     },
+     {
+      "kind": "bars",
+      "claim": "THE DEATH BOWLING IS BROKEN",
+      "stamp": "BUSTED",
+      "rows": [
+       {
+        "n": "DEATH",
+        "v": 9.99,
+        "lg": 10.72
+       },
+       {
+        "n": "PP",
+        "v": 11.04,
+        "lg": 10.09
+       }
+      ],
+      "foot": "ECONOMY · IPL 2026 · TICK = LEAGUE · DEATH 1ST OF 10"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    },
+    {
+     "kind": "stamp",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "vo": "So, the shopping list. An opener: निसंका, one sixty-nine in the powerplay. A new-ball bowler: दीपक चाहर, eight point seven four an over in the powerplay. And a spinner: Theekshana, seven point nine in the middle overs.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "SHOPPING LIST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/nissanka_sl.png",
+      "name": "NISSANKA",
+      "tag": "SRI LANKA · OPENER · SET 1",
+      "v": 169.1,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 139 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/chahar_mi.png",
+      "name": "DEEPAK CHAHAR",
+      "tag": "INDIA · NEW BALL · SET 4",
+      "v": 8.74,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹2 CR",
+      "note": "19 WICKETS · 423 BALLS",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/theekshana_sl.png",
+      "sc": 1.0,
+      "name": "THEEKSHANA",
+      "tag": "SRI LANKA · SPIN · SET 5",
+      "v": 7.9,
+      "vl": "IPL MIDDLE-OVERS ECONOMY 2024-26 · LEAGUE 9.03",
+      "price": "BASE ₹1 CR",
+      "note": "180 BALLS · 8 WICKETS"
+     }
+    ],
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Money is not the problem. With seven places and three overseas spots, Sunrisers can chase the big opener plan and still hold more than twenty-two crore. But it uses all three overseas places.",
+   "scene": {
+    "type": "ap_split",
+    "lines": [
+     {
+      "t": "ONE PURSE,"
+     },
+     {
+      "t": "THREE PLANS",
+      "c": "gold"
+     }
+    ],
+    "purse": 40.15,
+    "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · THREE OVERSEAS PLACES",
+    "scenarios": [
+     {
+      "name": "THE BIG OPENER",
+      "sub": "FRASER-McGURK + BOULT + THEEKSHANA",
+      "seg": [
+       {
+        "l": "FRASER-McGURK",
+        "cr": 7.0
+       },
+       {
+        "l": "BOULT",
+        "cr": 7.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "THEEKSHANA",
+        "cr": 4.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       }
+      ],
+      "slots": 4,
+      "flag": "NO OVERSEAS LEFT"
+     },
+     {
+      "name": "THE SAFE ROUTE",
+      "sub": "NISSANKA + CHAHAR + THEEKSHANA",
+      "seg": [
+       {
+        "l": "NISSANKA",
+        "cr": 3.5,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "CHAHAR",
+        "cr": 8.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "THEEKSHANA",
+        "cr": 4.0
+       }
+      ],
+      "slots": 4
+     },
+     {
+      "name": "THE CHEAP ROUTE",
+      "sub": "NISSANKA + UMESH + DESHPANDE",
+      "seg": [
+       {
+        "l": "NISSANKA",
+        "cr": 3.5,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "UMESH",
+        "cr": 1.5,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "DESHPANDE",
+        "cr": 2.5
+       }
+      ],
+      "slots": 4
+     }
+    ],
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two long shots. Fraser-McGurk, two oh seven in the powerplay, on one forty-four balls. And Boult, eight point four one an over in the powerplay across three seasons.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "LONG SHOTS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/fraser_mcgurk_dc.png",
+      "sc": 1.0,
+      "name": "FRASER-McGURK",
+      "tag": "AUSTRALIA · OPENER · SET 1",
+      "v": 206.9,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 144 BALLS",
+      "price": "BASE ₹2 CR",
+      "note": "SMALL SAMPLE"
+     },
+     {
+      "img": "data/licensed/cut/boult_mi_tight.png",
+      "name": "BOULT",
+      "tag": "NEW ZEALAND · NEW BALL · SET 4",
+      "v": 8.41,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹2 CR",
+      "note": "22 WICKETS · 456 BALLS",
+      "sc": 1.0
+     }
+    ],
+    "foot": "SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two cheap bets, both a crore. उमेश यादव, eight point eight two in the powerplay. And तुषार देशपांडे, nine point five, with seven matches last year.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "TWO CHEAP"
+     },
+     {
+      "t": "BETS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "ini": "UY",
+      "full": true,
+      "name": "UMESH YADAV",
+      "tag": "INDIA · NEW BALL · SET 19",
+      "v": 8.82,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹1 CR",
+      "note": "102 BALLS · 6 WICKETS"
+     },
+     {
+      "img": "data/licensed/cut/tushar_deshpande_ipl.png",
+      "name": "TUSHAR DESHPANDE",
+      "tag": "INDIA · PACE · SET 4",
+      "v": 9.5,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹1 CR",
+      "note": "264 BALLS · 9 WICKETS"
+     }
+    ],
+    "foot": "SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Order matters. The openers come first, in set one. Pace is set four. Theekshana is set five. उमेश, set nineteen.",
+   "scene": {
+    "type": "ap_sets",
+    "lines": [
+     {
+      "t": "WHEN THEY"
+     },
+     {
+      "t": "COME UP",
+      "c": "gold"
+     }
+    ],
+    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
+    "sets": [
+     {
+      "n": 1,
+      "label": "CAPPED BATTERS",
+      "who": "FRASER-McGURK · NISSANKA"
+     },
+     {
+      "n": 2,
+      "label": "ALL-ROUNDERS",
+      "who": "HASARANGA"
+     },
+     {
+      "n": 4,
+      "label": "CAPPED PACE",
+      "who": "CHAHAR · BOULT · DESHPANDE"
+     },
+     {
+      "n": 5,
+      "label": "CAPPED SPIN",
+      "who": "THEEKSHANA"
+     },
+     {
+      "n": 19,
+      "label": "CAPPED PACE",
+      "who": "UMESH"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The wild card is हसरंगा. Two crore base, set two, and not one IPL match last season. Sunrisers' spin was seventh in the middle overs. Who needs him more?",
+   "scene": {
+    "type": "ap_wild",
+    "img": "data/licensed/cut/hasaranga_rr.png",
+    "name": "HASARANGA",
+    "sc": 1.0,
+    "chips": [
+     "BASE ₹2 CR",
+     "SET 2",
+     "0 IPL MATCHES IN 2026"
+    ],
+    "foot": "SRH: 4 OVERSEAS KEPT · 3 PLACES LEFT",
+    "purses": [
+     {
+      "t": "LSG",
+      "cr": 47.45
+     },
+     {
+      "t": "KKR",
+      "cr": 41.65
+     },
+     {
+      "t": "SRH",
+      "cr": 40.15,
+      "me": true
+     },
+     {
+      "t": "DC",
+      "cr": 39.5
+     }
+    ],
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "So Sunrisers' list, in order. An opener. A new-ball bowler. A spinner. Do you agree? Tell us in the comments.",
+   "scene": {
+    "type": "ap_verdict",
+    "lines": [
+     {
+      "t": "SRH'S AUCTION"
+     },
+     {
+      "t": "IN ONE LIST",
+      "c": "gold"
+     }
+    ],
+    "items": [
+     {
+      "t": "AN OPENER",
+      "s": "NISSANKA · FRASER-McGURK"
+     },
+     {
+      "t": "A NEW-BALL BOWLER",
+      "s": "CHAHAR · BOULT"
+     },
+     {
+      "t": "A SPINNER",
+      "s": "THEEKSHANA · HASARANGA"
+     }
+    ],
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH"
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Sunrisers Hyderabad: Who Replaces Travis Head at the IPL 2027 Auction? | Data Story Ep 28 #Shorts",
+   "description": "Sunrisers Hyderabad IPL 2027 auction preview: Rs 40.15 crore, seven places, three overseas spots. Top-two batting in two phases, the worst powerplay bowling in the league, and Travis Head has gone. Who replaces him, and the shopping list: Nissanka, Deepak Chahar and Theekshana, with Fraser-McGurk and Boult as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples: Fraser-McGurk 144 powerplay balls. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 40.15 crore), 7 open places, 3 overseas places and the release of Travis Head: mykhel.com, Khel Now and newkerala.com (Nov-Dec 2026); one outlet gave a different purse figure, so the official list governs.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Sunrisers' 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py).\n\n#SRH #IPL2027 #IPLAuction #SunrisersHyderabad #Cricket",
+   "tags": [
+    "Sunrisers Hyderabad",
+    "SRH",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "SRH auction",
+    "SRH auction preview",
+    "Travis Head",
+    "Pathum Nissanka",
+    "Deepak Chahar",
+    "Maheesh Theekshana",
+    "Jake Fraser-McGurk",
+    "Trent Boult",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}

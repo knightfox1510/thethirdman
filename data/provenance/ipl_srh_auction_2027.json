@@ -1,0 +1,414 @@
+{
+ "slug": "ipl_srh_auction_2027",
+ "claims": [
+  {
+   "claim": "SRH purse (cr)",
+   "value": 40.15,
+   "sources": {
+    "mykhel": 40.15,
+    "newkerala": 40.15
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH open places",
+   "value": 7,
+   "sources": {
+    "newkerala": 7,
+    "arith": 7
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH open overseas places",
+   "value": 3,
+   "sources": {
+    "newkerala": 3,
+    "mykhel": 3
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH retained",
+   "value": 18,
+   "sources": {
+    "squad_list": 18,
+    "arith": 18
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Travis Head released",
+   "value": 1,
+   "sources": {
+    "mykhel": 1,
+    "khelnow": 1
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH bowling rank powerplay IPL 2026",
+   "value": 10,
+   "sources": {
+    "sportmonks": 10
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH batting rank powerplay",
+   "value": 2,
+   "sources": {
+    "sportmonks": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH bowling rank middle IPL 2026",
+   "value": 7,
+   "sources": {
+    "sportmonks": 7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH batting rank middle",
+   "value": 1,
+   "sources": {
+    "sportmonks": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH bowling rank death IPL 2026",
+   "value": 1,
+   "sources": {
+    "sportmonks": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH batting rank death",
+   "value": 4,
+   "sources": {
+    "sportmonks": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "share of SRH powerplay balls faced by departed batters (%)",
+   "value": 39.6,
+   "sources": {
+    "sportmonks": 39.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH powerplay economy 2026",
+   "value": 11.04,
+   "sources": {
+    "sportmonks": 11.04
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SRH death economy 2026",
+   "value": 9.99,
+   "sources": {
+    "sportmonks": 9.99
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Fraser-McGurk powerplay strike rate 2024-26",
+   "value": 206.9,
+   "sources": {
+    "sportmonks": 206.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nissanka powerplay strike rate 2024-26",
+   "value": 169.1,
+   "sources": {
+    "sportmonks": 169.1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar IPL powerplay economy 2024-26",
+   "value": 8.74,
+   "sources": {
+    "sportmonks": 8.74
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult IPL powerplay economy 2024-26",
+   "value": 8.41,
+   "sources": {
+    "sportmonks": 8.41
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana IPL middle economy 2024-26",
+   "value": 7.9,
+   "sources": {
+    "sportmonks": 7.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav IPL powerplay economy 2024-26",
+   "value": 8.82,
+   "sources": {
+    "sportmonks": 8.82
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Tushar Deshpande IPL powerplay economy 2024-26",
+   "value": 9.5,
+   "sources": {
+    "sportmonks": 9.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league powerplay economy 2024-26",
+   "value": 9.7,
+   "sources": {
+    "sportmonks": 9.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league middle economy 2024-26",
+   "value": 9.03,
+   "sources": {
+    "sportmonks": 9.03
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka base price (lakh)",
+   "value": 75,
+   "sources": {
+    "iplt20_list": 75
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana auction set",
+   "value": 5,
+   "sources": {
+    "iplt20_list": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga auction set",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Tushar Deshpande base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Tushar Deshpande auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav auction set",
+   "value": 19,
+   "sources": {
+    "iplt20_list": 19
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hasaranga IPL matches in 2026",
+   "value": 0,
+   "sources": {
+    "iplt20_list": 0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 5,
+  "LABELLED": 35
+ }
+}
