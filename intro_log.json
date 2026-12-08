@@ -153,7 +153,9 @@
   "fieldmap",
   "stumps",
   "flip",
-  "kinetic"
+  "kinetic",
+  "fieldmap",
+  "stumps"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -309,6 +311,8 @@
   "ipl_pbks_auction_2027": "fieldmap",
   "ipl_pbks_auction_2027__igshort": "stumps",
   "ipl_csk_auction_2027": "flip",
-  "ipl_csk_auction_2027__igshort": "kinetic"
+  "ipl_csk_auction_2027__igshort": "kinetic",
+  "ipl_gt_auction_2027": "fieldmap",
+  "ipl_gt_auction_2027__igshort": "stumps"
  }
 }
