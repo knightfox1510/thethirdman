@@ -34,7 +34,7 @@ def rows(ph):
 RET = [("RUTURAJ", "RG", "BATTER", 0, "ruturaj_gaikwad"), ("SAMSON", "SS", "KEEPER", 0, "sanju_samson"), ("KARTIK", "KS", "BATTER", 0, "kartik_sharma"), ("URVIL", "UP", "KEEPER", 0, "urvil_patel"), ("SARFARAZ", "SK", "BATTER", 0, "sarfaraz_khan"),
        ("MHATRE", "AM", "BATTER", 0, "ayush_mhatre"), ("BREVIS", "DB", "BATTER", 1, "dewald_brevis"), ("NOOR", "NA", "BOWLER", 1, "noor_ahmad"), ("HOSEIN", "AH", "BOWLER", 1, "akeal_hosein"), ("MUKESH", "MC", "BOWLER", 0, "mukesh_choudhary"),
        ("OVERTON", "JO", "ALL-ROUND", 1, "jamie_overton"), ("DUBE", "SD", "ALL-ROUND", 0, "shivam_dube"), ("RAMAKRISHNA", "RG", "ALL-ROUND", 0, "ramakrishna_ghosh"), ("GURJAPNEET", "GS", "BOWLER", 0, "gurjapneet_singh"), ("KAMBOJ", "AK", "ALL-ROUND", 0, "anshul_kamboj"),
-       ("GOPAL", "SG", "BOWLER", 0, "shreyas_gopal"), ("CHAHAR", "RC", "BOWLER", 0, "rahul_chahar"), ("LIVINGSTONE", "LL", "ALL-ROUND", 1, "liam_livingstone"), ("EDWARDS", "JE", "ALL-ROUND", 1, None)]
+       ("GOPAL", "SG", "BOWLER", 0, "shreyas_gopal"), ("CHAHAR", "RC", "BOWLER", 0, "rahul_chahar"), ("LIVINGSTONE", "LL", "ALL-ROUND", 1, "liam_livingstone"), ("EDWARDS", "JE", "ALL-ROUND", 1, "jack_edwards_csk")]
 assert len(RET) == 19 and sum(r[3] for r in RET) == 6
 ret = [dict({"n": n, "i": i, "r": r, "o": o}, **({"img": CUT + f + "_ipl.png"} if f else {})) for n, i, r, o, f in RET]
 short = [

@@ -29,7 +29,7 @@ CUT = "data/licensed/cut/"
 def rows(ph):
     return [{"s": x["n"].split()[-1].upper(), "b": x["b"], "e": x["e"], "gone": x["gone"]} for x in M["who"][ph]["rows"][:6]]
 RET = [("PARAG", "RP", "BATTER", 0, "riyan_parag"), ("JAISWAL", "YJ", "BATTER", 0, "yashasvi_jaiswal"), ("VAIBHAV", "VS", "BATTER", 0, "vaibhav_sooryavanshi"), ("JADEJA", "RJ", "ALL-ROUND", 0, "ravindra_jadeja"), ("JUREL", "DJ", "KEEPER", 0, "dhruv_jurel"),
-       ("ARCHER", "JA", "BOWLER", 1, "jofra_archer"), ("PERALA", "AP", "BATTER", 0, "aman_rao"), ("BRIJESH", "BS", "BOWLER", 0, "brijesh_sharma"), ("BURGER", "NB", "BOWLER", 1, "nandre_burger"), ("SHANAKA", "DS", "ALL-ROUND", 1, None),
+       ("ARCHER", "JA", "BOWLER", 1, "jofra_archer"), ("PERALA", "AP", "BATTER", 0, "aman_rao"), ("BRIJESH", "BS", "BOWLER", 0, "brijesh_sharma"), ("BURGER", "NB", "BOWLER", 1, "nandre_burger"), ("SHANAKA", "DS", "ALL-ROUND", 1, "dasun_shanaka"),
        ("FERREIRA", "DF", "BATTER", 1, "donovan_ferreira"), ("PRETORIUS", "LP", "KEEPER", 1, "lhuan_dre_pretorius"), ("BISHNOI", "RB", "BOWLER", 0, "ravi_bishnoi"), ("SANDEEP", "SS", "BOWLER", 0, "sandeep_sharma"), ("DUBEY", "SD", "BATTER", 0, "shubham_dubey"),
        ("SUSHANT", "SM", "BOWLER", 0, "sushant_mishra"), ("PUNJA", "YP", "BOWLER", 0, "yash_punja"), ("SHAMI", "MS", "BOWLER", 0, "mohammed_shami"), ("SIDDHARTH", "MS", "BOWLER", 0, "manimaran_siddharth")]
 assert len(RET) == 19 and sum(r[3] for r in RET) == 5
