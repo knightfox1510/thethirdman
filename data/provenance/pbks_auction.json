@@ -1,0 +1,641 @@
+{
+ "team": "PBKS",
+ "bowl": {
+  "powerplay": {
+   "mi": 10.84,
+   "rank": 9,
+   "lg": 10.09
+  },
+  "middle": {
+   "mi": 9.49,
+   "rank": 6,
+   "lg": 9.28
+  },
+  "death": {
+   "mi": 11.87,
+   "rank": 10,
+   "lg": 10.72
+  }
+ },
+ "bat": {
+  "powerplay": {
+   "mi": 10.83,
+   "rank": 3
+  },
+  "middle": {
+   "mi": 9.95,
+   "rank": 3
+  },
+  "death": {
+   "mi": 12.51,
+   "rank": 1
+  }
+ },
+ "gone": [
+  "Arshdeep Singh",
+  "Lockie Ferguson"
+ ],
+ "who": {
+  "powerplay": {
+   "balls": 469,
+   "rows": [
+    {
+     "n": "Arshdeep Singh",
+     "b": 156,
+     "e": 9.38,
+     "w": 7,
+     "gone": true
+    },
+    {
+     "n": "Marco Jansen",
+     "b": 108,
+     "e": 10.39,
+     "w": 2,
+     "gone": false
+    },
+    {
+     "n": "Xavier Bartlett",
+     "b": 79,
+     "e": 13.14,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Vijaykumar Vyshak",
+     "b": 36,
+     "e": 13.5,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Azmatullah Omarzai",
+     "b": 30,
+     "e": 10.6,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Lockie Ferguson",
+     "b": 30,
+     "e": 13.2,
+     "w": 1,
+     "gone": true
+    },
+    {
+     "n": "Harpreet Brar",
+     "b": 18,
+     "e": 7.0,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Yash Thakur",
+     "b": 12,
+     "e": 11.0,
+     "w": 1,
+     "gone": false
+    }
+   ],
+   "gone_pct": 39.7
+  },
+  "death": {
+   "balls": 381,
+   "rows": [
+    {
+     "n": "Marco Jansen",
+     "b": 80,
+     "e": 11.92,
+     "w": 4,
+     "gone": false
+    },
+    {
+     "n": "Arshdeep Singh",
+     "b": 79,
+     "e": 11.7,
+     "w": 4,
+     "gone": true
+    },
+    {
+     "n": "Xavier Bartlett",
+     "b": 71,
+     "e": 10.73,
+     "w": 2,
+     "gone": false
+    },
+    {
+     "n": "Vijaykumar Vyshak",
+     "b": 43,
+     "e": 11.02,
+     "w": 5,
+     "gone": false
+    },
+    {
+     "n": "Yuzvendra Chahal",
+     "b": 30,
+     "e": 11.8,
+     "w": 2,
+     "gone": false
+    },
+    {
+     "n": "Lockie Ferguson",
+     "b": 24,
+     "e": 14.0,
+     "w": 0,
+     "gone": true
+    },
+    {
+     "n": "Azmatullah Omarzai",
+     "b": 18,
+     "e": 7.0,
+     "w": 1,
+     "gone": false
+    },
+    {
+     "n": "Shashank Singh",
+     "b": 12,
+     "e": 13.5,
+     "w": 1,
+     "gone": false
+    }
+   ],
+   "gone_pct": 27.0
+  }
+ },
+ "balls_total": 1556,
+ "balls_gone": 373,
+ "balls_gone_pct": 24.0,
+ "vs_spin": {
+  "mi": 174.0,
+  "rank": 1,
+  "lg": 151.0
+ },
+ "vs_pace": {
+  "mi": 169.6,
+  "rank": 2,
+  "lg": 158.7
+ },
+ "death_bat_2026": [
+  {
+   "n": "Shreyas Iyer",
+   "b": 71,
+   "sr": 212.7,
+   "gone": false
+  },
+  {
+   "n": "Marcus Stoinis",
+   "b": 56,
+   "sr": 219.6,
+   "gone": false
+  },
+  {
+   "n": "Shashank Singh",
+   "b": 43,
+   "sr": 204.7,
+   "gone": false
+  },
+  {
+   "n": "Marco Jansen",
+   "b": 38,
+   "sr": 123.7,
+   "gone": false
+  },
+  {
+   "n": "Cooper Connolly",
+   "b": 37,
+   "sr": 254.1,
+   "gone": false
+  },
+  {
+   "n": "Suryansh Shedge",
+   "b": 22,
+   "sr": 181.8,
+   "gone": false
+  }
+ ],
+ "bat_who": {
+  "powerplay": {
+   "balls": 473,
+   "gone_pct": 0.8,
+   "rows": [
+    {
+     "n": "Prabhsimran Singh",
+     "b": 168,
+     "e": 166.7,
+     "gone": false
+    },
+    {
+     "n": "Priyansh Arya",
+     "b": 137,
+     "e": 214.6,
+     "gone": false
+    },
+    {
+     "n": "Cooper Connolly",
+     "b": 103,
+     "e": 133.0,
+     "gone": false
+    },
+    {
+     "n": "Shreyas Iyer",
+     "b": 42,
+     "e": 135.7,
+     "gone": false
+    },
+    {
+     "n": "Marcus Stoinis",
+     "b": 10,
+     "e": 220.0,
+     "gone": false
+    },
+    {
+     "n": "Suryansh Shedge",
+     "b": 9,
+     "e": 177.8,
+     "gone": false
+    },
+    {
+     "n": "Nehal Wadhera",
+     "b": 4,
+     "e": 0.0,
+     "gone": true
+    }
+   ]
+  },
+  "middle": {
+   "balls": 704,
+   "gone_pct": 5.5,
+   "rows": [
+    {
+     "n": "Shreyas Iyer",
+     "b": 182,
+     "e": 159.3,
+     "gone": false
+    },
+    {
+     "n": "Cooper Connolly",
+     "b": 161,
+     "e": 161.5,
+     "gone": false
+    },
+    {
+     "n": "Prabhsimran Singh",
+     "b": 133,
+     "e": 172.2,
+     "gone": false
+    },
+    {
+     "n": "Suryansh Shedge",
+     "b": 59,
+     "e": 172.9,
+     "gone": false
+    },
+    {
+     "n": "Marcus Stoinis",
+     "b": 54,
+     "e": 131.5,
+     "gone": false
+    },
+    {
+     "n": "Nehal Wadhera",
+     "b": 39,
+     "e": 112.8,
+     "gone": true
+    },
+    {
+     "n": "Priyansh Arya",
+     "b": 35,
+     "e": 200.0,
+     "gone": false
+    },
+    {
+     "n": "Shashank Singh",
+     "b": 27,
+     "e": 163.0,
+     "gone": false
+    }
+   ]
+  },
+  "death": {
+   "balls": 331,
+   "gone_pct": 4.5,
+   "rows": [
+    {
+     "n": "Shreyas Iyer",
+     "b": 71,
+     "e": 212.7,
+     "gone": false
+    },
+    {
+     "n": "Marcus Stoinis",
+     "b": 56,
+     "e": 219.6,
+     "gone": false
+    },
+    {
+     "n": "Shashank Singh",
+     "b": 43,
+     "e": 204.7,
+     "gone": false
+    },
+    {
+     "n": "Marco Jansen",
+     "b": 38,
+     "e": 123.7,
+     "gone": false
+    },
+    {
+     "n": "Cooper Connolly",
+     "b": 37,
+     "e": 254.1,
+     "gone": false
+    },
+    {
+     "n": "Suryansh Shedge",
+     "b": 22,
+     "e": 181.8,
+     "gone": false
+    },
+    {
+     "n": "Azmatullah Omarzai",
+     "b": 20,
+     "e": 200.0,
+     "gone": false
+    },
+    {
+     "n": "Nehal Wadhera",
+     "b": 14,
+     "e": 150.0,
+     "gone": true
+    }
+   ]
+  }
+ },
+ "league_econ_2024_26": {
+  "powerplay": 9.7,
+  "middle": 9.03,
+  "death": 10.92
+ },
+ "league_sr_2024_26": {
+  "powerplay": 153.3,
+  "middle": 144.4,
+  "death": 171.8
+ },
+ "players": {
+  "Trent Boult": {
+   "powerplay": [
+    456,
+    8.41,
+    22
+   ],
+   "middle": [
+    132,
+    10.73,
+    2
+   ],
+   "death": [
+    175,
+    9.63,
+    17
+   ]
+  },
+  "Deepak Chahar": {
+   "powerplay": [
+    423,
+    8.74,
+    19
+   ],
+   "middle": [
+    66,
+    10.73,
+    1
+   ],
+   "death": [
+    53,
+    13.02,
+    5
+   ]
+  },
+  "Maheesh Theekshana": {
+   "powerplay": [
+    140,
+    8.83,
+    1
+   ],
+   "middle": [
+    180,
+    7.9,
+    8
+   ],
+   "death": [
+    54,
+    12.78,
+    4
+   ]
+  },
+  "Wanindu Hasaranga": {
+   "powerplay": [
+    0,
+    null,
+    0
+   ],
+   "middle": [
+    216,
+    9.0,
+    8
+   ],
+   "death": [
+    30,
+    10.4,
+    3
+   ]
+  },
+  "Tushar Deshpande": {
+   "powerplay": [
+    264,
+    9.5,
+    9
+   ],
+   "middle": [
+    157,
+    10.39,
+    4
+   ],
+   "death": [
+    199,
+    11.13,
+    19
+   ]
+  },
+  "Umesh Yadav": {
+   "powerplay": [
+    102,
+    8.82,
+    6
+   ],
+   "middle": [
+    12,
+    15.0,
+    1
+   ],
+   "death": [
+    12,
+    15.5,
+    2
+   ]
+  },
+  "Matheesha Pathirana": {
+   "powerplay": [
+    8,
+    6.75,
+    0
+   ],
+   "middle": [
+    175,
+    8.4,
+    11
+   ],
+   "death": [
+    209,
+    10.33,
+    17
+   ]
+  },
+  "Avesh Khan": {
+   "powerplay": [
+    185,
+    12.0,
+    6
+   ],
+   "middle": [
+    295,
+    9.27,
+    13
+   ],
+   "death": [
+    282,
+    10.04,
+    21
+   ]
+  },
+  "Anrich Nortje": {
+   "powerplay": [
+    54,
+    12.22,
+    2
+   ],
+   "middle": [
+    72,
+    9.0,
+    3
+   ],
+   "death": [
+    73,
+    16.93,
+    3
+   ]
+  },
+  "Mujeeb Ur Rahman": {
+   "powerplay": [
+    6,
+    15.0,
+    0
+   ],
+   "middle": [
+    6,
+    13.0,
+    1
+   ],
+   "death": [
+    0,
+    null,
+    0
+   ]
+  }
+ },
+ "players_bat": {
+  "Pathum Nissanka": {
+   "powerplay": [
+    139,
+    169.1
+   ],
+   "middle": [
+    36,
+    119.4
+   ],
+   "death": [
+    0,
+    null
+   ]
+  },
+  "Jake Fraser-McGurk": {
+   "powerplay": [
+    144,
+    206.9
+   ],
+   "middle": [
+    49,
+    177.6
+   ],
+   "death": [
+    0,
+    null
+   ]
+  },
+  "Karun Nair": {
+   "powerplay": [
+    72,
+    159.7
+   ],
+   "middle": [
+    60,
+    168.3
+   ],
+   "death": [
+    0,
+    null
+   ]
+  },
+  "Shimron Hetmyer": {
+   "powerplay": [
+    11,
+    72.7
+   ],
+   "middle": [
+    122,
+    132.0
+   ],
+   "death": [
+    169,
+    154.4
+   ]
+  },
+  "Nitish Rana": {
+   "powerplay": [
+    129,
+    130.2
+   ],
+   "middle": [
+    172,
+    160.5
+   ],
+   "death": [
+    16,
+    250.0
+   ]
+  },
+  "Shahrukh Khan": {
+   "powerplay": [
+    9,
+    88.9
+   ],
+   "middle": [
+    131,
+    169.5
+   ],
+   "death": [
+    66,
+    175.8
+   ]
+  }
+ }
+}

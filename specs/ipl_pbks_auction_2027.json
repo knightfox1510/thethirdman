@@ -1,0 +1,936 @@
+{
+ "slug": "ipl_pbks_auction_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "PBKS AUCTION PREVIEW",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep29_Punjab_Kings_Auction_Preview_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHO BOWLS"
+   },
+   {
+    "t": "THE NEW BALL?",
+    "c": "gold"
+   }
+  ],
+  "hero": "18.60",
+  "herosize": 400
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHO BOWLS"
+   },
+   {
+    "t": "THE NEW BALL?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "18.60"
+ },
+ "sources": [
+  "Retentions, purse (Rs 18.60 crore), 6 open places, and the Arshdeep Singh for Hardik Pandya trade: BusinessToday, Sunday Guardian, mykhel.com, Outlook India and devdiscourse (Nov-Dec 2026); Lockie Ferguson released per Outlook India and mykhel (one Khel Now piece lists him as retained, so the official list governs); overseas places counted from the 8-overseas cap.",
+  "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+  "Punjab's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and economies and strike rates for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Pathirana one IPL match in 2026.",
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py)."
+ ],
+ "short": [
+  {
+   "vo": "पंजाब have eighteen point six crore, six places to fill, and two overseas spots. Their batting is first at the death. But their new ball just left. And their death bowling was last in the league.",
+   "scene": {
+    "type": "ap_purse",
+    "backdrop": "dusk",
+    "kicker": "THE PURSE",
+    "from": 0,
+    "to": 18.6,
+    "sub": "BEST DEATH BATTING IN THE LEAGUE",
+    "chips": [
+     [
+      "6",
+      "PLACES TO FILL"
+     ],
+     [
+      "2",
+      "OVERSEAS SPOTS"
+     ]
+    ],
+    "lines": [
+     {
+      "t": "WHO BOWLS"
+     },
+     {
+      "t": "THE NEW BALL?",
+      "c": "gold"
+     }
+    ],
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "vo": "Nineteen players are kept. Six places are open, and two can go to overseas players.",
+   "scene": {
+    "type": "ap_slots",
+    "retained": [
+     {
+      "n": "SHREYAS",
+      "i": "SI",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/shreyas_iyer_ipl.png"
+     },
+     {
+      "n": "JANSEN",
+      "i": "MJ",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/marco_jansen_ipl.png"
+     },
+     {
+      "n": "STOINIS",
+      "i": "MS",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/marcus_stoinis_ipl.png"
+     },
+     {
+      "n": "HARDIK",
+      "i": "HP",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/hardik_pandya_ipl.png"
+     },
+     {
+      "n": "SHASHANK",
+      "i": "SS",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/shashank_singh_ipl.png"
+     },
+     {
+      "n": "PRABHSIMRAN",
+      "i": "PS",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/prabhsimran_singh_ipl.png"
+     },
+     {
+      "n": "BRAR",
+      "i": "HB",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/harpreet_brar_ipl.png"
+     },
+     {
+      "n": "PRIYANSH",
+      "i": "PA",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/priyansh_arya_ipl.png"
+     },
+     {
+      "n": "CHAHAL",
+      "i": "YC",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/yuzvendra_chahal_ipl.png"
+     },
+     {
+      "n": "PANNU",
+      "i": "HP",
+      "r": "BATTER",
+      "o": 0
+     },
+     {
+      "n": "OMARZAI",
+      "i": "AO",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/azmatullah_omarzai_ipl.png"
+     },
+     {
+      "n": "YASH",
+      "i": "YT",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/yash_thakur_ipl.png"
+     },
+     {
+      "n": "VYSHAK",
+      "i": "VV",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/vijaykumar_vyshak_ipl.png"
+     },
+     {
+      "n": "VISHNU",
+      "i": "VV",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/vishnu_vinod_ipl.png"
+     },
+     {
+      "n": "DWARSHUIS",
+      "i": "BD",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/ben_dwarshuis_ipl.png"
+     },
+     {
+      "n": "CONNOLLY",
+      "i": "CC",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/cooper_connolly_ipl.png"
+     },
+     {
+      "n": "MUSHEER",
+      "i": "MK",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/musheer_khan_ipl.png"
+     },
+     {
+      "n": "BARTLETT",
+      "i": "XB",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/xavier_bartlett_ipl.png"
+     },
+     {
+      "n": "SHEDGE",
+      "i": "SS",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/suryansh_shedge_ipl.png"
+     }
+    ],
+    "open": 6,
+    "overseas_open": 2,
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Here is the split. With the bat, third in the powerplay, third in the middle overs, first at the death. With the ball, ninth in the powerplay, sixth in the middle, last at the death.",
+   "scene": {
+    "type": "ap_phase",
+    "lines": [
+     {
+      "t": "LAST AT THE"
+     },
+     {
+      "t": "DEATH",
+      "c": "gold"
+     }
+    ],
+    "ov": [
+     "1-6",
+     "7-15",
+     "16-20"
+    ],
+    "bowl": {
+     "powerplay": {
+      "mi": 10.84,
+      "rank": 9,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.49,
+      "rank": 6,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 11.87,
+      "rank": 10,
+      "lg": 10.72
+     }
+    },
+    "bat": {
+     "powerplay": {
+      "mi": 10.83,
+      "rank": 3,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.95,
+      "rank": 3,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 12.51,
+      "rank": 1,
+      "lg": 10.72
+     }
+    },
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "And the new ball just left. अर्शदीप and Ferguson bowled forty percent of पंजाब's powerplay balls. अर्शदीप went in the हार्दिक पंड्या trade. Ferguson was released.",
+   "scene": {
+    "type": "ap_who",
+    "lines": [
+     {
+      "t": "THE NEW BALL"
+     },
+     {
+      "t": "HAS LEFT",
+      "c": "gold"
+     }
+    ],
+    "pct": 39.7,
+    "word": "BALLS BOWLED",
+    "unit": "ECONOMY UNDER EACH NAME",
+    "of_line": "OF PBKS'S POWERPLAY BALLS",
+    "by_line": "WERE BOWLED BY MEN",
+    "bars": [
+     {
+      "label": "POWERPLAY · IPL 2026",
+      "balls": 469,
+      "rows": [
+       {
+        "s": "SINGH",
+        "b": 156,
+        "e": 9.38,
+        "gone": true
+       },
+       {
+        "s": "JANSEN",
+        "b": 108,
+        "e": 10.39,
+        "gone": false
+       },
+       {
+        "s": "BARTLETT",
+        "b": 79,
+        "e": 13.14,
+        "gone": false
+       },
+       {
+        "s": "VYSHAK",
+        "b": 36,
+        "e": 13.5,
+        "gone": false
+       },
+       {
+        "s": "OMARZAI",
+        "b": 30,
+        "e": 10.6,
+        "gone": false
+       },
+       {
+        "s": "FERGUSON",
+        "b": 30,
+        "e": 13.2,
+        "gone": true
+       }
+      ]
+     },
+     {
+      "label": "DEATH OVERS · IPL 2026",
+      "balls": 381,
+      "rows": [
+       {
+        "s": "JANSEN",
+        "b": 80,
+        "e": 11.92,
+        "gone": false
+       },
+       {
+        "s": "SINGH",
+        "b": 79,
+        "e": 11.7,
+        "gone": true
+       },
+       {
+        "s": "BARTLETT",
+        "b": 71,
+        "e": 10.73,
+        "gone": false
+       },
+       {
+        "s": "VYSHAK",
+        "b": 43,
+        "e": 11.02,
+        "gone": false
+       },
+       {
+        "s": "CHAHAL",
+        "b": 30,
+        "e": 11.8,
+        "gone": false
+       },
+       {
+        "s": "FERGUSON",
+        "b": 24,
+        "e": 14.0,
+        "gone": true
+       }
+      ]
+     }
+    ],
+    "gone_names": "ARSHDEEP · FERGUSON",
+    "arsh": "POWERPLAY ECONOMY 10.84 · 9TH OF 10",
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "vo": "Two myths. They struggle against spin? No. A strike rate of one seventy-four, the best in the league. League average, one fifty-one. And the death bowling is the problem? Yes. Economy eleven point eight seven, last of ten.",
+   "scene": {
+    "type": "ap_myth",
+    "lines": [
+     {
+      "t": "TWO MYTHS"
+     },
+     {
+      "t": "TESTED",
+      "c": "gold"
+     }
+    ],
+    "myths": [
+     {
+      "kind": "bars",
+      "claim": "THEY STRUGGLE AGAINST SPIN",
+      "stamp": "BUSTED",
+      "rows": [
+       {
+        "n": "VS SPIN",
+        "v": 174.0,
+        "lg": 151.0
+       },
+       {
+        "n": "VS PACE",
+        "v": 169.6,
+        "lg": 158.7
+       }
+      ],
+      "foot": "STRIKE RATE · IPL 2026 · TICK = LEAGUE (151 SPIN, 159 PACE)"
+     },
+     {
+      "kind": "bars",
+      "claim": "THE DEATH BOWLING IS THE PROBLEM",
+      "stamp": "CONFIRMED",
+      "scol": "amber",
+      "rows": [
+       {
+        "n": "DEATH",
+        "v": 11.87,
+        "lg": 10.72
+       },
+       {
+        "n": "PP",
+        "v": 10.84,
+        "lg": 10.09
+       }
+      ],
+      "foot": "ECONOMY · IPL 2026 · TICK = LEAGUE · DEATH 10TH OF 10"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    },
+    {
+     "kind": "stamp",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "vo": "So, the shopping list. A new-ball bowler: दीपक चाहर, eight point seven four an over in the powerplay. And two death bowlers: आवेश ख़ान, ten point zero four, and पथिराना, ten point three three.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "SHOPPING LIST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/chahar_mi.png",
+      "name": "DEEPAK CHAHAR",
+      "tag": "INDIA · NEW BALL · SET 4",
+      "v": 8.74,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹2 CR",
+      "note": "19 WICKETS · 423 BALLS",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/avesh_khan_ipl.png",
+      "name": "AVESH KHAN",
+      "tag": "INDIA · DEATH BOWLER · SET 4",
+      "v": 10.04,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹2 CR",
+      "note": "21 WICKETS · 282 BALLS",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/pathirana_sl.png",
+      "name": "PATHIRANA",
+      "tag": "SRI LANKA · DEATH BOWLER · SET 4",
+      "v": 10.33,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹2 CR",
+      "note": "17 WICKETS · 209 BALLS",
+      "sc": 1.0
+     }
+    ],
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Money is tight. Eighteen point six crore for six places. Two bowlers at eight and seven would leave less than four crore for four more. One big buy leaves more than eleven. The cheap route leaves more than fourteen.",
+   "scene": {
+    "type": "ap_split",
+    "lines": [
+     {
+      "t": "ONE PURSE,"
+     },
+     {
+      "t": "THREE PLANS",
+      "c": "gold"
+     }
+    ],
+    "purse": 18.6,
+    "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · TWO OVERSEAS PLACES",
+    "scenarios": [
+     {
+      "name": "THE PACE PAIR",
+      "sub": "CHAHAR + AVESH KHAN",
+      "seg": [
+       {
+        "l": "CHAHAR",
+        "cr": 8.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "AVESH",
+        "cr": 7.0
+       }
+      ],
+      "slots": 4
+     },
+     {
+      "name": "THE ONE BIG BUY",
+      "sub": "BOULT",
+      "seg": [
+       {
+        "l": "BOULT",
+        "cr": 7.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 5
+     },
+     {
+      "name": "THE CHEAP ROUTE",
+      "sub": "UMESH + DESHPANDE",
+      "seg": [
+       {
+        "l": "UMESH",
+        "cr": 1.5,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "DESHPANDE",
+        "cr": 2.5
+       }
+      ],
+      "slots": 4
+     }
+    ],
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two long shots. Boult, eight point four one an over in the powerplay and nine point six three at the death. And Theekshana, seven point nine in the middle overs.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "LONG SHOTS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/boult_mi_tight.png",
+      "name": "BOULT",
+      "tag": "NEW ZEALAND · NEW BALL · SET 4",
+      "v": 8.41,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹2 CR",
+      "note": "DEATH 9.63 · 17 WICKETS",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/theekshana_sl.png",
+      "sc": 1.0,
+      "name": "THEEKSHANA",
+      "tag": "SRI LANKA · SPIN · SET 5",
+      "v": 7.9,
+      "vl": "IPL MIDDLE-OVERS ECONOMY 2024-26 · LEAGUE 9.03",
+      "price": "BASE ₹1 CR",
+      "note": "180 BALLS · 8 WICKETS"
+     }
+    ],
+    "foot": "SMALL SAMPLES · BIG PRICES",
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two cheap bets, both a crore. उमेश यादव, eight point eight two in the powerplay. And तुषार देशपांडे, nine point five, with seven matches last year.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "TWO CHEAP"
+     },
+     {
+      "t": "BETS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/umesh_yadav_gt.png",
+      "sc": 1.0,
+      "name": "UMESH YADAV",
+      "tag": "INDIA · NEW BALL · SET 19",
+      "v": 8.82,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹1 CR",
+      "note": "102 BALLS · 6 WICKETS"
+     },
+     {
+      "img": "data/licensed/cut/tushar_deshpande_ipl.png",
+      "name": "TUSHAR DESHPANDE",
+      "tag": "INDIA · PACE · SET 4",
+      "v": 9.5,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹1 CR",
+      "note": "264 BALLS · 9 WICKETS"
+     }
+    ],
+    "foot": "SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Order matters. हसरंगा is set two. The pace bowlers all come in set four. Theekshana is set five. उमेश, set nineteen.",
+   "scene": {
+    "type": "ap_sets",
+    "lines": [
+     {
+      "t": "WHEN THEY"
+     },
+     {
+      "t": "COME UP",
+      "c": "gold"
+     }
+    ],
+    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
+    "sets": [
+     {
+      "n": 2,
+      "label": "ALL-ROUNDERS",
+      "who": "HASARANGA"
+     },
+     {
+      "n": 4,
+      "label": "CAPPED PACE",
+      "who": "CHAHAR · AVESH · BOULT"
+     },
+     {
+      "n": 4,
+      "label": "ALSO SET FOUR",
+      "who": "PATHIRANA · DESHPANDE"
+     },
+     {
+      "n": 5,
+      "label": "CAPPED SPIN",
+      "who": "THEEKSHANA"
+     },
+     {
+      "n": 19,
+      "label": "CAPPED PACE",
+      "who": "UMESH"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The wild card is हसरंगा. Two crore base, set two, and not one IPL match last season. पंजाब's spin was sixth in the middle overs. But with eighteen crore, can they afford him?",
+   "scene": {
+    "type": "ap_wild",
+    "img": "data/licensed/cut/hasaranga_rr.png",
+    "name": "HASARANGA",
+    "sc": 1.0,
+    "chips": [
+     "BASE ₹2 CR",
+     "SET 2",
+     "0 IPL MATCHES IN 2026"
+    ],
+    "foot": "PBKS: 6 OVERSEAS KEPT · 2 PLACES LEFT",
+    "purses": [
+     {
+      "t": "LSG",
+      "cr": 47.45
+     },
+     {
+      "t": "KKR",
+      "cr": 41.65
+     },
+     {
+      "t": "DC",
+      "cr": 39.5
+     },
+     {
+      "t": "PBKS",
+      "cr": 18.6,
+      "me": true
+     }
+    ],
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "So पंजाब's list, in order. A new-ball bowler. A death bowler. And a plan that fits eighteen crore. Do you agree? Tell us in the comments.",
+   "scene": {
+    "type": "ap_verdict",
+    "lines": [
+     {
+      "t": "PBKS'S AUCTION"
+     },
+     {
+      "t": "IN ONE LIST",
+      "c": "gold"
+     }
+    ],
+    "items": [
+     {
+      "t": "A NEW-BALL BOWLER",
+      "s": "CHAHAR · BOULT"
+     },
+     {
+      "t": "A DEATH BOWLER",
+      "s": "AVESH · PATHIRANA"
+     },
+     {
+      "t": "A PLAN THAT FITS",
+      "s": "ELEVEN CRORE LEFT, ONE BIG BUY"
+     }
+    ],
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "backdrop": "night",
+    "pill": "PBKS AUCTION PREVIEW",
+    "team": "PBKS"
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Punjab Kings: Who Bowls the New Ball at the IPL 2027 Auction? | Data Story Ep 29 #Shorts",
+   "description": "Punjab Kings IPL 2027 auction preview: Rs 18.60 crore, six places, two overseas spots. The best death batting in the league, the worst death bowling, and the new ball has left with Arshdeep in the Hardik Pandya trade. Who bowls the new ball, and the shopping list: Deepak Chahar, Avesh Khan and Pathirana, with Boult and Theekshana as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 18.60 crore), 6 open places, and the Arshdeep Singh for Hardik Pandya trade: BusinessToday, Sunday Guardian, mykhel.com, Outlook India and devdiscourse (Nov-Dec 2026); Lockie Ferguson released per Outlook India and mykhel (one Khel Now piece lists him as retained, so the official list governs); overseas places counted from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Punjab's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and economies and strike rates for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Pathirana one IPL match in 2026.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py).\n\n#PBKS #IPL2027 #IPLAuction #PunjabKings #Cricket",
+   "tags": [
+    "Punjab Kings",
+    "PBKS",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "PBKS auction",
+    "PBKS auction preview",
+    "Arshdeep Singh",
+    "Hardik Pandya",
+    "Deepak Chahar",
+    "Avesh Khan",
+    "Matheesha Pathirana",
+    "Trent Boult",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}

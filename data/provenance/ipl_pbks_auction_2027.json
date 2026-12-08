@@ -1,0 +1,455 @@
+{
+ "slug": "ipl_pbks_auction_2027",
+ "claims": [
+  {
+   "claim": "PBKS purse (cr)",
+   "value": 18.6,
+   "sources": {
+    "businesstoday": 18.6,
+    "sundayguardian": 18.6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS open places",
+   "value": 6,
+   "sources": {
+    "businesstoday": 6,
+    "arith": 6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS open overseas places",
+   "value": 2,
+   "sources": {
+    "squad_list": 2,
+    "arith": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS retained",
+   "value": 19,
+   "sources": {
+    "devdiscourse": 19,
+    "squad_list": 19
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Arshdeep Singh left PBKS in the Hardik Pandya trade",
+   "value": 1,
+   "sources": {
+    "businesstoday": 1,
+    "squad_list_hardik_at_pbks": 1
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Lockie Ferguson released by PBKS",
+   "value": 1,
+   "sources": {
+    "outlookindia": 1,
+    "mykhel": 1
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS bowling rank powerplay IPL 2026",
+   "value": 9,
+   "sources": {
+    "sportmonks": 9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS batting rank powerplay",
+   "value": 3,
+   "sources": {
+    "sportmonks": 3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS bowling rank middle IPL 2026",
+   "value": 6,
+   "sources": {
+    "sportmonks": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS batting rank middle",
+   "value": 3,
+   "sources": {
+    "sportmonks": 3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS bowling rank death IPL 2026",
+   "value": 10,
+   "sources": {
+    "sportmonks": 10
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS batting rank death",
+   "value": 1,
+   "sources": {
+    "sportmonks": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "share of PBKS powerplay balls bowled by departed bowlers (%)",
+   "value": 39.7,
+   "sources": {
+    "sportmonks": 39.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS death economy 2026",
+   "value": 11.87,
+   "sources": {
+    "sportmonks": 11.87
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS vs spin strike rate",
+   "value": 174.0,
+   "sources": {
+    "sportmonks": 174.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "PBKS vs spin rank",
+   "value": 1,
+   "sources": {
+    "sportmonks": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar IPL powerplay economy 2024-26",
+   "value": 8.74,
+   "sources": {
+    "sportmonks": 8.74
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult IPL powerplay economy 2024-26",
+   "value": 8.41,
+   "sources": {
+    "sportmonks": 8.41
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Avesh Khan IPL death economy 2024-26",
+   "value": 10.04,
+   "sources": {
+    "sportmonks": 10.04
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana IPL death economy 2024-26",
+   "value": 10.33,
+   "sources": {
+    "sportmonks": 10.33
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana IPL middle economy 2024-26",
+   "value": 7.9,
+   "sources": {
+    "sportmonks": 7.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav IPL powerplay economy 2024-26",
+   "value": 8.82,
+   "sources": {
+    "sportmonks": 8.82
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Tushar Deshpande IPL powerplay economy 2024-26",
+   "value": 9.5,
+   "sources": {
+    "sportmonks": 9.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league powerplay economy 2024-26",
+   "value": 9.7,
+   "sources": {
+    "sportmonks": 9.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league middle economy 2024-26",
+   "value": 9.03,
+   "sources": {
+    "sportmonks": 9.03
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league death economy 2024-26",
+   "value": 10.92,
+   "sources": {
+    "sportmonks": 10.92
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Avesh Khan base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Avesh Khan auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana auction set",
+   "value": 5,
+   "sources": {
+    "iplt20_list": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga auction set",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Tushar Deshpande base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Tushar Deshpande auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav auction set",
+   "value": 19,
+   "sources": {
+    "iplt20_list": 19
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hasaranga IPL matches in 2026",
+   "value": 0,
+   "sources": {
+    "iplt20_list": 0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathirana IPL matches in 2026",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 6,
+  "LABELLED": 38
+ }
+}
