@@ -134,7 +134,8 @@
       "n": "HARSHIT",
       "i": "HR",
       "r": "BOWLER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/harshit_rana_kkr_ipl.png"
      },
      {
       "n": "TYAGI",
@@ -528,8 +529,8 @@
     ],
     "cards": [
      {
-      "ini": "JF",
-      "full": true,
+      "img": "data/licensed/cut/fraser_mcgurk_dc.png",
+      "sc": 1.0,
       "name": "FRASER-McGURK",
       "tag": "AUSTRALIA · OPENER · SET 1",
       "v": 206.9,

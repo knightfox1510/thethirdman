@@ -141,7 +141,8 @@
       "n": "CARSE",
       "i": "BC",
       "r": "BOWLER",
-      "o": 1
+      "o": 1,
+      "img": "data/licensed/cut/brydon_carse_eng_ipl.png"
      },
      {
       "n": "SALIL",
@@ -196,7 +197,8 @@
       "n": "FULETRA",
       "i": "KF",
       "r": "BOWLER",
-      "o": 0
+      "o": 0,
+      "img": "data/licensed/cut/krains_fuletra_ipl.png"
      },
      {
       "n": "MALINGA",
@@ -216,7 +218,8 @@
       "n": "ELLIS",
       "i": "NE",
       "r": "BOWLER",
-      "o": 1
+      "o": 1,
+      "img": "data/licensed/cut/nathan_ellis_pbks_ipl.png"
      },
      {
       "n": "NATARAJAN",
@@ -733,8 +736,8 @@
     ],
     "cards": [
      {
-      "ini": "UY",
-      "full": true,
+      "img": "data/licensed/cut/umesh_yadav_gt.png",
+      "sc": 1.0,
       "name": "UMESH YADAV",
       "tag": "INDIA · NEW BALL · SET 19",
       "v": 8.82,
