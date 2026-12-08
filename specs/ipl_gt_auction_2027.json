@@ -1,0 +1,831 @@
+{
+ "slug": "ipl_gt_auction_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "GT AUCTION PREVIEW",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep31_Gujarat_Titans_Auction_Preview_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHO FINISHES"
+   },
+   {
+    "t": "FOR GUJARAT?",
+    "c": "gold"
+   }
+  ],
+  "hero": "8.75",
+  "herosize": 400
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHO FINISHES"
+   },
+   {
+    "t": "FOR GUJARAT?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "8.75"
+ },
+ "sources": [
+  "Retentions and purse (Rs 8.75 crore, the smallest of the ten teams): BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; open places counted from 25 minus 22 retained; overseas places from the 8-overseas cap.",
+  "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+  "Gujarat's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Lomror 43 death balls, Himmat Singh 39.",
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Bengaluru: BusinessToday and Sunday Guardian."
+ ],
+ "short": [
+  {
+   "vo": "गुजरात have eight point seven five crore, the smallest purse in the league. Three places to fill, and two overseas spots. Their bowling is top three in two phases. But with the bat, they were last at the death.",
+   "scene": {
+    "type": "ap_purse",
+    "backdrop": "dusk",
+    "kicker": "THE PURSE",
+    "from": 0,
+    "to": 8.75,
+    "sub": "THE SMALLEST PURSE IN THE LEAGUE",
+    "chips": [
+     [
+      "3",
+      "PLACES TO FILL"
+     ],
+     [
+      "2",
+      "OVERSEAS SPOTS"
+     ]
+    ],
+    "lines": [
+     {
+      "t": "WHO FINISHES"
+     },
+     {
+      "t": "FOR GUJARAT?",
+      "c": "gold"
+     }
+    ],
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "vo": "Twenty-two players are kept. Only three places are open, and two can go to overseas players.",
+   "scene": {
+    "type": "ap_slots",
+    "retained": [
+     {
+      "n": "GILL",
+      "i": "SG",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/shubman_gill_ipl.png"
+     },
+     {
+      "n": "SUDHARSAN",
+      "i": "SS",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/sai_sudharsan_ipl.png"
+     },
+     {
+      "n": "BUTTLER",
+      "i": "JB",
+      "r": "KEEPER",
+      "o": 1,
+      "img": "data/licensed/cut/jos_buttler_ipl.png"
+     },
+     {
+      "n": "BRAR",
+      "i": "GB",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/gurnoor_brar_ipl.png"
+     },
+     {
+      "n": "KISHORE",
+      "i": "SK",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/sai_kishore_ipl.png"
+     },
+     {
+      "n": "SIRAJ",
+      "i": "MS",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/mohammed_siraj_ipl.png"
+     },
+     {
+      "n": "WASHINGTON",
+      "i": "WS",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/washington_sundar_ipl.png"
+     },
+     {
+      "n": "RASHID",
+      "i": "RK",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/rashid_khan_ipl.png"
+     },
+     {
+      "n": "KUSHAGRA",
+      "i": "KK",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/kumar_kushagra_ipl.png"
+     },
+     {
+      "n": "JAYANT",
+      "i": "JY",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/jayant_yadav_ipl.png"
+     },
+     {
+      "n": "ARSHAD",
+      "i": "AK",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/arshad_khan_ipl.png"
+     },
+     {
+      "n": "RABADA",
+      "i": "KR",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/kagiso_rabada_ipl.png"
+     },
+     {
+      "n": "PRASIDH",
+      "i": "PK",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/prasidh_krishna_ipl.png"
+     },
+     {
+      "n": "HOLDER",
+      "i": "JH",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/jason_holder_ipl.png"
+     },
+     {
+      "n": "SINDHU",
+      "i": "NS",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/nishant_sindhu_ipl.png"
+     },
+     {
+      "n": "SUTHAR",
+      "i": "MS",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/manav_suthar_ipl.png"
+     },
+     {
+      "n": "TEWATIA",
+      "i": "RT",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/rahul_tewatia_ipl.png"
+     },
+     {
+      "n": "RAWAT",
+      "i": "AR",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/anuj_rawat_ipl.png"
+     },
+     {
+      "n": "PHILLIPS",
+      "i": "GP",
+      "r": "BATTER",
+      "o": 1,
+      "img": "data/licensed/cut/glenn_phillips_ipl.png"
+     },
+     {
+      "n": "ASHOK",
+      "i": "AS",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/ashok_sharma_ipl.png"
+     },
+     {
+      "n": "HARSHAL",
+      "i": "HP",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/harshal_patel_ipl.png"
+     },
+     {
+      "n": "BANTON",
+      "i": "TB",
+      "r": "KEEPER",
+      "o": 1,
+      "img": "data/licensed/cut/tom_banton_ipl.png"
+     }
+    ],
+    "open": 3,
+    "overseas_open": 2,
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Here is the split. With the ball, third in the powerplay, third in the middle overs, eighth at the death. With the bat, seventh in the powerplay, sixth in the middle, last at the death.",
+   "scene": {
+    "type": "ap_phase",
+    "lines": [
+     {
+      "t": "LAST AT THE"
+     },
+     {
+      "t": "DEATH",
+      "c": "gold"
+     }
+    ],
+    "ov": [
+     "1-6",
+     "7-15",
+     "16-20"
+    ],
+    "bowl": {
+     "powerplay": {
+      "mi": 9.33,
+      "rank": 3,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 8.93,
+      "rank": 3,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 11.25,
+      "rank": 8,
+      "lg": 10.72
+     }
+    },
+    "bat": {
+     "powerplay": {
+      "mi": 9.63,
+      "rank": 7,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.21,
+      "rank": 6,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 9.96,
+      "rank": 10,
+      "lg": 10.72
+     }
+    },
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two myths. They cannot finish? True. A death-overs run rate of nine point nine six, last of ten. League average, ten point seven two. And they cannot play pace? Also true. A strike rate of one forty-six, ninth. Against spin, they were fourth.",
+   "scene": {
+    "type": "ap_myth",
+    "lines": [
+     {
+      "t": "TWO MYTHS"
+     },
+     {
+      "t": "TESTED",
+      "c": "gold"
+     }
+    ],
+    "myths": [
+     {
+      "kind": "bars",
+      "claim": "THEY CAN'T FINISH",
+      "stamp": "CONFIRMED",
+      "rows": [
+       {
+        "n": "DEATH",
+        "v": 9.96,
+        "lg": 10.72
+       },
+       {
+        "n": "MIDDLE",
+        "v": 9.21,
+        "lg": 9.28
+       }
+      ],
+      "foot": "RUNS PER OVER · IPL 2026 · TICK = LEAGUE (10.72 DEATH, 9.28 MIDDLE)"
+     },
+     {
+      "kind": "bars",
+      "claim": "THEY CAN'T PLAY PACE",
+      "stamp": "CONFIRMED",
+      "rows": [
+       {
+        "n": "VS PACE",
+        "v": 145.6,
+        "lg": 158.7
+       },
+       {
+        "n": "VS SPIN",
+        "v": 155.1,
+        "lg": 151.0
+       }
+      ],
+      "foot": "STRIKE RATE · IPL 2026 · TICK = LEAGUE (159 PACE, 151 SPIN)"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    },
+    {
+     "kind": "stamp",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "vo": "So, the shopping list. Two cheap finishers. शाहरुख़ खान, one seventy-six at the death. महिपाल लोमरोर, two oh zero. The league average is one seventy-two. And a death bowler: आवेश ख़ान, ten point zero four.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "SHOPPING LIST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/shahrukh_gt.png",
+      "name": "SHAHRUKH KHAN",
+      "tag": "INDIA · FINISHER · SET 6",
+      "v": 175.8,
+      "dec": 1,
+      "vl": "IPL DEATH STRIKE RATE 2024-26 · 66 BALLS",
+      "price": "BASE ₹30 LAKH",
+      "note": "LEAGUE 172"
+     },
+     {
+      "ini": "ML",
+      "full": true,
+      "name": "MAHIPAL LOMROR",
+      "tag": "INDIA · FINISHER · SET 6",
+      "v": 200.0,
+      "dec": 1,
+      "vl": "IPL DEATH STRIKE RATE 2024-26 · 43 BALLS",
+      "price": "BASE ₹40 LAKH",
+      "note": "LEAGUE 172"
+     },
+     {
+      "img": "data/licensed/cut/avesh_khan_ipl.png",
+      "name": "AVESH KHAN",
+      "tag": "INDIA · DEATH BOWLER · SET 4",
+      "v": 10.04,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹2 CR",
+      "note": "21 WICKETS · 282 BALLS",
+      "sc": 1.0
+     }
+    ],
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Money is the problem. Eight point seven five crore for three places. Two cheap finishers leave more than five crore. One death bowler at seven leaves under two. One of each leaves less than one.",
+   "scene": {
+    "type": "ap_split",
+    "lines": [
+     {
+      "t": "ONE PURSE,"
+     },
+     {
+      "t": "THREE PLANS",
+      "c": "gold"
+     }
+    ],
+    "purse": 8.75,
+    "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · TWO OVERSEAS PLACES",
+    "scenarios": [
+     {
+      "name": "TWO CHEAP FINISHERS",
+      "sub": "SHAHRUKH + LOMROR",
+      "seg": [
+       {
+        "l": "SHAHRUKH",
+        "cr": 2.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "LOMROR",
+        "cr": 1.0
+       }
+      ],
+      "slots": 1
+     },
+     {
+      "name": "THE DEATH BOWLER",
+      "sub": "AVESH KHAN",
+      "seg": [
+       {
+        "l": "AVESH",
+        "cr": 7.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 2
+     },
+     {
+      "name": "ONE OF EACH",
+      "sub": "SHAHRUKH + AVESH",
+      "seg": [
+       {
+        "l": "SHAHRUKH",
+        "cr": 2.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "AVESH",
+        "cr": 6.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 1
+     }
+    ],
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two long shots, if the price stays low. Boult, nine point six three at the death. And पथिराना, ten point three three. Both come in set four.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "LONG SHOTS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/boult_mi_tight.png",
+      "name": "BOULT",
+      "tag": "NEW ZEALAND · NEW BALL · SET 4",
+      "v": 9.63,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹2 CR",
+      "note": "17 WICKETS · 175 BALLS",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/pathirana_sl.png",
+      "name": "PATHIRANA",
+      "tag": "SRI LANKA · DEATH BOWLER · SET 4",
+      "v": 10.33,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹2 CR",
+      "note": "17 WICKETS · 209 BALLS",
+      "sc": 1.0
+     }
+    ],
+    "foot": "BIG PRICES · SMALL PURSE",
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two cheap bets. जयदेव उनादकट, ten point three one at the death, base one crore. And हिम्मत सिंह, one sixty-seven at the death, thirty lakh, six matches last year.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "TWO CHEAP"
+     },
+     {
+      "t": "BETS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "ini": "JU",
+      "full": true,
+      "name": "JAYDEV UNADKAT",
+      "tag": "INDIA · LEFT-ARM PACE · SET 4",
+      "v": 10.31,
+      "vl": "IPL DEATH ECONOMY 2024-26 · LEAGUE 10.92",
+      "price": "BASE ₹1 CR",
+      "note": "11 WICKETS · 89 BALLS"
+     },
+     {
+      "img": "data/licensed/cut/himmat_singh_ipl.png",
+      "name": "HIMMAT SINGH",
+      "tag": "INDIA · BATTER · SET 6",
+      "v": 166.7,
+      "dec": 1,
+      "vl": "IPL DEATH STRIKE RATE 2024-26 · 39 BALLS",
+      "price": "BASE ₹30 LAKH",
+      "note": "LEAGUE 172"
+     }
+    ],
+    "foot": "SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Order matters. The pace bowlers all come in set four. The finishers come together in set six, so गुजरात can see the market first.",
+   "scene": {
+    "type": "ap_sets",
+    "lines": [
+     {
+      "t": "WHEN THEY"
+     },
+     {
+      "t": "COME UP",
+      "c": "gold"
+     }
+    ],
+    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
+    "sets": [
+     {
+      "n": 1,
+      "label": "CAPPED BATTERS",
+      "who": "FRASER-McGURK"
+     },
+     {
+      "n": 4,
+      "label": "CAPPED PACE",
+      "who": "AVESH · BOULT · PATHIRANA · UNADKAT"
+     },
+     {
+      "n": 6,
+      "label": "UNCAPPED BATTERS",
+      "who": "SHAHRUKH · LOMROR · HIMMAT"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The wild card is Fraser-McGurk. Two crore base, set one. two oh seven in the powerplay. गुजरात's openers, सुदर्शन and गिल, faced most of it, and सुदर्शन went at one forty-three. But with eight crore, is it possible?",
+   "scene": {
+    "type": "ap_wild",
+    "img": "data/licensed/cut/fraser_mcgurk_dc.png",
+    "name": "FRASER-McGURK",
+    "sc": 1.0,
+    "chips": [
+     "BASE ₹2 CR",
+     "SET 1",
+     "206.9 POWERPLAY SR"
+    ],
+    "foot": "GT: 6 OVERSEAS KEPT · 2 PLACES LEFT",
+    "purses": [
+     {
+      "t": "LSG",
+      "cr": 47.45
+     },
+     {
+      "t": "KKR",
+      "cr": 41.65
+     },
+     {
+      "t": "RCB",
+      "cr": 14.15
+     },
+     {
+      "t": "GT",
+      "cr": 8.75,
+      "me": true
+     }
+    ],
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "So गुजरात's list, in order. A finisher. A death bowler. And a plan that fits eight crore. Do you agree? Tell us in the comments.",
+   "scene": {
+    "type": "ap_verdict",
+    "lines": [
+     {
+      "t": "GT'S AUCTION"
+     },
+     {
+      "t": "IN ONE LIST",
+      "c": "gold"
+     }
+    ],
+    "items": [
+     {
+      "t": "A FINISHER",
+      "s": "SHAHRUKH · LOMROR"
+     },
+     {
+      "t": "A DEATH BOWLER",
+      "s": "AVESH · UNADKAT"
+     },
+     {
+      "t": "A PLAN THAT FITS",
+      "s": "ONE OF EACH, UNDER ONE CRORE LEFT"
+     }
+    ],
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT"
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Gujarat Titans: Who Finishes at the IPL 2027 Auction? | Data Story Ep 31 #Shorts",
+   "description": "Gujarat Titans IPL 2027 auction preview: Rs 8.75 crore, the smallest purse, three places, two overseas spots. Top-three bowling in two phases, last at the death with the bat. Who finishes for Gujarat, and the shopping list: Shahrukh Khan, Mahipal Lomror and Avesh Khan, with Boult and Pathirana as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions and purse (Rs 8.75 crore, the smallest of the ten teams): BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; open places counted from 25 minus 22 retained; overseas places from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Gujarat's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Lomror 43 death balls, Himmat Singh 39.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Bengaluru: BusinessToday and Sunday Guardian.\n\n#GT #IPL2027 #IPLAuction #GujaratTitans #Cricket",
+   "tags": [
+    "Gujarat Titans",
+    "GT",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "GT auction",
+    "GT auction preview",
+    "Shahrukh Khan",
+    "Avesh Khan",
+    "Mahipal Lomror",
+    "Fraser-McGurk",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}

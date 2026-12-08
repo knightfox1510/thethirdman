@@ -496,10 +496,40 @@
    "scope": "career",
    "status": "OK",
    "conflicts": []
+  },
+  {
+   "claim": "Rahul powerplay balls 2026",
+   "value": 160,
+   "sources": {
+    "sportmonks": 160
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Rahul powerplay strike rate 2026",
+   "value": 150.6,
+   "sources": {
+    "sportmonks": 150.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair powerplay strike rate 2024-26",
+   "value": 159.7,
+   "sources": {
+    "sportmonks": 159.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
   }
  ],
  "summary": {
   "OK": 5,
-  "LABELLED": 44
+  "LABELLED": 47
  }
 }

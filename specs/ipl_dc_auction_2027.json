@@ -437,6 +437,69 @@
    ]
   },
   {
+   "vo": "राहुल stays. He faced one hundred and sixty powerplay balls, more than anyone, at one fifty-one. So who opens with him? निसंका, one sixty-nine. करुण नायर, one sixty, a दिल्ली man already. Or Fraser-McGurk, two oh seven.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "WHO OPENS"
+     },
+     {
+      "t": "WITH RAHUL?",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/nissanka_sl.png",
+      "name": "NISSANKA",
+      "tag": "SRI LANKA · OPENER · SET 1",
+      "v": 169.1,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 139 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "note": "DELHI'S OWN",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/karun_nair_ipl.png",
+      "name": "KARUN NAIR",
+      "tag": "INDIA · BATTER · SET 1",
+      "v": 159.7,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 72 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "note": "DELHI'S OWN · 2 MATCHES IN 2026"
+     },
+     {
+      "img": "data/licensed/cut/fraser_mcgurk_dc.png",
+      "sc": 1.0,
+      "name": "FRASER-McGURK",
+      "tag": "AUSTRALIA · OPENER · SET 1",
+      "v": 206.9,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 144 BALLS",
+      "price": "BASE ₹2 CR",
+      "note": "RAHUL: 150.6 IN 160 BALLS"
+     }
+    ],
+    "foot": "SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "DC AUCTION PREVIEW",
+    "team": "DC"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
    "vo": "Two myths. They cannot play spin? True. They scored at one thirty-three against it, ninth of ten. League average, one fifty-one. And the death bowling is safe? It was. Economy ten point one six, third in the league. But नटराजन, कुलदीप and Starc bowled forty-five percent of those overs. All gone.",
    "scene": {
     "type": "ap_myth",

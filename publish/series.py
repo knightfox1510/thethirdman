@@ -96,6 +96,7 @@ EPISODES = {
     "ipl_srh_auction_2027": ("data", "28", "Sunrisers Hyderabad, Auction Preview"),
     "ipl_pbks_auction_2027": ("data", "29", "Punjab Kings, Auction Preview"),
     "ipl_csk_auction_2027": ("data", "30", "Chennai Super Kings, Auction Preview"),
+    "ipl_gt_auction_2027": ("data", "31", "Gujarat Titans, Auction Preview"),
     "bhogle_never_played": ("channel", "04", "Harsha Bhogle, The Man Who Never Played for India"),
     "dyk_third_man": ("didyouknow", "01", "Third Man, Position and the Name Mystery"),
     "dyk_fielding_positions": ("didyouknow", "02", "Fielding Positions, Reading the Names"),

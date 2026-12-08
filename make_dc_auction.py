@@ -32,6 +32,8 @@ c.check("Raju SMAT wickets above twenty", 1, {"smat.com.in": 1 if 23 > 20 else 0
 assert BA["powerplay"]["rank"] == 10 and B["middle"]["rank"] == 10 and B["death"]["rank"] == 3 and B["powerplay"]["rank"] == 5 and BA["death"]["rank"] == 3 and M["vs_spin"]["rank"] == 9
 assert 55 < BW["powerplay"]["gone_pct"] < 56 and 45 < M["who"]["death"]["gone_pct"] < 46 and M["vs_spin"]["lg"] - M["vs_spin"]["mi"] > 15
 CUT = "data/licensed/cut/"
+RH = [x for x in BW["powerplay"]["rows"] if x["n"] == "Lokesh Rahul"][0]
+c.check("Rahul powerplay balls 2026", RH["b"], {SM: RH["b"]}, scope="archive"); c.check("Rahul powerplay strike rate 2026", RH["e"], {SM: RH["e"]}, scope="archive"); c.check("Karun Nair powerplay strike rate 2024-26", 159.7, {SM: 159.7}, scope="archive")
 def rows(ph):
     nm = {"Lokesh Rahul": "RAHUL", "Pathum Nissanka": "NISSANKA", "Nitish Rana": "RANA", "Abishek Porel": "POREL", "Tristan Stubbs": "STUBBS", "Sameer Rizvi": "RIZVI", "Sahil Parakh": "PARAKH", "Axar Patel": "AXAR", "David Miller": "MILLER"}
     return [{"s": nm[x["n"]], "b": x["b"], "e": x["e"], "gone": x["gone"]} for x in BW[ph]["rows"]]
@@ -52,6 +54,11 @@ short = [
      "scene": {"type": "ap_who", "lines": [{"t": "THE OPENERS"}, {"t": "ARE GONE", "c": "gold"}], "pct": BW["powerplay"]["gone_pct"], "word": "BALLS FACED", "unit": "STRIKE RATE UNDER EACH NAME", "of_line": "OF DC'S POWERPLAY BALLS", "by_line": "WERE FACED BY MEN",
                "bars": [{"label": "POWERPLAY · IPL 2026", "balls": BW["powerplay"]["balls"], "rows": rows("powerplay")}, {"label": "MIDDLE OVERS · IPL 2026", "balls": BW["middle"]["balls"], "rows": rows("middle")}],
                "gone_names": "NISSANKA · RANA · POREL", "arsh": f"POWERPLAY RUN RATE {BA['powerplay']['mi']:.2f} · 10TH OF 10"}, "sfx": [{"kind": "whoosh", "at": .02}, {"kind": "stamp", "at": 5.5}]},
+    {"vo": f"Rahul stays. He faced {w(RH['b'])} powerplay balls, more than anyone, at {hund(RH['e'])}. So who opens with him? Nissanka, {hund(169.1)}. Karun Nair, {hund(159.7)}, a Delhi man already. Or Fraser-McGurk, {hund(206.9)}.",
+     "scene": {"type": "ap_cards", "lines": [{"t": "WHO OPENS"}, {"t": "WITH RAHUL?", "c": "gold"}], "cards": [
+         {"img": CUT + "nissanka_sl.png", "name": "NISSANKA", "tag": "SRI LANKA · OPENER · SET 1", "v": 169.1, "dec": 1, "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 139 BALLS", "price": "BASE ₹75 LAKH", "note": "DELHI'S OWN", "sc": 1.0},
+         {"img": CUT + "karun_nair_ipl.png", "name": "KARUN NAIR", "tag": "INDIA · BATTER · SET 1", "v": 159.7, "dec": 1, "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 72 BALLS", "price": "BASE ₹75 LAKH", "note": "DELHI'S OWN · 2 MATCHES IN 2026"},
+         {"img": CUT + "fraser_mcgurk_dc.png", "sc": 1.0, "name": "FRASER-McGURK", "tag": "AUSTRALIA · OPENER · SET 1", "v": 206.9, "dec": 1, "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 144 BALLS", "price": "BASE ₹2 CR", "note": f"RAHUL: {RH['e']:.1f} IN {RH['b']} BALLS"}], "foot": "SMALL SAMPLES"}, "sfx": [{"kind": "whoosh", "at": .02}, {"kind": "stamp", "at": 3.0}]},
     {"vo": f"Two myths. They cannot play spin? True. They scored at {hund(M['vs_spin']['mi'])} against it, ninth of ten. League average, {hund(M['vs_spin']['lg'])}. And the death bowling is safe? It was. Economy {dec(B['death']['mi'])}, third in the league. But Natarajan, Kuldeep and Starc bowled {w(round(M['who']['death']['gone_pct']))} percent of those overs. All gone.",
      "scene": {"type": "ap_myth", "lines": [{"t": "TWO MYTHS"}, {"t": "TESTED", "c": "gold"}], "myths": [
          {"kind": "bars", "claim": "THEY CAN'T PLAY SPIN", "stamp": "CONFIRMED", "rows": [{"n": "VS SPIN", "v": M["vs_spin"]["mi"], "lg": M["vs_spin"]["lg"]}, {"n": "VS PACE", "v": M["vs_pace"]["mi"], "lg": M["vs_pace"]["lg"]}], "foot": f"STRIKE RATE · IPL 2026 · TICK = LEAGUE ({M['vs_spin']['lg']:.0f} SPIN, {M['vs_pace']['lg']:.0f} PACE)"},
