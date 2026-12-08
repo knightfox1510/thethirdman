@@ -1,0 +1,345 @@
+{
+ "slug": "ipl_league_auction_2027",
+ "claims": [
+  {
+   "claim": "places to fill across the ten teams",
+   "value": 66,
+   "sources": {
+    "businesstoday": 66,
+    "sundayguardian": 66,
+    "arith": 66
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "players in the auction pool",
+   "value": 282,
+   "sources": {
+    "iplt20_list": 282,
+    "time.news": 282
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "overseas places across the ten teams",
+   "value": 25,
+   "sources": {
+    "businesstoday": 25,
+    "sundayguardian": 25
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "LSG purse (cr)",
+   "value": 47.45,
+   "sources": {
+    "businesstoday": 47.45,
+    "sundayguardian": 47.45
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "GT purse (cr)",
+   "value": 8.75,
+   "sources": {
+    "businesstoday": 8.75,
+    "sundayguardian": 8.75
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "PATHIRANA: number of our ten team shortlists",
+   "value": 8,
+   "sources": {
+    "own_specs": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "BOULT: number of our ten team shortlists",
+   "value": 8,
+   "sources": {
+    "own_specs": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "HASARANGA: number of our ten team shortlists",
+   "value": 6,
+   "sources": {
+    "own_specs": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "UMESH YADAV: number of our ten team shortlists",
+   "value": 5,
+   "sources": {
+    "own_specs": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "FRASER-McGURK: number of our ten team shortlists",
+   "value": 5,
+   "sources": {
+    "own_specs": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "THEEKSHANA: number of our ten team shortlists",
+   "value": 5,
+   "sources": {
+    "own_specs": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Trent Boult auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga auction set",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav auction set",
+   "value": 19,
+   "sources": {
+    "iplt20_list": 19
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana auction set",
+   "value": 5,
+   "sources": {
+    "iplt20_list": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka base price (lakh)",
+   "value": 75,
+   "sources": {
+    "iplt20_list": 75
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair base price (lakh)",
+   "value": 75,
+   "sources": {
+    "iplt20_list": 75
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana base price (lakh)",
+   "value": 50,
+   "sources": {
+    "iplt20_list": 50
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana auction set",
+   "value": 6,
+   "sources": {
+    "iplt20_list": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh Khan base price (lakh)",
+   "value": 30,
+   "sources": {
+    "iplt20_list": 30
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh Khan auction set",
+   "value": 6,
+   "sources": {
+    "iplt20_list": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 5,
+  "LABELLED": 28
+ }
+}
