@@ -771,8 +771,8 @@
       "price": "BASE ₹30 LAKH"
      },
      {
-      "ini": "UY",
-      "full": true,
+      "img": "data/licensed/cut/umesh_yadav_gt.png",
+      "sc": 1.0,
       "name": "UMESH YADAV",
       "tag": "INDIA · NEW BALL · SET 19",
       "v": 8.82,
