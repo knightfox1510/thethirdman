@@ -1,0 +1,669 @@
+{
+ "team": "RCB",
+ "bowl": {
+  "powerplay": {
+   "mi": 9.3,
+   "rank": 2,
+   "lg": 10.09
+  },
+  "middle": {
+   "mi": 9.28,
+   "rank": 4,
+   "lg": 9.28
+  },
+  "death": {
+   "mi": 10.18,
+   "rank": 4,
+   "lg": 10.72
+  }
+ },
+ "bat": {
+  "powerplay": {
+   "mi": 10.42,
+   "rank": 4
+  },
+  "middle": {
+   "mi": 9.98,
+   "rank": 2
+  },
+  "death": {
+   "mi": 11.47,
+   "rank": 2
+  }
+ },
+ "gone": [],
+ "who": {
+  "powerplay": {
+   "balls": 577,
+   "rows": [
+    {
+     "n": "Bhuvneshwar Kumar",
+     "b": 204,
+     "e": 7.0,
+     "w": 17,
+     "gone": false
+    },
+    {
+     "n": "Josh Hazlewood",
+     "b": 156,
+     "e": 10.15,
+     "w": 7,
+     "gone": false
+    },
+    {
+     "n": "Rasikh Salam Dar",
+     "b": 102,
+     "e": 8.47,
+     "w": 5,
+     "gone": false
+    },
+    {
+     "n": "Jacob Duffy",
+     "b": 79,
+     "e": 12.08,
+     "w": 6,
+     "gone": false
+    },
+    {
+     "n": "Abhinandan Singh",
+     "b": 24,
+     "e": 17.25,
+     "w": 0,
+     "gone": false
+    },
+    {
+     "n": "Krunal Pandya",
+     "b": 12,
+     "e": 10.0,
+     "w": 0,
+     "gone": false
+    }
+   ],
+   "gone_pct": 0.0
+  },
+  "death": {
+   "balls": 412,
+   "rows": [
+    {
+     "n": "Bhuvneshwar Kumar",
+     "b": 145,
+     "e": 8.98,
+     "w": 11,
+     "gone": false
+    },
+    {
+     "n": "Rasikh Salam Dar",
+     "b": 83,
+     "e": 10.05,
+     "w": 10,
+     "gone": false
+    },
+    {
+     "n": "Josh Hazlewood",
+     "b": 81,
+     "e": 10.37,
+     "w": 5,
+     "gone": false
+    },
+    {
+     "n": "Romario Shepherd",
+     "b": 43,
+     "e": 13.67,
+     "w": 3,
+     "gone": false
+    },
+    {
+     "n": "Suyash Sharma",
+     "b": 23,
+     "e": 4.96,
+     "w": 2,
+     "gone": false
+    },
+    {
+     "n": "Krunal Pandya",
+     "b": 15,
+     "e": 14.0,
+     "w": 2,
+     "gone": false
+    },
+    {
+     "n": "Jacob Duffy",
+     "b": 12,
+     "e": 17.5,
+     "w": 0,
+     "gone": false
+    },
+    {
+     "n": "Abhinandan Singh",
+     "b": 10,
+     "e": 9.6,
+     "w": 2,
+     "gone": false
+    }
+   ],
+   "gone_pct": 0.0
+  }
+ },
+ "balls_total": 1855,
+ "balls_gone": 0,
+ "balls_gone_pct": 0.0,
+ "vs_spin": {
+  "mi": 162.4,
+  "rank": 3,
+  "lg": 151.0
+ },
+ "vs_pace": {
+  "mi": 168.1,
+  "rank": 3,
+  "lg": 158.7
+ },
+ "death_bat_2026": [
+  {
+   "n": "Tim David",
+   "b": 78,
+   "sr": 214.1,
+   "gone": false
+  },
+  {
+   "n": "Rajat Patidar",
+   "b": 57,
+   "sr": 249.1,
+   "gone": false
+  },
+  {
+   "n": "Krunal Pandya",
+   "b": 56,
+   "sr": 167.9,
+   "gone": false
+  },
+  {
+   "n": "Venkatesh Iyer",
+   "b": 45,
+   "sr": 162.2,
+   "gone": false
+  },
+  {
+   "n": "Jitesh Sharma",
+   "b": 42,
+   "sr": 131.0,
+   "gone": false
+  },
+  {
+   "n": "Romario Shepherd",
+   "b": 33,
+   "sr": 103.0,
+   "gone": false
+  }
+ ],
+ "bat_who": {
+  "powerplay": {
+   "balls": 576,
+   "gone_pct": 10.6,
+   "rows": [
+    {
+     "n": "Virat Kohli",
+     "b": 206,
+     "e": 174.8,
+     "gone": false
+    },
+    {
+     "n": "Devdutt Padikkal",
+     "b": 139,
+     "e": 176.3,
+     "gone": false
+    },
+    {
+     "n": "Philip Salt",
+     "b": 75,
+     "e": 157.3,
+     "gone": false
+    },
+    {
+     "n": "Jacob Bethell",
+     "b": 61,
+     "e": 136.1,
+     "gone": true
+    },
+    {
+     "n": "Rajat Patidar",
+     "b": 43,
+     "e": 86.0,
+     "gone": false
+    },
+    {
+     "n": "Venkatesh Iyer",
+     "b": 42,
+     "e": 226.2,
+     "gone": false
+    },
+    {
+     "n": "Krunal Pandya",
+     "b": 10,
+     "e": 90.0,
+     "gone": false
+    }
+   ]
+  },
+  "middle": {
+   "balls": 818,
+   "gone_pct": 2.0,
+   "rows": [
+    {
+     "n": "Virat Kohli",
+     "b": 174,
+     "e": 143.1,
+     "gone": false
+    },
+    {
+     "n": "Rajat Patidar",
+     "b": 160,
+     "e": 201.3,
+     "gone": false
+    },
+    {
+     "n": "Devdutt Padikkal",
+     "b": 136,
+     "e": 161.0,
+     "gone": false
+    },
+    {
+     "n": "Krunal Pandya",
+     "b": 89,
+     "e": 138.2,
+     "gone": false
+    },
+    {
+     "n": "Tim David",
+     "b": 84,
+     "e": 164.3,
+     "gone": false
+    },
+    {
+     "n": "Jitesh Sharma",
+     "b": 53,
+     "e": 115.1,
+     "gone": false
+    },
+    {
+     "n": "Philip Salt",
+     "b": 45,
+     "e": 186.7,
+     "gone": false
+    },
+    {
+     "n": "Romario Shepherd",
+     "b": 33,
+     "e": 148.5,
+     "gone": false
+    }
+   ]
+  },
+  "death": {
+   "balls": 364,
+   "gone_pct": 0.0,
+   "rows": [
+    {
+     "n": "Tim David",
+     "b": 78,
+     "e": 214.1,
+     "gone": false
+    },
+    {
+     "n": "Rajat Patidar",
+     "b": 57,
+     "e": 249.1,
+     "gone": false
+    },
+    {
+     "n": "Krunal Pandya",
+     "b": 56,
+     "e": 167.9,
+     "gone": false
+    },
+    {
+     "n": "Venkatesh Iyer",
+     "b": 45,
+     "e": 162.2,
+     "gone": false
+    },
+    {
+     "n": "Jitesh Sharma",
+     "b": 42,
+     "e": 131.0,
+     "gone": false
+    },
+    {
+     "n": "Romario Shepherd",
+     "b": 33,
+     "e": 103.0,
+     "gone": false
+    },
+    {
+     "n": "Virat Kohli",
+     "b": 27,
+     "e": 244.4,
+     "gone": false
+    },
+    {
+     "n": "Bhuvneshwar Kumar",
+     "b": 23,
+     "e": 130.4,
+     "gone": false
+    }
+   ]
+  }
+ },
+ "league_econ_2024_26": {
+  "powerplay": 9.7,
+  "middle": 9.03,
+  "death": 10.92
+ },
+ "league_sr_2024_26": {
+  "powerplay": 153.3,
+  "middle": 144.4,
+  "death": 171.8
+ },
+ "players": {
+  "Deepak Chahar": {
+   "powerplay": [
+    423,
+    8.74,
+    19
+   ],
+   "middle": [
+    66,
+    10.73,
+    1
+   ],
+   "death": [
+    53,
+    13.02,
+    5
+   ]
+  },
+  "Umesh Yadav": {
+   "powerplay": [
+    102,
+    8.82,
+    6
+   ],
+   "middle": [
+    12,
+    15.0,
+    1
+   ],
+   "death": [
+    12,
+    15.5,
+    2
+   ]
+  },
+  "Tushar Deshpande": {
+   "powerplay": [
+    264,
+    9.5,
+    9
+   ],
+   "middle": [
+    157,
+    10.39,
+    4
+   ],
+   "death": [
+    199,
+    11.13,
+    19
+   ]
+  },
+  "Avesh Khan": {
+   "powerplay": [
+    185,
+    12.0,
+    6
+   ],
+   "middle": [
+    295,
+    9.27,
+    13
+   ],
+   "death": [
+    282,
+    10.04,
+    21
+   ]
+  },
+  "Matheesha Pathirana": {
+   "powerplay": [
+    8,
+    6.75,
+    0
+   ],
+   "middle": [
+    175,
+    8.4,
+    11
+   ],
+   "death": [
+    209,
+    10.33,
+    17
+   ]
+  },
+  "Maheesh Theekshana": {
+   "powerplay": [
+    140,
+    8.83,
+    1
+   ],
+   "middle": [
+    180,
+    7.9,
+    8
+   ],
+   "death": [
+    54,
+    12.78,
+    4
+   ]
+  },
+  "Jaydev Unadkat": {
+   "powerplay": [
+    114,
+    10.84,
+    5
+   ],
+   "middle": [
+    180,
+    9.03,
+    8
+   ],
+   "death": [
+    89,
+    10.31,
+    11
+   ]
+  },
+  "Trent Boult": {
+   "powerplay": [
+    456,
+    8.41,
+    22
+   ],
+   "middle": [
+    132,
+    10.73,
+    2
+   ],
+   "death": [
+    175,
+    9.63,
+    17
+   ]
+  },
+  "Wanindu Hasaranga": {
+   "powerplay": [
+    0,
+    null,
+    0
+   ],
+   "middle": [
+    216,
+    9.0,
+    8
+   ],
+   "death": [
+    30,
+    10.4,
+    3
+   ]
+  },
+  "Mohammed Shami": {
+   "powerplay": [
+    313,
+    9.11,
+    14
+   ],
+   "middle": [
+    108,
+    10.06,
+    2
+   ],
+   "death": [
+    66,
+    14.55,
+    2
+   ]
+  },
+  "Harshal Patel": {
+   "powerplay": [
+    104,
+    10.73,
+    3
+   ],
+   "middle": [
+    295,
+    9.38,
+    12
+   ],
+   "death": [
+    222,
+    10.46,
+    31
+   ]
+  }
+ },
+ "players_bat": {
+  "Pathum Nissanka": {
+   "powerplay": [
+    139,
+    169.1
+   ],
+   "middle": [
+    36,
+    119.4
+   ],
+   "death": [
+    0,
+    null
+   ]
+  },
+  "Jake Fraser-McGurk": {
+   "powerplay": [
+    144,
+    206.9
+   ],
+   "middle": [
+    49,
+    177.6
+   ],
+   "death": [
+    0,
+    null
+   ]
+  },
+  "Karun Nair": {
+   "powerplay": [
+    72,
+    159.7
+   ],
+   "middle": [
+    60,
+    168.3
+   ],
+   "death": [
+    0,
+    null
+   ]
+  },
+  "Shimron Hetmyer": {
+   "powerplay": [
+    11,
+    72.7
+   ],
+   "middle": [
+    122,
+    132.0
+   ],
+   "death": [
+    169,
+    154.4
+   ]
+  },
+  "Nitish Rana": {
+   "powerplay": [
+    129,
+    130.2
+   ],
+   "middle": [
+    172,
+    160.5
+   ],
+   "death": [
+    16,
+    250.0
+   ]
+  },
+  "Shahrukh Khan": {
+   "powerplay": [
+    9,
+    88.9
+   ],
+   "middle": [
+    131,
+    169.5
+   ],
+   "death": [
+    66,
+    175.8
+   ]
+  },
+  "Mahipal Lomror": {
+   "powerplay": [
+    0,
+    null
+   ],
+   "middle": [
+    25,
+    156.0
+   ],
+   "death": [
+    43,
+    200.0
+   ]
+  },
+  "Himmat Singh": {
+   "powerplay": [
+    0,
+    null
+   ],
+   "middle": [
+    30,
+    90.0
+   ],
+   "death": [
+    39,
+    166.7
+   ]
+  }
+ }
+}

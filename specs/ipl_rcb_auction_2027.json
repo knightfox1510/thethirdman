@@ -1,0 +1,883 @@
+{
+ "slug": "ipl_rcb_auction_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "RCB AUCTION PREVIEW",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep33_Royal_Challengers_Bengaluru_Auction_Preview_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHAT IS RCB"
+   },
+   {
+    "t": "MISSING?",
+    "c": "gold"
+   }
+  ],
+  "hero": "14.15",
+  "herosize": 400
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHAT IS RCB"
+   },
+   {
+    "t": "MISSING?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "14.15"
+ },
+ "sources": [
+  "Retentions and purse (Rs 14.15 crore) and 5 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.",
+  "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+  "Bengaluru's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples apply.",
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Gujarat: BusinessToday and Sunday Guardian."
+ ],
+ "short": [
+  {
+   "vo": "बेंगलुरु have fourteen point one five crore, five places to fill, and just one overseas spot. They were top four in all six phases, batting and bowling. So what is missing?",
+   "scene": {
+    "type": "ap_purse",
+    "backdrop": "dusk",
+    "kicker": "THE PURSE",
+    "from": 0,
+    "to": 14.15,
+    "sub": "ONE OVERSEAS SPOT",
+    "chips": [
+     [
+      "5",
+      "PLACES TO FILL"
+     ],
+     [
+      "1",
+      "OVERSEAS SPOT"
+     ]
+    ],
+    "lines": [
+     {
+      "t": "WHAT IS RCB"
+     },
+     {
+      "t": "MISSING?",
+      "c": "gold"
+     }
+    ],
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "vo": "Twenty players are kept. Only five places are open, and just one can go to an overseas player.",
+   "scene": {
+    "type": "ap_slots",
+    "retained": [
+     {
+      "n": "ABHINANDAN",
+      "i": "AS",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/abhinandan_singh_ipl.png"
+     },
+     {
+      "n": "KANISHK",
+      "i": "KC",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/kanishk_chouhan_ipl.png"
+     },
+     {
+      "n": "SUYASH",
+      "i": "SS",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/suyash_sharma_ipl.png"
+     },
+     {
+      "n": "BHUVNESHWAR",
+      "i": "BK",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/bhuvneshwar_kumar_ipl.png"
+     },
+     {
+      "n": "KRUNAL",
+      "i": "KP",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/krunal_pandya_ipl.png"
+     },
+     {
+      "n": "DAVID",
+      "i": "TD",
+      "r": "BATTER",
+      "o": 1,
+      "img": "data/licensed/cut/tim_david_ipl.png"
+     },
+     {
+      "n": "PADIKKAL",
+      "i": "DP",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/devdutt_padikkal_ipl.png"
+     },
+     {
+      "n": "THUSHARA",
+      "i": "NT",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/nuwan_thushara_ipl.png"
+     },
+     {
+      "n": "VENKATESH",
+      "i": "VI",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/venkatesh_iyer_ipl.png"
+     },
+     {
+      "n": "DUFFY",
+      "i": "JD",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/jacob_duffy_ipl.png"
+     },
+     {
+      "n": "SALT",
+      "i": "PS",
+      "r": "KEEPER",
+      "o": 1,
+      "img": "data/licensed/cut/phil_salt_ipl.png"
+     },
+     {
+      "n": "OSTWAL",
+      "i": "VO",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/vicky_ostwal_ipl.png"
+     },
+     {
+      "n": "JITESH",
+      "i": "JS",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/jitesh_sharma_ipl.png"
+     },
+     {
+      "n": "PATIDAR",
+      "i": "RP",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/rajat_patidar_ipl.png"
+     },
+     {
+      "n": "KOHLI",
+      "i": "VK",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/virat_kohli_ipl.png"
+     },
+     {
+      "n": "COX",
+      "i": "JC",
+      "r": "KEEPER",
+      "o": 1,
+      "img": "data/licensed/cut/jordan_cox_ipl.png"
+     },
+     {
+      "n": "RASIKH",
+      "i": "RD",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/rasikh_dar_ipl.png"
+     },
+     {
+      "n": "DAYAL",
+      "i": "YD",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/yash_dayal_ipl.png"
+     },
+     {
+      "n": "HAZLEWOOD",
+      "i": "JH",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/josh_hazlewood_ipl.png"
+     },
+     {
+      "n": "SHEPHERD",
+      "i": "RS",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/romario_shepherd_ipl.png"
+     }
+    ],
+    "open": 5,
+    "overseas_open": 1,
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Here is the split. With the ball, second in the powerplay, fourth in the middle overs, fourth at the death. With the bat, fourth in the powerplay, second in the middle, second at the death.",
+   "scene": {
+    "type": "ap_phase",
+    "lines": [
+     {
+      "t": "TOP FOUR"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "gold"
+     }
+    ],
+    "ov": [
+     "1-6",
+     "7-15",
+     "16-20"
+    ],
+    "bowl": {
+     "powerplay": {
+      "mi": 9.3,
+      "rank": 2,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.28,
+      "rank": 4,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 10.18,
+      "rank": 4,
+      "lg": 10.72
+     }
+    },
+    "bat": {
+     "powerplay": {
+      "mi": 10.42,
+      "rank": 4,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 9.98,
+      "rank": 2,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 11.47,
+      "rank": 2,
+      "lg": 10.72
+     }
+    },
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Only one batter left. Bethell faced eleven percent of बेंगलुरु's powerplay balls, at one thirty-six. कोहली and पडिक्कल, both above one seventy, are still there.",
+   "scene": {
+    "type": "ap_who",
+    "lines": [
+     {
+      "t": "ONLY ONE"
+     },
+     {
+      "t": "BATTER LEFT",
+      "c": "gold"
+     }
+    ],
+    "pct": 10.6,
+    "word": "BALLS FACED",
+    "unit": "STRIKE RATE UNDER EACH NAME",
+    "of_line": "OF RCB'S POWERPLAY BALLS",
+    "by_line": "WERE FACED BY A MAN",
+    "bars": [
+     {
+      "label": "POWERPLAY · IPL 2026",
+      "balls": 576,
+      "rows": [
+       {
+        "s": "KOHLI",
+        "b": 206,
+        "e": 174.8,
+        "gone": false
+       },
+       {
+        "s": "PADIKKAL",
+        "b": 139,
+        "e": 176.3,
+        "gone": false
+       },
+       {
+        "s": "SALT",
+        "b": 75,
+        "e": 157.3,
+        "gone": false
+       },
+       {
+        "s": "BETHELL",
+        "b": 61,
+        "e": 136.1,
+        "gone": true
+       },
+       {
+        "s": "PATIDAR",
+        "b": 43,
+        "e": 86.0,
+        "gone": false
+       },
+       {
+        "s": "IYER",
+        "b": 42,
+        "e": 226.2,
+        "gone": false
+       }
+      ]
+     },
+     {
+      "label": "MIDDLE OVERS · IPL 2026",
+      "balls": 818,
+      "rows": [
+       {
+        "s": "KOHLI",
+        "b": 174,
+        "e": 143.1,
+        "gone": false
+       },
+       {
+        "s": "PATIDAR",
+        "b": 160,
+        "e": 201.3,
+        "gone": false
+       },
+       {
+        "s": "PADIKKAL",
+        "b": 136,
+        "e": 161.0,
+        "gone": false
+       },
+       {
+        "s": "PANDYA",
+        "b": 89,
+        "e": 138.2,
+        "gone": false
+       },
+       {
+        "s": "DAVID",
+        "b": 84,
+        "e": 164.3,
+        "gone": false
+       },
+       {
+        "s": "SHARMA",
+        "b": 53,
+        "e": 115.1,
+        "gone": false
+       }
+      ]
+     }
+    ],
+    "gone_names": "BETHELL",
+    "arsh": "POWERPLAY RUN RATE 10.42 · 4TH OF 10",
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "vo": "Two myths. They need a big bat? No. Second in the middle overs, second at the death. And the middle-overs bowling is elite? Only average. Economy nine point two eight, the league average is nine point two eight.",
+   "scene": {
+    "type": "ap_myth",
+    "lines": [
+     {
+      "t": "TWO MYTHS"
+     },
+     {
+      "t": "TESTED",
+      "c": "gold"
+     }
+    ],
+    "myths": [
+     {
+      "kind": "bars",
+      "claim": "THEY NEED A BIG BAT",
+      "stamp": "BUSTED",
+      "rows": [
+       {
+        "n": "DEATH",
+        "v": 11.47,
+        "lg": 10.72
+       },
+       {
+        "n": "MIDDLE",
+        "v": 9.98,
+        "lg": 9.28
+       }
+      ],
+      "foot": "RUNS PER OVER · IPL 2026 · TICK = LEAGUE (10.72 DEATH, 9.28 MIDDLE)"
+     },
+     {
+      "kind": "bars",
+      "claim": "THE MIDDLE-OVERS BOWLING IS ELITE",
+      "stamp": "JUST AVERAGE",
+      "scol": "amber",
+      "rows": [
+       {
+        "n": "MIDDLE",
+        "v": 9.28,
+        "lg": 9.28
+       },
+       {
+        "n": "PP",
+        "v": 9.3,
+        "lg": 10.09
+       }
+      ],
+      "foot": "ECONOMY · IPL 2026 · TICK = LEAGUE · MIDDLE 4TH OF 10"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    },
+    {
+     "kind": "stamp",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "vo": "So, the shopping list. One overseas spin spot: Theekshana, seven point nine in the middle overs. Or पथिराना, eight point four. And a cheap Indian option: जयदेव उनादकट, nine point zero three.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "SHOPPING LIST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/theekshana_sl.png",
+      "sc": 1.0,
+      "name": "THEEKSHANA",
+      "tag": "SRI LANKA · SPIN · SET 5",
+      "v": 7.9,
+      "vl": "IPL MIDDLE-OVERS ECONOMY 2024-26 · LEAGUE 9.03",
+      "price": "BASE ₹1 CR",
+      "note": "180 BALLS · 8 WICKETS"
+     },
+     {
+      "img": "data/licensed/cut/pathirana_sl.png",
+      "name": "PATHIRANA",
+      "tag": "SRI LANKA · PACE · SET 4",
+      "v": 8.4,
+      "vl": "IPL MIDDLE-OVERS ECONOMY 2024-26 · LEAGUE 9.03",
+      "price": "BASE ₹2 CR",
+      "note": "175 BALLS · 11 WICKETS",
+      "sc": 1.0
+     },
+     {
+      "img": "data/licensed/cut/jaydev_unadkat_lsg.png",
+      "sc": 1.0,
+      "name": "JAYDEV UNADKAT",
+      "tag": "INDIA · LEFT-ARM PACE · SET 4",
+      "v": 9.03,
+      "vl": "IPL MIDDLE-OVERS ECONOMY 2024-26 · LEAGUE 9.03",
+      "price": "BASE ₹1 CR",
+      "note": "8 WICKETS · 180 BALLS"
+     }
+    ],
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Money is tight, and so is the squad. Fourteen crore for five places, and only one overseas spot. The spin spot leaves more than eight crore. The pace spot leaves about six. The all-Indian route leaves more than eleven.",
+   "scene": {
+    "type": "ap_split",
+    "lines": [
+     {
+      "t": "ONE PURSE,"
+     },
+     {
+      "t": "THREE PLANS",
+      "c": "gold"
+     }
+    ],
+    "purse": 14.15,
+    "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · ONE OVERSEAS PLACE",
+    "scenarios": [
+     {
+      "name": "THE SPIN SPOT",
+      "sub": "THEEKSHANA + UNADKAT",
+      "seg": [
+       {
+        "l": "THEEKSHANA",
+        "cr": 4.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "UNADKAT",
+        "cr": 1.5,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 3,
+      "flag": "NO OVERSEAS LEFT"
+     },
+     {
+      "name": "THE PACE SPOT",
+      "sub": "PATHIRANA",
+      "seg": [
+       {
+        "l": "PATHIRANA",
+        "cr": 8.0
+       }
+      ],
+      "slots": 4,
+      "flag": "NO OVERSEAS LEFT"
+     },
+     {
+      "name": "THE ALL-INDIAN ROUTE",
+      "sub": "UMESH + UNADKAT",
+      "seg": [
+       {
+        "l": "UMESH",
+        "cr": 1.5,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "UNADKAT",
+        "cr": 1.5
+       }
+      ],
+      "slots": 3
+     }
+    ],
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "One cheap bet beyond that. उमेश यादव, eight point eight two in the powerplay, base one crore. बेंगलुरु's powerplay bowling was already second, so he would be depth.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE CHEAP"
+     },
+     {
+      "t": "BET",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/umesh_yadav_gt.png",
+      "sc": 1.0,
+      "name": "UMESH YADAV",
+      "tag": "INDIA · NEW BALL · SET 19",
+      "v": 8.82,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
+      "price": "BASE ₹1 CR",
+      "note": "102 BALLS · 6 WICKETS"
+     }
+    ],
+    "foot": "SMALL SAMPLE",
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Order matters. हसरंगा is set two. The pace bowlers all come in set four. Theekshana is set five. उमेश, set nineteen.",
+   "scene": {
+    "type": "ap_sets",
+    "lines": [
+     {
+      "t": "WHEN THEY"
+     },
+     {
+      "t": "COME UP",
+      "c": "gold"
+     }
+    ],
+    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
+    "sets": [
+     {
+      "n": 2,
+      "label": "ALL-ROUNDERS",
+      "who": "HASARANGA"
+     },
+     {
+      "n": 4,
+      "label": "CAPPED PACE",
+      "who": "PATHIRANA · UNADKAT"
+     },
+     {
+      "n": 5,
+      "label": "CAPPED SPIN",
+      "who": "THEEKSHANA"
+     },
+     {
+      "n": 19,
+      "label": "CAPPED PACE",
+      "who": "UMESH"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The wild card is हसरंगा, an old बेंगलुरु man. Two crore base, set two, and not one IPL match last season. nine in the middle overs, the league average. With one overseas spot, is he the answer?",
+   "scene": {
+    "type": "ap_wild",
+    "img": "data/licensed/cut/hasaranga_rr.png",
+    "name": "HASARANGA",
+    "sc": 1.0,
+    "chips": [
+     "BASE ₹2 CR",
+     "SET 2",
+     "0 IPL MATCHES IN 2026"
+    ],
+    "foot": "RCB: 7 OVERSEAS KEPT · 1 PLACE LEFT",
+    "purses": [
+     {
+      "t": "LSG",
+      "cr": 47.45
+     },
+     {
+      "t": "KKR",
+      "cr": 41.65
+     },
+     {
+      "t": "RCB",
+      "cr": 14.15,
+      "me": true
+     },
+     {
+      "t": "GT",
+      "cr": 8.75
+     }
+    ],
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "So बेंगलुरु's list, in order. A spin spot. A cheap Indian option. And one overseas choice. Do you agree? Tell us in the comments.",
+   "scene": {
+    "type": "ap_verdict",
+    "lines": [
+     {
+      "t": "RCB'S AUCTION"
+     },
+     {
+      "t": "IN ONE LIST",
+      "c": "gold"
+     }
+    ],
+    "items": [
+     {
+      "t": "A SPIN SPOT",
+      "s": "THEEKSHANA · HASARANGA"
+     },
+     {
+      "t": "A CHEAP INDIAN OPTION",
+      "s": "UNADKAT · UMESH"
+     },
+     {
+      "t": "ONE OVERSEAS CHOICE",
+      "s": "SPIN OR PACE, NOT BOTH"
+     }
+    ],
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "backdrop": "night",
+    "pill": "RCB AUCTION PREVIEW",
+    "team": "RCB"
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Royal Challengers Bengaluru: What Is Missing at the IPL 2027 Auction? | Data Story Ep 33 #Shorts",
+   "description": "Royal Challengers Bengaluru IPL 2027 auction preview: Rs 14.15 crore, five places, one overseas spot. Top four in all six phases, so what is missing? The shopping list: Theekshana, Pathirana and Jaydev Unadkat, with Umesh Yadav as a cheap bet and Hasaranga as the wild card.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions and purse (Rs 14.15 crore) and 5 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Bengaluru's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples apply.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Gujarat: BusinessToday and Sunday Guardian.\n\n#RCB #IPL2027 #IPLAuction #RCBvsAll #Cricket",
+   "tags": [
+    "Royal Challengers Bengaluru",
+    "RCB",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "RCB auction",
+    "RCB auction preview",
+    "Maheesh Theekshana",
+    "Matheesha Pathirana",
+    "Jaydev Unadkat",
+    "Wanindu Hasaranga",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}

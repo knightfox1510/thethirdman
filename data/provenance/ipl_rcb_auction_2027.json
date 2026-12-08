@@ -1,0 +1,383 @@
+{
+ "slug": "ipl_rcb_auction_2027",
+ "claims": [
+  {
+   "claim": "RCB purse (cr)",
+   "value": 14.15,
+   "sources": {
+    "businesstoday": 14.15,
+    "sundayguardian": 14.15
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB open places",
+   "value": 5,
+   "sources": {
+    "businesstoday": 5,
+    "arith": 5
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB open overseas places",
+   "value": 1,
+   "sources": {
+    "squad_list": 1,
+    "arith": 1
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB retained",
+   "value": 20,
+   "sources": {
+    "squad_list": 20,
+    "arith": 20
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB bowling rank powerplay IPL 2026",
+   "value": 2,
+   "sources": {
+    "sportmonks": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB batting rank powerplay",
+   "value": 4,
+   "sources": {
+    "sportmonks": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB bowling rank middle IPL 2026",
+   "value": 4,
+   "sources": {
+    "sportmonks": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB batting rank middle",
+   "value": 2,
+   "sources": {
+    "sportmonks": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB bowling rank death IPL 2026",
+   "value": 4,
+   "sources": {
+    "sportmonks": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB batting rank death",
+   "value": 2,
+   "sources": {
+    "sportmonks": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB middle-overs economy 2026",
+   "value": 9.28,
+   "sources": {
+    "sportmonks": 9.28
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league middle-overs economy 2026",
+   "value": 9.28,
+   "sources": {
+    "sportmonks": 9.28
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB death run rate 2026",
+   "value": 11.47,
+   "sources": {
+    "sportmonks": 11.47
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "share of RCB powerplay balls faced by departed batters (%)",
+   "value": 10.6,
+   "sources": {
+    "sportmonks": 10.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB vs spin strike rate",
+   "value": 162.4,
+   "sources": {
+    "sportmonks": 162.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB vs spin rank",
+   "value": 3,
+   "sources": {
+    "sportmonks": 3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "RCB vs pace strike rate",
+   "value": 168.1,
+   "sources": {
+    "sportmonks": 168.1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana IPL middle economy 2024-26",
+   "value": 7.9,
+   "sources": {
+    "sportmonks": 7.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana IPL middle economy 2024-26",
+   "value": 8.4,
+   "sources": {
+    "sportmonks": 8.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga IPL middle economy 2024-26",
+   "value": 9.0,
+   "sources": {
+    "sportmonks": 9.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jaydev Unadkat IPL middle economy 2024-26",
+   "value": 9.03,
+   "sources": {
+    "sportmonks": 9.03
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav IPL powerplay economy 2024-26",
+   "value": 8.82,
+   "sources": {
+    "sportmonks": 8.82
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Avesh Khan IPL middle economy 2024-26",
+   "value": 9.27,
+   "sources": {
+    "sportmonks": 9.27
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league middle economy 2024-26",
+   "value": 9.03,
+   "sources": {
+    "sportmonks": 9.03
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Maheesh Theekshana auction set",
+   "value": 5,
+   "sources": {
+    "iplt20_list": 5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Matheesha Pathirana auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Wanindu Hasaranga auction set",
+   "value": 2,
+   "sources": {
+    "iplt20_list": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jaydev Unadkat base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jaydev Unadkat auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav auction set",
+   "value": 19,
+   "sources": {
+    "iplt20_list": 19
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Avesh Khan base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Avesh Khan auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hasaranga IPL matches in 2026",
+   "value": 0,
+   "sources": {
+    "iplt20_list": 0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 4,
+  "LABELLED": 33
+ }
+}

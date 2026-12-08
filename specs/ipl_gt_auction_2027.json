@@ -428,8 +428,8 @@
       "note": "LEAGUE 172"
      },
      {
-      "ini": "ML",
-      "full": true,
+      "img": "data/licensed/cut/mahipal_lomror_gt.png",
+      "sc": 1.0,
       "name": "MAHIPAL LOMROR",
       "tag": "INDIA · FINISHER · SET 6",
       "v": 200.0,
@@ -616,8 +616,8 @@
     ],
     "cards": [
      {
-      "ini": "JU",
-      "full": true,
+      "img": "data/licensed/cut/jaydev_unadkat_lsg.png",
+      "sc": 1.0,
       "name": "JAYDEV UNADKAT",
       "tag": "INDIA · LEFT-ARM PACE · SET 4",
       "v": 10.31,
