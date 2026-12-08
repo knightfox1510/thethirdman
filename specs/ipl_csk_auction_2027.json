@@ -1,0 +1,897 @@
+{
+ "slug": "ipl_csk_auction_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORY",
+ "tagsub": "CSK AUCTION PREVIEW",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep30_Chennai_Super_Kings_Auction_Preview_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "WHO SCORES"
+   },
+   {
+    "t": "IN THE MIDDLE?",
+    "c": "gold"
+   }
+  ],
+  "hero": "28.05",
+  "herosize": 400
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "WHO SCORES"
+   },
+   {
+    "t": "IN THE MIDDLE?",
+    "c": "gold"
+   }
+  ],
+  "sub": "IPL 2027 AUCTION",
+  "hero": "28.05"
+ },
+ "sources": [
+  "Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.",
+  "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+  "Chennai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 49 middle-overs balls, Karun Nair 60.",
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian."
+ ],
+ "short": [
+  {
+   "vo": "चेन्नई have twenty-eight point zero five crore, six places to fill, and two overseas spots. Their bowling is among the best in the league. But their batting in the middle overs was ninth of ten.",
+   "scene": {
+    "type": "ap_purse",
+    "backdrop": "dusk",
+    "kicker": "THE PURSE",
+    "from": 0,
+    "to": 28.05,
+    "sub": "SECOND-BEST MIDDLE-OVERS BOWLING",
+    "chips": [
+     [
+      "6",
+      "PLACES TO FILL"
+     ],
+     [
+      "2",
+      "OVERSEAS SPOTS"
+     ]
+    ],
+    "lines": [
+     {
+      "t": "WHO SCORES"
+     },
+     {
+      "t": "IN THE MIDDLE?",
+      "c": "gold"
+     }
+    ],
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "vo": "Nineteen players are kept. Six places are open, and two can go to overseas players.",
+   "scene": {
+    "type": "ap_slots",
+    "retained": [
+     {
+      "n": "RUTURAJ",
+      "i": "RG",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/ruturaj_gaikwad_ipl.png"
+     },
+     {
+      "n": "SAMSON",
+      "i": "SS",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/sanju_samson_ipl.png"
+     },
+     {
+      "n": "KARTIK",
+      "i": "KS",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/kartik_sharma_ipl.png"
+     },
+     {
+      "n": "URVIL",
+      "i": "UP",
+      "r": "KEEPER",
+      "o": 0,
+      "img": "data/licensed/cut/urvil_patel_ipl.png"
+     },
+     {
+      "n": "SARFARAZ",
+      "i": "SK",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/sarfaraz_khan_ipl.png"
+     },
+     {
+      "n": "MHATRE",
+      "i": "AM",
+      "r": "BATTER",
+      "o": 0,
+      "img": "data/licensed/cut/ayush_mhatre_ipl.png"
+     },
+     {
+      "n": "BREVIS",
+      "i": "DB",
+      "r": "BATTER",
+      "o": 1,
+      "img": "data/licensed/cut/dewald_brevis_ipl.png"
+     },
+     {
+      "n": "NOOR",
+      "i": "NA",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/noor_ahmad_ipl.png"
+     },
+     {
+      "n": "HOSEIN",
+      "i": "AH",
+      "r": "BOWLER",
+      "o": 1,
+      "img": "data/licensed/cut/akeal_hosein_ipl.png"
+     },
+     {
+      "n": "MUKESH",
+      "i": "MC",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/mukesh_choudhary_ipl.png"
+     },
+     {
+      "n": "OVERTON",
+      "i": "JO",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/jamie_overton_ipl.png"
+     },
+     {
+      "n": "DUBE",
+      "i": "SD",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/shivam_dube_ipl.png"
+     },
+     {
+      "n": "RAMAKRISHNA",
+      "i": "RG",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/ramakrishna_ghosh_ipl.png"
+     },
+     {
+      "n": "GURJAPNEET",
+      "i": "GS",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/gurjapneet_singh_ipl.png"
+     },
+     {
+      "n": "KAMBOJ",
+      "i": "AK",
+      "r": "ALL-ROUND",
+      "o": 0,
+      "img": "data/licensed/cut/anshul_kamboj_ipl.png"
+     },
+     {
+      "n": "GOPAL",
+      "i": "SG",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/shreyas_gopal_ipl.png"
+     },
+     {
+      "n": "CHAHAR",
+      "i": "RC",
+      "r": "BOWLER",
+      "o": 0,
+      "img": "data/licensed/cut/rahul_chahar_ipl.png"
+     },
+     {
+      "n": "LIVINGSTONE",
+      "i": "LL",
+      "r": "ALL-ROUND",
+      "o": 1,
+      "img": "data/licensed/cut/liam_livingstone_ipl.png"
+     },
+     {
+      "n": "EDWARDS",
+      "i": "JE",
+      "r": "ALL-ROUND",
+      "o": 1
+     }
+    ],
+    "open": 6,
+    "overseas_open": 2,
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Here is the split. With the bat, sixth in the powerplay, ninth in the middle overs, sixth at the death. With the ball, fourth in the powerplay, second in the middle, sixth at the death.",
+   "scene": {
+    "type": "ap_phase",
+    "lines": [
+     {
+      "t": "THE MIDDLE OVERS"
+     },
+     {
+      "t": "STALL",
+      "c": "gold"
+     }
+    ],
+    "ov": [
+     "1-6",
+     "7-15",
+     "16-20"
+    ],
+    "bowl": {
+     "powerplay": {
+      "mi": 9.85,
+      "rank": 4,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 8.76,
+      "rank": 2,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 10.76,
+      "rank": 6,
+      "lg": 10.72
+     }
+    },
+    "bat": {
+     "powerplay": {
+      "mi": 9.92,
+      "rank": 6,
+      "lg": 10.09
+     },
+     "middle": {
+      "mi": 8.56,
+      "rank": 9,
+      "lg": 9.28
+     },
+     "death": {
+      "mi": 10.33,
+      "rank": 6,
+      "lg": 10.72
+     }
+    },
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "And the powerplay attack is thinner. Four bowlers who delivered thirty-six percent of चेन्नई's powerplay balls have left. ख़लील, Johnson, Henry and Short.",
+   "scene": {
+    "type": "ap_who",
+    "lines": [
+     {
+      "t": "THE NEW BALL"
+     },
+     {
+      "t": "IS THINNER",
+      "c": "gold"
+     }
+    ],
+    "pct": 35.5,
+    "word": "BALLS BOWLED",
+    "unit": "ECONOMY UNDER EACH NAME",
+    "of_line": "OF CSK'S POWERPLAY BALLS",
+    "by_line": "WERE BOWLED BY MEN",
+    "bars": [
+     {
+      "label": "POWERPLAY · IPL 2026",
+      "balls": 507,
+      "rows": [
+       {
+        "s": "KAMBOJ",
+        "b": 127,
+        "e": 10.35,
+        "gone": false
+       },
+       {
+        "s": "CHOUDHARY",
+        "b": 108,
+        "e": 8.61,
+        "gone": false
+       },
+       {
+        "s": "AHMED",
+        "b": 78,
+        "e": 7.85,
+        "gone": true
+       },
+       {
+        "s": "HOSEIN",
+        "b": 68,
+        "e": 8.21,
+        "gone": false
+       },
+       {
+        "s": "JOHNSON",
+        "b": 42,
+        "e": 11.29,
+        "gone": true
+       },
+       {
+        "s": "HENRY",
+        "b": 36,
+        "e": 13.0,
+        "gone": true
+       }
+      ]
+     },
+     {
+      "label": "DEATH OVERS · IPL 2026",
+      "balls": 334,
+      "rows": [
+       {
+        "s": "KAMBOJ",
+        "b": 131,
+        "e": 10.95,
+        "gone": false
+       },
+       {
+        "s": "OVERTON",
+        "b": 66,
+        "e": 10.18,
+        "gone": false
+       },
+       {
+        "s": "SINGH",
+        "b": 43,
+        "e": 10.05,
+        "gone": false
+       },
+       {
+        "s": "CHOUDHARY",
+        "b": 30,
+        "e": 11.6,
+        "gone": false
+       },
+       {
+        "s": "AHMAD",
+        "b": 24,
+        "e": 9.75,
+        "gone": false
+       },
+       {
+        "s": "AHMED",
+        "b": 11,
+        "e": 14.18,
+        "gone": true
+       }
+      ]
+     }
+    ],
+    "gone_names": "KHALEEL · JOHNSON · HENRY · SHORT",
+    "arsh": "POWERPLAY ECONOMY 9.85 · 4TH OF 10",
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "vo": "Two myths. They cannot play spin? True. A strike rate of one thirty-nine, eighth of ten. League average, one fifty-one. And the bowling is the problem? No. Economy eight point seven six in the middle overs, second in the league.",
+   "scene": {
+    "type": "ap_myth",
+    "lines": [
+     {
+      "t": "TWO MYTHS"
+     },
+     {
+      "t": "TESTED",
+      "c": "gold"
+     }
+    ],
+    "myths": [
+     {
+      "kind": "bars",
+      "claim": "THEY CAN'T PLAY SPIN",
+      "stamp": "CONFIRMED",
+      "rows": [
+       {
+        "n": "VS SPIN",
+        "v": 139.3,
+        "lg": 151.0
+       },
+       {
+        "n": "VS PACE",
+        "v": 152.2,
+        "lg": 158.7
+       }
+      ],
+      "foot": "STRIKE RATE · IPL 2026 · TICK = LEAGUE (151 SPIN, 159 PACE)"
+     },
+     {
+      "kind": "bars",
+      "claim": "THE BOWLING IS THE PROBLEM",
+      "stamp": "BUSTED",
+      "rows": [
+       {
+        "n": "MIDDLE",
+        "v": 8.76,
+        "lg": 9.28
+       },
+       {
+        "n": "PP",
+        "v": 9.85,
+        "lg": 10.09
+       }
+      ],
+      "foot": "ECONOMY · IPL 2026 · TICK = LEAGUE · MIDDLE 2ND OF 10"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    },
+    {
+     "kind": "stamp",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "vo": "So, the shopping list. Middle-overs hitters. शाहरुख़ खान, one seventy in the middle overs. करुण नायर, one sixty-eight. And नितीश राणा, one sixty. The league average is one forty-four.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "SHOPPING LIST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/shahrukh_gt.png",
+      "name": "SHAHRUKH KHAN",
+      "tag": "INDIA · FINISHER · SET 6",
+      "v": 169.5,
+      "dec": 1,
+      "vl": "IPL MIDDLE-OVERS STRIKE RATE 2024-26 · 131 BALLS",
+      "price": "BASE ₹30 LAKH",
+      "note": "LEAGUE 144"
+     },
+     {
+      "img": "data/licensed/cut/karun_nair_ipl.png",
+      "name": "KARUN NAIR",
+      "tag": "INDIA · BATTER · SET 1",
+      "v": 168.3,
+      "dec": 1,
+      "vl": "IPL MIDDLE-OVERS STRIKE RATE 2024-26 · 60 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "note": "LEAGUE 144"
+     },
+     {
+      "img": "data/licensed/cut/rana_kkr.png",
+      "name": "NITISH RANA",
+      "tag": "INDIA · LEFT-HANDER · SET 6",
+      "v": 160.5,
+      "dec": 1,
+      "vl": "IPL MIDDLE-OVERS STRIKE RATE 2024-26 · 172 BALLS",
+      "price": "BASE ₹50 LAKH",
+      "note": "LEAGUE 144"
+     }
+    ],
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Money is not the problem. Twenty-eight crore for six places. Every plan here leaves more than eighteen crore.",
+   "scene": {
+    "type": "ap_split",
+    "lines": [
+     {
+      "t": "ONE PURSE,"
+     },
+     {
+      "t": "THREE PLANS",
+      "c": "gold"
+     }
+    ],
+    "purse": 28.05,
+    "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · TWO OVERSEAS PLACES",
+    "scenarios": [
+     {
+      "name": "THE MIDDLE-ORDER FIX",
+      "sub": "KARUN + RANA + SHAHRUKH",
+      "seg": [
+       {
+        "l": "KARUN",
+        "cr": 3.0,
+        "col": [
+         120,
+         220,
+         170
+        ]
+       },
+       {
+        "l": "RANA",
+        "cr": 2.5,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "SHAHRUKH",
+        "cr": 2.0
+       }
+      ],
+      "slots": 3
+     },
+     {
+      "name": "THE BIG OPENER",
+      "sub": "FRASER-McGURK + SHAHRUKH",
+      "seg": [
+       {
+        "l": "FRASER-McGURK",
+        "cr": 7.0
+       },
+       {
+        "l": "SHAHRUKH",
+        "cr": 2.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       }
+      ],
+      "slots": 4
+     },
+     {
+      "name": "THE POWERPLAY FIX",
+      "sub": "CHAHAR + UMESH",
+      "seg": [
+       {
+        "l": "CHAHAR",
+        "cr": 8.0,
+        "col": [
+         255,
+         180,
+         90
+        ]
+       },
+       {
+        "l": "UMESH",
+        "cr": 1.5
+       }
+      ],
+      "slots": 4
+     }
+    ],
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Two long shots. Fraser-McGurk, one seventy-eight in the middle overs, on forty-nine balls. And निसंका, one sixty-nine in the powerplay.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THE"
+     },
+     {
+      "t": "LONG SHOTS",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/fraser_mcgurk_dc.png",
+      "sc": 1.0,
+      "name": "FRASER-McGURK",
+      "tag": "AUSTRALIA · OPENER · SET 1",
+      "v": 177.6,
+      "dec": 1,
+      "vl": "IPL MIDDLE-OVERS STRIKE RATE 2024-26 · 49 BALLS",
+      "price": "BASE ₹2 CR",
+      "note": "SMALL SAMPLE"
+     },
+     {
+      "img": "data/licensed/cut/nissanka_sl.png",
+      "name": "NISSANKA",
+      "tag": "SRI LANKA · OPENER · SET 1",
+      "v": 169.1,
+      "dec": 1,
+      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 139 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "sc": 1.0
+     }
+    ],
+    "foot": "SMALL SAMPLES",
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Order matters. करुण, निसंका and Fraser-McGurk are all in set one. राणा and शाहरुख़ come in set six.",
+   "scene": {
+    "type": "ap_sets",
+    "lines": [
+     {
+      "t": "WHEN THEY"
+     },
+     {
+      "t": "COME UP",
+      "c": "gold"
+     }
+    ],
+    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
+    "sets": [
+     {
+      "n": 1,
+      "label": "CAPPED BATTERS",
+      "who": "KARUN · NISSANKA · FRASER-McGURK"
+     },
+     {
+      "n": 4,
+      "label": "CAPPED PACE",
+      "who": "CHAHAR"
+     },
+     {
+      "n": 6,
+      "label": "UNCAPPED BATTERS",
+      "who": "RANA · SHAHRUKH"
+     },
+     {
+      "n": 19,
+      "label": "CAPPED PACE",
+      "who": "UMESH"
+     }
+    ],
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "The trap is Hetmyer. Two crore base, set one. A great finisher, with one fifty-four at the death. But in the middle overs, only one thirty-two, below the league average. Is he the answer?",
+   "scene": {
+    "type": "ap_wild",
+    "img": "data/licensed/cut/hetmyer_wi.png",
+    "name": "HETMYER",
+    "sc": 1.0,
+    "chips": [
+     "BASE ₹2 CR",
+     "SET 1",
+     "DEATH 154 · MIDDLE 132"
+    ],
+    "foot": "CSK: 6 OVERSEAS KEPT · 2 PLACES LEFT",
+    "purses": [
+     {
+      "t": "LSG",
+      "cr": 47.45
+     },
+     {
+      "t": "KKR",
+      "cr": 41.65
+     },
+     {
+      "t": "CSK",
+      "cr": 28.05,
+      "me": true
+     },
+     {
+      "t": "PBKS",
+      "cr": 18.6
+     }
+    ],
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "So चेन्नई's list, in order. A middle-overs hitter. An opener. A powerplay bowler. Do you agree? Tell us in the comments.",
+   "scene": {
+    "type": "ap_verdict",
+    "lines": [
+     {
+      "t": "CSK'S AUCTION"
+     },
+     {
+      "t": "IN ONE LIST",
+      "c": "gold"
+     }
+    ],
+    "items": [
+     {
+      "t": "A MIDDLE-OVERS HITTER",
+      "s": "SHAHRUKH · KARUN · RANA"
+     },
+     {
+      "t": "AN OPENER",
+      "s": "NISSANKA · FRASER-McGURK"
+     },
+     {
+      "t": "A POWERPLAY BOWLER",
+      "s": "CHAHAR · UMESH"
+     }
+    ],
+    "ask": "WHO WOULD YOU BUY?",
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    },
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK"
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Chennai Super Kings: Who Scores in the Middle Overs at the IPL 2027 Auction? | Data Story Ep 30 #Shorts",
+   "description": "Chennai Super Kings IPL 2027 auction preview: Rs 28.05 crore, six places, two overseas spots. Second-best middle-overs bowling in the league, ninth-best middle-overs batting. Who scores in the middle overs, and the shopping list: Shahrukh Khan, Karun Nair and Nitish Rana, with Fraser-McGurk and Nissanka as long shots, and Hetmyer as the trap.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Chennai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 49 middle-overs balls, Karun Nair 60.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian.\n\n#CSK #IPL2027 #IPLAuction #ChennaiSuperKings #Cricket",
+   "tags": [
+    "Chennai Super Kings",
+    "CSK",
+    "IPL 2027",
+    "IPL 2027 auction",
+    "IPL auction",
+    "CSK auction",
+    "CSK auction preview",
+    "Shahrukh Khan",
+    "Karun Nair",
+    "Nitish Rana",
+    "Pathum Nissanka",
+    "Shimron Hetmyer",
+    "IPL data",
+    "cricket analysis",
+    "The Third Man"
+   ]
+  }
+ },
+ "provenance_required": true
+}

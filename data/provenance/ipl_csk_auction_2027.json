@@ -1,0 +1,483 @@
+{
+ "slug": "ipl_csk_auction_2027",
+ "claims": [
+  {
+   "claim": "CSK purse (cr)",
+   "value": 28.05,
+   "sources": {
+    "businesstoday": 28.05,
+    "sundayguardian": 28.05
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK open places",
+   "value": 6,
+   "sources": {
+    "businesstoday": 6,
+    "arith": 6
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK open overseas places",
+   "value": 2,
+   "sources": {
+    "squad_list": 2,
+    "arith": 2
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK retained",
+   "value": 19,
+   "sources": {
+    "squad_list": 19,
+    "arith": 19
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK bowling rank powerplay IPL 2026",
+   "value": 4,
+   "sources": {
+    "sportmonks": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK batting rank powerplay",
+   "value": 6,
+   "sources": {
+    "sportmonks": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK bowling rank middle IPL 2026",
+   "value": 2,
+   "sources": {
+    "sportmonks": 2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK batting rank middle",
+   "value": 9,
+   "sources": {
+    "sportmonks": 9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK bowling rank death IPL 2026",
+   "value": 6,
+   "sources": {
+    "sportmonks": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK batting rank death",
+   "value": 6,
+   "sources": {
+    "sportmonks": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "share of CSK powerplay balls bowled by departed bowlers (%)",
+   "value": 35.5,
+   "sources": {
+    "sportmonks": 35.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK middle-overs run rate 2026",
+   "value": 8.56,
+   "sources": {
+    "sportmonks": 8.56
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK middle-overs bowling economy 2026",
+   "value": 8.76,
+   "sources": {
+    "sportmonks": 8.76
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK vs spin strike rate",
+   "value": 139.3,
+   "sources": {
+    "sportmonks": 139.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK vs spin rank",
+   "value": 8,
+   "sources": {
+    "sportmonks": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair middle-overs strike rate 2024-26",
+   "value": 168.3,
+   "sources": {
+    "sportmonks": 168.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana middle-overs strike rate 2024-26",
+   "value": 160.5,
+   "sources": {
+    "sportmonks": 160.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh Khan middle-overs strike rate 2024-26",
+   "value": 169.5,
+   "sources": {
+    "sportmonks": 169.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk middle-overs strike rate 2024-26",
+   "value": 177.6,
+   "sources": {
+    "sportmonks": 177.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shimron Hetmyer middle-overs strike rate 2024-26",
+   "value": 132.0,
+   "sources": {
+    "sportmonks": 132.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nissanka powerplay strike rate 2024-26",
+   "value": 169.1,
+   "sources": {
+    "sportmonks": 169.1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hetmyer death strike rate 2024-26",
+   "value": 154.4,
+   "sources": {
+    "sportmonks": 154.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar IPL powerplay economy 2024-26",
+   "value": 8.74,
+   "sources": {
+    "sportmonks": 8.74
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav IPL powerplay economy 2024-26",
+   "value": 8.82,
+   "sources": {
+    "sportmonks": 8.82
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league powerplay economy 2024-26",
+   "value": 9.7,
+   "sources": {
+    "sportmonks": 9.7
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league powerplay strike rate 2024-26",
+   "value": 153.3,
+   "sources": {
+    "sportmonks": 153.3
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league middle economy 2024-26",
+   "value": 9.03,
+   "sources": {
+    "sportmonks": 9.03
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league middle strike rate 2024-26",
+   "value": 144.4,
+   "sources": {
+    "sportmonks": 144.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league death economy 2024-26",
+   "value": 10.92,
+   "sources": {
+    "sportmonks": 10.92
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "league death strike rate 2024-26",
+   "value": 171.8,
+   "sources": {
+    "sportmonks": 171.8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair base price (lakh)",
+   "value": 75,
+   "sources": {
+    "iplt20_list": 75
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Karun Nair auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana base price (lakh)",
+   "value": 50,
+   "sources": {
+    "iplt20_list": 50
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Nitish Rana auction set",
+   "value": 6,
+   "sources": {
+    "iplt20_list": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh Khan base price (lakh)",
+   "value": 30,
+   "sources": {
+    "iplt20_list": 30
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shahrukh Khan auction set",
+   "value": 6,
+   "sources": {
+    "iplt20_list": 6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shimron Hetmyer base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Shimron Hetmyer auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Jake Fraser-McGurk auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka base price (lakh)",
+   "value": 75,
+   "sources": {
+    "iplt20_list": 75
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Pathum Nissanka auction set",
+   "value": 1,
+   "sources": {
+    "iplt20_list": 1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar base price (lakh)",
+   "value": 200,
+   "sources": {
+    "iplt20_list": 200
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Deepak Chahar auction set",
+   "value": 4,
+   "sources": {
+    "iplt20_list": 4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav base price (lakh)",
+   "value": 100,
+   "sources": {
+    "iplt20_list": 100
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Umesh Yadav auction set",
+   "value": 19,
+   "sources": {
+    "iplt20_list": 19
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "Hetmyer IPL matches in 2026",
+   "value": 8,
+   "sources": {
+    "iplt20_list": 8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 4,
+  "LABELLED": 43
+ }
+}
