@@ -631,13 +631,32 @@
    ]
   },
   {
+   "slug": "ipl_csk_auction_2027",
+   "title": "Chennai Super Kings: Who Scores in the Middle Overs at the IPL 2027 Auction? | Data Story Ep 30",
+   "format": "datastories",
+   "series": "Data Stories",
+   "ep": "30",
+   "long": null,
+   "short": "2:22",
+   "status": "Ready",
+   "link": null,
+   "planned": "2026-12-08",
+   "recheck": null,
+   "sources": [
+    "Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.",
+    "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+    "Chennai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 49 middle-overs balls, Karun Nair 60.",
+    "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian."
+   ]
+  },
+  {
    "slug": "ipl_dc_auction_2027",
    "title": "Delhi Capitals: Who Opens at the IPL 2027 Auction? | Data Story Ep 27",
    "format": "datastories",
    "series": "Data Stories",
    "ep": "27",
    "long": null,
-   "short": "2:55",
+   "short": "3:12",
    "status": "Ready",
    "link": null,
    "planned": "2026-12-06",
@@ -647,6 +666,25 @@
     "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
     "Delhi's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled and faced those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls and 48 balls against spin.",
     "Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Mumbai: our needs model (analysis/ipl2027_needs.py)."
+   ]
+  },
+  {
+   "slug": "ipl_gt_auction_2027",
+   "title": "Gujarat Titans: Who Finishes at the IPL 2027 Auction? | Data Story Ep 31",
+   "format": "datastories",
+   "series": "Data Stories",
+   "ep": "31",
+   "long": null,
+   "short": "2:35",
+   "status": "Ready",
+   "link": null,
+   "planned": "2026-12-08",
+   "recheck": null,
+   "sources": [
+    "Retentions and purse (Rs 8.75 crore, the smallest of the ten teams): BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; open places counted from 25 minus 22 retained; overseas places from the 8-overseas cap.",
+    "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+    "Gujarat's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Lomror 43 death balls, Himmat Singh 39.",
+    "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Bengaluru: BusinessToday and Sunday Guardian."
    ]
   },
   {
@@ -685,6 +723,24 @@
     "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
     "Kolkata's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against pace and spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls, Karun Nair 86 balls against pace.",
     "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026)."
+   ]
+  },
+  {
+   "slug": "ipl_league_auction_2027",
+   "title": "IPL 2027 Auction: The Most Wanted Players | Data Story Ep 34",
+   "format": "datastories",
+   "series": "Data Stories",
+   "ep": "34",
+   "long": null,
+   "short": null,
+   "status": "Posted",
+   "link": "https://youtu.be/VPxcoO25sZ0",
+   "planned": "2026-12-03",
+   "recheck": null,
+   "sources": [
+    "Places to fill (66), overseas places (25), and purses (Lucknow Rs 47.45 crore, Gujarat Rs 8.75 crore): BusinessToday and Sunday Guardian (Nov-Dec 2026); 282 players in the pool: the official IPL auction list of 3 Dec 2026 and time.news.",
+    "Sets and base prices: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+    "The shortlist counts are our own: how many of the ten team previews in this series (Ep 24-33) put the player on a shopping list, long-shot list, cheap-bet list or wild card. They are our picks, not predictions of what teams will do."
    ]
   },
   {
@@ -782,6 +838,44 @@
     "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
     "Punjab's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and economies and strike rates for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Pathirana one IPL match in 2026.",
     "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py)."
+   ]
+  },
+  {
+   "slug": "ipl_rcb_auction_2027",
+   "title": "Royal Challengers Bengaluru: What Is Missing at the IPL 2027 Auction? | Data Story Ep 33",
+   "format": "datastories",
+   "series": "Data Stories",
+   "ep": "33",
+   "long": null,
+   "short": null,
+   "status": "Not scheduled",
+   "link": null,
+   "planned": null,
+   "recheck": null,
+   "sources": [
+    "Retentions and purse (Rs 14.15 crore) and 5 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.",
+    "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+    "Bengaluru's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples apply.",
+    "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Gujarat: BusinessToday and Sunday Guardian."
+   ]
+  },
+  {
+   "slug": "ipl_rr_auction_2027",
+   "title": "Rajasthan Royals: Who Bowls the Middle Overs at the IPL 2027 Auction? | Data Story Ep 32",
+   "format": "datastories",
+   "series": "Data Stories",
+   "ep": "32",
+   "long": null,
+   "short": null,
+   "status": "Not scheduled",
+   "link": null,
+   "planned": null,
+   "recheck": null,
+   "sources": [
+    "Retentions and purse (Rs 27.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.",
+    "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+    "Rajasthan's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples apply.",
+    "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian."
    ]
   },
   {
