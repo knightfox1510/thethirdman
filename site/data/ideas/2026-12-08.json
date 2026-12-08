@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-08",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "India v Sri Lanka: ICC confirms schedule and squads. ODIs 13 Dec Vizag, 16 Dec Bengaluru, 19 Dec Ahmedabad; T20Is 22 Dec Rajkot, 24 Dec Cuttack, 27 Dec Pune. ODI squad of 15 adds Ishan Kishan, Gaikwad, Nitish Kumar Reddy, Kuldeep, Arshdeep; Axar left out of ODIs",
+   "url": "https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series",
+   "note": "The 1st ODI is five days away and India assemble tomorrow. Preview window opens now; Kuldeep plus Jadeja plus Washington is the spin core."
+  },
+  {
+   "title": "IPL 2027 purses after retention: LSG Rs 47.45 cr, KKR 41.65, SRH 40.15, DC 39.50, MI 32.60, CSK 28.05, RR 27.05, PBKS 18.60, RCB 14.15, GT 8.75 (total 297.95 cr)",
+   "url": "https://www.businesstoday.in/sports/photo/ipl-2027-auction-on-16-december-which-teams-can-afford-to-break-rishabh-pants-rs27-crore-record-569130-2026-11-23",
+   "note": "LSG have over five times GT's money. That gap decides who can bid on Set 1 and the Rs 2 crore overseas names. Check against IPL figures before use; the purses may predate later trades."
+  },
+  {
+   "title": "Auction shortlist: 282 of 1,220 registered (208 Indian, 74 overseas), 66 slots, 25 overseas. 25 players at the Rs 2 cr base price, 196 uncapped Indians at Rs 30 lakh. Set 2 includes Stokes, Rachin Ravindra and Hasaranga at Rs 2 cr",
+   "url": "https://khelnow.com/cricket/ipl-2027-auction-players-shortlisted-202612",
+   "note": "Eight days to the auction. Stokes and Rachin in Set 2 give us an all-rounder value story."
+  },
+  {
+   "title": "IPL trade window stays open until a week before the auction (about 9 Dec) and reopens after it. Confirmed so far: Pant to DC (fee cut 27 to 15 cr), Kuldeep to LSG, Hardik to PBKS and Arshdeep to MI, Livingstone to CSK, Natarajan to SRH, Shami to RR, Harshal to GT",
+   "url": "https://www.wisden.com/cricket-news/ipl-2027-complete-trade-list-confirmed-player-trades",
+   "note": "A last-day trade, such as the Jaiswal rumours (mykhel, unconfirmed), would change our auction graphics. Watch for one tomorrow."
+  },
+  {
+   "title": "SMAT 2026 final: Baroda (Krunal Pandya, 6th final) v Andhra (maiden final, unbeaten in eight), 6 Dec at VCA Jamtha, Nagpur. Shaik Rasheed 398 runs at about 80; Satyanarayana Raju 23 wickets at 12.47; Jitesh Sharma 281 runs at a strike rate of 192",
+   "url": "https://www.newsbytesapp.com/news/sports/smat-2026-final-baroda-vs-andhra-preview-and-stats/story",
+   "note": "No result found in today's sources; verify before use. The uncapped Andhra players are on the auction list's radar eight days out."
+  },
+  {
+   "title": "Jitesh Sharma 51* off 17 balls (seven sixes) as Baroda chase 162 in 14.4 overs to reach the SMAT final",
+   "url": "https://wisden.com/series/syed-mushtaq-ali-trophy-2026/cricket-news/jitesh-sharma-fires-baroda-into-final-smat-2026",
+   "note": "A finisher's innings from an RCB keeper. A Flip benchmark against India's T20I keepers now that Samson is out."
+  },
+  {
+   "title": "First overseas BBL match: Melbourne Renegades v Perth Scorchers, Saturday 12 Dec, Chepauk, 2:40 pm IST; 44-game season, final on 26 Jan 2027",
+   "url": "https://www.wisden.com/cricket-news/explained-why-bbl-2026-27-opener-will-be-played-in-chennai",
+   "note": "Four days out, with Indian search interest. A BBL vs IPL scoring flip fits."
+  },
+  {
+   "title": "South Africa v England: three Tests (Wanderers 17 Dec, Centurion 26 Dec, Newlands 3 Jan). South Africa have not won a home series against England since 1999-2000; Conrad's record is 20 wins in 26 Tests; Ackerman 470 runs in four Tests at 78.33",
+   "url": "https://www.businessday.co.za/sport/2026-12-03-conrad-and-his-charges-prepare-for-their-english-exam/",
+   "note": "A 26-year home drought makes a strong data hook for a Lab or Myth episode before the 17 Dec start."
+  },
+  {
+   "title": "BBL 2026-27 schedule: second match 15 Dec, Christmas Eve game Renegades v Hurricanes, Boxing Day and New Year's Day double-headers, final on Australia Day",
+   "url": "https://www.flashscore.com/news/bbl-schedule-2026-27-unveiled/tQMzQx0n/",
+   "note": "Background for the fixtures list."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 1st ODI Preview | Kuldeep, Jadeja, Washington: Squeezing Sri Lanka in the Middle Overs",
+   "format": "tactics",
+   "why": "Axar is out and Kuldeep is back alongside Jadeja and Washington. Show how often Sri Lanka's middle order sweeps and reverse-sweeps between overs eleven and forty, and where India's spinners can pin them. This is a different angle from yesterday's new-ball idea.",
+   "timing": "Publish 11-12 Dec, before the 13 Dec day-night ODI at Vizag",
+   "data": "Cricsheet ODIs since 2023 (men only; 'in our archive') for spin phases; Cricinfo squad pages; headline averages checked on the official ODI records",
+   "priority": "High"
+  },
+  {
+   "title": "Toss, Dew and Day-Night ODIs in India: Must You Bowl First? | Myth or Data",
+   "format": "myth",
+   "why": "Every day-night ODI preview says 'win the toss and chase, because of the dew'. Test it with the win rate of chasing sides in Indian day-night ODIs, split by venue and by season (December vs other months), in time for Vizag, Bengaluru and Ahmedabad.",
+   "timing": "Short on 12 Dec, the day before the 1st ODI; repost the stat card at each toss",
+   "data": "Cricsheet ODIs in India 2010 onward, with day/night from match info ('in our archive'); cross-check the totals against Cricinfo ground records",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: LSG Have Rs 47 Crore, GT Have Rs 8.75 - Who Can Actually Bid? | Stat Check",
+   "format": "statcheck",
+   "why": "The ten purses (297.95 crore in total) against 66 slots show who can chase Set 1 and the Rs 2 crore names (Stokes, Rachin, Hasaranga, Mitchell). Rank the purses against each team's gaps, so viewers know who is a real bidder.",
+   "timing": "Long video 12-14 Dec, Short on 15 Dec, the eve of the 16 Dec auction. Re-check the purses after the trade window closes (about 9 Dec)",
+   "data": "Purse table (Business Today, check against IPLT20 or a second outlet); retained squads from team sites; role gaps from our Sportmonks IPL 2026 data",
+   "priority": "High"
+  },
+  {
+   "title": "Shaik Rasheed: 398 Runs at 80 and Andhra's First SMAT Final | Rising Star",
+   "format": "rising",
+   "why": "An uncapped run-machine who carried Andhra to their first final, eight days before an auction with 196 uncapped Indians at Rs 30 lakh. Trading card: SMAT runs, average, fifties, the 115-run stand in the Punjab chase.",
+   "timing": "Short on 10-11 Dec, before the auction on 16 Dec (sooner if he is a talking point)",
+   "data": "SMAT 2026 numbers from Cricinfo plus the BCCI domestic scorecards (two sources); the final's result still to verify",
+   "priority": "Medium"
+  },
+  {
+   "title": "Satyanarayana Raju: 23 SMAT Wickets at 12.47 - Auction Bargain? | Stat Check #Shorts",
+   "format": "statcheck",
+   "why": "The tournament's leading bowler profile at a Rs 30 lakh base price. Compare his SMAT economy and dot-ball percentage with uncapped seamers bought in the 2026 auction.",
+   "timing": "Short between 12 and 15 Dec",
+   "data": "SMAT figures from Cricinfo and BCCI domestic; IPL 2026 uncapped buys from the Sportmonks cache; base price from the BCCI register",
+   "priority": "Medium"
+  },
+  {
+   "title": "Jitesh Sharma's 17-Ball 51 vs India's T20I Keepers | Flip",
+   "format": "flip",
+   "why": "Seven sixes in a 14.4-over chase, with a SMAT strike rate of about 192. With Samson out, flip his death-over strike rate against Ishan Kishan and Prabhsimran Singh, the keepers in India's T20I squad.",
+   "timing": "Short on 9-10 Dec, or before the 22 Dec 1st T20I if it gets more news",
+   "data": "IPL 2024-26 death overs from the Sportmonks cache (like-for-like); SMAT figures from Cricinfo and BCCI domestic, labelled separately",
+   "priority": "Medium"
+  },
+  {
+   "title": "BBL vs IPL: How Different Is the Scoring? The Big Bash Comes to Chepauk | Flip",
+   "format": "flip",
+   "why": "The first overseas BBL game is at Chepauk on 12 Dec. Benchmark BBL run rates, six rates and powerplay scores against the IPL's, and Chepauk's own IPL scoring, for an Indian audience.",
+   "timing": "Short on 11 Dec, the day before the match; replaces yesterday's general news idea",
+   "data": "BBL from Cricsheet ('in our archive', seasons checked as complete); IPL from Sportmonks; Chepauk IPL splits from Sportmonks",
+   "priority": "Medium"
+  },
+  {
+   "title": "South Africa Haven't Beaten England at Home Since 2000 - Why? | The Lab",
+   "format": "lab",
+   "why": "South Africa have won eight of their last ten Tests and Conrad's record is 20 wins in 26, yet the home drought against England goes back to 1999-2000. Model what decided those series: first-innings totals, the top-order collapse rate, and seam vs spin wickets.",
+   "timing": "Long video 14-16 Dec, before the 17 Dec Wanderers Test",
+   "data": "Series results from Cricinfo and the ECB/CSA (Tier A); Cricsheet Tests from 2002 only, men only (filter gender), labelled 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "SMAT 2026 Final: Baroda vs Andhra in Numbers | News #Shorts",
+   "format": "news",
+   "why": "Baroda in their sixth final against unbeaten Andhra in their first. If the result is confirmed, a quick numbers recap that feeds the Rising Star and Stat Check auction ideas.",
+   "timing": "Only after the result is verified (played 6 Dec); low value if it slips past 10 Dec",
+   "data": "Cricinfo scorecard plus BCCI domestic (two sources); no number before both agree",
+   "priority": "Low"
+  },
+  {
+   "title": "Can Umpires Change a Wet Ball? Dew Rules in Day-Night ODIs | Did You Know",
+   "format": "didyouknow",
+   "why": "Ties in with the dew myth: what the ICC Playing Conditions let umpires do with a wet ball, and how that differs from a ball change for damage under the Laws. It fits the series' 'rule plus twist' shape.",
+   "timing": "Short on 13-16 Dec, during the ODI series",
+   "data": "ICC Men's ODI Playing Conditions (clause pages are readable) plus the MCC Laws, 2026 edition (check the clause number); give the version in the description",
+   "priority": "Low"
+  },
+  {
+   "title": "What If the Trade Window Had Reset Every Fee? Pant 27 to 15 Crore, Hardik up to 18 | What If",
+   "format": "whatif",
+   "why": "Several trades re-priced players: Pant was cut from 27 to 15 crore, Livingstone from 13 to 6, Natarajan from 10.75 to 5, and Hardik rose from 16.35 to 18. Re-run the purse table as if every traded player had gone back into the auction, to see who gained.",
+   "timing": "Quiet-day filler for 9-15 Dec, or after the trade window closes",
+   "data": "Trade fees from Wisden (17 Nov) checked against a second outlet; purses from Business Today; label it illustrative",
+   "priority": "Low"
+  }
+ ]
+}
