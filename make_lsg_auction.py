@@ -75,7 +75,7 @@ short = [
     {"vo": "Three cheap bets. Shahrukh Khan, thirty lakh, one fifty-nine against spin. Satyanarayana Raju, a bowler with more than twenty wickets in the domestic season. And Umesh Yadav, the old hand, a lakh base.",
      "scene": {"type": "ap_cards", "lines": [{"t": "THREE CHEAP"}, {"t": "BETS", "c": "gold"}], "cards": [
          {"img": CUT + "shahrukh_gt.png", "name": "SHAHRUKH KHAN", "tag": "INDIA · FINISHER · SET 6", "v": 159.1, "dec": 1, "vl": "STRIKE RATE VS SPIN · IPL 2024-26 · 66 BALLS", "price": "BASE ₹30 LAKH", "note": "DEATH OVERS 175.8"},
-         {"ini": "SR", "full": True, "name": "SATYANARAYANA RAJU", "tag": "PACE · UNCAPPED · SET 9", "v": 20, "dec": 0, "vl": "DOMESTIC T20 WICKETS · MORE THAN", "price": "BASE ₹30 LAKH"},
+         {"img": CUT + "satyanarayana_raju_mi.png", "sc": 1.0, "name": "SATYANARAYANA RAJU", "tag": "PACE · UNCAPPED · SET 9", "v": 20, "dec": 0, "vl": "DOMESTIC T20 WICKETS · MORE THAN", "price": "BASE ₹30 LAKH"},
          {"ini": "UY", "full": True, "name": "UMESH YADAV", "tag": "INDIA · NEW BALL · SET 19", "v": PL["Umesh Yadav"]["powerplay"][1], "vl": f"IPL POWERPLAY ECONOMY 2024-26 · {PL['Umesh Yadav']['powerplay'][0]} BALLS", "price": "BASE ₹1 CR"}], "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES"}, "sfx": [{"kind": "whoosh", "at": .02}]},
     {"vo": "Order matters. Stokes comes in set two. Pace is set four. Rana and Shahrukh arrive in set six. Raju, set nine. And the old new-ball hands, set nineteen.",
      "scene": {"type": "ap_sets", "lines": [{"t": "WHEN THEY"}, {"t": "COME UP", "c": "gold"}], "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER", "sets": [
