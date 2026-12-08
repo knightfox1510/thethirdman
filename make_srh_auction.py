@@ -30,9 +30,9 @@ CUT = "data/licensed/cut/"
 def rows(ph):
     return [{"s": x["n"].split()[-1].upper(), "b": x["b"], "e": x["e"], "gone": x["gone"]} for x in BW[ph]["rows"][:6]]
 RET = [("CUMMINS", "PC", "BOWLER", 1, "pat_cummins"), ("ABHISHEK", "AS", "BATTER", 0, "abhishek_sharma"), ("KISHAN", "IK", "KEEPER", 0, "ishan_kishan"), ("KLAASEN", "HK", "KEEPER", 1, "heinrich_klaasen"), ("NITISH", "NR", "ALL-ROUND", 0, "nitish_kumar_reddy"),
-       ("CARSE", "BC", "BOWLER", 1, None), ("SALIL", "SA", "BATTER", 0, "salil_arora"), ("ANIKET", "AV", "BATTER", 0, "aniket_verma"), ("DUBEY", "HD", "ALL-ROUND", 0, "harsh_dubey"), ("SMARAN", "SR", "BATTER", 0, "ravichandran_smaran"),
+       ("CARSE", "BC", "BOWLER", 1, "brydon_carse_eng"), ("SALIL", "SA", "BATTER", 0, "salil_arora"), ("ANIKET", "AV", "BATTER", 0, "aniket_verma"), ("DUBEY", "HD", "ALL-ROUND", 0, "harsh_dubey"), ("SMARAN", "SR", "BATTER", 0, "ravichandran_smaran"),
        ("HINGE", "PH", "BOWLER", 0, "praful_hinge"), ("SAKIB", "SH", "BOWLER", 0, "sakib_hussain"), ("SHIVANG", "SK", "ALL-ROUND", 0, "shivang_kumar"), ("FULETRA", "KF", "BOWLER", 0, "krains_fuletra"), ("MALINGA", "EM", "BOWLER", 0, "eshan_malinga"),
-       ("KHALEEL", "KA", "BOWLER", 0, "khaleel_ahmed"), ("ELLIS", "NE", "BOWLER", 1, None), ("NATARAJAN", "TN", "BOWLER", 0, "thangarasu_natarajan")]
+       ("KHALEEL", "KA", "BOWLER", 0, "khaleel_ahmed"), ("ELLIS", "NE", "BOWLER", 1, "nathan_ellis_pbks"), ("NATARAJAN", "TN", "BOWLER", 0, "thangarasu_natarajan")]
 assert len(RET) == 18 and sum(r[3] for r in RET) == 4
 ret = [dict({"n": n, "i": i, "r": r, "o": o}, **({"img": CUT + f + "_ipl.png"} if f else {})) for n, i, r, o, f in RET]
 short = [
@@ -67,7 +67,7 @@ short = [
          {"img": CUT + "boult_mi_tight.png", "name": "BOULT", "tag": "NEW ZEALAND · NEW BALL · SET 4", "v": PL["Trent Boult"]["powerplay"][1], "vl": f"IPL POWERPLAY ECONOMY 2024-26 · LEAGUE {M['league_econ_2024_26']['powerplay']:.2f}", "price": "BASE ₹2 CR", "note": f"{PL['Trent Boult']['powerplay'][2]} WICKETS · {PL['Trent Boult']['powerplay'][0]} BALLS", "sc": 1.0}], "foot": "SMALL SAMPLES"}, "sfx": [{"kind": "whoosh", "at": .02}]},
     {"vo": f"Two cheap bets, both a crore. Umesh Yadav, {dec(PL['Umesh Yadav']['powerplay'][1])} in the powerplay. And Tushar Deshpande, {dec(PL['Tushar Deshpande']['powerplay'][1])}, with seven matches last year.",
      "scene": {"type": "ap_cards", "lines": [{"t": "TWO CHEAP"}, {"t": "BETS", "c": "gold"}], "cards": [
-         {"ini": "UY", "full": True, "name": "UMESH YADAV", "tag": "INDIA · NEW BALL · SET 19", "v": PL["Umesh Yadav"]["powerplay"][1], "vl": f"IPL POWERPLAY ECONOMY 2024-26 · LEAGUE {M['league_econ_2024_26']['powerplay']:.2f}", "price": "BASE ₹1 CR", "note": f"{PL['Umesh Yadav']['powerplay'][0]} BALLS · {PL['Umesh Yadav']['powerplay'][2]} WICKETS"},
+         {"img": CUT + "umesh_yadav_gt.png", "sc": 1.0, "name": "UMESH YADAV", "tag": "INDIA · NEW BALL · SET 19", "v": PL["Umesh Yadav"]["powerplay"][1], "vl": f"IPL POWERPLAY ECONOMY 2024-26 · LEAGUE {M['league_econ_2024_26']['powerplay']:.2f}", "price": "BASE ₹1 CR", "note": f"{PL['Umesh Yadav']['powerplay'][0]} BALLS · {PL['Umesh Yadav']['powerplay'][2]} WICKETS"},
          {"img": CUT + "tushar_deshpande_ipl.png", "name": "TUSHAR DESHPANDE", "tag": "INDIA · PACE · SET 4", "v": PL["Tushar Deshpande"]["powerplay"][1], "vl": f"IPL POWERPLAY ECONOMY 2024-26 · LEAGUE {M['league_econ_2024_26']['powerplay']:.2f}", "price": "BASE ₹1 CR", "note": f"{PL['Tushar Deshpande']['powerplay'][0]} BALLS · {PL['Tushar Deshpande']['powerplay'][2]} WICKETS"}], "foot": "SMALL SAMPLES"}, "sfx": [{"kind": "whoosh", "at": .02}]},
     {"vo": "Order matters. The openers come first, in set one. Pace is set four. Theekshana is set five. Umesh, set nineteen.",
      "scene": {"type": "ap_sets", "lines": [{"t": "WHEN THEY"}, {"t": "COME UP", "c": "gold"}], "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER", "sets": [

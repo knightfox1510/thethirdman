@@ -31,7 +31,7 @@ CUT = "data/licensed/cut/"
 def rows(ph):
     nm = {"Ajinkya Rahane": "RAHANE", "Finn Allen": "ALLEN", "Angkrish Raghuvanshi": "ANGKRISH", "Cameron Green": "GREEN", "Manish Pandey": "PANDEY", "Tim Seifert": "SEIFERT", "Sunil Narine": "NARINE", "Rovman Powell": "POWELL", "Rinku Singh": "RINKU", "Ramandeep Singh": "RAMANDEEP", "Tejasvi Dahiya": "DAHIYA", "Anukul Roy": "ANUKUL"}
     return [{"s": nm[x["n"]], "b": x["b"], "e": x["e"], "gone": x["gone"]} for x in BW[ph]["rows"]]
-RET = [("ANGKRISH", "AR", "BATTER", 0, "angkrish_raghuvanshi"), ("ANUKUL", "AR", "ALL-ROUND", 0, "anukul_roy"), ("GREEN", "CG", "ALL-ROUND", 1, "cameron_green"), ("ALLEN", "FA", "BATTER", 1, "finn_allen"), ("HARSHIT", "HR", "BOWLER", 0, None),
+RET = [("ANGKRISH", "AR", "BATTER", 0, "angkrish_raghuvanshi"), ("ANUKUL", "AR", "ALL-ROUND", 0, "anukul_roy"), ("GREEN", "CG", "ALL-ROUND", 1, "cameron_green"), ("ALLEN", "FA", "BATTER", 1, "finn_allen"), ("HARSHIT", "HR", "BOWLER", 0, "harshit_rana_kkr"),
        ("TYAGI", "KT", "BOWLER", 0, "kartik_tyagi"), ("PANDEY", "MP", "BATTER", 0, "manish_pandey"), ("SOLANKI", "PS", "BOWLER", 0, "prashant_solanki"), ("RAMANDEEP", "RS", "ALL-ROUND", 0, "ramandeep_singh"), ("RINKU", "RS", "BATTER", 0, "rinku_singh"),
        ("POWELL", "RP", "BATTER", 1, "rovman_powell"), ("RANJAN", "SR", "ALL-ROUND", 0, "sarthak_ranjan"), ("DUBEY", "SD", "BOWLER", 0, "saurabh_dubey"), ("NARINE", "SN", "ALL-ROUND", 1, "sunil_narine"), ("SEIFERT", "TS", "KEEPER", 1, "tim_seifert"),
        ("ARORA", "VA", "BOWLER", 0, "vaibhav_arora"), ("VARUN", "VC", "BOWLER", 0, "varun_chakravarthy")]
