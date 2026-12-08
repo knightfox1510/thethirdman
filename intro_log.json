@@ -157,6 +157,10 @@
   "fieldmap",
   "stumps",
   "flip",
+  "kinetic",
+  "fieldmap",
+  "stumps",
+  "flip",
   "kinetic"
  ],
  "assigned": {
@@ -317,6 +321,10 @@
   "ipl_gt_auction_2027": "fieldmap",
   "ipl_gt_auction_2027__igshort": "stumps",
   "ipl_rr_auction_2027": "flip",
-  "ipl_rr_auction_2027__igshort": "kinetic"
+  "ipl_rr_auction_2027__igshort": "kinetic",
+  "ipl_rcb_auction_2027": "fieldmap",
+  "ipl_rcb_auction_2027__igshort": "stumps",
+  "ipl_league_auction_2027": "flip",
+  "ipl_league_auction_2027__igshort": "kinetic"
  }
 }
