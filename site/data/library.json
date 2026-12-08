@@ -766,6 +766,25 @@
    ]
   },
   {
+   "slug": "ipl_pbks_auction_2027",
+   "title": "Punjab Kings: Who Bowls the New Ball at the IPL 2027 Auction? | Data Story Ep 29",
+   "format": "datastories",
+   "series": "Data Stories",
+   "ep": "29",
+   "long": null,
+   "short": "2:41",
+   "status": "Ready",
+   "link": null,
+   "planned": "2026-12-08",
+   "recheck": null,
+   "sources": [
+    "Retentions, purse (Rs 18.60 crore), 6 open places, and the Arshdeep Singh for Hardik Pandya trade: BusinessToday, Sunday Guardian, mykhel.com, Outlook India and devdiscourse (Nov-Dec 2026); Lockie Ferguson released per Outlook India and mykhel (one Khel Now piece lists him as retained, so the official list governs); overseas places counted from the 8-overseas cap.",
+    "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
+    "Punjab's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and economies and strike rates for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Pathirana one IPL match in 2026.",
+    "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py)."
+   ]
+  },
+  {
    "slug": "ipl_shashank_2027",
    "title": "Shashank Singh: Wrong Man or Bargain? | IPL 2027 Data Story Ep 23",
    "format": "datastories",
