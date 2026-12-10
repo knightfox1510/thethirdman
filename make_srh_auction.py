@@ -86,9 +86,11 @@ SRC = ["Retentions, purse (Rs 40.15 crore), 7 open places, 3 overseas places and
 TAGS = ["Sunrisers Hyderabad", "SRH", "IPL 2027", "IPL 2027 auction", "IPL auction", "SRH auction", "SRH auction preview", "Travis Head", "Pathum Nissanka", "Deepak Chahar", "Maheesh Theekshana", "Jake Fraser-McGurk", "Trent Boult", "IPL data", "cricket analysis", "The Third Man"]
 DSC = ("Sunrisers Hyderabad IPL 2027 auction preview: Rs 40.15 crore, seven places, three overseas spots. Top-two batting in two phases, the worst powerplay bowling in the league, and Travis Head has gone. Who replaces him, and the shopping list: Nissanka, Deepak Chahar and Theekshana, with Fraser-McGurk and Boult as long shots.\n\n"
        "Phase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples: Fraser-McGurk 144 powerplay balls. Prices in the plans are illustrative.\n\nSources:\n" + "\n".join("- " + s for s in SRC) + "\n\n#SRH #IPL2027 #IPLAuction #SunrisersHyderabad #Cricket")
-for _b in short:
-    if "scene" in _b:
-        _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "SRH AUCTION PREVIEW"; _b["scene"]["team"] = "SRH"
+_sc = [b for b in short if "scene" in b]
+for _i, _b in enumerate(_sc):
+    _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "SRH AUCTION PREVIEW"; _b["scene"]["team"] = "SRH"
+    _b["scene"]["look"] = "v2"; _b["scene"]["step"] = [_i, len(_sc)]   # city look: bigger landmark, paddles, arch windows (owner, 10 Dec 2026)
+    if _b["scene"]["type"] == "ap_purse": _b["scene"]["paddles"] = [7, 3]
 spec = {"slug": "ipl_srh_auction_2027", "theme": "lab", "captions": "lab", "series": "data", "tag": "DATA STORY", "tagsub": "SRH AUCTION PREVIEW",
         "short_gap": {".": .95, "?": 1.0, "!": .95, "default": .6}, "short_lead": .35, "short_duck": {"ratio": 3, "attack": 80, "release": 1500},
         "files": {"long": "_unused", "short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "WHO REPLACES"}, {"t": "TRAVIS HEAD?", "c": "gold"}], "hero": "40.15", "herosize": 400},
