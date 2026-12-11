@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-11",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "Kohli lands in Vizag (10 Dec); both teams trained at ACA-VDCA that evening; no India injuries or squad changes reported",
+   "url": "https://particle.news/story/virat-kohli-arrives-in-vizag-ahead-of-indiasri-lanka-odi-opener",
+   "note": "Clean run-up to the 1st ODI on 13 Dec: preview can go on the squad as named. Kohli made 86 in four innings in New Zealand."
+  },
+  {
+   "title": "India have won eight of their 11 ODIs at Visakhapatnam, including both against Sri Lanka; this series is India's last international assignment of 2026",
+   "url": "https://pragativadi.com/team-india-starts-preparations-in-vizag-for-ind-vs-sl-odi-series-2026/",
+   "note": "Venue angle for the Tactics preview; verify 8 of 11 against the Cricinfo ground record."
+  },
+  {
+   "title": "Kohli milestones in the series: 60 List A hundreds (level with Tendulkar), 12,948 international runs in India (52 short of 13,000), 182 ODI sixes (Ganguly 189)",
+   "url": "https://www.mykhel.com/cricket/india-vs-sri-lanka-odi-virat-kohli-record-surpass-sachin-tendulkar-and-sourav-ganguly-461245.html",
+   "note": "Milestone within reach = news + flip. One hundred makes him the outright List A record holder."
+  },
+  {
+   "title": "Outlook's 11 Kohli feats: 975 runs at Vizag (25 to become the first to 1,000 there), 42 hundreds in India (level with Tendulkar), 348 international catches (2 to 350)",
+   "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-records-milestones-india-vs-sri-lanka-odi-series-2026-full-list",
+   "note": "Several of these can land on Sunday. Caution: Outlook and myKhel disagree on Kohli's ODI record v Sri Lanka (10 hundreds in 56 ODIs v 15 in 79 innings); check Cricinfo before using any of it."
+  },
+  {
+   "title": "IPL 2027 auction (16 Dec, ITC Grand Goa, 11 am IST): 282 players, 66 slots (25 overseas), Rs 295.60 crore left; LSG have the most (Rs 47.45 cr), GT the least (Rs 8.75 cr, 3 slots)",
+   "url": "https://www.cricketlivescore.co.uk/ipl-2027-auction-282-players-66-slots-and-%E2%82%B9295-60-crore-left-how-to-follow-every-bid-live-from-goa/",
+   "note": "Purse-per-slot story. The MI purse differs between sources (Rs 32.60 cr here, Rs 30.25 cr at Commonwealth Union, which is the figure that adds up to 295.60); confirm with IPLT20 before use."
+  },
+  {
+   "title": "Stokes (Rs 2 cr) and Aaryavir Sehwag (Rs 30 lakh) on the 282-player shortlist; 208 Indian, 74 overseas; no RTM at a mini auction; overseas cap Rs 18 cr",
+   "url": "https://www.commonwealthunion.com/ben-stokes-and-aaryavir-sehwag-on-a-282-player-shortlist-for-the-ipl-2027-auction-in-goa/",
+   "note": "We already have an Aaryavir episode; auction day is a follow-up hook. Stokes back after two years."
+  },
+  {
+   "title": "Renegades name 14 for the Chepauk BBL opener (12 Dec, 2:40 pm IST): Sutherland captain, Bairstow's BBL debut, Fraser-McGurk, Lynn, Bracewell",
+   "url": "https://www.crictracker.com/melbourne-renegades-name-14-player-squad-for-historic-bbl-opener-at-chepauk/",
+   "note": "Fraser-McGurk and Bracewell are also in the IPL auction (Rs 2 cr): the Chennai game is a shop window four days before Goa."
+  },
+  {
+   "title": "Renegades squad notes: Behrendorff out after shoulder surgery, Lynn from the Strikers, Hennig took 6-46 for Victoria v WA; the franchise is up for sale",
+   "url": "https://www.cricket.com.au/news/4620019/big-bash-league-melbourne-renegades-16-will-sutherland-matt-hennig-india-chennai",
+   "note": "Context for a BBL-in-India Short."
+  },
+  {
+   "title": "Women's Under-19 Asia Cup: India begin their title defence against Indonesia today (11 Dec), Pakistan on 13 Dec",
+   "url": "https://www.freepressjournal.in/sports/womens-u19-asia-cup-2026-india-begin-title-defence-on-december-11-face-pakistan-on-december-13",
+   "note": "Result not yet published at research time; Rising Star watchlist once a breakout appears."
+  },
+  {
+   "title": "Proteas Test squad for England: Pretorius, Ngidi and Bedingham return (Conrad)",
+   "url": "https://www.ewn.co.za/2026/12/06/pretorius-ngidi-and-bedingham-return-as-conrad-names-proteas-test-squad-for-england-series",
+   "note": "1st Test at the Wanderers on 17 Dec: Tactics preview window opens 14-16 Dec."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 1st ODI Preview | Can Anyone Stop India in Vizag?",
+   "format": "tactics",
+   "why": "India have won eight of 11 ODIs at Visakhapatnam and both against Sri Lanka; show how they win there (toss, chasing, dew under lights, pace v spin share) and where Sri Lanka's attack under Kusal Mendis can bite. Fold the number-four call (Iyer or Kishan) and Bumrah's return in as the two variables.",
+   "timing": "Post 12 Dec (evening) or the morning of 13 Dec, before the 2 pm toss.",
+   "data": "Cricinfo ground records for ACA-VDCA ODIs (Tier A) + Cricsheet ODIs for ball-by-ball phase splits (label 'in our archive'); squads from ICC.",
+   "priority": "High"
+  },
+  {
+   "title": "Virat Kohli: One Hundred From the List A Record | India vs Sri Lanka 1st ODI #Shorts",
+   "format": "news",
+   "why": "Kohli and Tendulkar are level on 60 List A hundreds; one more in this series makes Kohli the outright record holder. He is also 25 runs short of 1,000 ODI runs at Vizag. Number on screen in two seconds, then the race chart.",
+   "timing": "Post 12 Dec so it is live before the 1st ODI; have a 'He's done it' re-cut ready if he scores the hundred.",
+   "data": "Official List A records (Cricinfo) for both players, two sources required; Vizag runs from Cricinfo ground record. Do not use the Kohli v Sri Lanka totals until the myKhel/Outlook conflict is resolved.",
+   "priority": "High"
+  },
+  {
+   "title": "Kohli vs Tendulkar: Hundreds in India, Level at 42 | Flip",
+   "format": "flip",
+   "why": "Both are on 42 international hundreds in India (Outlook). Flip benchmark: how many innings each took, and the share in wins. A record that can fall on Sunday.",
+   "timing": "12-13 Dec, alongside the milestone Short; reuse if it falls in Vizag or Bengaluru.",
+   "data": "Cricinfo home/away splits (Tier A) for both; cross-check with Wikipedia lists of international centuries.",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: Who Has the Most Money per Slot? | Stat Check",
+   "format": "statcheck",
+   "why": "Rs 295.60 crore for 66 slots: LSG have Rs 47.45 cr for 7, GT Rs 8.75 cr for 3. Purse per open slot and per overseas slot tells you who can afford a Stokes or a Pathirana and who is shopping at Rs 30 lakh.",
+   "timing": "Post 13-15 Dec, before the auction on Wednesday 16 Dec at 11 am IST.",
+   "data": "Purses and slots from the IPLT20 media advisory (Tier A) + one news source; resolve the MI purse (30.25 v 32.60 cr) first. Player value context from Sportmonks IPL ball-by-ball.",
+   "priority": "High"
+  },
+  {
+   "title": "Ben Stokes Back in the IPL: Was He Ever Worth the Money? | Myth or Data",
+   "format": "myth",
+   "why": "Stokes returns at a Rs 2 crore base after missing two seasons. Test the claim that big-money all-rounders don't pay off: his IPL runs, wickets and impact per crore v the auction's other Rs 2 cr all-rounders.",
+   "timing": "14-15 Dec, before the auction; the auction result is the follow-up.",
+   "data": "Sportmonks IPL ball-by-ball (2017-2023 Stokes seasons); fees from official auction records; verify career totals on Cricinfo.",
+   "priority": "Medium"
+  },
+  {
+   "title": "Fraser-McGurk and Bracewell in Chennai: A BBL Audition Four Days Before the IPL Auction | Lab",
+   "format": "lab",
+   "why": "Two Rs 2 cr auction names play the first BBL match in India at Chepauk. Compare their T20 numbers against spin, and how overseas batters have fared at Chepauk in the IPL.",
+   "timing": "Post 12 Dec morning (before the 2:40 pm IST start) or as a post-match note on 13 Dec.",
+   "data": "Sportmonks IPL ball-by-ball (Chepauk, overseas batters v spin); Fraser-McGurk's IPL seasons; BBL scorecards from cricket.com.au.",
+   "priority": "Medium"
+  },
+  {
+   "title": "Aaryavir Sehwag at the IPL Auction: Does Anyone Pick an 18-Year-Old at Rs 30 Lakh? | Rising Star",
+   "format": "rising",
+   "why": "Follow-up to our Aaryavir episode: he is on the 282-player list at Rs 30 lakh. How often do uncapped teenage Indians at base price get picked, and what did the last ones do?",
+   "timing": "14-15 Dec before the auction; update the card on 16 Dec with the result.",
+   "data": "Past IPL auction results (IPLT20/Cricinfo) for uncapped Indian teenagers; their IPL numbers from Sportmonks.",
+   "priority": "Medium"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st ODI Analysis | <hook from the match>",
+   "format": "replay",
+   "why": "Hold the slot for the Replay Room breakdown; angles to watch: Bumrah's first ODI since July, the number-four batter, India's 100th ODI win against Sri Lanka if they win.",
+   "timing": "13-14 Dec, within 24 hours of the result.",
+   "data": "Owner capture of Cricinfo + Cricbuzz match pages (tools/ttm-capture) -> cricinfo_import.py; headline numbers against the official scorecard.",
+   "priority": "High"
+  },
+  {
+   "title": "South Africa vs England - 1st Test Preview | Bavuma's Pace Attack v Root's England at the Wanderers",
+   "format": "tactics",
+   "why": "Pretorius, Ngidi and Bedingham are back for the Proteas; Root leads England in Fleming's first Test as coach. Wanderers seam lengths and where England's top order gets out in South Africa.",
+   "timing": "Post 15-16 Dec, before the 17 Dec start.",
+   "data": "Cricsheet Tests (filter info.gender == male) for Wanderers lengths, labelled 'in our archive'; Cricinfo ground records for results.",
+   "priority": "Medium"
+  },
+  {
+   "title": "Kohli Needs 52: 13,000 International Runs in India, After Only Tendulkar and Ponting | #Shorts",
+   "format": "news",
+   "why": "Second milestone that can fall in the 1st ODI (12,948 runs in India). If it happens on Sunday, this is the same-day Short.",
+   "timing": "Have it built by 13 Dec; publish only if he reaches it.",
+   "data": "Cricinfo home records (Tier A) and Wikipedia; Ponting 13,117 in Australia per Outlook, verify.",
+   "priority": "Medium"
+  },
+  {
+   "title": "What If India Lose the 1st ODI in Vizag? The Last Time Sri Lanka Won in India | What If",
+   "format": "whatif",
+   "why": "Sri Lanka's record in Indian ODIs is thin; a film-look retelling of their last ODI win in India as the counterfactual if they repeat it.",
+   "timing": "Low urgency: use 14-15 Dec only if Sri Lanka win the 1st ODI.",
+   "data": "Cricinfo head-to-head records in India (Tier A) + match report.",
+   "priority": "Low"
+  }
+ ]
+}
