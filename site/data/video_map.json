@@ -335,10 +335,70 @@
   "title": "ipl_big_bids_2027",
   "format": "datastories"
  },
- "LNStAhXM-fc": {
+ "YWC_4TV3ZcA": {
   "slug": "ipl_mi_auction_2027",
   "kind": "short",
   "title": "ipl_mi_auction_2027",
+  "format": "datastories"
+ },
+ "mkgCnFZhZJs": {
+  "slug": "ipl_lsg_auction_2027",
+  "kind": "short",
+  "title": "ipl_lsg_auction_2027",
+  "format": "datastories"
+ },
+ "cS8XdZYGXtU": {
+  "slug": "ipl_kkr_auction_2027",
+  "kind": "short",
+  "title": "ipl_kkr_auction_2027",
+  "format": "datastories"
+ },
+ "ot4K7C1l77I": {
+  "slug": "ipl_srh_auction_2027",
+  "kind": "short",
+  "title": "ipl_srh_auction_2027",
+  "format": "datastories"
+ },
+ "pW6Sz5I5iEQ": {
+  "slug": "ipl_dc_auction_2027",
+  "kind": "short",
+  "title": "ipl_dc_auction_2027",
+  "format": "datastories"
+ },
+ "FeYWQcEBfQ0": {
+  "slug": "ipl_pbks_auction_2027",
+  "kind": "short",
+  "title": "ipl_pbks_auction_2027",
+  "format": "datastories"
+ },
+ "Id4Yf5_RDM4": {
+  "slug": "ipl_gt_auction_2027",
+  "kind": "short",
+  "title": "ipl_gt_auction_2027",
+  "format": "datastories"
+ },
+ "R4YHXkG2IRs": {
+  "slug": "ipl_rr_auction_2027",
+  "kind": "short",
+  "title": "ipl_rr_auction_2027",
+  "format": "datastories"
+ },
+ "44MObgeNrJ8": {
+  "slug": "ipl_rcb_auction_2027",
+  "kind": "short",
+  "title": "ipl_rcb_auction_2027",
+  "format": "datastories"
+ },
+ "gSL0pMiax9o": {
+  "slug": "ipl_league_auction_2027",
+  "kind": "short",
+  "title": "ipl_league_auction_2027",
+  "format": "datastories"
+ },
+ "6wE5MY-1ez0": {
+  "slug": "ipl_csk_auction_2027",
+  "kind": "short",
+  "title": "ipl_csk_auction_2027",
   "format": "datastories"
  }
 }

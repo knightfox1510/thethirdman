@@ -652,6 +652,117 @@
   "uploaded": "2026-12-05T23:45:39+00:00",
   "privacy": "private",
   "publish_at": null,
+  "captions": true,
+  "deleted": "2026-12-12T09:12:24+00:00"
+ },
+ {
+  "slug": "ipl_mi_auction_2027",
+  "fmt": "short",
+  "video_id": "YWC_4TV3ZcA",
+  "title": "Mumbai Indians: Can They Fix It at the IPL 2027 Auction? | Data Story Ep 24 #Shorts",
+  "uploaded": "2026-12-12T09:10:32+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_lsg_auction_2027",
+  "fmt": "short",
+  "video_id": "mkgCnFZhZJs",
+  "title": "Lucknow Super Giants: Where Does the Biggest IPL 2027 Purse Go? | Data Story Ep 25 #Shorts",
+  "uploaded": "2026-12-12T09:10:39+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_kkr_auction_2027",
+  "fmt": "short",
+  "video_id": "cS8XdZYGXtU",
+  "title": "Kolkata Knight Riders: Where Does the IPL 2027 Auction Hurt? | Data Story Ep 26 #Shorts",
+  "uploaded": "2026-12-12T09:10:45+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_srh_auction_2027",
+  "fmt": "short",
+  "video_id": "ot4K7C1l77I",
+  "title": "Sunrisers Hyderabad: Who Replaces Travis Head at the IPL 2027 Auction? | Data Story Ep 28 #Shorts",
+  "uploaded": "2026-12-12T09:10:52+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_dc_auction_2027",
+  "fmt": "short",
+  "video_id": "pW6Sz5I5iEQ",
+  "title": "Delhi Capitals: Who Opens at the IPL 2027 Auction? | Data Story Ep 27 #Shorts",
+  "uploaded": "2026-12-12T09:10:58+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_pbks_auction_2027",
+  "fmt": "short",
+  "video_id": "FeYWQcEBfQ0",
+  "title": "Punjab Kings: Who Bowls the New Ball at the IPL 2027 Auction? | Data Story Ep 29 #Shorts",
+  "uploaded": "2026-12-12T09:11:04+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_gt_auction_2027",
+  "fmt": "short",
+  "video_id": "Id4Yf5_RDM4",
+  "title": "Gujarat Titans: Who Finishes at the IPL 2027 Auction? | Data Story Ep 31 #Shorts",
+  "uploaded": "2026-12-12T09:11:10+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_rr_auction_2027",
+  "fmt": "short",
+  "video_id": "R4YHXkG2IRs",
+  "title": "Rajasthan Royals: Who Bowls the Middle Overs at the IPL 2027 Auction? | Data Story Ep 32 #Shorts",
+  "uploaded": "2026-12-12T09:11:17+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_rcb_auction_2027",
+  "fmt": "short",
+  "video_id": "44MObgeNrJ8",
+  "title": "Royal Challengers Bengaluru: What Is Missing at the IPL 2027 Auction? | Data Story Ep 33 #Shorts",
+  "uploaded": "2026-12-12T09:11:22+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_league_auction_2027",
+  "fmt": "short",
+  "video_id": "gSL0pMiax9o",
+  "title": "IPL 2027 Auction: The Most Wanted Players | Data Story Ep 34 #Shorts",
+  "uploaded": "2026-12-12T09:11:29+00:00",
+  "privacy": "public",
+  "publish_at": null,
+  "captions": true
+ },
+ {
+  "slug": "ipl_csk_auction_2027",
+  "fmt": "short",
+  "video_id": "6wE5MY-1ez0",
+  "title": "Chennai Super Kings: Who Scores in the Middle at the IPL 2027 Auction? | Data Story Ep 30 #Shorts",
+  "uploaded": "2026-12-12T09:12:12+00:00",
+  "privacy": "public",
+  "publish_at": null,
   "captions": true
  }
 ]

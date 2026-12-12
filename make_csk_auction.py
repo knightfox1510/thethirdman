@@ -92,7 +92,7 @@ spec = {"slug": "ipl_csk_auction_2027", "theme": "lab", "captions": "lab", "seri
         "short_gap": {".": .95, "?": 1.0, "!": .95, "default": .6}, "short_lead": .35, "short_duck": {"ratio": 3, "attack": 80, "release": 1500},
         "files": {"long": "_unused", "short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "WHO SCORES"}, {"t": "IN THE MIDDLE?", "c": "gold"}], "hero": "28.05", "herosize": 400},
         "ig_cover": {"lines": [{"t": "WHO SCORES"}, {"t": "IN THE MIDDLE?", "c": "gold"}], "sub": "IPL 2027 AUCTION", "hero": "28.05"}, "sources": SRC, "short": short,
-        "yt": {"short": {"title": "Chennai Super Kings: Who Scores in the Middle Overs at the IPL 2027 Auction? | Data Story Ep 30 #Shorts", "description": DSC, "tags": TAGS}}}
+        "yt": {"short": {"title": "Chennai Super Kings: Who Scores in the Middle at the IPL 2027 Auction? | Data Story Ep 30 #Shorts", "description": DSC, "tags": TAGS}}}
 c.save(spec); voice_lint.fix_spec(spec)
 json.dump(spec, open("specs/ipl_csk_auction_2027.json", "w"), ensure_ascii=False, indent=1)
 print("wrote specs/ipl_csk_auction_2027.json", voice_lint.check_spec(spec, ("short",)) or "voice lint clean", "|", sum(len(x["vo"].split()) for x in short), "words")
