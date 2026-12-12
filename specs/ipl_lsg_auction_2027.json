@@ -85,7 +85,12 @@
      }
     ],
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     0,
+     13
+    ]
    },
    "sfx": [
     {
@@ -234,7 +239,12 @@
     "overseas_open": 3,
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     1,
+     13
+    ]
    },
    "sfx": [
     {
@@ -297,7 +307,12 @@
     },
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     2,
+     13
+    ]
    },
    "sfx": [
     {
@@ -435,7 +450,12 @@
     "arsh": "POWERPLAY ECONOMY 8.89 · LEAGUE 10.09",
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     3,
+     13
+    ]
    },
    "sfx": [
     {
@@ -504,7 +524,12 @@
     ],
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     4,
+     13
+    ]
    },
    "sfx": [
     {
@@ -569,7 +594,12 @@
     "foot": "T20I = MEN'S INTERNATIONALS · BASE PRICES FROM THE OFFICIAL LIST",
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     5,
+     13
+    ]
    },
    "sfx": [
     {
@@ -680,7 +710,12 @@
     ],
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     6,
+     13
+    ]
    },
    "sfx": [
     {
@@ -727,7 +762,12 @@
     "foot": "SMALL SAMPLES IN 2026 · PREVIOUS SEASONS SHOWN",
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     7,
+     13
+    ]
    },
    "sfx": [
     {
@@ -783,7 +823,12 @@
     "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES",
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     8,
+     13
+    ]
    },
    "sfx": [
     {
@@ -835,7 +880,12 @@
     ],
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     9,
+     13
+    ]
    },
    "sfx": [
     {
@@ -878,7 +928,12 @@
     ],
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     10,
+     13
+    ]
    },
    "sfx": [
     {
@@ -921,7 +976,12 @@
     "ask": "WHO WOULD YOU BUY?",
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     11,
+     13
+    ]
    },
    "sfx": [
     {
@@ -955,7 +1015,12 @@
     },
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG"
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     12,
+     13
+    ]
    }
   }
  ],

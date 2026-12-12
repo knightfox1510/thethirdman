@@ -208,8 +208,8 @@ def hdr(c, g, t, s):
     q = eo(prog(t, 0, .35)); W = g.W
     if V2["on"]:
         acc = AL.TH.get(s.get('team'), {}).get('acc') or GOLD; ink = (26, 12, 6)
-        wd = twidth(s.get("pill", "AUCTION PREVIEW").replace(" AUCTION", ""), 24, "monoSB", 2) + 44
-        rrect(c, 40, 170, wd, 52, 14, acc, q); text(c, s.get("pill", "AUCTION PREVIEW").replace(" AUCTION", ""), 62, 206, 24, "monoSB", ink, q, track=2)
+        wd = twidth(s.get("pill", "MI AUCTION PREVIEW").replace(" AUCTION", ""), 24, "monoSB", 2) + 44
+        rrect(c, 40, 170, wd, 52, 14, acc, q); text(c, s.get("pill", "MI AUCTION PREVIEW").replace(" AUCTION", ""), 62, 206, 24, "monoSB", ink, q, track=2)
         text(c, "THE THIRD MAN", W - 60, 206, 24, "monoSB", WHT, .85 * q, "r", track=3)
         st = s.get("step")
         if st:
@@ -473,7 +473,7 @@ def v2_purse(c, g, t, D, s):
         rrect(c, x, y, cw, chh, 14, (16, 10, 6), .92 * q, stroke=2, scol=(255, 255, 255), sa=.18 * q)
         text(c, ch, x + cw / 2, y + 205, 230, "bebas", acc, q, "c", glow=14); c.drawRect(skia.Rect.MakeXYWH(x, y + chh / 2 - 2, cw, 4), paint((0, 0, 0), .8 * q)); x += cw + gp
     text(c, s.get("sub", "CRORE LEFT"), W / 2, 720, E.fit(s.get("sub", "CRORE LEFT"), W - 140, 44, "bebas", 6), "bebas", (255, 255, 255), eo(prog(t, .3, .7)) * .8, "c", track=6)
-    opn, ovs = s.get("paddles", (7, 3)); pw, ph, pg = 100, 130, 18; x0 = (W - (opn * pw + (opn - 1) * pg)) / 2
+    ch0 = s.get("chips") or []; opn, ovs = (int(ch0[0][0]), int(ch0[1][0])) if len(ch0) > 1 else s.get("paddles", (7, 3)); pw, ph, pg = 100, 130, 18; x0 = (W - (opn * pw + (opn - 1) * pg)) / 2
     for i in range(opn):
         qq = eback(prog(t, D * .5 + .12 * i, D * .5 + .55 + .12 * i)); xx = x0 + i * (pw + pg); ov = i < ovs
         _paddle(c, xx, 800, pw, ph, (255, 255, 255) if ov else acc, clamp(qq))

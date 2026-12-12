@@ -84,7 +84,12 @@
      }
     ],
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     0,
+     14
+    ]
    },
    "sfx": [
     {
@@ -219,7 +224,12 @@
     "overseas_open": 4,
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     1,
+     14
+    ]
    },
    "sfx": [
     {
@@ -282,7 +292,12 @@
     },
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     2,
+     14
+    ]
    },
    "sfx": [
     {
@@ -423,7 +438,12 @@
     "arsh": "POWERPLAY RUN RATE 8.63 · 10TH OF 10",
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     3,
+     14
+    ]
    },
    "sfx": [
     {
@@ -486,7 +506,12 @@
     "foot": "SMALL SAMPLES",
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     4,
+     14
+    ]
    },
    "sfx": [
     {
@@ -553,7 +578,12 @@
     ],
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     5,
+     14
+    ]
    },
    "sfx": [
     {
@@ -619,7 +649,12 @@
     "foot": "BASE PRICES FROM THE OFFICIAL LIST",
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     6,
+     14
+    ]
    },
    "sfx": [
     {
@@ -744,7 +779,12 @@
     ],
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     7,
+     14
+    ]
    },
    "sfx": [
     {
@@ -792,7 +832,12 @@
     "foot": "SMALL SAMPLES",
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     8,
+     14
+    ]
    },
    "sfx": [
     {
@@ -849,7 +894,12 @@
     "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES",
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     9,
+     14
+    ]
    },
    "sfx": [
     {
@@ -901,7 +951,12 @@
     ],
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     10,
+     14
+    ]
    },
    "sfx": [
     {
@@ -944,7 +999,12 @@
     ],
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     11,
+     14
+    ]
    },
    "sfx": [
     {
@@ -987,7 +1047,12 @@
     "ask": "WHO WOULD YOU BUY?",
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     12,
+     14
+    ]
    },
    "sfx": [
     {
@@ -1021,7 +1086,12 @@
     },
     "backdrop": "night",
     "pill": "DC AUCTION PREVIEW",
-    "team": "DC"
+    "team": "DC",
+    "look": "v2",
+    "step": [
+     13,
+     14
+    ]
    }
   }
  ],

@@ -84,7 +84,12 @@
      }
     ],
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     0,
+     13
+    ]
    },
    "sfx": [
     {
@@ -226,7 +231,12 @@
     "overseas_open": 3,
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     1,
+     13
+    ]
    },
    "sfx": [
     {
@@ -289,7 +299,12 @@
     },
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     2,
+     13
+    ]
    },
    "sfx": [
     {
@@ -430,7 +445,12 @@
     "arsh": "POWERPLAY RUN RATE 8.91 · 9TH OF 10",
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     3,
+     13
+    ]
    },
    "sfx": [
     {
@@ -497,7 +517,12 @@
     ],
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     4,
+     13
+    ]
    },
    "sfx": [
     {
@@ -566,7 +591,12 @@
     "foot": "BASE PRICES FROM THE OFFICIAL LIST",
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     5,
+     13
+    ]
    },
    "sfx": [
     {
@@ -687,7 +717,12 @@
     ],
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     6,
+     13
+    ]
    },
    "sfx": [
     {
@@ -734,7 +769,12 @@
     "foot": "SMALL SAMPLES IN 2026 · PREVIOUS SEASONS SHOWN",
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     7,
+     13
+    ]
    },
    "sfx": [
     {
@@ -781,7 +821,12 @@
     "foot": "SMALL SAMPLES",
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     8,
+     13
+    ]
    },
    "sfx": [
     {
@@ -833,7 +878,12 @@
     ],
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     9,
+     13
+    ]
    },
    "sfx": [
     {
@@ -876,7 +926,12 @@
     ],
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     10,
+     13
+    ]
    },
    "sfx": [
     {
@@ -919,7 +974,12 @@
     "ask": "WHO WOULD YOU BUY?",
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     11,
+     13
+    ]
    },
    "sfx": [
     {
@@ -953,7 +1013,12 @@
     },
     "backdrop": "night",
     "pill": "KKR AUCTION PREVIEW",
-    "team": "KKR"
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     12,
+     13
+    ]
    }
   }
  ],

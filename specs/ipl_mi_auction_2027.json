@@ -83,6 +83,12 @@
       "t": "PATCH IT UP?",
       "c": "gold"
      }
+    ],
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     0,
+     13
     ]
    },
    "sfx": [
@@ -216,7 +222,13 @@
     ],
     "open": 9,
     "overseas_open": 2,
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     1,
+     13
+    ]
    },
    "sfx": [
     {
@@ -277,7 +289,13 @@
       "lg": 10.72
      }
     },
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     2,
+     13
+    ]
    },
    "sfx": [
     {
@@ -412,7 +430,13 @@
     ],
     "gone_names": "CHAHAR · GHAZANFAR · HARDIK · BOULT",
     "arsh": "ARSHDEEP AT THE DEATH 2024-26: 11.14 · LEAGUE 10.92",
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     3,
+     13
+    ]
    },
    "sfx": [
     {
@@ -479,7 +503,13 @@
       "foot": "STRIKE RATE AT THE DEATH · IPL 2024-26"
      }
     ],
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     4,
+     13
+    ]
    },
    "sfx": [
     {
@@ -545,7 +575,13 @@
      }
     ],
     "foot": "T20I = MEN'S INTERNATIONALS · BASE PRICES FROM THE OFFICIAL LIST",
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     5,
+     13
+    ]
    },
    "sfx": [
     {
@@ -646,7 +682,13 @@
       "flag": "NO OVERSEAS PACER"
      }
     ],
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     6,
+     13
+    ]
    },
    "sfx": [
     {
@@ -691,7 +733,13 @@
      }
     ],
     "foot": "SMALL SAMPLES: SEE DESCRIPTION",
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     7,
+     13
+    ]
    },
    "sfx": [
     {
@@ -749,7 +797,13 @@
      }
     ],
     "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES",
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     8,
+     13
+    ]
    },
    "sfx": [
     {
@@ -804,7 +858,13 @@
       "who": "COETZEE"
      }
     ],
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     9,
+     13
+    ]
    },
    "sfx": [
     {
@@ -845,7 +905,13 @@
       "me": true
      }
     ],
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     10,
+     13
+    ]
    },
    "sfx": [
     {
@@ -886,7 +952,13 @@
      }
     ],
     "ask": "WHO WOULD YOU BUY?",
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     11,
+     13
+    ]
    },
    "sfx": [
     {
@@ -918,7 +990,13 @@
      "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
      "bio": null
     },
-    "backdrop": "night"
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     12,
+     13
+    ]
    }
   }
  ],

@@ -81,9 +81,10 @@ SRC = ["Retentions and purse (Rs 14.15 crore) and 5 open places: BusinessToday a
 TAGS = ["Royal Challengers Bengaluru", "RCB", "IPL 2027", "IPL 2027 auction", "IPL auction", "RCB auction", "RCB auction preview", "Maheesh Theekshana", "Matheesha Pathirana", "Jaydev Unadkat", "Wanindu Hasaranga", "IPL data", "cricket analysis", "The Third Man"]
 DSC = ("Royal Challengers Bengaluru IPL 2027 auction preview: Rs 14.15 crore, five places, one overseas spot. Top four in all six phases, so what is missing? The shopping list: Theekshana, Pathirana and Jaydev Unadkat, with Umesh Yadav as a cheap bet and Hasaranga as the wild card.\n\n"
        "Phase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n" + "\n".join("- " + s for s in SRC) + "\n\n#RCB #IPL2027 #IPLAuction #RCBvsAll #Cricket")
-for _b in short:
-    if "scene" in _b:
-        _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "RCB AUCTION PREVIEW"; _b["scene"]["team"] = "RCB"
+_sc = [b for b in short if "scene" in b]
+for _i, _b in enumerate(_sc):
+    _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "RCB AUCTION PREVIEW"; _b["scene"]["team"] = "RCB"
+    _b["scene"]["look"] = "v2"; _b["scene"]["step"] = [_i, len(_sc)]   # city look (owner, 12 Dec 2026)
 spec = {"slug": "ipl_rcb_auction_2027", "theme": "lab", "captions": "lab", "series": "data", "tag": "DATA STORY", "tagsub": "RCB AUCTION PREVIEW",
         "short_gap": {".": .95, "?": 1.0, "!": .95, "default": .6}, "short_lead": .35, "short_duck": {"ratio": 3, "attack": 80, "release": 1500},
         "files": {"long": "_unused", "short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "WHAT IS RCB"}, {"t": "MISSING?", "c": "gold"}], "hero": "14.15", "herosize": 400},

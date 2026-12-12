@@ -84,7 +84,12 @@
      }
     ],
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     0,
+     12
+    ]
    },
    "sfx": [
     {
@@ -261,7 +266,12 @@
     "overseas_open": 2,
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     1,
+     12
+    ]
    },
    "sfx": [
     {
@@ -324,7 +334,12 @@
     },
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     2,
+     12
+    ]
    },
    "sfx": [
     {
@@ -386,7 +401,12 @@
     ],
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     3,
+     12
+    ]
    },
    "sfx": [
     {
@@ -452,7 +472,12 @@
     "foot": "BASE PRICES FROM THE OFFICIAL LIST",
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     4,
+     12
+    ]
    },
    "sfx": [
     {
@@ -545,7 +570,12 @@
     ],
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     5,
+     12
+    ]
    },
    "sfx": [
     {
@@ -592,7 +622,12 @@
     "foot": "BIG PRICES · SMALL PURSE",
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     6,
+     12
+    ]
    },
    "sfx": [
     {
@@ -639,7 +674,12 @@
     "foot": "SMALL SAMPLES",
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     7,
+     12
+    ]
    },
    "sfx": [
     {
@@ -681,7 +721,12 @@
     ],
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     8,
+     12
+    ]
    },
    "sfx": [
     {
@@ -724,7 +769,12 @@
     ],
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     9,
+     12
+    ]
    },
    "sfx": [
     {
@@ -767,7 +817,12 @@
     "ask": "WHO WOULD YOU BUY?",
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     10,
+     12
+    ]
    },
    "sfx": [
     {
@@ -801,7 +856,12 @@
     },
     "backdrop": "night",
     "pill": "GT AUCTION PREVIEW",
-    "team": "GT"
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     11,
+     12
+    ]
    }
   }
  ],

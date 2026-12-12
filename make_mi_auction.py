@@ -112,8 +112,10 @@ SRC = ["Retentions, salaries, purse (Rs 30.25 crore after the BCCI slot-valuatio
 TAGS = ["Mumbai Indians", "MI", "IPL 2027", "IPL 2027 auction", "IPL auction", "Mumbai Indians auction", "MI auction preview", "Wanindu Hasaranga", "Gerald Coetzee", "Ben Stokes", "Abishek Porel", "Matheesha Pathirana", "Trent Boult", "Tejasvi Dahiya", "IPL data", "cricket analysis", "The Third Man"]
 DSC = ("Mumbai Indians IPL 2027 auction preview: Rs 30.25 crore, nine places, two overseas spots. Where Mumbai leaked in 2026 (eighth in the powerplay, seventh at the death with the ball), two myths tested (spin and the Hardik finisher gap), and the buys that fit: Hasaranga, Coetzee, Porel, with Pathirana, Boult and Stokes as long shots and Dahiya, Dhull and Yeswanth as cheap bets. Our analysis of ball-by-ball data: an opinion, not a price prediction.\n\n"
        "Phase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players); T20I economy covers the last 12 months. Small samples: Hasaranga 240 T20I balls, Coetzee 114, Pathirana 209 IPL death balls. Domestic numbers are from the Syed Mushtaq Ali Trophy 2026 (single source). Prices in the three-plan chart are illustrative. Auction: Goa, 16 December 2026.\n\n#IPL2027 #MumbaiIndians #IPLAuction #Shorts")
+_sc = [b for b in short if "scene" in b]
 for _i, _b in enumerate(short):
     if "scene" in _b and "backdrop" not in _b["scene"]: _b["scene"]["backdrop"] = "night"
+    if "scene" in _b: _b["scene"]["team"] = "MI"; _b["scene"]["look"] = "v2"; _b["scene"]["step"] = [_sc.index(_b), len(_sc)]   # city look (owner, 12 Dec 2026)
 spec = {"slug": "ipl_mi_auction_2027", "theme": "lab", "captions": "lab", "series": "data", "tag": "DATA STORY", "tagsub": "MI AUCTION PREVIEW",
         "short_gap": {".": .95, "?": 1.0, "!": .95, "default": .6}, "short_lead": .35, "short_duck": {"ratio": 3, "attack": 80, "release": 1500},
         "files": {"long": "_unused", "short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "CAN MUMBAI"}, {"t": "FIX IT?", "c": "gold"}], "hero": "30.25", "herosize": 420},

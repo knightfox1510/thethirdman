@@ -85,9 +85,10 @@ SRC = ["Retentions, purse (Rs 18.60 crore), 6 open places, and the Arshdeep Sing
 TAGS = ["Punjab Kings", "PBKS", "IPL 2027", "IPL 2027 auction", "IPL auction", "PBKS auction", "PBKS auction preview", "Arshdeep Singh", "Hardik Pandya", "Deepak Chahar", "Avesh Khan", "Matheesha Pathirana", "Trent Boult", "IPL data", "cricket analysis", "The Third Man"]
 DSC = ("Punjab Kings IPL 2027 auction preview: Rs 18.60 crore, six places, two overseas spots. The best death batting in the league, the worst death bowling, and the new ball has left with Arshdeep in the Hardik Pandya trade. Who bowls the new ball, and the shopping list: Deepak Chahar, Avesh Khan and Pathirana, with Boult and Theekshana as long shots.\n\n"
        "Phase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n" + "\n".join("- " + s for s in SRC) + "\n\n#PBKS #IPL2027 #IPLAuction #PunjabKings #Cricket")
-for _b in short:
-    if "scene" in _b:
-        _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "PBKS AUCTION PREVIEW"; _b["scene"]["team"] = "PBKS"
+_sc = [b for b in short if "scene" in b]
+for _i, _b in enumerate(_sc):
+    _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "PBKS AUCTION PREVIEW"; _b["scene"]["team"] = "PBKS"
+    _b["scene"]["look"] = "v2"; _b["scene"]["step"] = [_i, len(_sc)]   # city look (owner, 12 Dec 2026)
 spec = {"slug": "ipl_pbks_auction_2027", "theme": "lab", "captions": "lab", "series": "data", "tag": "DATA STORY", "tagsub": "PBKS AUCTION PREVIEW",
         "short_gap": {".": .95, "?": 1.0, "!": .95, "default": .6}, "short_lead": .35, "short_duck": {"ratio": 3, "attack": 80, "release": 1500},
         "files": {"long": "_unused", "short": "x"}, "thumb": {"kicker": "IPL 2027 AUCTION", "lines": [{"t": "WHO BOWLS"}, {"t": "THE NEW BALL?", "c": "gold"}], "hero": "18.60", "herosize": 400},
