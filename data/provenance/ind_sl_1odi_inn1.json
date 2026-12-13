@@ -1,0 +1,120 @@
+{
+ "slug": "ind_sl_1odi_inn1",
+ "claims": [
+  {
+   "claim": "India first-innings total",
+   "value": 340,
+   "sources": {
+    "cricinfo": 340,
+    "crex": 340,
+    "press": 340
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "India wickets",
+   "value": 10,
+   "sources": {
+    "cricinfo": 10,
+    "crex": 10,
+    "press": 10
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Kohli runs",
+   "value": 136,
+   "sources": {
+    "cricinfo": 136,
+    "press": 136
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Kohli balls",
+   "value": 96,
+   "sources": {
+    "cricinfo": 96,
+    "press": 96
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Rohit runs",
+   "value": 116,
+   "sources": {
+    "cricinfo": 116,
+    "press": 116
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Rohit balls",
+   "value": 108,
+   "sources": {
+    "cricinfo": 108,
+    "press": 108
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "second-wicket stand",
+   "value": 230,
+   "sources": {
+    "cricinfo": 230,
+    "press": 230
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Asitha Fernando wickets",
+   "value": 4,
+   "sources": {
+    "cricinfo": 4,
+    "press": 4
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Asitha Fernando runs",
+   "value": 72,
+   "sources": {
+    "cricinfo": 72,
+    "press": 72
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "score when third wicket fell",
+   "value": 276,
+   "sources": {
+    "cricinfo": 276
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 9,
+  "LABELLED": 1
+ }
+}

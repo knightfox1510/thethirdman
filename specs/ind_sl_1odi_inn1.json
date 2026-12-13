@@ -1,0 +1,320 @@
+{
+ "slug": "ind_sl_1odi_inn1",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "replay",
+ "tag": "REPLAY ROOM",
+ "tagsub": "1ST ODI · INDIA INNINGS",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Replay_Room_Ep15_India_vs_Sri_Lanka_1st_ODI_India_Innings_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "INDIA vs SRI LANKA · 1ST ODI",
+  "lines": [
+   {
+    "t": "276 FOR 3."
+   },
+   {
+    "t": "ALL OUT 340",
+    "c": "gold"
+   }
+  ],
+  "hero": "340",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "276 FOR 3."
+   },
+   {
+    "t": "ALL OUT 340",
+    "c": "gold"
+   }
+  ],
+  "sub": "INDIA vs SRI LANKA · 1ST ODI",
+  "hero": "340"
+ },
+ "sources": [
+  "Ball-by-ball (line, length, shot, control) from our own capture of the ESPNcricinfo match pages for the 1st ODI, Visakhapatnam, 13 Dec 2026 (match 1529235); every figure computed in make_ind_sl_1odi_inn1.py.",
+  "India 340 all out in 49.5 overs: ESPNcricinfo and Crex (https://crex.com/cricket-live-score/ind-vs-sl-1st-odi-sri-lanka-tour-of-india-2026-match-updates-11AQ). Kohli 136 (96), Rohit Sharma 116 (108), 230-run second-wicket stand, Asitha Fernando 4-72: IANS (https://ianslive.in/1st-odi-kohli-rohit-tons-power-india-to-340-before-sri-lanka-fight-back--20261213181218), ANI (https://www.aninews.in/news/sports/cricket/ind-vs-sl-1st-odi-rohit-virat-centuries-power-india-to-340-against-sri-lanka20261213181941/) and NationPress (https://www.nationpress.com/sports/kohli-rohit-tons-lift-india-to-340-vs-sl).",
+  "Photos supplied by the owner; cut-outs on our own backgrounds."
+ ],
+ "short": [
+  {
+   "vo": "Two hundred and seventy-six for three. Then all out for three hundred and forty. India's innings at विशाखापत्तनम, in one minute.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "INDIA vs SRI LANKA · 1ST ODI",
+    "lines": [
+     {
+      "t": "276 FOR 3,"
+     },
+     {
+      "t": "ALL OUT 340",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/ind_pair_running_1odi.png",
+    "big": "340",
+    "big_sub": "ALL OUT",
+    "name": "INDIA'S INNINGS",
+    "info": "VISAKHAPATNAM · 13 DEC 2026",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "It began badly. शुभमन गिल was gone in the second over, for two. Four for one. Then विराट कोहली and रोहित शर्मा came together.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "INDIA vs SRI LANKA · 1ST ODI",
+    "lines": [
+     {
+      "t": "FOUR FOR"
+     },
+     {
+      "t": "ONE",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/ind_pair_running_1odi.png",
+    "big": "4/1",
+    "big_sub": "GILL OUT, 1.4",
+    "name": "THE START",
+    "info": "GILL 2 (7)",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "They added two hundred and thirty for the second wicket. Two hundred and thirty, and Sri Lanka had no answer for most of the afternoon.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "INDIA vs SRI LANKA · 1ST ODI",
+    "lines": [
+     {
+      "t": "THE 230"
+     },
+     {
+      "t": "STAND",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/ind_pair_running_1odi.png",
+    "big": "230",
+    "big_sub": "SECOND WICKET",
+    "name": "KOHLI + ROHIT",
+    "info": "NO ANSWER FROM SRI LANKA",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.05,
+    "dx": 0
+   }
+  },
+  {
+   "vo": "विराट कोहली made one hundred and thirty-six, off ninety-six balls. Fourteen fours and six sixes. Faster than a run a ball, from the first over to the last.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "INDIA vs SRI LANKA · 1ST ODI",
+    "lines": [
+     {
+      "t": "KOHLI,"
+     },
+     {
+      "t": "136 OFF 96",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/ind_pair_running_1odi.png",
+    "big": "136",
+    "big_sub": "OFF 96 BALLS",
+    "name": "VIRAT KOHLI",
+    "info": "14 FOURS · 6 SIXES",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "रोहित शर्मा made one hundred and sixteen, off one hundred and eight. Thirteen fours, four sixes. The pair of them, two hundreds in one innings.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "INDIA vs SRI LANKA · 1ST ODI",
+    "lines": [
+     {
+      "t": "ROHIT,"
+     },
+     {
+      "t": "116 OFF 108",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/ind_batter_helmet_1odi.png",
+    "big": "116",
+    "big_sub": "OFF 108 BALLS",
+    "name": "ROHIT SHARMA",
+    "info": "13 FOURS · 4 SIXES",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "At two hundred and seventy-six for three, India were heading for four hundred. Instead, the last seven wickets fell for just sixty-four runs.",
+   "scene": {
+    "type": "lab_big_text",
+    "kicker": "THEN THE COLLAPSE",
+    "lines": [
+     "[276 for 3.]",
+     "Seven wickets for 64.",
+     "All out for 340."
+    ]
+   }
+  },
+  {
+   "vo": "असिथा फ़र्नांडो finished with four for seventy-two, and took the last three wickets. Three hundred and forty, a big total, but not the one it should have been.",
+   "scene": {
+    "type": "photoplay",
+    "kicker": "INDIA vs SRI LANKA · 1ST ODI",
+    "lines": [
+     {
+      "t": "HEADING FOR"
+     },
+     {
+      "t": "400?",
+      "c": "gold"
+     }
+    ],
+    "img": "data/licensed/cut/ind_pair_running_1odi.png",
+    "big": "7/64",
+    "big_sub": "LAST SEVEN WKTS",
+    "name": "THE FINISH",
+    "info": "FERNANDO 4 FOR 72",
+    "buyers": [],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "vo": "Can Sri Lanka chase three hundred and forty-one? Tell us in the comments.",
+   "scene": {
+    "type": "lab_big_text",
+    "kicker": "THE CHASE",
+    "lines": [
+     "Needs [341.]",
+     "Can Sri Lanka do it?",
+     "Comment below."
+    ]
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Kohli 136, Rohit 116, Then Collapse | India vs Sri Lanka 1st ODI #Shorts",
+   "description": "India vs Sri Lanka, 1st ODI at Visakhapatnam: India's innings in one minute. Shubman Gill out early (4 for 1), then Virat Kohli (136 off 96) and Rohit Sharma (116 off 108) added 230 for the second wicket. From 276 for 3, India lost their last seven wickets for 64 and were all out for 340 in 49.5 overs; Asitha Fernando took 4 for 72.\n\nSources: ESPNcricinfo match capture and Crex (340 all out), IANS, ANI and NationPress match reports (individual figures, the stand). Photos supplied by the channel owner.\n\n#INDvSL #IndiaVsSriLanka #1stODI",
+   "tags": [
+    "India vs Sri Lanka",
+    "India vs Sri Lanka 1st ODI",
+    "IND vs SL 1st ODI",
+    "Sri Lanka tour of India 2026",
+    "Virat Kohli",
+    "Rohit Sharma",
+    "Asitha Fernando",
+    "Visakhapatnam ODI",
+    "Replay Room"
+   ]
+  }
+ },
+ "provenance_required": true
+}

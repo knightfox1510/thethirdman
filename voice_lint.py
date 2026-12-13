@@ -22,6 +22,7 @@ NAMES = {
     "Praful Hinge": "प्रफुल्ल हिंगे", "Hinge": "हिंगे", "Ibrar Ahmad": "इब्रार अहमद", "Ibrar": "इब्रार", "Basil Hameed": "बासिल हमीद", "Basil": "बासिल", "Hameed": "हमीद", "Saim Ayub": "साइम अयूब", "Saim": "साइम", "Ayub": "अयूब",
     "T Natarajan": "टी नटराजन", "Natarajan": "नटराजन", "Zeeshan Ansari": "ज़ीशान अंसारी", "Zeeshan": "ज़ीशान", "Ansari": "अंसारी", "Khaleel Ahmed": "ख़लील अहमद", "Khaleel": "ख़लील",
     "Harshal Patel": "हर्षल पटेल", "Harshal": "हर्षल", "M Siddharth": "एम सिद्धार्थ", "Siddharth": "सिद्धार्थ",
+    "Asitha Fernando": "असिथा फ़र्नांडो", "Asitha": "असिथा", "Fernando": "फ़र्नांडो", "Visakhapatnam": "विशाखापत्तनम",
     "Virat Kohli": "विराट कोहली", "Kohli": "कोहली", "Virat": "विराट", "Rohit Sharma": "रोहित शर्मा", "Rohit": "रोहित",
     "Abhishek Sharma": "अभिषेक शर्मा", "Abhishek": "अभिषेक", "Jasprit Bumrah": "जसप्रीत बुमराह", "Jasprit": "जसप्रीत", "Bumrah": "बुमराह",
     "Sachin Tendulkar": "सचिन तेंदुलकर", "Sachin": "सचिन", "Tendulkar": "तेंदुलकर", "MS Dhoni": "एम एस धोनी", "Dhoni": "धोनी",
