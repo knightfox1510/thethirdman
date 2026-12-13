@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-13",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "India v Sri Lanka 1st ODI today, 2 pm IST, ACA-VDCA Visakhapatnam; headline says Gill confirmed the XI with Shreyas Iyer dropped and Ishan Kishan at No. 4 (article not read; confirm at the toss)",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-1st-odi-ind-vs-sl-2026/",
+   "note": "Replay window opens tonight (long + Shorts by noon IST 14 Dec). The Iyer call turns yesterday's No. 4 Myth into a live debate."
+  },
+  {
+   "title": "Ashwin: selectors picked Bumrah because management is 'under pressure'; 'even at 60-70%, he adds a lot of value'. Bumrah: 151 wickets in 91 ODIs, 27 in 13 v Sri Lanka (best 5/27, Pallekele 2017)",
+   "url": "https://crictoday.com/news/selectors-picked-jasprit-bumrah-in-odi-squad-for-sri-lanka-series-due-to-pressure-says-r-ashwin-12875799",
+   "note": "A testable claim ('India's attack is thin beyond Bumrah') for a Myth or Data episode; verify his ODI figures on Cricinfo."
+  },
+  {
+   "title": "Khel Now: KL Rahul replaces Iyer as ODI vice-captain; Gurnoor Brar took 9 wickets in three ODIs v NZ (Player of the Series); Rohit 30 runs in four innings v NZ",
+   "url": "https://khelnow.com/cricket/ind-vs-sl-india-predicted-xi-odis-202612",
+   "note": "Rohit's form and Brar's breakout are both angles for the replay and a Flip."
+  },
+  {
+   "title": "Sooryavanshi to captain Bihar v Tamil Nadu in Rajkot on 14 Dec, set to become the youngest List A captain (15 years 8 months 18 days per IANS); Vijay Hazare youngest-captain mark is Mahipal Lomror, 18 y 85 d (2018)",
+   "url": "https://www.qatar-tribune.com/article/269008/sports/sooryavanshi-to-lead-bihar-set-to-become-youngest-list-a-captain",
+   "note": "Rising Star trigger tomorrow; the 'youngest List A captain' claim needs a second source (Cricinfo records) before it goes on screen."
+  },
+  {
+   "title": "Bihar VHT squad: Sakib Hussain back from a hip injury; Bihar in Elite Group A at Rajkot; Sooryavanshi named for the first two games (Bihar v Baroda 16 Dec per MyKhel), likely because of the SL T20Is from 22 Dec",
+   "url": "https://www.ap7am.com/en/141082/sooryavanshi-to-captain-bihar-in-first-two-vijay-hazare-trophy-games-sakib-returns",
+   "note": "Fixture detail for fixtures.json; MyKhel's 204-off-53 'fastest List A double' claim is unverified, do not use."
+  },
+  {
+   "title": "IPL 2027 auction (16 Dec, Goa): overseas players capped at Rs 18 cr in a mini-auction, excess goes to BCCI (Green: Rs 25.20 cr bid, Rs 18 cr paid); only an Indian can be paid more than Pant's Rs 27 cr; six teams can afford a Rs 27 cr bid",
+   "url": "https://www.businesstoday.in/sports/photo/ipl-2027-auction-on-16-december-which-teams-can-afford-to-break-rishabh-pants-rs27-crore-record-569130-2026-11-23",
+   "note": "Did You Know / Stat Check angle on the overseas cap. Purse conflict: MI Rs 32.60 cr here vs Rs 30.25 cr (bet365); totals Rs 297.95 vs 295.60 cr. Use the IPL media advisory."
+  },
+  {
+   "title": "Top auction contenders at Rs 2 cr base: Stokes (KKR need a captain after Rahane's retirement), Pathirana (released by KKR), Deepak Chahar, Avesh Khan (6 wkts, econ 11.07 in 2026)",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-auction-most-expensive-players-goa-december-16-top-contenders",
+   "note": "Stat Check / Flip material; all IPL numbers re-computed from Sportmonks."
+  },
+  {
+   "title": "Women's Under-19 Asia Cup, Dubai: India v Pakistan today (13 Dec), v Thailand 15 Dec 10 am IST, semis 18 Dec, final 20 Dec; 11 Dec result still not found",
+   "url": "https://www.sentinelassam.com/sports-news/womens-u19-asia-cup-india-to-begin-title-defence-against-indonesia",
+   "note": "India v Pakistan could produce a breakout; Rising Star only with two-source figures."
+  },
+  {
+   "title": "BBL opener at Chepauk (12 Dec): Scorchers led the head-to-head 17-6 before the match; result not found at research time",
+   "url": "https://www.sportsdunia.com/cricket-news/which-two-teams-will-play-bbl-2026-27-opening-match-chennai",
+   "note": "Keep the BBL rules Did You Know as an evergreen; skip result-based angles until a report is found."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 1st ODI Analysis | <hook from the match>",
+   "format": "replay",
+   "why": "First ODI with Kishan at four and Iyer out, and Bumrah back. Build the story around the decisive phase (new ball or the middle overs) once the ball table is in.",
+   "timing": "Long + 2 Shorts by noon IST on 14 Dec; capture Cricinfo + Cricbuzz tonight after the match.",
+   "data": "Owner's Cricinfo + Cricbuzz captures -> cricinfo_import.py; headline numbers against the official scorecard.",
+   "priority": "High"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi: Youngest List A Captain at 15? | Rising Star",
+   "format": "rising",
+   "why": "He leads Bihar v Tamil Nadu in Rajkot on 14 Dec, reportedly the youngest List A captain ever (15 y 8 m). Trading-card front, verified numbers on the back, plus how he does with the bat in the game.",
+   "timing": "Short on 14 Dec evening or 15 Dec, within 48 h of the match.",
+   "data": "Cricinfo scorecard + Cricinfo youngest-captain records (Tier A) and an IANS/ANI report; Sportmonks IPL for his IPL numbers. No record claim without two sources.",
+   "priority": "High"
+  },
+  {
+   "title": "Shreyas Iyer Dropped: Was He India's Best ODI No. 4? | Myth or Data",
+   "format": "myth",
+   "why": "Iyer, last series' vice-captain, is reportedly out of the XI for Kishan at four. Test the claim 'Iyer solved No. 4' on average, strike rate and runs after early wickets since 2019, against every other No. 4 India tried.",
+   "timing": "Within 2 days (14-15 Dec), while the selection is the talking point and before the 2nd ODI on 16 Dec.",
+   "data": "Cricinfo batting-position splits (Tier A); Cricsheet men's ODIs for entry situation, labelled 'in our archive'.",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: Why No Overseas Player Can Earn More Than Rs 18 Crore | Did You Know #Shorts",
+   "format": "didyouknow",
+   "why": "The mini-auction cap explains why Green got Rs 18 cr from a Rs 25.20 cr bid and why only an Indian can beat Pant's Rs 27 cr. Question on screen, the rule drawn on a plate, the twist (the excess goes to BCCI player welfare).",
+   "timing": "14-15 Dec, before the auction on 16 Dec at 11 am IST.",
+   "data": "IPL player regulations / BCCI media advisory + ESPNcricinfo explainer (two sources); not an MCC Law, say so.",
+   "priority": "High"
+  },
+  {
+   "title": "Stokes, Pathirana, Chahar, Avesh: Who Is Worth the Money? | IPL 2027 Auction Stat Check",
+   "format": "statcheck",
+   "why": "Four Rs 2 cr headliners with very different recent IPL output (Avesh conceded 11.07 an over in 2026). Rank them on impact per ball since 2023 and match each to the teams with purse to bid.",
+   "timing": "15 Dec (auction eve); a Short version the morning of 16 Dec.",
+   "data": "Sportmonks IPL ball-by-ball (2013-2026); purses from the IPL media advisory (resolve the MI Rs 30.25 vs 32.60 cr conflict first).",
+   "priority": "High"
+  },
+  {
+   "title": "Is India's Attack Thin Without Bumrah? | Myth or Data",
+   "format": "myth",
+   "why": "Ashwin says selectors picked Bumrah under pressure because the young attack 'could get stuck' without him. Compare India's ODI bowling with and without Bumrah since 2023: first-ten-over wickets, economy, and opposition totals.",
+   "timing": "After the 1st ODI (15-16 Dec), adding his Vizag figures.",
+   "data": "Cricsheet men's ODIs (filter info.gender == male), labelled 'in our archive'; match counts and his 151-in-91 career line checked on Cricinfo.",
+   "priority": "Medium"
+  },
+  {
+   "title": "Gurnoor Brar vs Arshdeep Singh: The New Left-Arm Pair | Flip",
+   "format": "flip",
+   "why": "Brar was Player of the Series v NZ with 9 wickets in three ODIs; Arshdeep is the established left-armer. A side-by-side flip of their ODI numbers works for the IG grid during the series.",
+   "timing": "Any day before the 2nd ODI (16 Dec); refresh after the 1st ODI.",
+   "data": "Cricinfo player pages (Tier A) + the owner's NZ series captures for the ball-level split.",
+   "priority": "Medium"
+  },
+  {
+   "title": "India vs Sri Lanka - 2nd ODI Preview | Chinnaswamy Scores and the Chasing Edge",
+   "format": "tactics",
+   "why": "Bengaluru is the shortest-boundary venue of the series; preview the par score, toss and chase record, and Sri Lanka's spin options (Hasaranga, Theekshana, Wellalage).",
+   "timing": "Post 15 Dec, a day before the 2nd ODI (16 Dec, 2 pm IST).",
+   "data": "Cricinfo ground records for Chinnaswamy ODIs (Tier A) cross-checked with Cricsheet ODIs ('in our archive' for single-source splits).",
+   "priority": "Medium"
+  },
+  {
+   "title": "Rohit Sharma: 30 Runs in Four Innings - Slump or Blip? | Lab",
+   "format": "lab",
+   "why": "Rohit managed 30 runs in four innings v NZ. Put that run in the context of every comparable four-innings dip in his ODI career and what followed each one.",
+   "timing": "After the 1st ODI (14-16 Dec), updated with today's score.",
+   "data": "Cricinfo innings list (Tier A) for the full career; Cricsheet for ball-level detail, labelled 'in our archive'.",
+   "priority": "Medium"
+  },
+  {
+   "title": "Kohli's Next ODI Milestone | News #Shorts",
+   "format": "news",
+   "why": "Kohli plays at his best ODI ground (652 runs at 108.66 at the VDCA). If today's innings brings a round-number career milestone within reach, a 'how many to go' Short before the 2nd ODI.",
+   "timing": "Decide after today's match; post 14-15 Dec, expires at the 2nd ODI toss.",
+   "data": "Cricinfo career figures (Tier A) + ICC/BCCI; no milestone stated without both.",
+   "priority": "Low"
+  },
+  {
+   "title": "What If Stokes Had Played Every IPL Season Since 2017? | What If",
+   "format": "whatif",
+   "why": "Stokes returns to the auction after missing 2025; project his IPL value across the seasons he skipped. Sepia-film look, back to colour for what he fetches on 16 Dec.",
+   "timing": "Quiet slot after the auction (17-18 Dec).",
+   "data": "Sportmonks IPL ball-by-ball for his actual IPL record; projections labelled illustrative.",
+   "priority": "Low"
+  }
+ ]
+}
