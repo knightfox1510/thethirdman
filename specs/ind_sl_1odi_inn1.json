@@ -51,13 +51,16 @@
  "sources": [
   "Ball-by-ball (line, length, shot, control) from our own capture of the ESPNcricinfo match pages for the 1st ODI, Visakhapatnam, 13 Dec 2026 (match 1529235); every figure computed in make_ind_sl_1odi_inn1.py.",
   "India 340 all out in 49.5 overs: ESPNcricinfo and Crex (https://crex.com/cricket-live-score/ind-vs-sl-1st-odi-sri-lanka-tour-of-india-2026-match-updates-11AQ). Kohli 136 (96), Rohit Sharma 116 (108), 230-run second-wicket stand, Asitha Fernando 4-72: IANS (https://ianslive.in/1st-odi-kohli-rohit-tons-power-india-to-340-before-sri-lanka-fight-back--20261213181218), ANI (https://www.aninews.in/news/sports/cricket/ind-vs-sl-1st-odi-rohit-virat-centuries-power-india-to-340-against-sri-lanka20261213181941/) and NationPress (https://www.nationpress.com/sports/kohli-rohit-tons-lift-india-to-340-vs-sl).",
-  "Photos supplied by the owner; cut-outs on our own backgrounds."
+  "Photos and match clips supplied by the owner (rights confirmed by the owner); clip audio not used."
  ],
  "short": [
   {
    "vo": "Two hundred and seventy-six for three. Then all out for three hundred and forty. India's innings at विशाखापत्तनम, in one minute.",
    "scene": {
-    "type": "photoplay",
+    "type": "fullclip",
+    "frames": "data/licensed/ref/frames/roar",
+    "n": 240,
+    "fps": 30,
     "kicker": "INDIA vs SRI LANKA · 1ST ODI",
     "lines": [
      {
@@ -68,12 +71,10 @@
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/ind_pair_running_1odi.png",
     "big": "340",
     "big_sub": "ALL OUT",
     "name": "INDIA'S INNINGS",
     "info": "VISAKHAPATNAM · 13 DEC 2026",
-    "buyers": [],
     "sfx": [
      {
       "kind": "whoosh",
@@ -83,8 +84,7 @@
       "kind": "stamp",
       "at": 0.3
      }
-    ],
-    "scale": 1.0
+    ]
    }
   },
   {
@@ -157,7 +157,10 @@
   {
    "vo": "विराट कोहली made one hundred and thirty-six, off ninety-six balls. Fourteen fours and six sixes. Faster than a run a ball, from the first over to the last.",
    "scene": {
-    "type": "photoplay",
+    "type": "fullclip",
+    "frames": "data/licensed/ref/frames/k136",
+    "n": 372,
+    "fps": 30,
     "kicker": "INDIA vs SRI LANKA · 1ST ODI",
     "lines": [
      {
@@ -168,12 +171,10 @@
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/ind_pair_running_1odi.png",
     "big": "136",
     "big_sub": "OFF 96 BALLS",
     "name": "VIRAT KOHLI",
     "info": "14 FOURS · 6 SIXES",
-    "buyers": [],
     "sfx": [
      {
       "kind": "whoosh",
@@ -183,14 +184,16 @@
       "kind": "stamp",
       "at": 0.3
      }
-    ],
-    "scale": 1.0
+    ]
    }
   },
   {
    "vo": "रोहित शर्मा made one hundred and sixteen, off one hundred and eight. Thirteen fours, four sixes. The pair of them, two hundreds in one innings.",
    "scene": {
-    "type": "photoplay",
+    "type": "fullclip",
+    "frames": "data/licensed/ref/frames/r116",
+    "n": 270,
+    "fps": 30,
     "kicker": "INDIA vs SRI LANKA · 1ST ODI",
     "lines": [
      {
@@ -201,12 +204,10 @@
       "c": "gold"
      }
     ],
-    "img": "data/licensed/cut/ind_batter_helmet_1odi.png",
     "big": "116",
     "big_sub": "OFF 108 BALLS",
     "name": "ROHIT SHARMA",
     "info": "13 FOURS · 4 SIXES",
-    "buyers": [],
     "sfx": [
      {
       "kind": "whoosh",
@@ -216,8 +217,7 @@
       "kind": "stamp",
       "at": 0.3
      }
-    ],
-    "scale": 1.0
+    ]
    }
   },
   {

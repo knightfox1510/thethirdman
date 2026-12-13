@@ -172,6 +172,35 @@ def sc_photoplay(c, g, t, D, s):
     if s["buyers"]: text(c, s.get("buyers_label", "WHO NEEDS HIM"), 1040, 1618, 18, "monoSB", gfx.MUTED, eo(prog(t, D * .5, D * .5 + .6)), "r", track=1)
 
 
+_FC = {}
+
+
+def _fc_frame(path):
+    if path not in _FC:
+        if len(_FC) > 3: _FC.pop(next(iter(_FC)))
+        _FC[path] = skia.Image.open(path)
+    return _FC[path]
+
+
+def sc_fullclip(c, g, t, D, s):
+    """Reel beat: full-screen match clip (pre-cropped 1080x1920 frames s["frames"]/f%04d.jpg at s["fps"], looped; clip audio NOT used), dark scrims, kicker, two-line hook, ONE sticker, name and one line."""
+    W, H = g.W, g.H; x0 = 80; fps = s.get("fps", 30); q = eo(prog(t, .0, .4)); qb = eback(prog(t, .08, .75))
+    k_ = int(max(0, t) * fps) % s["n"]; im = _fc_frame(os.path.join(s["frames"], "f%04d.jpg" % (k_ + 1))); push = 1.0 + .03 * prog(t, 0, D)
+    c.save(); c.translate(W / 2, H / 2); c.scale(push, push); c.translate(-W / 2, -H / 2)
+    c.drawImageRect(im, skia.Rect.MakeXYWH(0, 0, W, H), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)); c.restore()
+    for (y0, y1, a0, a1) in ((0, 700, 215, 0), (1300, H, 0, 225)):
+        p = skia.Paint(); p.setShader(skia.GradientShader.MakeLinear([(0, y0), (0, y1)], [skia.Color(8, 16, 40, a0), skia.Color(8, 16, 40, a1)])); c.drawRect(skia.Rect.MakeLTRB(0, y0, W, y1), p)
+    text(c, s["kicker"], x0, 275, 26, "monoSB", (255, 110, 110), q, track=2)
+    for k, ln in enumerate(s["lines"]):
+        z = E.fit(ln["t"], W - 2 * x0, 124, "interB", -3); qq = eo(prog(t, .05 + .12 * k, .5 + .12 * k)); dx = (1 - qq) * -60
+        text(c, ln["t"], x0 + dx, 410 + k * 135, z, "interB", (255, 214, 0) if ln.get("c") == "gold" else (255, 255, 255), qq, track=-3)
+    qs = eback(prog(t, D * .28, D * .28 + .55)); sx, sy, sr = 850, 760, 150 * (.4 + .6 * qs)
+    c.save(); c.translate(sx, sy); c.rotate(-8); c.drawCircle(0, 8, sr, paint((0, 0, 0), .25 * clamp(qs), blur=18)); c.drawCircle(0, 0, sr, paint((255, 214, 0), clamp(qs))); c.drawCircle(0, 0, sr, paint(gfx.INK, clamp(qs), stroke=5))
+    text(c, s["big"], 0, 22, E.fit(s["big"], 250, 110, "interB", -2), "interB", gfx.INK, clamp(qs), "c", track=-2); text(c, s["big_sub"], 0, 78, E.fit(s["big_sub"], 236, 22, "monoSB", 1), "monoSB", gfx.INK, clamp(qs), "c"); c.restore()
+    qn = eo(prog(t, .3, .8)); text(c, s["name"].upper(), x0, 1555, E.fit(s["name"].upper(), 700, 76, "interB", -2), "interB", (255, 255, 255), qn, track=-2)
+    text(c, s["info"], x0, 1600, 26, "monoSB", (215, 225, 245), qn)
+
+
 def sc_broll(c, g, t, D, s):
     """Reel beat: a cropped match clip (pre-extracted frames s["frames"]/f%04d.jpg at s["fps"], looped; the clip's own audio is NOT used, our narration runs over it) in a framed card,
     a two-line hook, ONE stat sticker on the card corner, the player's name and one line of context. The card size follows the clip (s["w"] x s["h"])."""
@@ -212,4 +241,4 @@ def sc_photoquad(c, g, t, D, s):
 def install(engine, looks):
     global E, LK
     E = engine; LK = looks
-    E.SCENES.update({"needs_hook": sc_needs_hook, "needs_purse": sc_needs_purse, "needs_map": sc_needs_map, "needs_team": sc_needs_team, "needs_pool": sc_needs_pool, "needs_bids": sc_needs_bids, "needs_player": sc_needs_player, "photoplay": sc_photoplay, "photoquad": sc_photoquad, "broll": sc_broll})
+    E.SCENES.update({"needs_hook": sc_needs_hook, "needs_purse": sc_needs_purse, "needs_map": sc_needs_map, "needs_team": sc_needs_team, "needs_pool": sc_needs_pool, "needs_bids": sc_needs_bids, "needs_player": sc_needs_player, "photoplay": sc_photoplay, "fullclip": sc_fullclip, "photoquad": sc_photoquad, "broll": sc_broll})
