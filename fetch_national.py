@@ -59,4 +59,4 @@ def main():
             rec.append({"file": fn.replace(R + "/", ""), "score": s, "page": ii.get("descriptionurl"), "title": pg["title"], "license": g("LicenseShortName"), "author": g("Artist")[:120], "w": ii["width"], "h": ii["height"]})
         idx[n] = {"country": country, "cands": rec}; json.dump(idx, open(IDX, "w"), indent=1, ensure_ascii=False)
         print(n, len(rec), [r["score"] for r in rec], flush=True)
-main()
+if __name__ == "__main__": main()
