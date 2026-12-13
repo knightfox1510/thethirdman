@@ -258,6 +258,18 @@
      ],
      "ymax": 360,
      "n": 50,
+     "colors": [
+      [
+       24,
+       92,
+       200
+      ],
+      [
+       20,
+       32,
+       84
+      ]
+     ],
      "target": 341,
      "target_label": "TARGET 341",
      "ends": [
@@ -364,13 +376,21 @@
        "label": "Bumrah · 9 ov",
        "v": 5.6,
        "text": "5.6",
-       "c": "ink"
+       "c": [
+        24,
+        92,
+        200
+       ]
       },
       {
        "label": "Kuldeep + Jadeja · 16 ov",
        "v": 7.2,
        "text": "7.2",
-       "c": "ink"
+       "c": [
+        24,
+        92,
+        200
+       ]
       },
       {
        "label": "Arshdeep + Brar + Reddy · 17 ov",
@@ -956,13 +976,21 @@
        "label": "India",
        "v": 7.0,
        "text": "7.0",
-       "c": "ink"
+       "c": [
+        24,
+        92,
+        200
+       ]
       },
       {
        "label": "Sri Lanka",
        "v": 8.67,
        "text": "8.67",
-       "c": "red"
+       "c": [
+        20,
+        32,
+        84
+       ]
       }
      ]
     }
@@ -987,13 +1015,21 @@
        "label": "India",
        "v": 14.4,
        "text": "14%",
-       "c": "ink"
+       "c": [
+        24,
+        92,
+        200
+       ]
       },
       {
        "label": "Sri Lanka",
        "v": 22.8,
        "text": "23%",
-       "c": "red"
+       "c": [
+        20,
+        32,
+        84
+       ]
       }
      ]
     }

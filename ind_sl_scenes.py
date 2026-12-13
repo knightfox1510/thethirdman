@@ -18,7 +18,8 @@ def sc_ind_worm(c, g, t, D, s):
     if s.get("target"):
         tp = paint(LK.RED, .7 * a, stroke=3); tp.setPathEffect(skia.DashPathEffect.Make([14, 12], 0)); c.drawLine(x0, Y(s["target"]), x1, Y(s["target"]), tp)
         text(c, s.get("target_label", "TARGET " + str(s["target"])), x0 + 12, Y(s["target"]) - 12, 24, "monoSB", LK.RED, a)
-    for key, wk, col, lab in (("a", "wa", gfx.INK, s["labels"][0]), ("b", "wb", LK.RED, s["labels"][1])):
+    cols = s.get("colors", [gfx.INK, LK.RED])
+    for key, wk, col, lab in (("a", "wa", cols[0], s["labels"][0]), ("b", "wb", cols[1], s["labels"][1])):
         if not s.get(key): continue
         pts = s[key]; st = D * (.12 if key == "a" else .42); en = D * (.45 if key == "a" else .85); q = eio(prog(t, st, en)); n = len(pts) - 1
         upto = q * n; p = skia.Path(); p.moveTo(X(0), Y(0))
@@ -36,8 +37,8 @@ def sc_ind_worm(c, g, t, D, s):
     for nx, ny, nt in s.get("notes", []):
         qn = eo(prog(t, D * .8, D * .8 + .5)); text(c, nt, X(nx), Y(ny), 30, "interB", gfx.INK, qn, "r", track=-1)
     ly = l["bot"] + 6 if not short else l["bot"] + 40
-    for j, (cc, nm) in enumerate(((gfx.INK, s["labels"][0]), (LK.RED, s["labels"][1]))):
-        c.drawRect(skia.Rect.MakeXYWH(x0 + j * 400, ly - 22, 34, 12), paint(cc, a)); text(c, nm, x0 + 46 + j * 400, ly - 8, 26, "inter", gfx.INK, a)
+    for j, (cc, nm) in enumerate(((cols[0], s["labels"][0]), (cols[1], s["labels"][1]))):
+        c.drawRect(skia.Rect.MakeXYWH(x0 + j * 400, ly - 24, 34, 12), paint(cc, a)); _flag(c, "IND" if j == 0 else "SL", x0 + 46 + j * 400, ly - 32, 42, a); text(c, nm, x0 + 100 + j * 400, ly - 8, 26, "inter", gfx.INK, a)
     text(c, "○ = WICKET", x1, ly - 8, 22, "monoSB", gfx.MUTED, a, "r")
 
 
@@ -90,10 +91,25 @@ def _grad(c, W, H, top, bot):
     p = skia.Paint(); p.setShader(skia.GradientShader.MakeLinear([(0, 0), (0, H)], [skia.Color(*top), skia.Color(*bot)])); c.drawRect(skia.Rect.MakeLTRB(0, 0, W, H), p)
 
 
+def _flag(c, code, x, y, w, a=1.0):
+    h = w * 2 / 3
+    if code == "IND":
+        for k, col in enumerate(((255, 153, 51), (255, 255, 255), (19, 136, 8))): c.drawRect(skia.Rect.MakeXYWH(x, y + k * h / 3, w, h / 3 + .5), paint(col, a))
+        cx, cy, r = x + w / 2, y + h / 2, h / 6 * .9; c.drawCircle(cx, cy, r, paint((0, 0, 128), a, stroke=max(1.5, w / 40)))
+        import math
+        for k in range(12): an = k * math.pi / 12; c.drawLine(cx - r * math.cos(an), cy - r * math.sin(an), cx + r * math.cos(an), cy + r * math.sin(an), paint((0, 0, 128), a, stroke=max(1, w / 90)))
+    else:
+        c.drawRect(skia.Rect.MakeXYWH(x, y, w, h), paint((255, 190, 0), a)); b = max(1.5, w / 24); c.drawRect(skia.Rect.MakeXYWH(x + b, y + b, w - 2 * b, h - 2 * b), paint((141, 21, 58), a))
+        sx = x + b + w * .05; c.drawRect(skia.Rect.MakeXYWH(sx, y + b + h * .08, w * .07, h - 2 * b - h * .16), paint((0, 87, 63), a)); c.drawRect(skia.Rect.MakeXYWH(sx + w * .07, y + b + h * .08, w * .07, h - 2 * b - h * .16), paint((255, 102, 0), a))
+        lx, ly, k = x + w * .56, y + h * .52, w / 100                      # simplified lion with sword
+        _poly(c, [(lx - 20 * k, ly + 16 * k), (lx - 14 * k, ly - 4 * k), (lx - 6 * k, ly - 12 * k), (lx + 2 * k, ly - 12 * k), (lx + 6 * k, ly - 20 * k), (lx + 16 * k, ly - 18 * k), (lx + 14 * k, ly - 8 * k), (lx + 22 * k, ly - 4 * k), (lx + 20 * k, ly + 4 * k), (lx + 14 * k, ly + 16 * k), (lx + 8 * k, ly + 16 * k), (lx + 4 * k, ly + 6 * k), (lx - 8 * k, ly + 6 * k), (lx - 12 * k, ly + 16 * k)], (255, 190, 0), a)
+        c.drawLine(lx - 18 * k, ly - 24 * k, lx - 8 * k, ly - 2 * k, paint((255, 190, 0), a, stroke=max(1, 2.2 * k)))
+
+
 def _rail(c, W, s, dark):
     ink = (210, 220, 240) if dark else (90, 95, 105); st = s.get("step"); 
-    for k, col in enumerate((IND, GOLDC, SLN)): c.drawRect(skia.Rect.MakeXYWH(80 + k * 26, 64, 24, 24), paint((255, 255, 255) if dark and col == SLN else col, 1))
-    text(c, "IND vs SL · 1ST ODI", 80 + 3 * 26 + 14, 86, 26, "monoSB", ink, 1)
+    _flag(c, "IND", 80, 56, 48); _flag(c, "SL", 138, 56, 48)
+    text(c, "IND vs SL · 1ST ODI", 80 + 2 * 58 + 14, 86, 26, "monoSB", ink, 1)
     if st:
         i, n = st; wd = (W - 160) / n
         for k in range(n): c.drawRect(skia.Rect.MakeXYWH(80 + k * wd, 30, wd * .9, 8), paint(IND if (k <= i and not dark) else ((GOLDC) if k <= i else ((255, 255, 255) if dark else (210, 210, 205))), 1 if k <= i else (.3 if dark else 1)))
