@@ -1,0 +1,284 @@
+{
+ "slug": "ind_sl_1odi_analysis",
+ "claims": [
+  {
+   "claim": "India total",
+   "value": 340,
+   "sources": {
+    "cricinfo": 340,
+    "crex": 340,
+    "press": 340
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Sri Lanka total",
+   "value": 345,
+   "sources": {
+    "cricinfo": 345,
+    "press": 345
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "balls to spare",
+   "value": 47,
+   "sources": {
+    "cricinfo": 47,
+    "press": 47
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Sri Lanka wickets lost",
+   "value": 4,
+   "sources": {
+    "cricinfo": 4,
+    "press": 4
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Kohli runs",
+   "value": 136,
+   "sources": {
+    "cricinfo": 136,
+    "press": 136
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Rohit runs",
+   "value": 116,
+   "sources": {
+    "cricinfo": 116,
+    "press": 116
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "second-wicket stand",
+   "value": 230,
+   "sources": {
+    "cricinfo": 230,
+    "press": 230
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mendis runs",
+   "value": 123,
+   "sources": {
+    "cricinfo": 123,
+    "press": 123
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Mendis balls",
+   "value": 95,
+   "sources": {
+    "cricinfo": 95,
+    "press": 95
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Rathnayake runs",
+   "value": 119,
+   "sources": {
+    "cricinfo": 119,
+    "press": 119
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Rathnayake balls",
+   "value": 87,
+   "sources": {
+    "cricinfo": 87,
+    "press": 87
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "third-wicket stand",
+   "value": 243,
+   "sources": {
+    "cricinfo": 243,
+    "press": 243
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "third-wicket stand balls",
+   "value": 174,
+   "sources": {
+    "cricinfo": 174,
+    "press": 174
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "Sri Lanka chase of 430 vs England, Oct 2026",
+   "value": 430,
+   "sources": {
+    "icc": 430,
+    "press": 430
+   },
+   "scope": "career",
+   "status": "OK",
+   "conflicts": []
+  },
+  {
+   "claim": "bumrah economy",
+   "value": 5.6,
+   "sources": {
+    "cricinfo": 5.6
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "spin economy",
+   "value": 7.2,
+   "sources": {
+    "cricinfo": 7.2
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "other seamers economy",
+   "value": 10.4,
+   "sources": {
+    "cricinfo": 10.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "India middle overs rpo",
+   "value": 7.0,
+   "sources": {
+    "cricinfo": 7.0
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SL middle overs rpo",
+   "value": 8.67,
+   "sources": {
+    "cricinfo": 8.67
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "India boundary ball %",
+   "value": 14.4,
+   "sources": {
+    "cricinfo": 14.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SL boundary ball %",
+   "value": 22.8,
+   "sources": {
+    "cricinfo": 22.8
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "India false shot %",
+   "value": 17.4,
+   "sources": {
+    "cricinfo": 17.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "SL false shot %",
+   "value": 17.4,
+   "sources": {
+    "cricinfo": 17.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "full-ball runs per ball, 3 seamers",
+   "value": 2.4,
+   "sources": {
+    "cricinfo": 2.4
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "good-length runs per ball, 3 seamers",
+   "value": 1.1,
+   "sources": {
+    "cricinfo": 1.1
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "last seven wickets runs",
+   "value": 64,
+   "sources": {
+    "cricinfo": 64
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  }
+ ],
+ "summary": {
+  "OK": 14,
+  "LABELLED": 12
+ }
+}
