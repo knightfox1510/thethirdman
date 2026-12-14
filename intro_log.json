@@ -167,7 +167,9 @@
   "flip",
   "kinetic",
   "fieldmap",
-  "stumps"
+  "stumps",
+  "flip",
+  "kinetic"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -337,6 +339,8 @@
   "ind_sl_1odi_analysis": "flip",
   "ind_sl_1odi_analysis__igshort": "kinetic",
   "kohli_road_to_100": "fieldmap",
-  "kohli_road_to_100__igshort": "stumps"
+  "kohli_road_to_100__igshort": "stumps",
+  "kohli_road_to_100_fast": "flip",
+  "kohli_road_to_100_fast__igshort": "kinetic"
  }
 }
