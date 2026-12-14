@@ -53,7 +53,8 @@
   "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
   "Lucknow's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those overs, strike rate against spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams.",
   "Men's T20I economy for the last 12 months (4 Dec 2025 to 3 Dec 2026): our analysis of the Sportmonks T20I data (analysis/ipl2027_pool_t20i.py). Small sample: Muzarabani 217 powerplay balls.",
-  "Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Kolkata, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026)."
+  "Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Kolkata, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).",
+  "Sam Curran to Lucknow for Mohammed Shami and M Siddharth, Pant to Delhi for Kuldeep Yadav, no captain confirmed: Outlook India, MyKhel, Khel Now, Open magazine."
  ],
  "short": [
   {
@@ -254,6 +255,59 @@
    ]
   },
   {
+   "vo": "Before the list, what लखनऊ already have. Marsh, Markram, Pooran, Inglis and Curran are kept. Curran came in for शमी, and पंत went to दिल्ली. No captain is confirmed.",
+   "scene": {
+    "type": "ap_core",
+    "lines": [
+     {
+      "t": "WHAT THEY"
+     },
+     {
+      "t": "ALREADY HAVE",
+      "c": "gold"
+     }
+    ],
+    "rows": [
+     {
+      "tag": "KEPT, FIVE OVERSEAS",
+      "head": "MARSH · MARKRAM · POORAN",
+      "sub": [
+       "WITH INGLIS AND CURRAN"
+      ]
+     },
+     {
+      "tag": "THE TRADES",
+      "head": "CURRAN IN, SHAMI OUT",
+      "sub": [
+       "PANT TO DELHI FOR KULDEEP"
+      ]
+     },
+     {
+      "tag": "THE GAP",
+      "head": "NO CAPTAIN NAMED",
+      "sub": [
+       "PANT HAS GONE"
+      ],
+      "hot": true
+     }
+    ],
+    "backdrop": "night",
+    "pill": "LSG AUCTION PREVIEW",
+    "team": "LSG",
+    "look": "v2",
+    "step": [
+     2,
+     13
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
    "vo": "Here is the strange part. With the ball, लखनऊ were first in the powerplay. Then ninth in the middle, and ninth at the death. With the bat, tenth in the middle overs.",
    "scene": {
     "type": "ap_phase",
@@ -310,7 +364,7 @@
     "team": "LSG",
     "look": "v2",
     "step": [
-     2,
+     3,
      13
     ]
    },
@@ -453,7 +507,7 @@
     "team": "LSG",
     "look": "v2",
     "step": [
-     3,
+     4,
      13
     ]
    },
@@ -527,7 +581,7 @@
     "team": "LSG",
     "look": "v2",
     "step": [
-     4,
+     5,
      13
     ]
    },
@@ -597,7 +651,7 @@
     "team": "LSG",
     "look": "v2",
     "step": [
-     5,
+     6,
      13
     ]
    },
@@ -713,7 +767,7 @@
     "team": "LSG",
     "look": "v2",
     "step": [
-     6,
+     7,
      13
     ]
    },
@@ -765,7 +819,7 @@
     "team": "LSG",
     "look": "v2",
     "step": [
-     7,
+     8,
      13
     ]
    },
@@ -821,63 +875,6 @@
      }
     ],
     "foot": "DOMESTIC = SYED MUSHTAQ ALI TROPHY 2026 · SMALL SAMPLES",
-    "backdrop": "night",
-    "pill": "LSG AUCTION PREVIEW",
-    "team": "LSG",
-    "look": "v2",
-    "step": [
-     8,
-     13
-    ]
-   },
-   "sfx": [
-    {
-     "kind": "whoosh",
-     "at": 0.02
-    }
-   ]
-  },
-  {
-   "vo": "Order matters. Stokes comes in set two. Pace is set four. राणा and शाहरुख़ arrive in set six. राजू, set nine. And the old new-ball hands, set nineteen.",
-   "scene": {
-    "type": "ap_sets",
-    "lines": [
-     {
-      "t": "WHEN THEY"
-     },
-     {
-      "t": "COME UP",
-      "c": "gold"
-     }
-    ],
-    "foot": "39 SETS · AUCTION IN GOA · 16 DECEMBER",
-    "sets": [
-     {
-      "n": 2,
-      "label": "ALL-ROUNDERS",
-      "who": "STOKES"
-     },
-     {
-      "n": 4,
-      "label": "CAPPED PACE",
-      "who": "BOULT · PATHIRANA · CHAHAR"
-     },
-     {
-      "n": 6,
-      "label": "UNCAPPED BATTERS",
-      "who": "RANA · SHAHRUKH"
-     },
-     {
-      "n": 9,
-      "label": "UNCAPPED PACE",
-      "who": "RAJU"
-     },
-     {
-      "n": 19,
-      "label": "PACE",
-      "who": "MUZARABANI · UMESH"
-     }
-    ],
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
     "team": "LSG",
@@ -1027,7 +1024,7 @@
  "yt": {
   "short": {
    "title": "Lucknow Super Giants: Where Does the Biggest IPL 2027 Purse Go? | Data Story Ep 25 #Shorts",
-   "description": "Lucknow Super Giants IPL 2027 auction preview: Rs 47.45 crore, seven places, three overseas spots. Best powerplay in the league in 2026, ninth in the middle and at the death, and the worst against spin. Who they lost, what they can afford, and the shopping list: Boult, Muzarabani, Nitish Rana, and three cheap bets.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players); T20I economy covers the last 12 months. Small samples: Muzarabani 217 T20I powerplay balls, Pathirana one IPL match in 2026. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 47.45 crore, the biggest), 7 open places and 3 overseas places, releases (Avesh Khan, Anrich Nortje, others) and the Pant-for-Kuldeep trade: Outlook India, Khel Now, MyKhel, Devdiscourse, Oneindia (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com. Shami's move to Rajasthan is reported by one outlet and appears in the retention lists.\n- Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.\n- Lucknow's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those overs, strike rate against spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams.\n- Men's T20I economy for the last 12 months (4 Dec 2025 to 3 Dec 2026): our analysis of the Sportmonks T20I data (analysis/ipl2027_pool_t20i.py). Small sample: Muzarabani 217 powerplay balls.\n- Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Kolkata, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).\n\n#LSG #IPL2027 #IPLAuction #LucknowSuperGiants #Cricket",
+   "description": "Lucknow Super Giants IPL 2027 auction preview: Rs 47.45 crore, seven places, three overseas spots. Best powerplay in the league in 2026, ninth in the middle and at the death, and the worst against spin. Who they lost, what they can afford, and the shopping list: Boult, Muzarabani, Nitish Rana, and three cheap bets.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players); T20I economy covers the last 12 months. Small samples: Muzarabani 217 T20I powerplay balls, Pathirana one IPL match in 2026. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 47.45 crore, the biggest), 7 open places and 3 overseas places, releases (Avesh Khan, Anrich Nortje, others) and the Pant-for-Kuldeep trade: Outlook India, Khel Now, MyKhel, Devdiscourse, Oneindia (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com. Shami's move to Rajasthan is reported by one outlet and appears in the retention lists.\n- Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.\n- Lucknow's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those overs, strike rate against spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams.\n- Men's T20I economy for the last 12 months (4 Dec 2025 to 3 Dec 2026): our analysis of the Sportmonks T20I data (analysis/ipl2027_pool_t20i.py). Small sample: Muzarabani 217 powerplay balls.\n- Domestic form (Satyanarayana Raju, more than twenty wickets, Syed Mushtaq Ali Trophy 2026): smat.com.in leaderboards and ESPNcricinfo; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Kolkata, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).\n- Sam Curran to Lucknow for Mohammed Shami and M Siddharth, Pant to Delhi for Kuldeep Yadav, no captain confirmed: Outlook India, MyKhel, Khel Now, Open magazine.\n\n#LSG #IPL2027 #IPLAuction #LucknowSuperGiants #Cricket",
    "tags": [
     "Lucknow Super Giants",
     "LSG",

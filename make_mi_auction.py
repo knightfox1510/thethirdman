@@ -112,6 +112,7 @@ SRC = ["Retentions, salaries, purse (Rs 30.25 crore after the BCCI slot-valuatio
 TAGS = ["Mumbai Indians", "MI", "IPL 2027", "IPL 2027 auction", "IPL auction", "Mumbai Indians auction", "MI auction preview", "Wanindu Hasaranga", "Gerald Coetzee", "Ben Stokes", "Abishek Porel", "Matheesha Pathirana", "Trent Boult", "Tejasvi Dahiya", "IPL data", "cricket analysis", "The Third Man"]
 DSC = ("Mumbai Indians IPL 2027 auction preview: Rs 30.25 crore, nine places, two overseas spots. Where Mumbai leaked in 2026 (eighth in the powerplay, seventh at the death with the ball), two myths tested (spin and the Hardik finisher gap), and the buys that fit: Hasaranga, Coetzee, Porel, with Pathirana, Boult and Stokes as long shots and Dahiya, Dhull and Yeswanth as cheap bets. Our analysis of ball-by-ball data: an opinion, not a price prediction.\n\n"
        "Phase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players); T20I economy covers the last 12 months. Small samples: Hasaranga 240 T20I balls, Coetzee 114, Pathirana 209 IPL death balls. Domestic numbers are from the Syed Mushtaq Ali Trophy 2026 (single source). Prices in the three-plan chart are illustrative. Auction: Goa, 16 December 2026.\n\n#IPL2027 #MumbaiIndians #IPLAuction #Shorts")
+import ap_core_data; DSC = ap_core_data.apply(short, "mi", SRC, DSC)
 _sc = [b for b in short if "scene" in b]
 for _i, _b in enumerate(short):
     if "scene" in _b and "backdrop" not in _b["scene"]: _b["scene"]["backdrop"] = "night"

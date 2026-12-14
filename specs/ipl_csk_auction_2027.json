@@ -52,7 +52,8 @@
   "Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.",
   "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
   "Chennai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 49 middle-overs balls, Karun Nair 60.",
-  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian."
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian.",
+  "Zaheer Khan named head coach (replacing Stephen Fleming): WION, CricTracker, Gulf News, Free Press Journal; Livingstone and Edwards from Hyderabad: Outlook India, MyKhel, Khel Now, Sunday Guardian."
  ],
  "short": [
   {
@@ -260,6 +261,59 @@
    ]
   },
   {
+   "vo": "Before the list, what चेन्नई already have. गायकवाड़, सैमसन, Dube and Brevis are kept, and Livingstone and Edwards have arrived. Zaheer Khan is the new head coach, in place of Fleming.",
+   "scene": {
+    "type": "ap_core",
+    "lines": [
+     {
+      "t": "WHAT THEY"
+     },
+     {
+      "t": "ALREADY HAVE",
+      "c": "gold"
+     }
+    ],
+    "rows": [
+     {
+      "tag": "KEPT",
+      "head": "GAIKWAD · SAMSON · DUBE · BREVIS",
+      "sub": [
+       "THE BATTING CORE IS STILL THERE"
+      ]
+     },
+     {
+      "tag": "TRADED IN",
+      "head": "LIVINGSTONE · EDWARDS",
+      "sub": [
+       "TRADE WITH HYDERABAD"
+      ]
+     },
+     {
+      "tag": "NEW HEAD COACH",
+      "head": "ZAHEER KHAN",
+      "sub": [
+       "REPLACES STEPHEN FLEMING"
+      ],
+      "hot": true
+     }
+    ],
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK",
+    "look": "v2",
+    "step": [
+     2,
+     14
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
    "vo": "Here is the split. With the bat, sixth in the powerplay, ninth in the middle overs, sixth at the death. With the ball, fourth in the powerplay, second in the middle, sixth at the death.",
    "scene": {
     "type": "ap_phase",
@@ -316,7 +370,7 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     2,
+     3,
      14
     ]
    },
@@ -397,7 +451,7 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     3,
+     4,
      14
     ]
    },
@@ -523,7 +577,7 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     4,
+     5,
      14
     ]
    },
@@ -594,7 +648,7 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     5,
+     6,
      14
     ]
    },
@@ -654,7 +708,7 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     6,
+     7,
      14
     ]
    },
@@ -720,7 +774,7 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     7,
+     8,
      14
     ]
    },
@@ -821,59 +875,6 @@
       "slots": 4
      }
     ],
-    "backdrop": "night",
-    "pill": "CSK AUCTION PREVIEW",
-    "team": "CSK",
-    "look": "v2",
-    "step": [
-     8,
-     14
-    ]
-   },
-   "sfx": [
-    {
-     "kind": "whoosh",
-     "at": 0.02
-    }
-   ]
-  },
-  {
-   "vo": "Two long shots. Fraser-McGurk, one seventy-eight in the middle overs, on forty-nine balls. And निसंका, one sixty-nine in the powerplay.",
-   "scene": {
-    "type": "ap_cards",
-    "lines": [
-     {
-      "t": "THE"
-     },
-     {
-      "t": "LONG SHOTS",
-      "c": "gold"
-     }
-    ],
-    "cards": [
-     {
-      "img": "data/licensed/cut/fraser_mcgurk_dc.png",
-      "sc": 1.0,
-      "name": "FRASER-McGURK",
-      "tag": "AUSTRALIA · OPENER · SET 1",
-      "v": 177.6,
-      "dec": 1,
-      "vl": "IPL MIDDLE-OVERS STRIKE RATE 2024-26 · 49 BALLS",
-      "price": "BASE ₹2 CR",
-      "note": "SMALL SAMPLE"
-     },
-     {
-      "img": "data/licensed/cut/nissanka_sl.png",
-      "name": "NISSANKA",
-      "tag": "SRI LANKA · OPENER · SET 1",
-      "v": 169.1,
-      "dec": 1,
-      "vl": "IPL POWERPLAY STRIKE RATE 2024-26 · 139 BALLS",
-      "price": "BASE ₹75 LAKH",
-      "sc": 1.0
-     }
-    ],
-    "foot": "SMALL SAMPLES",
     "backdrop": "night",
     "pill": "CSK AUCTION PREVIEW",
     "team": "CSK",
@@ -1075,7 +1076,7 @@
  "yt": {
   "short": {
    "title": "Chennai Super Kings: Who Scores in the Middle at the IPL 2027 Auction? | Data Story Ep 30 #Shorts",
-   "description": "Chennai Super Kings IPL 2027 auction preview: Rs 28.05 crore, six places, two overseas spots. Second-best middle-overs bowling in the league, ninth-best middle-overs batting. Who is behind the middle overs, the new-ball bowlers to buy first (Deepak Chahar, Umesh Yadav), then the hitters: Shahrukh Khan, Karun Nair and Nitish Rana, with Fraser-McGurk and Nissanka as long shots, and Hetmyer as the trap.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Chennai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 49 middle-overs balls, Karun Nair 60.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian.\n\n#CSK #IPL2027 #IPLAuction #ChennaiSuperKings #Cricket",
+   "description": "Chennai Super Kings IPL 2027 auction preview: Rs 28.05 crore, six places, two overseas spots. Second-best middle-overs bowling in the league, ninth-best middle-overs batting. Who is behind the middle overs, the new-ball bowlers to buy first (Deepak Chahar, Umesh Yadav), then the hitters: Shahrukh Khan, Karun Nair and Nitish Rana, with Fraser-McGurk and Nissanka as long shots, and Hetmyer as the trap.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Chennai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 49 middle-overs balls, Karun Nair 60.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian.\n- Zaheer Khan named head coach (replacing Stephen Fleming): WION, CricTracker, Gulf News, Free Press Journal; Livingstone and Edwards from Hyderabad: Outlook India, MyKhel, Khel Now, Sunday Guardian.\n\n#CSK #IPL2027 #IPLAuction #ChennaiSuperKings #Cricket",
    "tags": [
     "Chennai Super Kings",
     "CSK",

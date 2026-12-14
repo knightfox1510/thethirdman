@@ -370,6 +370,17 @@ def stampcard(c, x, y, w, h, a, hot=False):
     rrect(c, x, y, w, h, 26, CARD2, a, stroke=3, scol=GOLD if hot else LINE, sa=a); dashed(c, x + 10, y + 10, w - 20, h - 20, 18, (255, 255, 255), .2 * a, 2, 7, 6)
 
 
+def sc_ap_core(c, g, t, D, s):
+    W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 130, t)
+    rows = s["rows"]; n = len(rows); ch = 360 if n == 3 else 440; gap = 24; y0 = 520
+    for i, d in enumerate(rows):
+        q = eback(prog(t, .35 + D * .22 * i, .95 + D * .22 * i)); qa = clamp(q); y = y0 + i * (ch + gap) + (1 - qa) * 60
+        stampcard(c, 60, y, W - 120, ch, qa, hot=d.get("hot", False))
+        text(c, d["tag"], 100, y + 66, 24, "monoSB", GOLD, qa, track=2)
+        text(c, d["head"], 100, y + 170, E.fit(d["head"], W - 200, 84, "bebas", 0), "bebas", WHT, qa)
+        for k, l in enumerate(d["sub"]): text(c, l, 100, y + 232 + k * 44, E.fit(l, W - 200, 28, "monoSB", 1), "monoSB", MUT, qa, track=1)
+
+
 def sc_ap_cards(c, g, t, D, s):
     W = g.W; bg(c, g, t, kind=s.get('backdrop'), team=s.get('team'), a=.06); hdr(c, g, t, s); title(c, s["lines"], 60, 350, 130, t); cards = s["cards"]; n = len(cards); ch = 370 if n == 3 else 470; gap = 24; y0 = 520
     for i, d in enumerate(cards):
@@ -555,7 +566,7 @@ def v2_verdict(c, g, t, D, s):
 def install(engine, looks):
     global E, LK
     E = engine; LK = looks
-    E.SCENES.update({"ap_purse": sc_ap_purse, "ap_slots": sc_ap_slots, "ap_phase": sc_ap_phase, "ap_who": sc_ap_who, "ap_myth": sc_ap_myth, "ap_cards": sc_ap_cards, "ap_split": sc_ap_split, "ap_sets": sc_ap_sets, "ap_wild": sc_ap_wild, "ap_verdict": sc_ap_verdict})
+    E.SCENES.update({"ap_purse": sc_ap_purse, "ap_slots": sc_ap_slots, "ap_phase": sc_ap_phase, "ap_who": sc_ap_who, "ap_myth": sc_ap_myth, "ap_cards": sc_ap_cards, "ap_core": sc_ap_core, "ap_split": sc_ap_split, "ap_sets": sc_ap_sets, "ap_wild": sc_ap_wild, "ap_verdict": sc_ap_verdict})
     _V2FN = {"ap_purse": v2_purse, "ap_slots": v2_slots, "ap_cards": v2_cards, "ap_verdict": v2_verdict}
     def _wrap(name, fn):
         def w(c, g, t, D, s):

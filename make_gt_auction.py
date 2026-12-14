@@ -30,7 +30,7 @@ for n in ("Shahrukh Khan", "Mahipal Lomror", "Himmat Singh", "Avesh Khan", "Tren
 c.check("Himmat IPL matches in 2026", POOL["Himmat Singh"]["m26"], {OF: POOL["Himmat Singh"]["m26"]}, scope="archive"); c.check("Lomror IPL matches in 2026", POOL["Mahipal Lomror"]["m26"], {OF: POOL["Mahipal Lomror"]["m26"]}, scope="archive")
 assert B["powerplay"]["rank"] == 3 and B["middle"]["rank"] == 3 and B["death"]["rank"] == 8 and BA["powerplay"]["rank"] == 7 and BA["middle"]["rank"] == 6 and BA["death"]["rank"] == 10 and M["vs_pace"]["rank"] == 9
 CUT = "data/licensed/cut/"
-RET = [("GILL", "SG", "BATTER", 0, "shubman_gill"), ("SUDHARSAN", "SS", "BATTER", 0, "sai_sudharsan"), ("BUTTLER", "JB", "KEEPER", 1, "jos_buttler"), ("BRAR", "GB", "BOWLER", 0, "gurnoor_brar"), ("KISHORE", "SK", "BOWLER", 0, "sai_kishore"),
+RET = [("GILL", "SG", "BATTER", 0, "shubman_gill"), ("SUDHARSAN", "SS", "BATTER", 0, "sai_sudharsan"), ("BUTLER", "JB", "KEEPER", 1, "jos_buttler"), ("BRAR", "GB", "BOWLER", 0, "gurnoor_brar"), ("KISHORE", "SK", "BOWLER", 0, "sai_kishore"),
        ("SIRAJ", "MS", "BOWLER", 0, "mohammed_siraj"), ("WASHINGTON", "WS", "ALL-ROUND", 0, "washington_sundar"), ("RASHID", "RK", "BOWLER", 1, "rashid_khan"), ("KUSHAGRA", "KK", "KEEPER", 0, "kumar_kushagra"), ("JAYANT", "JY", "ALL-ROUND", 0, "jayant_yadav"),
        ("ARSHAD", "AK", "ALL-ROUND", 0, "arshad_khan"), ("RABADA", "KR", "BOWLER", 1, "kagiso_rabada"), ("PRASIDH", "PK", "BOWLER", 0, "prasidh_krishna"), ("HOLDER", "JH", "ALL-ROUND", 1, "jason_holder"), ("SINDHU", "NS", "ALL-ROUND", 0, "nishant_sindhu"),
        ("SUTHAR", "MS", "BOWLER", 0, "manav_suthar"), ("TEWATIA", "RT", "ALL-ROUND", 0, "rahul_tewatia"), ("RAWAT", "AR", "KEEPER", 0, "anuj_rawat"), ("PHILLIPS", "GP", "BATTER", 1, "glenn_phillips"), ("ASHOK", "AS", "BOWLER", 0, "ashok_sharma"),
@@ -84,6 +84,7 @@ SRC = ["Retentions and purse (Rs 8.75 crore, the smallest of the ten teams): Bus
 TAGS = ["Gujarat Titans", "GT", "IPL 2027", "IPL 2027 auction", "IPL auction", "GT auction", "GT auction preview", "Shahrukh Khan", "Avesh Khan", "Mahipal Lomror", "Fraser-McGurk", "IPL data", "cricket analysis", "The Third Man"]
 DSC = ("Gujarat Titans IPL 2027 auction preview: Rs 8.75 crore, the smallest purse, three places, two overseas spots. Top-three bowling in two phases, last at the death with the bat. Who finishes for Gujarat, and the shopping list: Shahrukh Khan, Mahipal Lomror and Avesh Khan, with Boult and Pathirana as long shots.\n\n"
        "Phase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n" + "\n".join("- " + s for s in SRC) + "\n\n#GT #IPL2027 #IPLAuction #GujaratTitans #Cricket")
+import ap_core_data; DSC = ap_core_data.apply(short, "gt", SRC, DSC)
 _sc = [b for b in short if "scene" in b]
 for _i, _b in enumerate(_sc):
     _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "GT AUCTION PREVIEW"; _b["scene"]["team"] = "GT"

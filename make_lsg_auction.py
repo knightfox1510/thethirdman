@@ -96,6 +96,8 @@ SRC = ["Retentions, purse (Rs 47.45 crore, the biggest), 7 open places and 3 ove
 TAGS = ["Lucknow Super Giants", "LSG", "IPL 2027", "IPL 2027 auction", "IPL auction", "LSG auction", "LSG auction preview", "Trent Boult", "Matheesha Pathirana", "Ben Stokes", "Deepak Chahar", "Nitish Rana", "Shahrukh Khan", "Blessing Muzarabani", "IPL data", "cricket analysis", "The Third Man"]
 DSC = ("Lucknow Super Giants IPL 2027 auction preview: Rs 47.45 crore, seven places, three overseas spots. Best powerplay in the league in 2026, ninth in the middle and at the death, and the worst against spin. Who they lost, what they can afford, and the shopping list: Boult, Muzarabani, Nitish Rana, and three cheap bets.\n\n"
        "Phase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players); T20I economy covers the last 12 months. Small samples: Muzarabani 217 T20I powerplay balls, Pathirana one IPL match in 2026. Prices in the plans are illustrative.\n\nSources:\n" + "\n".join("- " + s for s in SRC) + "\n\n#LSG #IPL2027 #IPLAuction #LucknowSuperGiants #Cricket")
+short[:] = [b for b in short if not b.get("vo", "").startswith("Order matters.")]   # keep the Short under three minutes
+import ap_core_data; DSC = ap_core_data.apply(short, "lsg", SRC, DSC)
 _sc = [b for b in short if "scene" in b]
 for _i, _b in enumerate(_sc):
     _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "LSG AUCTION PREVIEW"; _b["scene"]["team"] = "LSG"

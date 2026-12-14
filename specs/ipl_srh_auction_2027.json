@@ -52,7 +52,8 @@
   "Retentions, purse (Rs 40.15 crore), 7 open places, 3 overseas places and the release of Travis Head: mykhel.com, Khel Now and newkerala.com (Nov-Dec 2026); one outlet gave a different purse figure, so the official list governs.",
   "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
   "Sunrisers' 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls.",
-  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py)."
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py).",
+  "Cummins' IPL 2027 availability not confirmed, Ishan Kishan led in 2026 in his absence: Khel Now, MyKhel, Telangana Today, Deccan Herald, Outlook India; Khaleel Ahmed and Nathan Ellis to Hyderabad: Outlook India, MyKhel, Khel Now, Sunday Guardian."
  ],
  "short": [
   {
@@ -88,7 +89,7 @@
     "look": "v2",
     "step": [
      0,
-     13
+     14
     ],
     "paddles": [
      7,
@@ -246,7 +247,61 @@
     "look": "v2",
     "step": [
      1,
-     13
+     14
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Before the list, what Sunrisers already have. अभिषेक, इशान किशन and Klaasen are kept. ख़लील and Ellis arrived in a trade. But Cummins is not confirmed for the season, and इशान किशन led the side last year when he was out.",
+   "scene": {
+    "type": "ap_core",
+    "lines": [
+     {
+      "t": "WHAT THEY"
+     },
+     {
+      "t": "ALREADY HAVE",
+      "c": "gold"
+     }
+    ],
+    "rows": [
+     {
+      "tag": "KEPT",
+      "head": "ABHISHEK · KISHAN · KLAASEN",
+      "sub": [
+       "THE TOP OF THE ORDER IS STILL THERE"
+      ]
+     },
+     {
+      "tag": "TRADED IN",
+      "head": "KHALEEL · ELLIS",
+      "sub": [
+       "TRADE WITH CHENNAI"
+      ]
+     },
+     {
+      "tag": "OPEN QUESTION",
+      "head": "CUMMINS NOT CONFIRMED",
+      "sub": [
+       "KISHAN LED THE SIDE IN 2026",
+       "WHEN HE WAS OUT"
+      ],
+      "hot": true
+     }
+    ],
+    "backdrop": "night",
+    "pill": "SRH AUCTION PREVIEW",
+    "team": "SRH",
+    "look": "v2",
+    "step": [
+     2,
+     14
     ]
    },
    "sfx": [
@@ -313,8 +368,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     2,
-     13
+     3,
+     14
     ]
    },
    "sfx": [
@@ -435,8 +490,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     3,
-     13
+     4,
+     14
     ]
    },
    "sfx": [
@@ -506,8 +561,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     4,
-     13
+     5,
+     14
     ]
    },
    "sfx": [
@@ -576,8 +631,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     5,
-     13
+     6,
+     14
     ]
    },
    "sfx": [
@@ -701,8 +756,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     6,
-     13
+     7,
+     14
     ]
    },
    "sfx": [
@@ -754,8 +809,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     7,
-     13
+     8,
+     14
     ]
    },
    "sfx": [
@@ -805,8 +860,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     8,
-     13
+     9,
+     14
     ]
    },
    "sfx": [
@@ -862,8 +917,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     9,
-     13
+     10,
+     14
     ]
    },
    "sfx": [
@@ -910,8 +965,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     10,
-     13
+     11,
+     14
     ]
    },
    "sfx": [
@@ -958,8 +1013,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     11,
-     13
+     12,
+     14
     ]
    },
    "sfx": [
@@ -997,8 +1052,8 @@
     "team": "SRH",
     "look": "v2",
     "step": [
-     12,
-     13
+     13,
+     14
     ]
    }
   }
@@ -1006,7 +1061,7 @@
  "yt": {
   "short": {
    "title": "Sunrisers Hyderabad: Who Replaces Travis Head at the IPL 2027 Auction? | Data Story Ep 28 #Shorts",
-   "description": "Sunrisers Hyderabad IPL 2027 auction preview: Rs 40.15 crore, seven places, three overseas spots. Top-two batting in two phases, the worst powerplay bowling in the league, and Travis Head has gone. Who replaces him, and the shopping list: Nissanka, Deepak Chahar and Theekshana, with Fraser-McGurk and Boult as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples: Fraser-McGurk 144 powerplay balls. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 40.15 crore), 7 open places, 3 overseas places and the release of Travis Head: mykhel.com, Khel Now and newkerala.com (Nov-Dec 2026); one outlet gave a different purse figure, so the official list governs.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Sunrisers' 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py).\n\n#SRH #IPL2027 #IPLAuction #SunrisersHyderabad #Cricket",
+   "description": "Sunrisers Hyderabad IPL 2027 auction preview: Rs 40.15 crore, seven places, three overseas spots. Top-two batting in two phases, the worst powerplay bowling in the league, and Travis Head has gone. Who replaces him, and the shopping list: Nissanka, Deepak Chahar and Theekshana, with Fraser-McGurk and Boult as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples: Fraser-McGurk 144 powerplay balls. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 40.15 crore), 7 open places, 3 overseas places and the release of Travis Head: mykhel.com, Khel Now and newkerala.com (Nov-Dec 2026); one outlet gave a different purse figure, so the official list governs.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Sunrisers' 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Delhi: our needs model (analysis/ipl2027_needs.py).\n- Cummins' IPL 2027 availability not confirmed, Ishan Kishan led in 2026 in his absence: Khel Now, MyKhel, Telangana Today, Deccan Herald, Outlook India; Khaleel Ahmed and Nathan Ellis to Hyderabad: Outlook India, MyKhel, Khel Now, Sunday Guardian.\n\n#SRH #IPL2027 #IPLAuction #SunrisersHyderabad #Cricket",
    "tags": [
     "Sunrisers Hyderabad",
     "SRH",

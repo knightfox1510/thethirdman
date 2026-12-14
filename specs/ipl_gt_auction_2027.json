@@ -52,7 +52,8 @@
   "Retentions and purse (Rs 8.75 crore, the smallest of the ten teams): BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; open places counted from 25 minus 22 retained; overseas places from the 8-overseas cap.",
   "Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.",
   "Gujarat's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Lomror 43 death balls, Himmat Singh 39.",
-  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Bengaluru: BusinessToday and Sunday Guardian."
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Bengaluru: BusinessToday and Sunday Guardian.",
+  "Butler, Banton and Phillips kept; Shahrukh Khan released: Outlook India, Deccan Chronicle (PTI), ANI, Khel Now, MyKhel (17 Nov 2026)."
  ],
  "short": [
   {
@@ -88,7 +89,7 @@
     "look": "v2",
     "step": [
      0,
-     12
+     13
     ]
    },
    "sfx": [
@@ -122,7 +123,7 @@
       "img": "data/licensed/cut/sai_sudharsan_ipl.png"
      },
      {
-      "n": "BUTTLER",
+      "n": "BUTLER",
       "i": "JB",
       "r": "KEEPER",
       "o": 1,
@@ -270,7 +271,60 @@
     "look": "v2",
     "step": [
      1,
-     12
+     13
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Before the list, what गुजरात already have. गिल, सुदर्शन and Butler are kept at the top, with Banton and Phillips as cover. And शाहरुख़ was released, so buying him again would be a re-sign.",
+   "scene": {
+    "type": "ap_core",
+    "lines": [
+     {
+      "t": "WHAT THEY"
+     },
+     {
+      "t": "ALREADY HAVE",
+      "c": "gold"
+     }
+    ],
+    "rows": [
+     {
+      "tag": "KEPT AT THE TOP",
+      "head": "GILL · SUDHARSAN · BUTLER",
+      "sub": [
+       "THE SAME THREE AS LAST YEAR"
+      ]
+     },
+     {
+      "tag": "KEPT AS COVER",
+      "head": "BANTON · PHILLIPS",
+      "sub": [
+       "BOTH OVERSEAS PLAYERS"
+      ]
+     },
+     {
+      "tag": "RELEASED",
+      "head": "SHAHRUKH KHAN",
+      "sub": [
+       "A BID NOW WOULD BE A RE-SIGN"
+      ],
+      "hot": true
+     }
+    ],
+    "backdrop": "night",
+    "pill": "GT AUCTION PREVIEW",
+    "team": "GT",
+    "look": "v2",
+    "step": [
+     2,
+     13
     ]
    },
    "sfx": [
@@ -337,8 +391,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     2,
-     12
+     3,
+     13
     ]
    },
    "sfx": [
@@ -404,8 +458,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     3,
-     12
+     4,
+     13
     ]
    },
    "sfx": [
@@ -475,8 +529,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     4,
-     12
+     5,
+     13
     ]
    },
    "sfx": [
@@ -573,8 +627,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     5,
-     12
+     6,
+     13
     ]
    },
    "sfx": [
@@ -625,8 +679,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     6,
-     12
+     7,
+     13
     ]
    },
    "sfx": [
@@ -677,8 +731,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     7,
-     12
+     8,
+     13
     ]
    },
    "sfx": [
@@ -724,8 +778,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     8,
-     12
+     9,
+     13
     ]
    },
    "sfx": [
@@ -772,8 +826,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     9,
-     12
+     10,
+     13
     ]
    },
    "sfx": [
@@ -820,8 +874,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     10,
-     12
+     11,
+     13
     ]
    },
    "sfx": [
@@ -859,8 +913,8 @@
     "team": "GT",
     "look": "v2",
     "step": [
-     11,
-     12
+     12,
+     13
     ]
    }
   }
@@ -868,7 +922,7 @@
  "yt": {
   "short": {
    "title": "Gujarat Titans: Who Finishes at the IPL 2027 Auction? | Data Story Ep 31 #Shorts",
-   "description": "Gujarat Titans IPL 2027 auction preview: Rs 8.75 crore, the smallest purse, three places, two overseas spots. Top-three bowling in two phases, last at the death with the bat. Who finishes for Gujarat, and the shopping list: Shahrukh Khan, Mahipal Lomror and Avesh Khan, with Boult and Pathirana as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions and purse (Rs 8.75 crore, the smallest of the ten teams): BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; open places counted from 25 minus 22 retained; overseas places from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Gujarat's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Lomror 43 death balls, Himmat Singh 39.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Bengaluru: BusinessToday and Sunday Guardian.\n\n#GT #IPL2027 #IPLAuction #GujaratTitans #Cricket",
+   "description": "Gujarat Titans IPL 2027 auction preview: Rs 8.75 crore, the smallest purse, three places, two overseas spots. Top-three bowling in two phases, last at the death with the bat. Who finishes for Gujarat, and the shopping list: Shahrukh Khan, Mahipal Lomror and Avesh Khan, with Boult and Pathirana as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions and purse (Rs 8.75 crore, the smallest of the ten teams): BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; open places counted from 25 minus 22 retained; overseas places from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Gujarat's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Lomror 43 death balls, Himmat Singh 39.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Bengaluru: BusinessToday and Sunday Guardian.\n- Butler, Banton and Phillips kept; Shahrukh Khan released: Outlook India, Deccan Chronicle (PTI), ANI, Khel Now, MyKhel (17 Nov 2026).\n\n#GT #IPL2027 #IPLAuction #GujaratTitans #Cricket",
    "tags": [
     "Gujarat Titans",
     "GT",

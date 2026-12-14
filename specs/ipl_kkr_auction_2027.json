@@ -52,7 +52,8 @@
   "Retentions, purse (Rs 41.65 crore, second biggest), 8 open places and 3 overseas places: press retention lists (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com.",
   "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
   "Kolkata's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against pace and spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls, Karun Nair 86 balls against pace.",
-  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026)."
+  "Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).",
+  "Cameron Green, Rovman Powell, Narine, Allen and Seifert kept (five overseas) and no captain after Rahane's retirement: Outlook India, Khel Now, MyKhel, WION (Nov-Dec 2026)."
  ],
  "short": [
   {
@@ -88,7 +89,7 @@
     "look": "v2",
     "step": [
      0,
-     13
+     14
     ]
    },
    "sfx": [
@@ -235,7 +236,55 @@
     "look": "v2",
     "step": [
      1,
-     13
+     14
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Before the list, what कोलकाता already have. Cameron Green, Rovman Powell and Narine are kept, with Allen and Seifert. That is five overseas players. But there is no captain, since रहाणे retired.",
+   "scene": {
+    "type": "ap_core",
+    "lines": [
+     {
+      "t": "WHAT THEY"
+     },
+     {
+      "t": "ALREADY HAVE",
+      "c": "gold"
+     }
+    ],
+    "rows": [
+     {
+      "tag": "KEPT",
+      "head": "GREEN · POWELL · NARINE",
+      "sub": [
+       "WITH ALLEN AND SEIFERT",
+       "FIVE OVERSEAS PLAYERS KEPT"
+      ]
+     },
+     {
+      "tag": "THE GAP",
+      "head": "NO CAPTAIN",
+      "sub": [
+       "RAHANE HAS RETIRED",
+       "A NEW CAPTAIN IS NOT YET NAMED"
+      ],
+      "hot": true
+     }
+    ],
+    "backdrop": "night",
+    "pill": "KKR AUCTION PREVIEW",
+    "team": "KKR",
+    "look": "v2",
+    "step": [
+     2,
+     14
     ]
    },
    "sfx": [
@@ -302,8 +351,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     2,
-     13
+     3,
+     14
     ]
    },
    "sfx": [
@@ -448,8 +497,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     3,
-     13
+     4,
+     14
     ]
    },
    "sfx": [
@@ -520,8 +569,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     4,
-     13
+     5,
+     14
     ]
    },
    "sfx": [
@@ -594,8 +643,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     5,
-     13
+     6,
+     14
     ]
    },
    "sfx": [
@@ -720,8 +769,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     6,
-     13
+     7,
+     14
     ]
    },
    "sfx": [
@@ -772,8 +821,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     7,
-     13
+     8,
+     14
     ]
    },
    "sfx": [
@@ -824,8 +873,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     8,
-     13
+     9,
+     14
     ]
    },
    "sfx": [
@@ -881,8 +930,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     9,
-     13
+     10,
+     14
     ]
    },
    "sfx": [
@@ -929,8 +978,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     10,
-     13
+     11,
+     14
     ]
    },
    "sfx": [
@@ -977,8 +1026,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     11,
-     13
+     12,
+     14
     ]
    },
    "sfx": [
@@ -1016,8 +1065,8 @@
     "team": "KKR",
     "look": "v2",
     "step": [
-     12,
-     13
+     13,
+     14
     ]
    }
   }
@@ -1025,7 +1074,7 @@
  "yt": {
   "short": {
    "title": "Kolkata Knight Riders: Where Does the IPL 2027 Auction Hurt? | Data Story Ep 26 #Shorts",
-   "description": "Kolkata Knight Riders IPL 2027 auction preview: Rs 41.65 crore, eight places, three overseas spots. The best middle-overs bowling in the league in 2026, second at the death, but ninth in the batting powerplay and the worst against pace. Who left, what they can afford, and the shopping list: Fraser-McGurk, Nissanka, Porel, plus Boult and Pathirana as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples: Fraser-McGurk 144 powerplay balls, Pathirana one IPL match in 2026. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 41.65 crore, second biggest), 8 open places and 3 overseas places: press retention lists (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com.\n- Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.\n- Kolkata's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against pace and spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls, Karun Nair 86 balls against pace.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).\n\n#KKR #IPL2027 #IPLAuction #KolkataKnightRiders #Cricket",
+   "description": "Kolkata Knight Riders IPL 2027 auction preview: Rs 41.65 crore, eight places, three overseas spots. The best middle-overs bowling in the league in 2026, second at the death, but ninth in the batting powerplay and the worst against pace. Who left, what they can afford, and the shopping list: Fraser-McGurk, Nissanka, Porel, plus Boult and Pathirana as long shots.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples: Fraser-McGurk 144 powerplay balls, Pathirana one IPL match in 2026. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 41.65 crore, second biggest), 8 open places and 3 overseas places: press retention lists (Nov-Dec 2026); purse also agrees across Sportskeeda, M9 and cricketnews.com.\n- Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.\n- Kolkata's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who faced those balls, strike rate against pace and spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 144 powerplay balls, Karun Nair 86 balls against pace.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Hyderabad and Mumbai: our needs model (analysis/ipl2027_needs.py). Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).\n- Cameron Green, Rovman Powell, Narine, Allen and Seifert kept (five overseas) and no captain after Rahane's retirement: Outlook India, Khel Now, MyKhel, WION (Nov-Dec 2026).\n\n#KKR #IPL2027 #IPLAuction #KolkataKnightRiders #Cricket",
    "tags": [
     "Kolkata Knight Riders",
     "KKR",

@@ -95,6 +95,8 @@ SRC = ["Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and 
 TAGS = ["Chennai Super Kings", "CSK", "IPL 2027", "IPL 2027 auction", "IPL auction", "CSK auction", "CSK auction preview", "Shahrukh Khan", "Karun Nair", "Nitish Rana", "Pathum Nissanka", "Shimron Hetmyer", "IPL data", "cricket analysis", "The Third Man"]
 DSC = ("Chennai Super Kings IPL 2027 auction preview: Rs 28.05 crore, six places, two overseas spots. Second-best middle-overs bowling in the league, ninth-best middle-overs batting. Who is behind the middle overs, the new-ball bowlers to buy first (Deepak Chahar, Umesh Yadav), then the hitters: Shahrukh Khan, Karun Nair and Nitish Rana, with Fraser-McGurk and Nissanka as long shots, and Hetmyer as the trap.\n\n"
        "Phase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n" + "\n".join("- " + s for s in SRC) + "\n\n#CSK #IPL2027 #IPLAuction #ChennaiSuperKings #Cricket")
+short[:] = [b for b in short if not b.get("vo", "").startswith("Two long shots.")]   # keep the Short under three minutes
+import ap_core_data; DSC = ap_core_data.apply(short, "csk", SRC, DSC)
 _sc = [b for b in short if "scene" in b]
 for _i, _b in enumerate(_sc):
     _b["scene"].setdefault("backdrop", "night"); _b["scene"]["pill"] = "CSK AUCTION PREVIEW"; _b["scene"]["team"] = "CSK"

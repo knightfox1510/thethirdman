@@ -53,7 +53,8 @@
   "Auction sets, base prices, IPL match counts and uncapped status: the official IPL auction list of 3 Dec 2026 (TATA_IPL_2027_Auction_List_3rd_December.pdf; 282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists and cricketnews.com.",
   "Mumbai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those overs, strike rate against spin, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/mi_auction.py); legal balls, super overs excluded, ranks among the ten teams.",
   "Men's T20I economy for the last 12 months (4 Dec 2025 to 3 Dec 2026): our analysis of the Sportmonks T20I data for matches involving Sri Lanka, South Africa, New Zealand, England, Australia, Afghanistan, West Indies and Zimbabwe (analysis/mi_candidates_t20i.py). Small samples: Hasaranga 240 balls, Coetzee 114 balls (none since June 2026).",
-  "Domestic form (Dahiya 342 runs at 202.4, Dhull 447 runs at 178.1, Yeswanth 12 wickets, economy under seven: the two sources differ on his overs, so no exact economy is quoted): Syed Mushtaq Ali Trophy 2026 leaderboards from ESPNcricinfo and smat.com.in; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Hyderabad: our needs model (analysis/ipl2027_needs.py), agreeing across Sportskeeda, M9 and cricketnews.com. Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026)."
+  "Domestic form (Dahiya 342 runs at 202.4, Dhull 447 runs at 178.1, Yeswanth 12 wickets, economy under seven: the two sources differ on his overs, so no exact economy is quoted): Syed Mushtaq Ali Trophy 2026 leaderboards from ESPNcricinfo and smat.com.in; small samples. Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Hyderabad: our needs model (analysis/ipl2027_needs.py), agreeing across Sportskeeda, M9 and cricketnews.com. Stokes last played an IPL season in 2023 (our data; Outlook India, 24 Nov 2026).",
+  "Arshdeep Singh to Mumbai for Hardik Pandya (to Punjab): MyKhel, Sportsdigest, News24, Asianet (Nov 2026)."
  ],
  "short": [
   {
@@ -88,7 +89,7 @@
     "look": "v2",
     "step": [
      0,
-     13
+     14
     ]
    },
    "sfx": [
@@ -227,7 +228,53 @@
     "look": "v2",
     "step": [
      1,
-     13
+     14
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Before the list, what मुंबई already have. अर्शदीप सिंघ came in from पंजाब, for हार्दिक पंड्या. And रोहित, Surya and तिलक are all kept.",
+   "scene": {
+    "type": "ap_core",
+    "lines": [
+     {
+      "t": "WHAT THEY"
+     },
+     {
+      "t": "ALREADY HAVE",
+      "c": "gold"
+     }
+    ],
+    "rows": [
+     {
+      "tag": "THE TRADE",
+      "head": "ARSHDEEP IN, HARDIK OUT",
+      "sub": [
+       "SWAP WITH PUNJAB",
+       "NOW IN THE SAME ATTACK AS BUMRAH"
+      ],
+      "hot": true
+     },
+     {
+      "tag": "KEPT",
+      "head": "ROHIT · SURYA · TILAK",
+      "sub": [
+       "WITH JACKS, RICKELTON AND DE KOCK"
+      ]
+     }
+    ],
+    "backdrop": "night",
+    "team": "MI",
+    "look": "v2",
+    "step": [
+     2,
+     14
     ]
    },
    "sfx": [
@@ -293,8 +340,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     2,
-     13
+     3,
+     14
     ]
    },
    "sfx": [
@@ -434,8 +481,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     3,
-     13
+     4,
+     14
     ]
    },
    "sfx": [
@@ -507,8 +554,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     4,
-     13
+     5,
+     14
     ]
    },
    "sfx": [
@@ -579,8 +626,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     5,
-     13
+     6,
+     14
     ]
    },
    "sfx": [
@@ -686,8 +733,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     6,
-     13
+     7,
+     14
     ]
    },
    "sfx": [
@@ -737,8 +784,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     7,
-     13
+     8,
+     14
     ]
    },
    "sfx": [
@@ -801,8 +848,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     8,
-     13
+     9,
+     14
     ]
    },
    "sfx": [
@@ -862,8 +909,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     9,
-     13
+     10,
+     14
     ]
    },
    "sfx": [
@@ -909,8 +956,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     10,
-     13
+     11,
+     14
     ]
    },
    "sfx": [
@@ -956,8 +1003,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     11,
-     13
+     12,
+     14
     ]
    },
    "sfx": [
@@ -994,8 +1041,8 @@
     "team": "MI",
     "look": "v2",
     "step": [
-     12,
-     13
+     13,
+     14
     ]
    }
   }
@@ -1003,7 +1050,7 @@
  "yt": {
   "short": {
    "title": "Mumbai Indians: Can They Fix It at the IPL 2027 Auction? | Data Story Ep 24 #Shorts",
-   "description": "Mumbai Indians IPL 2027 auction preview: Rs 30.25 crore, nine places, two overseas spots. Where Mumbai leaked in 2026 (eighth in the powerplay, seventh at the death with the ball), two myths tested (spin and the Hardik finisher gap), and the buys that fit: Hasaranga, Coetzee, Porel, with Pathirana, Boult and Stokes as long shots and Dahiya, Dhull and Yeswanth as cheap bets. Our analysis of ball-by-ball data: an opinion, not a price prediction.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players); T20I economy covers the last 12 months. Small samples: Hasaranga 240 T20I balls, Coetzee 114, Pathirana 209 IPL death balls. Domestic numbers are from the Syed Mushtaq Ali Trophy 2026 (single source). Prices in the three-plan chart are illustrative. Auction: Goa, 16 December 2026.\n\n#IPL2027 #MumbaiIndians #IPLAuction #Shorts",
+   "description": "Mumbai Indians IPL 2027 auction preview: Rs 30.25 crore, nine places, two overseas spots. Where Mumbai leaked in 2026 (eighth in the powerplay, seventh at the death with the ball), two myths tested (spin and the Hardik finisher gap), and the buys that fit: Hasaranga, Coetzee, Porel, with Pathirana, Boult and Stokes as long shots and Dahiya, Dhull and Yeswanth as cheap bets. Our analysis of ball-by-ball data: an opinion, not a price prediction.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players); T20I economy covers the last 12 months. Small samples: Hasaranga 240 T20I balls, Coetzee 114, Pathirana 209 IPL death balls. Domestic numbers are from the Syed Mushtaq Ali Trophy 2026 (single source). Prices in the three-plan chart are illustrative. Auction: Goa, 16 December 2026.\n- Arshdeep Singh to Mumbai for Hardik Pandya (to Punjab): MyKhel, Sportsdigest, News24, Asianet (Nov 2026).\n\n#IPL2027 #MumbaiIndians #IPLAuction #Shorts",
    "tags": [
     "Mumbai Indians",
     "MI",
