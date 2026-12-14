@@ -235,7 +235,65 @@ def render_team(spec, W=1080, H=1920):
     return arr
 
 
-STYLES = {"team": render_team, "panel": render_panel, "avatar": render_avatar, "scoreboard": render_scoreboard, "paper": render_paper, "poster": render_poster}
+
+def render_hero(spec, W=1080, H=1920):
+    """'Poster' team cover (owner, 14 Dec 2026): sunburst and glow in the team colour behind a big badge in a lit ring, a purse medallion, extruded team name, the hook in a glass panel, the skyline underneath, drifting sparks. Safe band y 300-1620."""
+    import auction_scenes as AS, auction_landmarks as AL, random
+    from PIL import Image, ImageFilter
+    th, inf, sid, acc, arr, sf, c = _base(spec, W, H)
+    code = spec["slug"].split("_")[1]; team = code.upper(); tacc = AL.TH.get(team, {}).get("acc") or acc
+    tl = tuple(int(v + (255 - v) * .38) for v in tacc); dark = tuple(int(v * .38) for v in tacc); rng = random.Random(sum(map(ord, team)))
+    class G: pass
+    g = G(); g.W, g.H = W, H; AS.V2["on"] = True
+    try: AS.bg(c, g, 0.0, kind="dusk", team=team, a=.06)
+    finally: AS.V2["on"] = False
+    c.drawRect(skia.Rect.MakeWH(W, H), paint((3, 6, 18), .10))
+    cx, cy, R = W / 2, 700, 232
+    # glow + sunburst behind the badge
+    sh = skia.Paint(); sh.setShader(skia.GradientShader.MakeRadial((cx, cy), 760, [skia.Color(tacc[0], tacc[1], tacc[2], 150), skia.Color(tacc[0], tacc[1], tacc[2], 0)])); c.drawRect(skia.Rect.MakeWH(W, H), sh)
+    n = 28
+    for i in range(n):
+        a0 = i * 2 * math.pi / n; a1 = a0 + math.pi / n; L = 1500
+        pa = skia.Path(); pa.moveTo(cx, cy); pa.lineTo(cx + L * math.cos(a0), cy + L * math.sin(a0)); pa.lineTo(cx + L * math.cos(a1), cy + L * math.sin(a1)); pa.close()
+        c.drawPath(pa, paint(tacc, .16 if i % 2 == 0 else .0))
+    sh2 = skia.Paint(); sh2.setShader(skia.GradientShader.MakeRadial((cx, cy), 900, [skia.Color(3, 6, 18, 0), skia.Color(3, 6, 18, 120)])); c.drawRect(skia.Rect.MakeWH(W, H), sh2)
+    for _ in range(70):                                              # sparks
+        x, y = rng.random() * W, 330 + rng.random() * 1250; r = rng.choice((2, 3, 4, 6))
+        c.drawCircle(x, y, r * 2.6, paint(tacc, .10, blur=6)); c.drawCircle(x, y, r * .8, paint((255, 245, 220), .55))
+    # ring
+    c.drawCircle(cx, cy + 14, R + 40, paint((0, 0, 0), .5, blur=30))
+    c.drawCircle(cx, cy, R + 34, paint(tacc, .35, blur=22)); c.drawCircle(cx, cy, R + 24, paint(tacc, 1, stroke=12))
+    c.drawCircle(cx, cy, R + 52, paint((255, 255, 255), .5, stroke=3)); c.drawCircle(cx, cy, R + 8, paint((255, 255, 255), 1))
+    c.drawCircle(cx, cy, R, paint((246, 246, 250), 1))
+    sf.flushAndSubmit()
+    lg = Image.open(os.path.join(ROOT, "data/licensed/logos/color", f"{team}.png")).convert("RGBA"); d = int(R * 1.78)
+    lg = lg.resize((d, int(d * lg.size[1] / lg.size[0])), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 70, 2))
+    im = Image.fromarray(arr); im.alpha_composite(lg, (int(cx - lg.size[0] / 2), int(cy - lg.size[1] / 2))); arr[:] = np.array(im)
+    sf2 = skia.Surface(arr); c = sf2.getCanvas()
+    # pill
+    pill = "IPL 2027 AUCTION"; pw = twidth(pill, 46, "bebas", 4) + 80
+    rrect(c, W / 2 - pw / 2, 316, pw, 70, 35, (0, 0, 0), .55); rrect(c, W / 2 - pw / 2, 316, pw, 70, 35, tacc, 0, stroke=3, scol=tacc, sa=1); text(c, pill, W / 2, 316 + 51, 46, "bebas", tacc, 1, "c", track=4)
+    # purse medallion
+    mx, my, mr = cx + 214, cy + 214, 128
+    c.save(); c.translate(mx, my); c.rotate(10)
+    c.drawCircle(0, 8, mr + 10, paint((0, 0, 0), .55, blur=18)); c.drawCircle(0, 0, mr, paint(tacc, 1)); c.drawCircle(0, 0, mr - 12, paint((14, 14, 18), 1, stroke=4)); c.drawCircle(0, 0, mr - 22, paint((14, 14, 18), .0))
+    text(c, "PURSE", 0, -50, 34, "bebas", (14, 14, 18), 1, "c", track=6)
+    hv = f"₹{th.get('hero', '')}"; z = E.fit(hv, 2 * mr - 50, 100, "bebas", 1); text(c, hv, 0, 22, z, "bebas", (14, 14, 18), 1, "c")
+    text(c, "CRORE", 0, 66, 34, "bebas", (14, 14, 18), 1, "c", track=6); c.restore()
+    # team name, extruded
+    n1, n2 = TEAM_NAME[code]
+    def extruded(t_, y, z, face, depth=9):
+        for k in range(depth, 0, -1): text(c, t_, W / 2 + k * .6, y + k, z, "bebas", dark if face != (255, 255, 255) else (30, 40, 80), 1, "c", track=2)
+        text(c, t_, W / 2, y, z, "bebas", face, 1, "c", track=2, glow=16)
+    z1 = E.fit(n1, 980, 215, "bebas", 2); y1 = 1075 + z1 * .5; extruded(n1, y1, z1, (255, 255, 255), 11)
+    z2 = E.fit(n2, 980, 128, "bebas", 2); y2 = y1 + z2 * .98; extruded(n2, y2, z2, tl, 8)
+    # hook glass panel
+    py = y2 + 52; ph = 1585 - py
+    rrect(c, 80, py, W - 160, ph, 34, (255, 255, 255), .10); rrect(c, 80, py, W - 160, ph, 34, (4, 8, 22), .55, stroke=3, scol=tacc, sa=.9)
+    _hook(c, W, th, tl, py + 18, min(112, int((ph - 40) / 2.2)), width=860)
+    sf2.flushAndSubmit(); return arr
+
+STYLES = {"team": render_team, "hero": render_hero, "panel": render_panel, "avatar": render_avatar, "scoreboard": render_scoreboard, "paper": render_paper, "poster": render_poster}
 
 
 def render(spec, W=1080, H=1920, style=None):
