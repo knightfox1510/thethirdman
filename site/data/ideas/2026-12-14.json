@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-14",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "Sri Lanka beat India by six wickets in the 1st ODI at Visakhapatnam, chasing 341 in 42.1 overs (India 340 all out in 49.5); Sri Lanka lead 1-0",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-1st-match-ind-vs-sl-2026/",
+   "note": "Replay trigger: India lost despite 340. Live-score page: SL 345/4, wickets at 44, 51, 294, 298; Kusal Mendis 123 (95), run out. Capture Cricinfo + Cricbuzz pages for the ball table"
+  },
+  {
+   "title": "Kohli 136 and Rohit 116 in a 230-run second-wicket stand; Mendis and Pavan Rathnayake added 243 for the third wicket",
+   "url": "https://web.matrixnews.in/news/ts7xtv56sqchk/sri-lanka-beats-india-by-six-wickets-in-first-odi",
+   "note": "Two hundreds and a defeat is the hook. Kohli 136 also in India TV; an AIR related-link headline says Kohli 104, so check the official scorecard before using his score"
+  },
+  {
+   "title": "Gill: India thought 400 was on, failing to consolidate in the last ten overs was 'a major dent'; new-ball runs and dew blamed; Kishan at No. 4 an experiment for the 2027 World Cup",
+   "url": "https://www.indiatvnews.com/sports/cricket/shubman-gill-explains-multiple-reasons-behind-india-s-defeat-to-sri-lanka-in-first-odi-in-vizag-2026-12-13-1061770",
+   "note": "Captain's own reasons = testable claims (death-overs collapse, dew, new ball). Gill was out early"
+  },
+  {
+   "title": "Gill admits India failed to capitalise; Kishan at four; 2nd ODI in Bengaluru on Wednesday (AIR)",
+   "url": "https://www.airnews.in/articles/c9e8fd894d-gill-admits-india-failed-to-capitalize-as-sri-lanka-chase-341-in-42-1-overs",
+   "note": "A related headline says Kishan left the field hurt in the 39th over; not in the article body, verify before using"
+  },
+  {
+   "title": "India bowling in the chase (partial): Bumrah 9-0-49-1, Brar 8-0-80-2, Kuldeep 10-1-79-0, Jadeja 6-0-37-0, Nitish Reddy 2.1-0-34-0",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-1st-match-ind-vs-sl-2026/",
+   "note": "Brar went from nine wickets v NZ to 2/80; Kuldeep wicketless. Lab/flip material once the full card is checked"
+  },
+  {
+   "title": "Bihar v Tamil Nadu, Vijay Hazare Trophy, today 9 am IST: Sooryavanshi's List A captaincy debut",
+   "url": "https://sportscafe.in/cricket/live/list-a/vijay-hazare-trophy/tan-vs-bih-7621891/match-details",
+   "note": "Rising Star trigger today; youngest List A captain claim from IANS/Qatar Tribune needs an official record check"
+  },
+  {
+   "title": "Sooryavanshi set to become the youngest List A captain",
+   "url": "https://www.qatar-tribune.com/article/269008/sports/sooryavanshi-to-lead-bihar-set-to-become-youngest-list-a-captain",
+   "note": "Second source for the age claim"
+  },
+  {
+   "title": "England: Fleming urges discipline before SA Tests (Wanderers 17-21 Dec); Tongue out with a toe injury, Carse may return; SA top of the WTC, England fifth",
+   "url": "https://crictoday.com/news/stephen-fleming-urges-more-discipline-from-england-ahead-of-south-africa-test-series-12880586",
+   "note": "Tactics preview window opens 16 Dec. Note: a crictracker 'illness-ridden tourists' preview surfacing in search is a 2019 article, do not use"
+  },
+  {
+   "title": "IPL 2027 auction, 16 Dec Goa: top contenders and who can break Pant's Rs 27 cr",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-auction-most-expensive-players-goa-december-16-top-contenders",
+   "note": "Auction in two days; prepare the post-auction Stat Check template now"
+  },
+  {
+   "title": "India v Sri Lanka 2nd ODI live page, Bengaluru 16 Dec",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-2nd-odi-ind-vs-sl-2026/",
+   "note": "Same day as the auction: two big posts on 16 Dec"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 1st ODI Analysis | Two Hundreds, 340, and Still Beaten",
+   "format": "replay",
+   "why": "Kohli and Rohit add 230, India post 340 and lose with 47 balls to spare. Show where the game turned: India's last ten overs (Gill's own 'major dent') against Mendis and Rathnayake's 243 from 51/2.",
+   "timing": "Today (14 Dec), before the 2nd ODI on 16 Dec",
+   "data": "Owner's Cricinfo + Cricbuzz capture of the match pages (cricinfo_import.py); headline numbers against the official scorecard (check Kohli 136 vs a '104' headline)",
+   "priority": "High"
+  },
+  {
+   "title": "Kohli and Rohit Hit Hundreds, India Still Lost | India vs Sri Lanka 1st ODI #Shorts",
+   "format": "replay",
+   "why": "Hook on screen: 340 not enough. Partnership bars: 230 vs 243, then the chase finishing in 42.1 overs.",
+   "timing": "Today, daily Short, paired with the long breakdown",
+   "data": "Same match capture; official scorecard",
+   "priority": "High"
+  },
+  {
+   "title": "Is 340 Still a Safe ODI Total? | Myth or Data",
+   "format": "myth",
+   "why": "Gill said India thought 400 was on. Test the claim that 340 no longer wins: how often 340+ has been chased, by era, and in Indian conditions with dew.",
+   "timing": "14-15 Dec, while the defeat is the talking point",
+   "data": "Cricsheet ODIs for the base rate ('in our archive', 2002 on); successful-chase records from ESPNcricinfo records pages (Tier A) before any 'record' wording",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 2nd ODI Preview | Can India Stop the Third-Wicket Stand at Chinnaswamy?",
+   "format": "tactics",
+   "why": "Sri Lanka scored 294 between the second and third wicket. Board scenes on how India's middle-overs plan (Kuldeep 10-1-79-0, Jadeja) can break a set pair on a small ground with dew.",
+   "timing": "15 Dec, the day before the 2nd ODI (16 Dec, 2 pm IST)",
+   "data": "1st ODI capture (line/length, wagon) + Chinnaswamy ODI history from Cricinfo ground records; field plans labelled Illustrative",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: Every Big Buy Rated by the Data | Stat Check",
+   "format": "statcheck",
+   "why": "Post-auction verdict on the top buys (Stokes, Pathirana, Chahar and whoever breaks out) against their IPL numbers and the Rs 18 cr overseas cap. Build the template now, fill it on the night.",
+   "timing": "Night of 16 Dec / morning of 17 Dec, straight after the auction",
+   "data": "Sportmonks IPL ball-by-ball 2013-2026; prices from the official IPL auction tracker",
+   "priority": "High"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi: The Youngest Captain in List A Cricket? | Rising Star",
+   "format": "rising",
+   "why": "He leads Bihar v Tamil Nadu today at fifteen. Card flip: age at the toss vs previous youngest captains, plus his batting numbers so far.",
+   "timing": "Tonight or 15 Dec, after the match result is in",
+   "data": "BCCI/Cricinfo scorecard for today; youngest-captain record from a Tier A record page (IANS + Qatar Tribune report the claim, confirm before stating it)",
+   "priority": "High"
+  },
+  {
+   "title": "Gurnoor Brar: Nine Wickets v New Zealand, 2/80 at Vizag | The Lab",
+   "format": "lab",
+   "why": "The series' new left-arm seamer went for ten an over. Lab compare by phase: was it the new ball, the death or the dew? Gill blamed new-ball runs 'from the other end'.",
+   "timing": "15-16 Dec, before he bowls in Bengaluru",
+   "data": "Cricinfo captures of the NZ ODIs and the 1st SL ODI (ball tables); figures checked on the scorecards",
+   "priority": "Medium"
+  },
+  {
+   "title": "230 vs 243: Ro-Ko vs Mendis-Rathnayake | Flip",
+   "format": "flip",
+   "why": "Benchmark flip of the two big partnerships: run rate, boundaries, balls faced. Shows how Sri Lanka scored faster on the same pitch.",
+   "timing": "15 Dec",
+   "data": "1st ODI capture; partnership figures from the official scorecard",
+   "priority": "Medium"
+  },
+  {
+   "title": "Kohli's Vizag Record After Another Hundred | News #Shorts",
+   "format": "news",
+   "why": "Kohli already averaged over a hundred at VDCA (652 runs at 108.66 before this match). Update the number only once the official card confirms his score (136 vs a '104' headline).",
+   "timing": "14-15 Dec",
+   "data": "ESPNcricinfo ground/player records + official scorecard",
+   "priority": "Medium"
+  },
+  {
+   "title": "South Africa vs England - 1st Test Preview | Fleming's First Test at the Wanderers",
+   "format": "tactics",
+   "why": "New coach, Root captaining, Tongue out with a toe injury; South Africa top the WTC. Board scenes on Wanderers seam lengths.",
+   "timing": "16 Dec, a day before the Test (17 Dec)",
+   "data": "Cricinfo ground records for the Wanderers; squads from ECB/CSA",
+   "priority": "Medium"
+  },
+  {
+   "title": "What If India Had Batted Out the Last Ten Overs? | What If",
+   "format": "whatif",
+   "why": "India were all out in 49.5 after a 230 stand. Replay the last ten overs at India's par death-over rate to see whether 380+ was there, as Gill thought.",
+   "timing": "After the 2nd ODI, if India's death-over batting again falls short",
+   "data": "1st ODI capture plus India's 2025-26 ODI death-over rates from match captures; label the projection illustrative",
+   "priority": "Low"
+  },
+  {
+   "title": "Can Umpires Change a Wet Ball? Dew in Day-Night ODIs | Did You Know #Shorts",
+   "format": "didyouknow",
+   "why": "Gill blamed dew for grip and fielding. Explain what the playing conditions allow when the ball gets wet, with the clause from the current ICC ODI conditions.",
+   "timing": "Before the 2nd ODI (another day-night game)",
+   "data": "ICC Men's ODI Playing Conditions + MCC Laws 2026 edition (check clause numbers in the current text)",
+   "priority": "Low"
+  }
+ ]
+}
