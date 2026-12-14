@@ -54,6 +54,7 @@ EPISODES = {
     "lab_ep3_vaibhav_204": ("lab", "03", "Vaibhav Suryavanshi 204 Off 53"),
     "lab_ep2_bumrah_twin": ("lab", "02", "Bumrah's Bowling Twin"),
     "stat_check_bumrah_rashid": ("statcheck", "01", "Bumrah or Rashid"),
+    "kohli_road_to_100": ("statcheck", "02", "Kohli Road to 100"),
     "bradman_ipl": ("whatif", "01", "Bradman in the IPL"),
     "bumrah_vs_90s": ("whatif", "02", "Bumrah vs 90s Sachin and Lara"),
     "dhoni_captain": ("whatif", "03", "Dhoni Never Became Captain"),

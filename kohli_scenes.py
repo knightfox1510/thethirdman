@@ -1,0 +1,98 @@
+"""Full-screen backdrop scene for the Kohli 'road to 100' Short: a photo (pre-cropped 1080x1920 jpg) or match-clip frames as the whole screen under blue scrims,
+hook text on top, and ONE widget (big number + progress bar, stat tiles, fixture ladder, format chips, verdict stamp). Installed by looks.install."""
+import os
+import skia
+import gfx
+from gfx import text, rrect, paint, prog, eo, eback, clamp, twidth
+E = None; LK = None
+ROOT = os.path.dirname(os.path.abspath(__file__)); _I = {}
+GOLD = (255, 200, 40); NAVY = (6, 12, 34); BLUE = (40, 120, 255); GRN = (110, 225, 170); RED = (255, 96, 96); MUTE = (205, 215, 240)
+
+
+def _img(p):
+    if p not in _I:
+        if len(_I) > 4: _I.pop(next(iter(_I)))
+        _I[p] = skia.Image.open(p if os.path.isabs(p) else os.path.join(ROOT, p))
+    return _I[p]
+
+
+def _bg(c, g, t, D, s):
+    W, H = g.W, g.H
+    if s.get("frames"):
+        fps = s.get("fps", 30); k = int(max(0, t) * fps) % s["n"]; im = _img(os.path.join(s["frames"], "f%04d.jpg" % (k + 1)))
+    else: im = _img(s["photo"])
+    push = 1.0 + .05 * prog(t, 0, D) * (1 if s.get("push", 1) else 0)
+    c.save(); c.translate(W / 2 + s.get("pan", 0) * prog(t, 0, D), H / 2); c.scale(push, push); c.translate(-W / 2, -H / 2)
+    c.drawImageRect(im, skia.Rect.MakeXYWH(0, 0, W, H), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)); c.restore()
+    dim = s.get("dim", .35)                                              # 0 = photo as is (hero beats), higher = backdrop for data beats
+    c.drawRect(skia.Rect.MakeWH(W, H), paint((8, 22, 70), dim * .55))
+    for (y0, y1, a0, a1) in ((0, 760, 230, 0), (1180, H, 0, 240)):
+        p = skia.Paint(); p.setShader(skia.GradientShader.MakeLinear([(0, y0), (0, y1)], [skia.Color(*NAVY, a0), skia.Color(*NAVY, a1)])); c.drawRect(skia.Rect.MakeLTRB(0, y0, W, y1), p)
+    if dim > .5:
+        v = skia.Paint(); v.setShader(skia.GradientShader.MakeRadial((W / 2, H / 2), 1200, [skia.Color(*NAVY, 0), skia.Color(*NAVY, int(120 * dim))])); c.drawRect(skia.Rect.MakeWH(W, H), v)
+
+
+def _panel(c, x, y, w, h, a): rrect(c, x, y, w, h, 34, NAVY, .62 * a, stroke=2, scol=(120, 160, 255), sa=.35 * a)
+
+
+def _w_big(c, s, w, t, D):
+    a = eo(prog(t, .25, .8)); qb = eback(prog(t, .2, .9)); cx = 540
+    text(c, w["t"], cx, 1060, E.fit(w["t"], 900, 520, "bebas", 0) * (.85 + .15 * qb), "bebas", GOLD, clamp(qb), "c", glow=22)
+    text(c, w["sub"], cx, 1160, E.fit(w["sub"], 960, 62, "bebas", 4), "bebas", (255, 255, 255), a, "c", track=4)
+    if w.get("bar"):
+        b = w["bar"]; y = 1260; fill = eo(prog(t, .4, 1.6)); rrect(c, 90, y, 900, 74, 37, (24, 34, 86), a); rrect(c, 90, y, max(74, 900 * b["n"] / b["of"] * fill), 74, 37, GOLD, a)
+        text(c, str(int(b["n"] * fill)), 90 + max(74, 900 * b["n"] / b["of"] * fill) - 30, y + 54, 56, "bebas", NAVY, a, "r")
+        text(c, str(b["of"]), 970, y - 14, 46, "bebas", MUTE, a, "r"); text(c, b["label"], 540, y + 150, E.fit(b["label"], 960, 64, "bebas", 4), "bebas", GOLD, a, "c", track=4)
+    if w.get("foot"): text(c, w["foot"], 540, 1560, E.fit(w["foot"], 960, 44, "bebas", 3), "bebas", MUTE, a, "c", track=3)
+
+
+def _w_tiles(c, s, w, t, D):
+    rows = w["rows"]; cols = 2; n = len(rows); tw, th = 450, 235; gx, gy = 30, 28; y0 = 800
+    for i, r in enumerate(rows):
+        q = eback(prog(t, .2 + .13 * i, .8 + .13 * i)); x = 90 + (i % cols) * (tw + gx); y = y0 + (i // cols) * (th + gy) + (1 - clamp(q)) * 40
+        _panel(c, x, y, tw, th, clamp(q)); text(c, r[0], x + tw / 2, y + 128, E.fit(r[0], tw - 50, 120, "bebas", 1), "bebas", r[3] if len(r) > 3 else GOLD, clamp(q), "c", glow=8)
+        text(c, r[1], x + tw / 2, y + 180, E.fit(r[1], tw - 40, 40, "bebas", 3), "bebas", (255, 255, 255), clamp(q), "c", track=3)
+        if len(r) > 2 and r[2]: text(c, r[2], x + tw / 2, y + 217, E.fit(r[2], tw - 40, 28, "bebas", 2), "bebas", MUTE, clamp(q), "c", track=2)
+
+
+def _w_ladder(c, s, w, t, D):
+    rows = w["rows"]; y0 = 760; rh = 118
+    for i, r in enumerate(rows):
+        q = eo(prog(t, .15 + .35 * i, .6 + .35 * i)); y = y0 + i * (rh + 14); dx = (1 - q) * 80
+        _panel(c, 80 + dx, y, 920, rh, q); text(c, r[0], 120 + dx, y + 62, 58, "bebas", (255, 255, 255), q, track=2); text(c, r[1], 120 + dx, y + 100, 30, "bebas", MUTE, q, track=3)
+        text(c, str(r[2]), 960 + dx, y + 88, 92, "bebas", GOLD, q, "r")
+    q = eback(prog(t, .2 + .35 * len(rows), .8 + .35 * len(rows))); text(c, w["total"], 540, y0 + len(rows) * (rh + 14) + 90, 88, "bebas", GOLD, clamp(q), "c", glow=10)
+
+
+def _w_chips(c, s, w, t, D):
+    for i, (n, ok, sub) in enumerate(w["items"]):
+        q = eback(prog(t, .2 + .2 * i, .8 + .2 * i)); x = 90 + i * 310; col = GRN if ok else RED
+        rrect(c, x, 840, 280, 200, 32, NAVY, .7 * clamp(q), stroke=5, scol=col, sa=clamp(q)); text(c, n, x + 140, 945, 86, "bebas", (255, 255, 255), clamp(q), "c", track=2); text(c, sub, x + 140, 1000, 36, "bebas", col, clamp(q), "c", track=3)
+    q = eo(prog(t, 1.0, 1.6)); text(c, w["t"], 540, 1230, E.fit(w["t"], 940, 130, "bebas", 1), "bebas", GOLD, q, "c", glow=10); text(c, w["sub"], 540, 1320, E.fit(w["sub"], 960, 54, "bebas", 3), "bebas", (255, 255, 255), q, "c", track=3)
+
+
+def _w_stamp(c, s, w, t, D):
+    q = eback(prog(t, .3, 1.0)); col = w.get("col", GOLD); sc = .6 + .4 * clamp(q)
+    c.save(); c.translate(540, 1120); c.rotate(-5); c.scale(sc, sc)
+    rrect(c, -430, -150, 860, 300, 44, NAVY, .6 * clamp(q), stroke=10, scol=col, sa=clamp(q)); text(c, w["t"], 0, 60, E.fit(w["t"], 760, 230, "bebas", 2), "bebas", col, clamp(q), "c", glow=14); c.restore()
+    for i, ln in enumerate(w.get("lines", [])): text(c, ln, 540, 1390 + i * 78, E.fit(ln, 960, 58, "bebas", 3), "bebas", (255, 255, 255), eo(prog(t, 1.0 + .3 * i, 1.6 + .3 * i)), "c", track=3)
+
+
+WID = {"big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
+
+
+def sc_kbg(c, g, t, D, s):
+    W = g.W; x0 = 80; q = eo(prog(t, .0, .4)); _bg(c, g, t, D, s)
+    text(c, s["kicker"], x0, 275, 26, "monoSB", (255, 120, 120), q, track=2)
+    for k, ln in enumerate(s["lines"]):
+        z = E.fit(ln["t"], W - 2 * x0, 124, "interB", -3); qq = eo(prog(t, .05 + .12 * k, .5 + .12 * k))
+        text(c, ln["t"], x0 + (1 - qq) * -60, 410 + k * 135, z, "interB", GOLD if ln.get("c") == "gold" else (255, 255, 255), qq, track=-3)
+    if s.get("widget"): WID[s["widget"]["k"]](c, s, s["widget"], t, D)
+    if s.get("name"):
+        qn = eo(prog(t, .3, .8)); text(c, s["name"].upper(), x0, 1640, E.fit(s["name"].upper(), 800, 70, "interB", -2), "interB", (255, 255, 255), qn, track=-2)
+        if s.get("info"): text(c, s["info"], x0, 1684, 26, "monoSB", (215, 225, 245), qn)
+
+
+def install(engine, looks):
+    global E, LK
+    E = engine; LK = looks; E.SCENES.update({"kbg": sc_kbg})

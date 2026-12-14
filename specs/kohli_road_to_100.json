@@ -1,0 +1,628 @@
+{
+ "slug": "kohli_road_to_100",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "statcheck",
+ "tag": "STAT CHECK",
+ "tagsub": "KOHLI · ROAD TO 100",
+ "short_gap": {
+  ".": 0.95,
+  "?": 1.0,
+  "!": 0.95,
+  "default": 0.6
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Stat_Check_Ep02_Kohli_Road_to_100_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "STAT CHECK · VIRAT KOHLI",
+  "lines": [
+   {
+    "t": "87 HUNDREDS."
+   },
+   {
+    "t": "13 TO GO",
+    "c": "gold"
+   }
+  ],
+  "hero": "87",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "87 HUNDREDS."
+   },
+   {
+    "t": "13 TO GO",
+    "c": "gold"
+   }
+  ],
+  "sub": "VIRAT KOHLI · ROAD TO 100",
+  "hero": "87"
+ },
+ "sources": [
+  "Career figures (Tests+ODIs+T20Is: 571 matches, 28,749 runs, 87 hundreds; ODI 56 hundreds; Tests 30; T20Is 1; batting second, calendar-year and season splits): ESPNcricinfo Statsguru, captured by the channel owner on 14 Dec 2026 after the 1st ODI at Visakhapatnam.",
+  "Visakhapatnam, 13 Dec 2026: Kohli 136 (96): IANS, ANI, NationPress match reports and our own Cricinfo ball-by-ball capture (see ind_sl_1odi_inn1).",
+  "Remaining matches (Sri Lanka 2, Zimbabwe 3, Asia Cup up to 7, West Indies 3, South Africa 6, World Cup up to 13 = up to 34): one fixture list supplied by the channel owner; West Indies and South Africa dates are expected, not confirmed.",
+  "Tendulkar 100 international hundreds (51 Test, 49 ODI): ICC and BCCI records. Kohli the ODI-hundreds record holder (56, ahead of Tendulkar's 49).",
+  "Photos and match-clip frames supplied by the owner (rights confirmed by the owner); clip audio not used. Projection (93 and 98) is our arithmetic: 34 matches at his ODI career rate (one hundred per 5.5 innings) and at his 2025-26 rate (3 in 9)."
+ ],
+ "short": [
+  {
+   "vo": "Eighty-seven international hundreds. Thirteen to go. Can विराट कोहली reach one hundred before the World Cup?",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "87 HUNDREDS,"
+     },
+     {
+      "t": "13 TO GO",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "big",
+     "t": "87",
+     "sub": "INTERNATIONAL HUNDREDS",
+     "bar": {
+      "n": 87,
+      "of": 100,
+      "label": "13 TO GO"
+     }
+    },
+    "dim": 0.1,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/arms.jpg"
+   }
+  },
+  {
+   "vo": "Yesterday at विशाखापत्तनम, he made one hundred and thirty-six, off ninety-six balls. That was number eighty-seven overall, and number fifty-six in one-day internationals. No one has made more.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "KOHLI,"
+     },
+     {
+      "t": "136 OFF 96",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "big",
+     "t": "136",
+     "sub": "OFF 96 BALLS · VISAKHAPATNAM",
+     "foot": "HUNDRED NUMBER 87"
+    },
+    "dim": 0.05,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "frames": "data/licensed/ref/frames/k136",
+    "n": 372,
+    "fps": 30
+   }
+  },
+  {
+   "vo": "The career so far. Twenty-eight thousand seven hundred and forty-nine runs in five hundred and seventy-one matches, at an average of fifty-two point seven five. One hundred and forty-nine fifties, and eighty-seven hundreds.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "THE CAREER"
+     },
+     {
+      "t": "SO FAR",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "28,749",
+       "RUNS",
+       "ALL INTERNATIONALS"
+      ],
+      [
+       "571",
+       "MATCHES",
+       "2008 - 2026"
+      ],
+      [
+       "52.75",
+       "AVERAGE",
+       "TESTS + ODIS + T20IS"
+      ],
+      [
+       "149",
+       "FIFTIES",
+       "AND 87 HUNDREDS"
+      ]
+     ]
+    },
+    "dim": 0.6,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/walk.jpg"
+   }
+  },
+  {
+   "vo": "In Tests, thirty hundreds, with a best of two fifty-four not out. In one-day cricket, fifty-six, at an average of fifty-eight point five one. In T-twenty internationals, just one, an unbeaten one twenty-two.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "THREE FORMATS,"
+     },
+     {
+      "t": "ONE RULER",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "30",
+       "TEST HUNDREDS",
+       "9,230 RUNS · BEST 254*"
+      ],
+      [
+       "56",
+       "ODI HUNDREDS",
+       "15,331 RUNS · AVG 58.51",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "1",
+       "T20I HUNDRED",
+       "4,188 RUNS · 122* "
+      ],
+      [
+       "5",
+       "WORLD CUP HUNDREDS",
+       "1,795 RUNS · AVG 59.83"
+      ]
+     ]
+    },
+    "dim": 0.6,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/kiss.jpg"
+   }
+  },
+  {
+   "vo": "Only सचिन तेंदुलकर has more, with one hundred. Batting second in a match, कोहली has forty-five hundreds, at an average of sixty-four point seven. When he sets or chases, the runs come.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "ONLY ONE MAN"
+     },
+     {
+      "t": "IS AHEAD",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "100",
+       "SACHIN TENDULKAR",
+       "INTERNATIONAL HUNDREDS",
+       [
+        205,
+        215,
+        240
+       ]
+      ],
+      [
+       "87",
+       "VIRAT KOHLI",
+       "AND COUNTING"
+      ],
+      [
+       "45",
+       "BATTING SECOND",
+       "AVERAGE 64.70"
+      ],
+      [
+       "43",
+       "HUNDREDS AT HOME",
+       "IN INDIA"
+      ]
+     ]
+    },
+    "dim": 0.6,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/arms.jpg"
+   }
+  },
+  {
+   "vo": "Tests and T-twenty internationals are behind him. From here, every hundred has to come in one-day cricket. One format, one target.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "ONE FORMAT"
+     },
+     {
+      "t": "LEFT",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "chips",
+     "items": [
+      [
+       "TEST",
+       0,
+       "RETIRED"
+      ],
+      [
+       "T20I",
+       0,
+       "RETIRED"
+      ],
+      [
+       "ODI",
+       1,
+       "STILL PLAYS"
+      ]
+     ],
+     "t": "THE 2027 WORLD CUP",
+     "sub": "THE DEADLINE"
+    },
+    "dim": 0.55,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/walk.jpg"
+   }
+  },
+  {
+   "vo": "So count the matches. Sri Lanka, two more. Zimbabwe, three, in January. The Asia Cup, up to seven. West Indies, three. South Africa, six. And the World Cup, up to thirteen. Up to thirty-four matches.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "THE ROAD,"
+     },
+     {
+      "t": "MATCH BY MATCH",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "ladder",
+     "rows": [
+      [
+       "SRI LANKA",
+       "DEC 2026 · REMAINING",
+       2
+      ],
+      [
+       "ZIMBABWE",
+       "JAN 2027",
+       3
+      ],
+      [
+       "ASIA CUP",
+       "JUN-JUL 2027 · TILL THE FINAL",
+       7
+      ],
+      [
+       "WEST INDIES",
+       "JUL-AUG 2027 · EXPECTED",
+       3
+      ],
+      [
+       "SOUTH AFRICA",
+       "SEP 2027 · EXPECTED",
+       6
+      ],
+      [
+       "WORLD CUP",
+       "OCT-NOV 2027 · TILL THE FINAL",
+       13
+      ]
+     ],
+     "total": "UP TO 34 MATCHES"
+    },
+    "dim": 0.75,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "frames": "data/licensed/ref/frames/k136",
+    "n": 372,
+    "fps": 30
+   }
+  },
+  {
+   "vo": "Thirteen hundreds in thirty-four matches. One every two and a half. It sounds steep. But look at his last season. Nine matches, three hundreds, an average of eighty-eight. One in every three. And this season, two hundreds in eight innings.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "STEEP?"
+     },
+     {
+      "t": "NOT FOR HIM",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "1 in 2.6",
+       "WHAT HE NEEDS",
+       "13 IN 34 MATCHES",
+       [
+        205,
+        215,
+        240
+       ]
+      ],
+      [
+       "1 in 3",
+       "LAST SEASON",
+       "3 IN 9 · AVG 88"
+      ],
+      [
+       "2 in 8",
+       "THIS SEASON",
+       "INNINGS SO FAR"
+      ],
+      [
+       "11",
+       "IN ONE YEAR",
+       "TWICE: 2017, 2018"
+      ]
+     ]
+    },
+    "dim": 0.6,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/kiss.jpg"
+   }
+  },
+  {
+   "vo": "Hundreds come in bunches. He made eleven in a calendar year, twice. Two thousand and seventeen, and two thousand and eighteen. Thirteen in the next eleven months would be a new peak, but not a stranger to him.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "HE HAS DONE"
+     },
+     {
+      "t": "11 IN A YEAR",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "big",
+     "t": "11",
+     "sub": "HUNDREDS IN 2017 · AND AGAIN IN 2018",
+     "foot": "NEEDS 13 BEFORE THE WORLD CUP FINAL"
+    },
+    "dim": 0.35,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/arms.jpg"
+   }
+  },
+  {
+   "vo": "On his career rate in one-day cricket, one hundred every five and a half innings, he gets to ninety-three. On last season's pace, one in three, he gets to ninety-eight. A hundred needs a hot streak. And he has had those.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "93 TO 98"
+     },
+     {
+      "t": "ON THE ODDS",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "big",
+     "t": "93-98",
+     "sub": "HUNDREDS BY THE WORLD CUP FINAL",
+     "bar": {
+      "n": 98,
+      "of": 100,
+      "label": "2 SHORT AT BEST · 7 AT WORST"
+     }
+    },
+    "dim": 0.45,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/walk.jpg"
+   }
+  },
+  {
+   "vo": "Our call: a stretch, but not a fantasy. If the World Cup goes his way, a hundred hundreds is on. Will he get there? Tell us in the comments.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "POSSIBLE?"
+     },
+     {
+      "t": "YOUR CALL",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "stamp",
+     "t": "POSSIBLE",
+     "col": [
+      255,
+      200,
+      40
+     ],
+     "lines": [
+      "A STRETCH, NOT A FANTASY",
+      "100 BY THE WORLD CUP?"
+     ]
+    },
+    "dim": 0.3,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/arms.jpg"
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Virat Kohli: Can He Reach 100 Hundreds? | Stat Check Ep 2 #Shorts",
+   "description": "Virat Kohli has 87 international hundreds after his 136 off 96 balls in the 1st ODI against Sri Lanka at Visakhapatnam. Can he reach 100 before the 2027 World Cup? He needs 13 more in up to 34 matches (Sri Lanka 2, Zimbabwe 3, Asia Cup up to 7, West Indies 3, South Africa 6, World Cup up to 13; West Indies and South Africa dates are expected). On his ODI career rate he reaches about 93; on last season's pace (3 hundreds in 9 matches) about 98. Career records: 28,749 international runs, 56 ODI hundreds (the record), 30 Test hundreds, 5 World Cup hundreds, 11 hundreds in a calendar year twice (2017, 2018).\n\nSources: ESPNcricinfo career statistics, IANS, ANI, NationPress; fixture list as supplied by the channel. Projection is our own arithmetic.\n\n#ViratKohli #Kohli100 #INDvSL #ODIWorldCup2027",
+   "tags": [
+    "Virat Kohli",
+    "Virat Kohli 100 hundreds",
+    "Kohli 87 centuries",
+    "Kohli 100th century",
+    "Kohli century record",
+    "India vs Sri Lanka",
+    "ODI World Cup 2027",
+    "Kohli vs Tendulkar",
+    "Stat Check"
+   ]
+  }
+ }
+}
