@@ -207,16 +207,20 @@ def render_team(spec, W=1080, H=1920):
     try: AS.bg(c, g, 0.0, kind="dusk", team=team, a=.06)
     finally: AS.V2["on"] = False
     c.drawRect(skia.Rect.MakeWH(W, H), paint((4, 8, 22), .28))
-    pill = "IPL 2027 AUCTION"; ph = 84 if mode != "A" else 64; fs = 56 if mode != "A" else 42; pw = twidth(pill, fs, "bebas", 3) + 70
+    pill = "IPL 2027 AUCTION"; ph = 84 if mode not in ("A", "C") else 64; fs = 56 if mode not in ("A", "C") else 42; pw = twidth(pill, fs, "bebas", 3) + 70
     rrect(c, W / 2 - pw / 2, 322, pw, ph, ph / 2, tacc, 1); text(c, pill, W / 2, 322 + ph * .72, fs, "bebas", (14, 14, 18), 1, "c", track=3)
     n1, n2 = TEAM_NAME[code]; y = 470
-    if mode == "A":
+    if mode == "C":                                                  # big badge, no written team name (owner, 14 Dec 2026)
+        c.drawCircle(W / 2, 690, 292, paint((0, 0, 0), .35, blur=24)); c.drawCircle(W / 2, 690, 270, paint((255, 255, 255), 1)); y = 1010
+    elif mode == "A":
         c.drawCircle(W / 2, 540, 150, paint((0, 0, 0), .35, blur=20)); c.drawCircle(W / 2, 540, 136, paint((255, 255, 255), 1)); y = 700
-    z1 = E.fit(n1, 960, 260 if mode != "A" else 200, "bebas", 2); y += z1 * .86
-    text(c, n1, W / 2, y, z1, "bebas", (255, 255, 255), 1, "c", track=2, glow=14)
-    z2 = E.fit(n2, 960, 170 if mode != "A" else 130, "bebas", 2); y += z2 * .95
-    text(c, n2, W / 2, y, z2, "bebas", tacc, 1, "c", track=3, glow=16)
-    y += 50 if mode == "A" else 70; hh = 310 if mode == "A" else 330; rrect(c, 90, y, W - 180, hh, 36, (4, 8, 22), .62)
+    if mode != "C":
+        z1 = E.fit(n1, 960, 260 if mode != "A" else 200, "bebas", 2); y += z1 * .86
+        text(c, n1, W / 2, y, z1, "bebas", (255, 255, 255), 1, "c", track=2, glow=14)
+        z2 = E.fit(n2, 960, 170 if mode != "A" else 130, "bebas", 2); y += z2 * .95
+        text(c, n2, W / 2, y, z2, "bebas", tacc, 1, "c", track=3, glow=16)
+        y += 50 if mode == "A" else 70
+    hh = 330 if mode == "C" else (310 if mode == "A" else 330); rrect(c, 90, y, W - 180, hh, 36, (4, 8, 22), .62)
     _hook(c, W, th, tacc, y + 22, 112 if mode == "A" else 128, width=860)
     hero = th.get("hero"); cy = 1470
     if hero:
@@ -226,9 +230,9 @@ def render_team(spec, W=1080, H=1920):
         if mode == "B":
             lx = cx - w_ / 2 - 120; c.drawCircle(lx, cy - 25, 112, paint((0, 0, 0), .4, blur=14)); c.drawCircle(lx, cy - 25, 100, paint((255, 255, 255), 1))
     sf.flushAndSubmit()
-    if mode in ("A", "B"):
+    if mode in ("A", "B", "C"):
         lg = Image.open(os.path.join(ROOT, "data/licensed/logos/color", f"{team}.png")).convert("RGBA")
-        d, (lx, ly) = (250, (W // 2, 540)) if mode == "A" else (176, (int(cx - w_ / 2 - 120), cy - 25))
+        d, (lx, ly) = (250, (W // 2, 540)) if mode == "A" else (480, (W // 2, 690)) if mode == "C" else (176, (int(cx - w_ / 2 - 120), cy - 25))
         lg = lg.resize((d, int(d * lg.size[1] / lg.size[0])), Image.LANCZOS)
         im = Image.fromarray(arr); im.alpha_composite(lg, (lx - lg.size[0] // 2, ly - lg.size[1] // 2)) if im.mode == "RGBA" else None
         arr[:] = np.array(im)
