@@ -236,6 +236,31 @@ def render_team(spec, W=1080, H=1920):
 
 
 
+_BADGE = {}
+def _badge_cutout(team):
+    """The round badge without its white disc: flood the near-white interior that touches the rim (enclosed whites inside the emblem stay), drop the rim."""
+    if team in _BADGE: return _BADGE[team]
+    from PIL import Image
+    from collections import deque
+    im = Image.open(os.path.join(ROOT, "data/licensed/logos/color", f"{team}.png")).convert("RGBA"); n = im.size[0]; im = im.resize((n * 2, im.size[1] * 2), Image.LANCZOS)
+    w, h = im.size; px = im.load(); cx, cy, r = w / 2, h / 2, w / 2
+    near = lambda p: p[3] > 200 and p[0] > 226 and p[1] > 226 and p[2] > 226
+    seen = bytearray(w * h); q = deque()
+    for ang in range(0, 360, 2):                                                    # seeds just inside the rim
+        for rr in (.80, .84, .88):
+            x, y = int(cx + rr * r * math.cos(math.radians(ang))), int(cy + rr * r * math.sin(math.radians(ang)))
+            if 0 <= x < w and 0 <= y < h and near(px[x, y]) and not seen[y * w + x]: seen[y * w + x] = 1; q.append((x, y))
+    while q:
+        x, y = q.popleft(); px[x, y] = (255, 255, 255, 0)
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            a, b = x + dx, y + dy
+            if 0 <= a < w and 0 <= b < h and not seen[b * w + a] and near(px[a, b]): seen[b * w + a] = 1; q.append((a, b))
+    for y in range(h):                                                              # drop the rim ring and anything outside the disc
+        for x in range(w):
+            if (x - cx) ** 2 + (y - cy) ** 2 > (.90 * r) ** 2: px[x, y] = (0, 0, 0, 0)
+    bb = im.getbbox(); im = im.crop(bb) if bb else im; _BADGE[team] = im; return im
+
+
 def render_hero(spec, W=1080, H=1920):
     """'Poster' team cover (owner, 14 Dec 2026): sunburst and glow in the team colour behind a big badge in a lit ring, a purse medallion, extruded team name, the hook in a glass panel, the skyline underneath, drifting sparks. Safe band y 300-1620."""
     import auction_scenes as AS, auction_landmarks as AL, random
@@ -248,7 +273,7 @@ def render_hero(spec, W=1080, H=1920):
     try: AS.bg(c, g, 0.0, kind="dusk", team=team, a=.06)
     finally: AS.V2["on"] = False
     c.drawRect(skia.Rect.MakeWH(W, H), paint((3, 6, 18), .10))
-    cx, cy, R = W / 2, 700, 232
+    cx, cy, R = W / 2, 690, 218
     # glow + sunburst behind the badge
     sh = skia.Paint(); sh.setShader(skia.GradientShader.MakeRadial((cx, cy), 760, [skia.Color(tacc[0], tacc[1], tacc[2], 150), skia.Color(tacc[0], tacc[1], tacc[2], 0)])); c.drawRect(skia.Rect.MakeWH(W, H), sh)
     n = 28
@@ -260,14 +285,13 @@ def render_hero(spec, W=1080, H=1920):
     for _ in range(70):                                              # sparks
         x, y = rng.random() * W, 330 + rng.random() * 1250; r = rng.choice((2, 3, 4, 6))
         c.drawCircle(x, y, r * 2.6, paint(tacc, .10, blur=6)); c.drawCircle(x, y, r * .8, paint((255, 245, 220), .55))
-    # ring
-    c.drawCircle(cx, cy + 14, R + 40, paint((0, 0, 0), .5, blur=30))
-    c.drawCircle(cx, cy, R + 34, paint(tacc, .35, blur=22)); c.drawCircle(cx, cy, R + 24, paint(tacc, 1, stroke=12))
-    c.drawCircle(cx, cy, R + 52, paint((255, 255, 255), .5, stroke=3)); c.drawCircle(cx, cy, R + 8, paint((255, 255, 255), 1))
-    c.drawCircle(cx, cy, R, paint((246, 246, 250), 1))
+    # lit halo (no backing disc: the badge carries its own white)
+    c.drawCircle(cx, cy + 16, R + 20, paint((0, 0, 0), .55, blur=34))
+    shl = skia.Paint(); shl.setShader(skia.GradientShader.MakeRadial((cx, cy), R * 1.02, [skia.Color(255, 250, 240, 235), skia.Color(255, 250, 240, 120), skia.Color(255, 250, 240, 0)], [0, .62, 1])); c.drawCircle(cx, cy, R * 1.02, shl)   # soft light so dark emblems read, not a disc
+    c.drawCircle(cx, cy, R + 30, paint(tacc, .45, blur=26)); c.drawCircle(cx, cy, R + 14, paint(tacc, 1, stroke=9)); c.drawCircle(cx, cy, R + 36, paint((255, 255, 255), .45, stroke=3))
     sf.flushAndSubmit()
-    lg = Image.open(os.path.join(ROOT, "data/licensed/logos/color", f"{team}.png")).convert("RGBA"); d = int(R * 1.78)
-    lg = lg.resize((d, int(d * lg.size[1] / lg.size[0])), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 70, 2))
+    lg = _badge_cutout(team); d = int(R * 2.1)
+    lg = lg.resize((d, int(d * lg.size[1] / lg.size[0])), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.4, 60, 2))
     im = Image.fromarray(arr); im.alpha_composite(lg, (int(cx - lg.size[0] / 2), int(cy - lg.size[1] / 2))); arr[:] = np.array(im)
     sf2 = skia.Surface(arr); c = sf2.getCanvas()
     # pill
