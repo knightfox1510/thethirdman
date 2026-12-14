@@ -345,14 +345,14 @@
     "unit": "STRIKE RATE UNDER EACH NAME",
     "of_line": "OF CSK'S MIDDLE-OVERS BALLS",
     "by_line": "WERE FACED BY THREE BATTERS",
-    "gone_word": "STRIKE RATES BELOW LEAGUE",
+    "gone_word": "ALL BELOW LEAGUE",
     "bars": [
      {
       "label": "MIDDLE OVERS · IPL 2026",
       "balls": 750,
       "rows": [
        {
-        "s": "SHARMA",
+        "s": "KARTIK",
         "b": 149,
         "e": 125.5,
         "gone": true
