@@ -238,84 +238,84 @@ def render_team(spec, W=1080, H=1920):
 
 _BADGE = {}
 def _badge_cutout(team):
-    """The round badge without its white disc: flood the near-white interior that touches the rim (enclosed whites inside the emblem stay), drop the rim."""
+    """The round badge without its white disc: white becomes transparent (colour unmixed from white, so pale strokes keep their colour), the coloured rim is cut off where it starts."""
     if team in _BADGE: return _BADGE[team]
     from PIL import Image
-    from collections import deque
-    im = Image.open(os.path.join(ROOT, "data/licensed/logos/color", f"{team}.png")).convert("RGBA"); n = im.size[0]; im = im.resize((n * 2, im.size[1] * 2), Image.LANCZOS)
-    w, h = im.size; px = im.load(); cx, cy, r = w / 2, h / 2, w / 2
-    near = lambda p: p[3] > 200 and p[0] > 226 and p[1] > 226 and p[2] > 226
-    seen = bytearray(w * h); q = deque()
-    for ang in range(0, 360, 2):                                                    # seeds just inside the rim
-        for rr in (.80, .84, .88):
-            x, y = int(cx + rr * r * math.cos(math.radians(ang))), int(cy + rr * r * math.sin(math.radians(ang)))
-            if 0 <= x < w and 0 <= y < h and near(px[x, y]) and not seen[y * w + x]: seen[y * w + x] = 1; q.append((x, y))
-    while q:
-        x, y = q.popleft(); px[x, y] = (255, 255, 255, 0)
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            a, b = x + dx, y + dy
-            if 0 <= a < w and 0 <= b < h and not seen[b * w + a] and near(px[a, b]): seen[b * w + a] = 1; q.append((a, b))
-    for y in range(h):                                                              # drop the rim ring and anything outside the disc
-        for x in range(w):
-            if (x - cx) ** 2 + (y - cy) ** 2 > (.90 * r) ** 2: px[x, y] = (0, 0, 0, 0)
-    bb = im.getbbox(); im = im.crop(bb) if bb else im; _BADGE[team] = im; return im
+    im = Image.open(os.path.join(ROOT, "data/licensed/logos/color", f"{team}.png")).convert("RGBA"); im = im.resize((im.size[0] * 3, im.size[1] * 3), Image.LANCZOS)
+    a = np.asarray(im).astype(np.float32); h, w = a.shape[:2]; rgb = a[..., :3]; al0 = a[..., 3] / 255.0
+    mn = rgb.min(axis=2); alpha = np.clip((255 - mn) / 255.0 * 1.15, 0, 1) * al0
+    yy, xx = np.mgrid[0:h, 0:w]; rr = np.hypot(xx - w / 2, yy - h / 2) / (w / 2)
+    cut = .83                                                                                  # the disc sits inside the canvas (soft shadow padding); the rim is outside .83
+    alpha = np.where(rr < cut, alpha, 0); alpha = np.where(alpha < .10, 0, alpha)
+    try:                                                                                      # drop thin rim-arc fragments (wide, sparse components)
+        from scipy import ndimage as _nd
+        lab, n = _nd.label(alpha > .08)
+        for i, sl in enumerate(_nd.find_objects(lab), 1):
+            h_, w_ = sl[0].stop - sl[0].start, sl[1].stop - sl[1].start
+            fill = (lab[sl] == i).sum() / float(h_ * w_)
+            if max(h_, w_) > .45 * min(alpha.shape) and fill < .35 and min(h_, w_) < .6 * max(h_, w_):
+                alpha[lab == i] = 0
+    except Exception:
+        pass
+    safe = np.maximum(alpha, 1e-3)[..., None]; col = np.clip((rgb - (1 - safe) * 255) / safe, 0, 255)
+    out = np.dstack([col, alpha * 255]).astype(np.uint8); img = Image.fromarray(out, "RGBA")
+    bb = img.getbbox(); img = img.crop(bb) if bb else img; _BADGE[team] = img; return img
+
+
+# team palettes for the gradient cover: (centre, edge, main text, second line, hook text colour)
+PAL = {"CSK": ((255, 236, 96), (238, 160, 0), (22, 36, 96), (30, 80, 190), (22, 36, 96)), "MI": ((46, 130, 232), (5, 26, 96), (255, 255, 255), (255, 205, 70), (255, 255, 255)),
+       "KKR": ((142, 78, 205), (34, 10, 84), (255, 255, 255), (255, 210, 100), (255, 255, 255)), "SRH": ((255, 168, 50), (196, 62, 8), (255, 255, 255), (255, 232, 140), (255, 255, 255)),
+       "GT": ((52, 108, 176), (6, 18, 50), (255, 255, 255), (214, 184, 120), (255, 255, 255)), "LSG": ((34, 176, 214), (4, 44, 92), (255, 255, 255), (255, 184, 80), (255, 255, 255)),
+       "DC": ((52, 124, 226), (8, 26, 88), (255, 255, 255), (255, 96, 104), (255, 255, 255)), "PBKS": ((240, 70, 70), (112, 8, 28), (255, 255, 255), (255, 220, 110), (255, 255, 255)),
+       "RR": ((255, 112, 184), (104, 24, 108), (255, 255, 255), (255, 232, 130), (255, 255, 255)), "RCB": ((232, 48, 48), (46, 4, 10), (255, 255, 255), (255, 208, 100), (255, 255, 255))}
 
 
 def render_hero(spec, W=1080, H=1920):
-    """'Poster' team cover (owner, 14 Dec 2026): sunburst and glow in the team colour behind a big badge in a lit ring, a purse medallion, extruded team name, the hook in a glass panel, the skyline underneath, drifting sparks. Safe band y 300-1620."""
+    """Gradient team cover (owner, 14 Dec 2026, inspired by a flat team-colour poster): a soft radial gradient in the team's colours, the badge floating with a ground shadow, the extruded team name, the hook, a purse medallion, and our city skyline underneath. No sparks. Safe band y 300-1620."""
     import auction_scenes as AS, auction_landmarks as AL, random
     from PIL import Image, ImageFilter
     th, inf, sid, acc, arr, sf, c = _base(spec, W, H)
-    code = spec["slug"].split("_")[1]; team = code.upper(); tacc = AL.TH.get(team, {}).get("acc") or acc
-    tl = tuple(int(v + (255 - v) * .38) for v in tacc); dark = tuple(int(v * .38) for v in tacc); rng = random.Random(sum(map(ord, team)))
-    class G: pass
-    g = G(); g.W, g.H = W, H; AS.V2["on"] = True
-    try: AS.bg(c, g, 0.0, kind="dusk", team=team, a=.06)
-    finally: AS.V2["on"] = False
-    c.drawRect(skia.Rect.MakeWH(W, H), paint((3, 6, 18), .10))
-    cx, cy, R = W / 2, 690, 218
-    # glow + sunburst behind the badge
-    sh = skia.Paint(); sh.setShader(skia.GradientShader.MakeRadial((cx, cy), 760, [skia.Color(tacc[0], tacc[1], tacc[2], 150), skia.Color(tacc[0], tacc[1], tacc[2], 0)])); c.drawRect(skia.Rect.MakeWH(W, H), sh)
-    n = 28
-    for i in range(n):
-        a0 = i * 2 * math.pi / n; a1 = a0 + math.pi / n; L = 1500
-        pa = skia.Path(); pa.moveTo(cx, cy); pa.lineTo(cx + L * math.cos(a0), cy + L * math.sin(a0)); pa.lineTo(cx + L * math.cos(a1), cy + L * math.sin(a1)); pa.close()
-        c.drawPath(pa, paint(tacc, .16 if i % 2 == 0 else .0))
-    sh2 = skia.Paint(); sh2.setShader(skia.GradientShader.MakeRadial((cx, cy), 900, [skia.Color(3, 6, 18, 0), skia.Color(3, 6, 18, 120)])); c.drawRect(skia.Rect.MakeWH(W, H), sh2)
-    for _ in range(70):                                              # sparks
-        x, y = rng.random() * W, 330 + rng.random() * 1250; r = rng.choice((2, 3, 4, 6))
-        c.drawCircle(x, y, r * 2.6, paint(tacc, .10, blur=6)); c.drawCircle(x, y, r * .8, paint((255, 245, 220), .55))
-    # lit halo (no backing disc: the badge carries its own white)
-    c.drawCircle(cx, cy + 16, R + 20, paint((0, 0, 0), .55, blur=34))
-    shl = skia.Paint(); shl.setShader(skia.GradientShader.MakeRadial((cx, cy), R * 1.02, [skia.Color(255, 250, 240, 235), skia.Color(255, 250, 240, 120), skia.Color(255, 250, 240, 0)], [0, .62, 1])); c.drawCircle(cx, cy, R * 1.02, shl)   # soft light so dark emblems read, not a disc
-    c.drawCircle(cx, cy, R + 30, paint(tacc, .45, blur=26)); c.drawCircle(cx, cy, R + 14, paint(tacc, 1, stroke=9)); c.drawCircle(cx, cy, R + 36, paint((255, 255, 255), .45, stroke=3))
+    code = spec["slug"].split("_")[1]; team = code.upper(); cen, edge, tmain, tsec, thook = PAL[team]; light = sum(tmain) < 300
+    dk = tuple(int(v * .30) for v in edge); cx, cy, R = W / 2, 770, 270
+    sh = skia.Paint(); sh.setShader(skia.GradientShader.MakeRadial((cx, cy - 40), 1250, [skia.Color(*cen, 255), skia.Color(*edge, 255)], [0, 1])); c.drawRect(skia.Rect.MakeWH(W, H), sh)
+    c.drawCircle(cx, cy - 20, 420, paint((255, 255, 255), .22 if not light else .30, blur=120))            # bloom behind the badge
+    sv = skia.Paint(); sv.setShader(skia.GradientShader.MakeLinear([(0, H * .55), (0, H)], [skia.Color(*dk, 0), skia.Color(*dk, 150)])); c.drawRect(skia.Rect.MakeWH(W, H), sv)
+    # our skyline and landmark, in a deep shade of the team colour
+    base = H - 70; rng = random.Random(7); lit = (255, 226, 160)
+    AS._towers(c, W, base - 20, rng, tuple(int(v * .5) for v in edge), .70, lo=90, hi=280, la=.30, lit=lit)
+    AS._towers(c, W, base, random.Random(5), dk, .96, lo=50, hi=190, la=.55, lit=lit)
+    k_ = AS.CITY.get(team, ("", "", 1.45))[2]; c.save(); c.translate(540, base); c.scale(k_, k_); c.translate(-540, -base)
+    if team == "MI": AS._gateway(c, 250, base, .95, dk, 1.0); AS._sealink(c, 720, base, 0.0, 1.0, .7)
+    else: AL.LM[team](c, W, base, 0.0, dk, 1.0, random.Random(3), lit)
+    c.restore()
+    c.drawRect(skia.Rect.MakeXYWH(0, H - 70, W, 70), paint((0, 0, 0), .45)); text(c, f"{AS.CITY[team][0]}  ·  {AS.CITY[team][1]}", W / 2, H - 24, 24, "monoSB", (255, 255, 255), .85, "c", track=4)
+    # ground shadow under the floating badge
+    c.save(); c.translate(cx, cy + R + 70); c.scale(1, .16); c.drawCircle(0, 0, R * .95, paint((0, 0, 0), .42, blur=36)); c.restore()
     sf.flushAndSubmit()
     lg = _badge_cutout(team); d = int(R * 2.1)
     lg = lg.resize((d, int(d * lg.size[1] / lg.size[0])), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.4, 60, 2))
-    im = Image.fromarray(arr); im.alpha_composite(lg, (int(cx - lg.size[0] / 2), int(cy - lg.size[1] / 2))); arr[:] = np.array(im)
-    sf2 = skia.Surface(arr); c = sf2.getCanvas()
-    # pill
+    glow = Image.new("RGBA", lg.size, (0, 0, 0, 0)); glow.putalpha(lg.getchannel("A").filter(ImageFilter.GaussianBlur(14)).point(lambda v: int(v * .55)))
+    im = Image.fromarray(arr); pos = (int(cx - lg.size[0] / 2), int(cy - lg.size[1] / 2)); im.alpha_composite(glow, (pos[0], pos[1] + 10)); im.alpha_composite(lg, pos); arr[:] = np.array(im)
+    c = skia.Surface(arr).getCanvas(); sf2 = None
+    surf = skia.Surface(arr); c = surf.getCanvas()
     pill = "IPL 2027 AUCTION"; pw = twidth(pill, 46, "bebas", 4) + 80
-    rrect(c, W / 2 - pw / 2, 316, pw, 70, 35, (0, 0, 0), .55); rrect(c, W / 2 - pw / 2, 316, pw, 70, 35, tacc, 0, stroke=3, scol=tacc, sa=1); text(c, pill, W / 2, 316 + 51, 46, "bebas", tacc, 1, "c", track=4)
-    # purse medallion
-    mx, my, mr = cx + 214, cy + 214, 128
+    rrect(c, W / 2 - pw / 2, 316, pw, 70, 35, tmain if not light else tmain, .0, stroke=3, scol=tmain, sa=.9); text(c, pill, W / 2, 316 + 51, 46, "bebas", tmain, 1, "c", track=4)
+    mx, my, mr = cx + 250, cy + 215, 118
     c.save(); c.translate(mx, my); c.rotate(10)
-    c.drawCircle(0, 8, mr + 10, paint((0, 0, 0), .55, blur=18)); c.drawCircle(0, 0, mr, paint(tacc, 1)); c.drawCircle(0, 0, mr - 12, paint((14, 14, 18), 1, stroke=4)); c.drawCircle(0, 0, mr - 22, paint((14, 14, 18), .0))
-    text(c, "PURSE", 0, -50, 34, "bebas", (14, 14, 18), 1, "c", track=6)
-    hv = f"₹{th.get('hero', '')}"; z = E.fit(hv, 2 * mr - 50, 100, "bebas", 1); text(c, hv, 0, 22, z, "bebas", (14, 14, 18), 1, "c")
-    text(c, "CRORE", 0, 66, 34, "bebas", (14, 14, 18), 1, "c", track=6); c.restore()
-    # team name, extruded
-    n1, n2 = TEAM_NAME[code]
-    def extruded(t_, y, z, face, depth=9):
-        for k in range(depth, 0, -1): text(c, t_, W / 2 + k * .6, y + k, z, "bebas", dark if face != (255, 255, 255) else (30, 40, 80), 1, "c", track=2)
-        text(c, t_, W / 2, y, z, "bebas", face, 1, "c", track=2, glow=16)
-    z1 = E.fit(n1, 980, 215, "bebas", 2); y1 = 1075 + z1 * .5; extruded(n1, y1, z1, (255, 255, 255), 11)
-    z2 = E.fit(n2, 980, 128, "bebas", 2); y2 = y1 + z2 * .98; extruded(n2, y2, z2, tl, 8)
-    # hook glass panel
-    py = y2 + 52; ph = 1585 - py
-    rrect(c, 80, py, W - 160, ph, 34, (255, 255, 255), .10); rrect(c, 80, py, W - 160, ph, 34, (4, 8, 22), .55, stroke=3, scol=tacc, sa=.9)
-    _hook(c, W, th, tl, py + 18, min(112, int((ph - 40) / 2.2)), width=860)
-    sf2.flushAndSubmit(); return arr
+    c.drawCircle(0, 8, mr + 8, paint((0, 0, 0), .45, blur=16)); c.drawCircle(0, 0, mr, paint(tsec if team != "CSK" else (22, 36, 96), 1)); c.drawCircle(0, 0, mr - 12, paint((255, 255, 255) if team != "CSK" else (255, 214, 60), .9, stroke=3))
+    mc = (14, 14, 18) if team not in ("CSK", "SRH", "GT") else (255, 255, 255)
+    if team == "SRH": mc = (255, 255, 255)
+    text(c, "PURSE", 0, -46, 32, "bebas", mc, 1, "c", track=6); hv = f"₹{th.get('hero', '')}"; z = E.fit(hv, 2 * mr - 54, 96, "bebas", 1); text(c, hv, 0, 22, z, "bebas", mc, 1, "c"); text(c, "CRORE", 0, 62, 32, "bebas", mc, 1, "c", track=6); c.restore()
+    n1, n2 = TEAM_NAME[code]; shd = (0, 0, 0)
+    def extruded(t_, y, z, face, depth):
+        for k in range(depth, 0, -1): text(c, t_, W / 2 + k * .5, y + k, z, "bebas", tuple(int(v * .45) for v in (edge if light else edge)), 1, "c", track=2)
+        text(c, t_, W / 2, y, z, "bebas", face, 1, "c", track=2)
+    z1 = E.fit(n1, 980, 210, "bebas", 2); y1 = 1135 + z1 * .5; extruded(n1, y1, z1, tmain, 10)
+    z2 = E.fit(n2, 980, 124, "bebas", 2); y2 = y1 + z2 * .98; extruded(n2, y2, z2, tsec, 7)
+    py = y2 + 48; ph = 1585 - py
+    rrect(c, 80, py, W - 160, ph, 34, (4, 8, 22) if not light else (255, 255, 255), .62 if not light else .60, stroke=3, scol=tmain, sa=.85)
+    _hook(c, W, dict(th, lines=[dict(l, c=l.get("c")) for l in th["lines"]]), (tsec if (sum(tsec) > 420 or team == "CSK") else (255, 222, 130)), py + 18, min(104, int((ph - 36) / 2.2)), width=860, light=light)
+    surf.flushAndSubmit(); return arr
 
 STYLES = {"team": render_team, "hero": render_hero, "panel": render_panel, "avatar": render_avatar, "scoreboard": render_scoreboard, "paper": render_paper, "poster": render_poster}
 
