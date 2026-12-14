@@ -196,30 +196,43 @@ TEAM_NAME = {"csk": ("CHENNAI", "SUPER KINGS"), "mi": ("MUMBAI", "INDIANS"), "kk
 
 
 def render_team(spec, W=1080, H=1920):
-    """Team cover (owner, 14 Dec 2026: the grid must say WHICH team): the team's city skyline and colours, the team name huge, the question under it, the purse as a sticker. Safe band y 300-1620."""
+    """Team cover (owner, 14 Dec 2026: the grid must say WHICH team): the team's city skyline and colours, the team name huge, the question under it, the purse as a sticker. Safe band y 300-1620.
+    spec["cover_logo"] = "A" (badge on top) | "B" (badge beside the purse): the official round IPL badge (data/licensed/logos/color), only to identify the team."""
     import auction_scenes as AS, auction_landmarks as AL
+    from PIL import Image
     th, inf, sid, acc, arr, sf, c = _base(spec, W, H)
-    code = spec["slug"].split("_")[1]; team = code.upper(); tacc = AL.TH.get(team, {}).get("acc") or acc
+    code = spec["slug"].split("_")[1]; team = code.upper(); tacc = AL.TH.get(team, {}).get("acc") or acc; mode = spec.get("cover_logo")
     class G: pass
     g = G(); g.W, g.H = W, H; AS.V2["on"] = True
     try: AS.bg(c, g, 0.0, kind="dusk", team=team, a=.06)
     finally: AS.V2["on"] = False
     c.drawRect(skia.Rect.MakeWH(W, H), paint((4, 8, 22), .28))
-    pill = "IPL 2027 AUCTION"; pw = twidth(pill, 56, "bebas", 3) + 70
-    rrect(c, W / 2 - pw / 2, 330, pw, 84, 42, tacc, 1); text(c, pill, W / 2, 391, 56, "bebas", (14, 14, 18), 1, "c", track=3)
-    n1, n2 = TEAM_NAME[code]
-    z1 = E.fit(n1, 960, 260, "bebas", 2); y = 470 + z1 * .86
+    pill = "IPL 2027 AUCTION"; ph = 84 if mode != "A" else 64; fs = 56 if mode != "A" else 42; pw = twidth(pill, fs, "bebas", 3) + 70
+    rrect(c, W / 2 - pw / 2, 322, pw, ph, ph / 2, tacc, 1); text(c, pill, W / 2, 322 + ph * .72, fs, "bebas", (14, 14, 18), 1, "c", track=3)
+    n1, n2 = TEAM_NAME[code]; y = 470
+    if mode == "A":
+        c.drawCircle(W / 2, 540, 150, paint((0, 0, 0), .35, blur=20)); c.drawCircle(W / 2, 540, 136, paint((255, 255, 255), 1)); y = 700
+    z1 = E.fit(n1, 960, 260 if mode != "A" else 200, "bebas", 2); y += z1 * .86
     text(c, n1, W / 2, y, z1, "bebas", (255, 255, 255), 1, "c", track=2, glow=14)
-    z2 = E.fit(n2, 960, 170, "bebas", 2); y += z2 * .95
+    z2 = E.fit(n2, 960, 170 if mode != "A" else 130, "bebas", 2); y += z2 * .95
     text(c, n2, W / 2, y, z2, "bebas", tacc, 1, "c", track=3, glow=16)
-    y += 70; rrect(c, 90, y, W - 180, 330, 36, (4, 8, 22), .62)
-    y_ = _hook(c, W, th, tacc, y + 24, 128, width=860)
-    hero = th.get("hero")
+    y += 50 if mode == "A" else 70; hh = 310 if mode == "A" else 330; rrect(c, 90, y, W - 180, hh, 36, (4, 8, 22), .62)
+    _hook(c, W, th, tacc, y + 22, 112 if mode == "A" else 128, width=860)
+    hero = th.get("hero"); cy = 1470
     if hero:
-        lab = f"₹{hero} CR PURSE"; z = E.fit(lab, 700, 120, "bebas", 2); w_ = twidth(lab, z, "bebas", 2) + 80; cy = 1470
-        rrect(c, W / 2 - w_ / 2, cy - 92, w_, 150, 60, (0, 0, 0), .4); rrect(c, W / 2 - w_ / 2, cy - 100, w_, 150, 56, tacc, 1)
-        text(c, lab, W / 2, cy - 100 + 150 / 2 + z * .34, z, "bebas", (14, 14, 18), 1, "c", track=2)
-    sf.flushAndSubmit(); return arr
+        lab = f"₹{hero} CR PURSE"; z = E.fit(lab, 700 if mode != "B" else 560, 120, "bebas", 2); w_ = twidth(lab, z, "bebas", 2) + 80; cx = W / 2 + (110 if mode == "B" else 0)
+        rrect(c, cx - w_ / 2, cy - 92, w_, 150, 60, (0, 0, 0), .4); rrect(c, cx - w_ / 2, cy - 100, w_, 150, 56, tacc, 1)
+        text(c, lab, cx, cy - 100 + 150 / 2 + z * .34, z, "bebas", (14, 14, 18), 1, "c", track=2)
+        if mode == "B":
+            lx = cx - w_ / 2 - 120; c.drawCircle(lx, cy - 25, 112, paint((0, 0, 0), .4, blur=14)); c.drawCircle(lx, cy - 25, 100, paint((255, 255, 255), 1))
+    sf.flushAndSubmit()
+    if mode in ("A", "B"):
+        lg = Image.open(os.path.join(ROOT, "data/licensed/logos/color", f"{team}.png")).convert("RGBA")
+        d, (lx, ly) = (250, (W // 2, 540)) if mode == "A" else (176, (int(cx - w_ / 2 - 120), cy - 25))
+        lg = lg.resize((d, int(d * lg.size[1] / lg.size[0])), Image.LANCZOS)
+        im = Image.fromarray(arr); im.alpha_composite(lg, (lx - lg.size[0] // 2, ly - lg.size[1] // 2)) if im.mode == "RGBA" else None
+        arr[:] = np.array(im)
+    return arr
 
 
 STYLES = {"team": render_team, "panel": render_panel, "avatar": render_avatar, "scoreboard": render_scoreboard, "paper": render_paper, "poster": render_poster}
