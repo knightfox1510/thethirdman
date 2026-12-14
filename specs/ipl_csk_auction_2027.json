@@ -88,7 +88,7 @@
     "look": "v2",
     "step": [
      0,
-     12
+     14
     ]
    },
    "sfx": [
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "vo": "Nineteen players are kept. Six places are open, and two can go to overseas players.",
+   "vo": "Nineteen players are kept, with Livingstone and Edwards arriving in the trade for ख़लील and Ellis. Six places are open, and two can go to overseas players.",
    "scene": {
     "type": "ap_slots",
     "retained": [
@@ -249,7 +249,7 @@
     "look": "v2",
     "step": [
      1,
-     12
+     14
     ]
    },
    "sfx": [
@@ -317,13 +317,98 @@
     "look": "v2",
     "step": [
      2,
-     12
+     14
     ]
    },
    "sfx": [
     {
      "kind": "whoosh",
      "at": 0.02
+    }
+   ]
+  },
+  {
+   "vo": "Who is behind the middle overs? Three batters faced forty-six percent of those balls. कार्तिक शर्मा, one twenty-six. Brevis, one twenty-one. ऋतुराज गायकवाड़, one oh four. The league average is one forty-four.",
+   "scene": {
+    "type": "ap_who",
+    "lines": [
+     {
+      "t": "WHO STALLS"
+     },
+     {
+      "t": "THE MIDDLE",
+      "c": "gold"
+     }
+    ],
+    "pct": 45.6,
+    "word": "BALLS FACED",
+    "unit": "STRIKE RATE UNDER EACH NAME",
+    "of_line": "OF CSK'S MIDDLE-OVERS BALLS",
+    "by_line": "WERE FACED BY THREE BATTERS",
+    "gone_word": "STRIKE RATES BELOW LEAGUE",
+    "bars": [
+     {
+      "label": "MIDDLE OVERS · IPL 2026",
+      "balls": 750,
+      "rows": [
+       {
+        "s": "SHARMA",
+        "b": 149,
+        "e": 125.5,
+        "gone": true
+       },
+       {
+        "s": "GAIKWAD",
+        "b": 102,
+        "e": 103.9,
+        "gone": true
+       },
+       {
+        "s": "SAMSON",
+        "b": 96,
+        "e": 172.9,
+        "gone": false
+       },
+       {
+        "s": "BREVIS",
+        "b": 91,
+        "e": 120.9,
+        "gone": true
+       },
+       {
+        "s": "DUBE",
+        "b": 88,
+        "e": 156.8,
+        "gone": false
+       },
+       {
+        "s": "MHATRE",
+        "b": 53,
+        "e": 183.0,
+        "gone": false
+       }
+      ]
+     }
+    ],
+    "gone_names": "KARTIK · BREVIS · RUTURAJ",
+    "arsh": "LEAGUE MIDDLE-OVERS STRIKE RATE 144 (2024-26)",
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK",
+    "look": "v2",
+    "step": [
+     3,
+     14
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 5.0
     }
    ]
   },
@@ -438,8 +523,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     3,
-     12
+     4,
+     14
     ]
    },
    "sfx": [
@@ -509,8 +594,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     4,
-     12
+     5,
+     14
     ]
    },
    "sfx": [
@@ -529,15 +614,71 @@
    ]
   },
   {
-   "vo": "So, the shopping list. Middle-overs hitters. शाहरुख़ खान, one seventy in the middle overs. करुण नायर, one sixty-eight. And नितीश राणा, one sixty. The league average is one forty-four.",
+   "vo": "So, the shopping list. Bowling first. An Indian new-ball bowler. दीपक चाहर, eight point seven four an over in the powerplay. उमेश यादव, eight point eight two. The league average is nine point seven.",
    "scene": {
     "type": "ap_cards",
     "lines": [
      {
-      "t": "THE"
+      "t": "THE LIST:"
      },
      {
-      "t": "SHOPPING LIST",
+      "t": "BOWLING FIRST",
+      "c": "gold"
+     }
+    ],
+    "cards": [
+     {
+      "img": "data/licensed/cut/chahar_mi.png",
+      "sc": 1.0,
+      "name": "DEEPAK CHAHAR",
+      "tag": "INDIA · NEW BALL · SET 4",
+      "v": 8.74,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · 423 BALLS",
+      "price": "BASE ₹2 CR",
+      "note": "LEAGUE 9.70"
+     },
+     {
+      "img": "data/licensed/cut/umesh_yadav_gt.png",
+      "sc": 1.0,
+      "name": "UMESH YADAV",
+      "tag": "INDIA · NEW BALL · SET 19",
+      "v": 8.82,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · 102 BALLS",
+      "price": "BASE ₹1 CR",
+      "note": "LEAGUE 9.70"
+     }
+    ],
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
+    "backdrop": "night",
+    "pill": "CSK AUCTION PREVIEW",
+    "team": "CSK",
+    "look": "v2",
+    "step": [
+     6,
+     14
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.02
+    },
+    {
+     "kind": "stamp",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "vo": "Then the middle-overs hitters. शाहरुख़ खान, one seventy in the middle overs. करुण नायर, one sixty-eight. And नितीश राणा, one sixty. The league average is one forty-four.",
+   "scene": {
+    "type": "ap_cards",
+    "lines": [
+     {
+      "t": "THEN THE"
+     },
+     {
+      "t": "HITTERS",
       "c": "gold"
      }
     ],
@@ -579,8 +720,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     5,
-     12
+     7,
+     14
     ]
    },
    "sfx": [
@@ -685,8 +826,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     6,
-     12
+     8,
+     14
     ]
    },
    "sfx": [
@@ -738,8 +879,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     7,
-     12
+     9,
+     14
     ]
    },
    "sfx": [
@@ -790,8 +931,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     8,
-     12
+     10,
+     14
     ]
    },
    "sfx": [
@@ -838,8 +979,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     9,
-     12
+     11,
+     14
     ]
    },
    "sfx": [
@@ -854,7 +995,7 @@
    ]
   },
   {
-   "vo": "So चेन्नई's list, in order. A middle-overs hitter. An opener. A powerplay bowler. Do you agree? Tell us in the comments.",
+   "vo": "So चेन्नई's list, in order. A powerplay bowler. A middle-overs hitter. An opener. Do you agree? Tell us in the comments.",
    "scene": {
     "type": "ap_verdict",
     "lines": [
@@ -868,16 +1009,16 @@
     ],
     "items": [
      {
+      "t": "AN INDIAN NEW-BALL BOWLER",
+      "s": "CHAHAR · UMESH"
+     },
+     {
       "t": "A MIDDLE-OVERS HITTER",
       "s": "SHAHRUKH · KARUN · RANA"
      },
      {
       "t": "AN OPENER",
       "s": "NISSANKA · FRASER-McGURK"
-     },
-     {
-      "t": "A POWERPLAY BOWLER",
-      "s": "CHAHAR · UMESH"
      }
     ],
     "ask": "WHO WOULD YOU BUY?",
@@ -886,8 +1027,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     10,
-     12
+     12,
+     14
     ]
    },
    "sfx": [
@@ -925,8 +1066,8 @@
     "team": "CSK",
     "look": "v2",
     "step": [
-     11,
-     12
+     13,
+     14
     ]
    }
   }
@@ -934,7 +1075,7 @@
  "yt": {
   "short": {
    "title": "Chennai Super Kings: Who Scores in the Middle at the IPL 2027 Auction? | Data Story Ep 30 #Shorts",
-   "description": "Chennai Super Kings IPL 2027 auction preview: Rs 28.05 crore, six places, two overseas spots. Second-best middle-overs bowling in the league, ninth-best middle-overs batting. Who scores in the middle overs, and the shopping list: Shahrukh Khan, Karun Nair and Nitish Rana, with Fraser-McGurk and Nissanka as long shots, and Hetmyer as the trap.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Chennai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 49 middle-overs balls, Karun Nair 60.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian.\n\n#CSK #IPL2027 #IPLAuction #ChennaiSuperKings #Cricket",
+   "description": "Chennai Super Kings IPL 2027 auction preview: Rs 28.05 crore, six places, two overseas spots. Second-best middle-overs bowling in the league, ninth-best middle-overs batting. Who is behind the middle overs, the new-ball bowlers to buy first (Deepak Chahar, Umesh Yadav), then the hitters: Shahrukh Khan, Karun Nair and Nitish Rana, with Fraser-McGurk and Nissanka as long shots, and Hetmyer as the trap.\n\nPhase economies and strike rates are our analysis (IPL 2026, and 2024-26 for players). Small samples apply. Prices in the plans are illustrative.\n\nSources:\n- Retentions, purse (Rs 28.05 crore) and 6 open places: BusinessToday and Sunday Guardian (Nov-Dec 2026); the squad list is from the franchise retention announcements; overseas places counted from the 8-overseas cap.\n- Auction sets, base prices and IPL match counts: the official IPL auction list of 3 Dec 2026 (282 players, 39 sets, Goa, 16 Dec 2026), with base prices also in the KhelNow and MyKhel lists.\n- Chennai's 2026 bowling and batting by phase (powerplay overs 1-6, middle 7-15, death 16-20), who bowled those balls, strike rate against spin and pace, and strike rates and economies for IPL 2024-26: our own analysis of the Sportmonks ball-by-ball data (analysis/team_auction.py); legal balls, super overs excluded, ranks among the ten teams. Small samples: Fraser-McGurk 49 middle-overs balls, Karun Nair 60.\n- Prices in the split scenarios are illustrative, not predictions. Purses of Lucknow, Kolkata and Punjab: BusinessToday and Sunday Guardian.\n\n#CSK #IPL2027 #IPLAuction #ChennaiSuperKings #Cricket",
    "tags": [
     "Chennai Super Kings",
     "CSK",

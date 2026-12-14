@@ -474,10 +474,60 @@
    "scope": "archive",
    "status": "LABELLED",
    "conflicts": []
+  },
+  {
+   "claim": "share of CSK middle-overs balls faced by Kartik, Brevis, Gaikwad (%)",
+   "value": 46,
+   "sources": {
+    "sportmonks": 46
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK Kartik Sharma middle-overs strike rate 2026",
+   "value": 125.5,
+   "sources": {
+    "sportmonks": 125.5
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK Ruturaj Gaikwad middle-overs strike rate 2026",
+   "value": 103.9,
+   "sources": {
+    "sportmonks": 103.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK Sanju Samson middle-overs strike rate 2026",
+   "value": 172.9,
+   "sources": {
+    "sportmonks": 172.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
+  },
+  {
+   "claim": "CSK Dewald Brevis middle-overs strike rate 2026",
+   "value": 120.9,
+   "sources": {
+    "sportmonks": 120.9
+   },
+   "scope": "archive",
+   "status": "LABELLED",
+   "conflicts": []
   }
  ],
  "summary": {
   "OK": 4,
-  "LABELLED": 43
+  "LABELLED": 48
  }
 }

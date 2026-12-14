@@ -547,7 +547,7 @@
    ]
   },
   {
-   "vo": "So, the shopping list. A new-ball bowler: Boult, eight point four one an over in the powerplay, league nine point seven. A cheap second option: Muzarabani, six point four seven in T-twenty internationals this year. And a spin-hitter: नितीश राणा, strike rate one sixty-four against spin.",
+   "vo": "So, the shopping list. Indian pace first, because only three overseas places are open. दीपक चाहर, eight point seven four an over in the powerplay. Then Boult, eight point four one, league nine point seven. And a spin-hitter: नितीश राणा, strike rate one sixty-four against spin.",
    "scene": {
     "type": "ap_cards",
     "lines": [
@@ -561,6 +561,16 @@
     ],
     "cards": [
      {
+      "img": "data/licensed/cut/chahar_mi.png",
+      "name": "DEEPAK CHAHAR",
+      "tag": "INDIA · NEW BALL · SET 4",
+      "v": 8.74,
+      "vl": "IPL POWERPLAY ECONOMY 2024-26 · 423 BALLS",
+      "price": "BASE ₹2 CR",
+      "note": "LEAGUE 9.70 · 8 IPL MATCHES IN 2026",
+      "sc": 1.0
+     },
+     {
       "img": "data/licensed/cut/boult_mi_tight.png",
       "name": "BOULT",
       "tag": "NEW ZEALAND · NEW BALL · SET 4",
@@ -568,16 +578,6 @@
       "vl": "IPL POWERPLAY ECONOMY 2024-26 · LEAGUE 9.70",
       "price": "BASE ₹2 CR",
       "note": "22 WICKETS · 456 BALLS",
-      "sc": 1.0
-     },
-     {
-      "img": "data/licensed/cut/blessing_muzarabani_ipl.png",
-      "name": "MUZARABANI",
-      "tag": "ZIMBABWE · NEW BALL · SET 19",
-      "v": 6.47,
-      "vl": "T20I POWERPLAY ECONOMY · LAST 12 MONTHS · 217 BALLS",
-      "price": "BASE ₹75 LAKH",
-      "note": "2 IPL MATCHES IN 2026",
       "sc": 1.0
      },
      {
@@ -591,7 +591,7 @@
       "note": "UNCAPPED · LEAGUE 145"
      }
     ],
-    "foot": "T20I = MEN'S INTERNATIONALS · BASE PRICES FROM THE OFFICIAL LIST",
+    "foot": "BASE PRICES FROM THE OFFICIAL LIST",
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
     "team": "LSG",
@@ -613,7 +613,7 @@
    ]
   },
   {
-   "vo": "Money is not the problem. A big plan puts Boult and पथिराना at the top, and still leaves almost thirty crore. Add Stokes, and all three overseas places are gone.",
+   "vo": "Money is not the problem. An Indian pace plan costs about eleven crore. A big plan puts Boult and पथिराना at the top, and still leaves almost thirty crore. Add Stokes, and all three overseas places are gone.",
    "scene": {
     "type": "ap_split",
     "lines": [
@@ -629,16 +629,16 @@
     "foot": "ILLUSTRATIVE PRICES · NOT PREDICTIONS · THREE OVERSEAS PLACES",
     "scenarios": [
      {
-      "name": "THE NEW-BALL PLAN",
-      "sub": "BOULT + MUZARABANI + RANA",
+      "name": "THE INDIAN-PACE PLAN",
+      "sub": "CHAHAR + UMESH + RANA",
       "seg": [
        {
-        "l": "BOULT",
-        "cr": 7.0
+        "l": "CHAHAR",
+        "cr": 8.0
        },
        {
-        "l": "MUZARABANI",
-        "cr": 2.0,
+        "l": "UMESH",
+        "cr": 1.5,
         "col": [
          120,
          220,
@@ -655,7 +655,7 @@
         ]
        }
       ],
-      "slots": 4
+      "slots": 3
      },
      {
       "name": "THE BIG TWO",
@@ -725,7 +725,7 @@
    ]
   },
   {
-   "vo": "Two long shots. पथिराना, ten point three three at the death, league ten point nine two, but one IPL match last year. And चाहर, a proven powerplay bowler, eight matches.",
+   "vo": "Two overseas long shots. पथिराना, ten point three three at the death, league ten point nine two, but one IPL match last year. And Muzarabani, six point four seven in the powerplay in T-twenty internationals this year.",
    "scene": {
     "type": "ap_cards",
     "lines": [
@@ -749,17 +749,17 @@
       "sc": 1.0
      },
      {
-      "img": "data/licensed/cut/chahar_mi.png",
-      "name": "CHAHAR",
-      "tag": "INDIA · NEW BALL · SET 4",
-      "v": 8.74,
-      "vl": "IPL POWERPLAY ECONOMY 2024-26 · 423 BALLS",
-      "price": "BASE ₹2 CR",
-      "note": "8 IPL MATCHES IN 2026",
+      "img": "data/licensed/cut/blessing_muzarabani_ipl.png",
+      "name": "MUZARABANI",
+      "tag": "ZIMBABWE · NEW BALL · SET 19",
+      "v": 6.47,
+      "vl": "T20I POWERPLAY ECONOMY · LAST 12 MONTHS · 217 BALLS",
+      "price": "BASE ₹75 LAKH",
+      "note": "2 IPL MATCHES IN 2026",
       "sc": 1.0
      }
     ],
-    "foot": "SMALL SAMPLES IN 2026 · PREVIOUS SEASONS SHOWN",
+    "foot": "T20I = MEN'S INTERNATIONALS · SMALL SAMPLES",
     "backdrop": "night",
     "pill": "LSG AUCTION PREVIEW",
     "team": "LSG",
@@ -947,7 +947,7 @@
    ]
   },
   {
-   "vo": "So लखनऊ's list, in order. A new-ball bowler. A spin-hitter. A finisher. Do you agree? Tell us in the comments.",
+   "vo": "So लखनऊ's list, in order. Indian new-ball pace. A spin-hitter. A finisher. Do you agree? Tell us in the comments.",
    "scene": {
     "type": "ap_verdict",
     "lines": [
@@ -961,8 +961,8 @@
     ],
     "items": [
      {
-      "t": "A NEW-BALL BOWLER",
-      "s": "BOULT · CHAHAR · MUZARABANI"
+      "t": "INDIAN NEW-BALL PACE",
+      "s": "CHAHAR · UMESH · BOULT"
      },
      {
       "t": "A SPIN-HITTER",
@@ -1039,6 +1039,7 @@
     "Trent Boult",
     "Matheesha Pathirana",
     "Ben Stokes",
+    "Deepak Chahar",
     "Nitish Rana",
     "Shahrukh Khan",
     "Blessing Muzarabani",

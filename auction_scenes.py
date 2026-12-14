@@ -343,7 +343,7 @@ def sc_ap_who(c, g, t, D, s):
     q = eo(prog(t, D * .5, D * .5 + .5)); v = cnt(0, s["pct"], t, D * .5, D * .8); pw_ = twidth(f"{s['pct']:.0f}%", 200, "bebas")
     rrect(c, 60, 1220, W - 120, 340, 28, CARD2, q, stroke=2, scol=RED, sa=q)
     text(c, f"{v:.0f}%", 96, 1440, 200, "bebas", RED, q, glow=18); x2 = 96 + pw_ + 28
-    _wo = s.get("of_line", "OF MI'S OVERS LAST YEAR"); text(c, _wo, x2, 1348, E.fit(_wo, W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); _by = s.get("by_line", "WERE BOWLED BY MEN"); text(c, _by, x2, 1392, E.fit(_by, W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, "WHO ARE GONE", x2, 1436, 38, "bebas", GOLD, q)
+    _wo = s.get("of_line", "OF MI'S OVERS LAST YEAR"); text(c, _wo, x2, 1348, E.fit(_wo, W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); _by = s.get("by_line", "WERE BOWLED BY MEN"); text(c, _by, x2, 1392, E.fit(_by, W - 80 - x2, 38, "bebas", 0), "bebas", WHT, q); text(c, s.get("gone_word", "WHO ARE GONE"), x2, 1436, 38, "bebas", GOLD, q)
     text(c, s["gone_names"], 96, 1486, 22, "monoSB", MUT, q, track=1)
     text(c, s["arsh"], 96, 1530, 22, "monoSB", WHT, eo(prog(t, D * .75, D * .75 + .5)), track=1)
 
