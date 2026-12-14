@@ -1119,5 +1119,6 @@
    ]
   }
  },
- "provenance_required": true
+ "provenance_required": true,
+ "cover_style": "team"
 }
