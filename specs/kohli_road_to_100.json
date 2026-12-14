@@ -49,7 +49,7 @@
   "hero": "87"
  },
  "sources": [
-  "Career figures (Tests+ODIs+T20Is: 571 matches, 28,749 runs, 87 hundreds; ODI 56 hundreds; Tests 30; T20Is 1; batting second, calendar-year and season splits): ESPNcricinfo Statsguru, captured by the channel owner on 14 Dec 2026 after the 1st ODI at Visakhapatnam.",
+  "Career figures (Tests+ODIs+T20Is: 571 matches, 28,749 runs, 87 hundreds; ODI 56 hundreds; Tests 30; T20Is 1; batting second, calendar-year, opposition, host-country and season splits): ESPNcricinfo Statsguru, captured by the channel owner on 14 Dec 2026 after the 1st ODI at Visakhapatnam.",
   "Visakhapatnam, 13 Dec 2026: Kohli 136 (96): IANS, ANI, NationPress match reports and our own Cricinfo ball-by-ball capture (see ind_sl_1odi_inn1).",
   "Remaining matches (Sri Lanka 2, Zimbabwe 3, Asia Cup up to 7, West Indies 3, South Africa 6, World Cup up to 13 = up to 34): one fixture list supplied by the channel owner; West Indies and South Africa dates are expected, not confirmed.",
   "Tendulkar 100 international hundreds (51 Test, 49 ODI): ICC and BCCI records. Kohli the ODI-hundreds record holder (56, ahead of Tendulkar's 49).",
@@ -131,7 +131,7 @@
    }
   },
   {
-   "vo": "The career so far. Twenty-eight thousand seven hundred and forty-nine runs in five hundred and seventy-one matches, at an average of fifty-two point seven five. One hundred and forty-nine fifties, and eighty-seven hundreds.",
+   "vo": "The career so far. Twenty-eight thousand seven hundred and forty-nine runs in five hundred and seventy-one matches, at an average of fifty-two point seven five.",
    "scene": {
     "type": "kbg",
     "kicker": "STAT CHECK · VIRAT KOHLI",
@@ -184,7 +184,7 @@
    }
   },
   {
-   "vo": "In Tests, thirty hundreds, with a best of two fifty-four not out. In one-day cricket, fifty-six, at an average of fifty-eight point five one. In T-twenty internationals, just one, an unbeaten one twenty-two.",
+   "vo": "In Tests, thirty hundreds. In one-day cricket, fifty-six, averaging fifty-eight. In T-twenty internationals, one.",
    "scene": {
     "type": "kbg",
     "kicker": "STAT CHECK · VIRAT KOHLI",
@@ -242,7 +242,7 @@
    }
   },
   {
-   "vo": "Only सचिन तेंदुलकर has more, with one hundred. Batting second in a match, कोहली has forty-five hundreds, at an average of sixty-four point seven. When he sets or chases, the runs come.",
+   "vo": "Only सचिन तेंदुलकर has more, with one hundred. Batting second in a match, कोहली has forty-five hundreds, at an average of sixty-four point seven.",
    "scene": {
     "type": "kbg",
     "kicker": "STAT CHECK · VIRAT KOHLI",
@@ -300,57 +300,7 @@
    }
   },
   {
-   "vo": "Tests and T-twenty internationals are behind him. From here, every hundred has to come in one-day cricket. One format, one target.",
-   "scene": {
-    "type": "kbg",
-    "kicker": "STAT CHECK · VIRAT KOHLI",
-    "lines": [
-     {
-      "t": "ONE FORMAT"
-     },
-     {
-      "t": "LEFT",
-      "c": "gold"
-     }
-    ],
-    "widget": {
-     "k": "chips",
-     "items": [
-      [
-       "TEST",
-       0,
-       "RETIRED"
-      ],
-      [
-       "T20I",
-       0,
-       "RETIRED"
-      ],
-      [
-       "ODI",
-       1,
-       "STILL PLAYS"
-      ]
-     ],
-     "t": "THE 2027 WORLD CUP",
-     "sub": "THE DEADLINE"
-    },
-    "dim": 0.55,
-    "sfx": [
-     {
-      "kind": "whoosh",
-      "at": 0.02
-     },
-     {
-      "kind": "stamp",
-      "at": 0.3
-     }
-    ],
-    "photo": "data/licensed/ref/kohli_bg/walk.jpg"
-   }
-  },
-  {
-   "vo": "So count the matches. Sri Lanka, two more. Zimbabwe, three, in January. The Asia Cup, up to seven. West Indies, three. South Africa, six. And the World Cup, up to thirteen. Up to thirty-four matches.",
+   "vo": "Tests and T-twenty internationals are behind him, so every hundred must come in one-day cricket. Count the matches. Sri Lanka, two more. Zimbabwe, three, in January. The Asia Cup, up to seven. West Indies, three. South Africa, six. And the World Cup, up to thirteen. Up to thirty-four matches.",
    "scene": {
     "type": "kbg",
     "kicker": "STAT CHECK · VIRAT KOHLI",
@@ -474,26 +424,218 @@
    }
   },
   {
-   "vo": "Hundreds come in bunches. He made eleven in a calendar year, twice. Two thousand and seventeen, and two thousand and eighteen. Thirteen in the next eleven months would be a new peak, but not a stranger to him.",
+   "vo": "Look at his calendar years. Eleven hundreds in two thousand and seventeen, eleven again in eighteen. Eight in twelve, in fourteen, and in twenty twenty-three. Thirteen in the next eleven months would be a new peak, but not a stranger to him.",
    "scene": {
     "type": "kbg",
     "kicker": "STAT CHECK · VIRAT KOHLI",
     "lines": [
      {
-      "t": "HE HAS DONE"
+      "t": "HUNDREDS BY"
      },
      {
-      "t": "11 IN A YEAR",
+      "t": "CALENDAR YEAR",
       "c": "gold"
      }
     ],
     "widget": {
-     "k": "big",
-     "t": "11",
-     "sub": "HUNDREDS IN 2017 · AND AGAIN IN 2018",
-     "foot": "NEEDS 13 BEFORE THE WORLD CUP FINAL"
+     "k": "years",
+     "data": [
+      [
+       2008,
+       0
+      ],
+      [
+       2009,
+       1
+      ],
+      [
+       2010,
+       3
+      ],
+      [
+       2011,
+       4
+      ],
+      [
+       2012,
+       8
+      ],
+      [
+       2013,
+       6
+      ],
+      [
+       2014,
+       8
+      ],
+      [
+       2015,
+       4
+      ],
+      [
+       2016,
+       7
+      ],
+      [
+       2017,
+       11
+      ],
+      [
+       2018,
+       11
+      ],
+      [
+       2019,
+       7
+      ],
+      [
+       2020,
+       0
+      ],
+      [
+       2021,
+       0
+      ],
+      [
+       2022,
+       2
+      ],
+      [
+       2023,
+       8
+      ],
+      [
+       2024,
+       1
+      ],
+      [
+       2025,
+       3
+      ],
+      [
+       2026,
+       3
+      ]
+     ],
+     "hi": [
+      2017,
+      2018
+     ],
+     "foot": "87 HUNDREDS IN 19 YEARS · 11 TWICE"
     },
-    "dim": 0.35,
+    "dim": 0.6,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/walk.jpg"
+   }
+  },
+  {
+   "vo": "And who is coming? Sri Lanka, sixteen hundreds. West Indies, thirteen. South Africa, ten. In the Asia Cup, four. Only Zimbabwe has held him to a single hundred.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "THE OPPONENTS"
+     },
+     {
+      "t": "ON THE ROAD",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "ladder",
+     "rows": [
+      [
+       "SRI LANKA",
+       "76 MATCHES · AVERAGE 63.81",
+       16
+      ],
+      [
+       "WEST INDIES",
+       "76 MATCHES · AVERAGE 59.97",
+       13
+      ],
+      [
+       "SOUTH AFRICA",
+       "64 MATCHES · AVERAGE 59.14",
+       10
+      ],
+      [
+       "ASIA CUP",
+       "16 ODIS · AVERAGE 61.83",
+       4
+      ],
+      [
+       "ZIMBABWE",
+       "11 MATCHES · AVERAGE 50.83",
+       1
+      ]
+     ],
+     "total": "39 OF 87 VS THREE OF THEM"
+    },
+    "dim": 0.7,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/kohli_bg/kiss.jpg"
+   }
+  },
+  {
+   "vo": "The World Cup is in South Africa and Zimbabwe. In South Africa, he has five hundreds, averaging fifty-seven. In Zimbabwe, an average of sixty-five. And sixty of his eighty-seven hundreds came in winning matches.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · VIRAT KOHLI",
+    "lines": [
+     {
+      "t": "THE VENUES"
+     },
+     {
+      "t": "SUIT HIM",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "5",
+       "IN SOUTH AFRICA",
+       "33 MATCHES · AVG 57.02"
+      ],
+      [
+       "65.16",
+       "IN ZIMBABWE",
+       "11 MATCHES · AVERAGE"
+      ],
+      [
+       "5",
+       "WORLD CUP HUNDREDS",
+       "37 MATCHES · AVG 59.83"
+      ],
+      [
+       "60",
+       "HUNDREDS IN WINS",
+       "OF HIS 87"
+      ]
+     ]
+    },
+    "dim": 0.6,
     "sfx": [
      {
       "kind": "whoosh",

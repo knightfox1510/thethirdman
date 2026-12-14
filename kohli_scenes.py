@@ -61,7 +61,7 @@ def _w_ladder(c, s, w, t, D):
         q = eo(prog(t, .15 + .35 * i, .6 + .35 * i)); y = y0 + i * (rh + 14); dx = (1 - q) * 80
         _panel(c, 80 + dx, y, 920, rh, q); text(c, r[0], 120 + dx, y + 62, 58, "bebas", (255, 255, 255), q, track=2); text(c, r[1], 120 + dx, y + 100, 30, "bebas", MUTE, q, track=3)
         text(c, str(r[2]), 960 + dx, y + 88, 92, "bebas", GOLD, q, "r")
-    q = eback(prog(t, .2 + .35 * len(rows), .8 + .35 * len(rows))); text(c, w["total"], 540, y0 + len(rows) * (rh + 14) + 90, 88, "bebas", GOLD, clamp(q), "c", glow=10)
+    q = eback(prog(t, .2 + .35 * len(rows), .8 + .35 * len(rows))); text(c, w["total"], 540, y0 + len(rows) * (rh + 14) + 90, E.fit(w["total"], 960, 88, "bebas", 0), "bebas", GOLD, clamp(q), "c", glow=10)
 
 
 def _w_chips(c, s, w, t, D):
@@ -78,7 +78,17 @@ def _w_stamp(c, s, w, t, D):
     for i, ln in enumerate(w.get("lines", [])): text(c, ln, 540, 1390 + i * 78, E.fit(ln, 960, 58, "bebas", 3), "bebas", (255, 255, 255), eo(prog(t, 1.0 + .3 * i, 1.6 + .3 * i)), "c", track=3)
 
 
-WID = {"big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
+def _w_years(c, s, w, t, D):
+    data = w["data"]; n = len(data); x0, bw, gap, base, hmax = 76, 40, 8.5, 1400, 520; top = max(h for _, h in data); hi = set(w.get("hi", []))
+    _panel(c, 50, 770, 980, 760, eo(prog(t, .1, .5)))
+    for i, (yr, h) in enumerate(data):
+        q = eo(prog(t, .2 + .07 * i, .8 + .07 * i)); x = x0 + i * (bw + gap); bh = max(4, hmax * h / top) * q; col = GOLD if yr in hi else (110, 160, 255)
+        rrect(c, x, base - bh, bw, bh, 8, col, q); text(c, str(h) if q > .5 else "", x + bw / 2, base - bh - 12, 34, "bebas", GOLD if yr in hi else (255, 255, 255), q, "c")
+        text(c, "'%02d" % (yr % 100), x + bw / 2, base + 40, 26, "bebas", MUTE, q, "c")
+    q = eo(prog(t, 1.4, 2.0)); text(c, w["foot"], 540, 1490, E.fit(w["foot"], 900, 44, "bebas", 3), "bebas", GOLD, q, "c", track=3)
+
+
+WID = {"years": _w_years, "big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
 
 
 def sc_kbg(c, g, t, D, s):

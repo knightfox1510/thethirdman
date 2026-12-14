@@ -12,6 +12,8 @@ TEST = dict(mat=123, runs=9230, h=30, hs="254*", avg=46.85); ODI = dict(mat=323,
 assert TEST["h"] + ODI["h"] + T20["h"] == ALL["h"] == 87 and TEST["runs"] + ODI["runs"] + T20["runs"] == ALL["runs"]
 BAT2, BAT2_AVG = 45, 64.70                       # 2nd match innings: hundreds, average
 WC = dict(mat=37, runs=1795, h=5, avg=59.83)
+YEARS = [(2008, 0), (2009, 1), (2010, 3), (2011, 4), (2012, 8), (2013, 6), (2014, 8), (2015, 4), (2016, 7), (2017, 11), (2018, 11), (2019, 7), (2020, 0), (2021, 0), (2022, 2), (2023, 8), (2024, 1), (2025, 3), (2026, 3)]
+assert sum(h for _, h in YEARS) == ALL['h'] == 87 and max(h for _, h in YEARS) == 11
 Y2017, Y2018 = 11, 11                            # hundreds in a calendar year (2017, 2018)
 S2526 = dict(mat=9, h=3, avg=88.00); S2627 = dict(inns=8, h=2)
 SL = [("SRI LANKA", "DEC 2026 · REMAINING", 2), ("ZIMBABWE", "JAN 2027", 3), ("ASIA CUP", "JUN-JUL 2027 · TILL THE FINAL", 7), ("WEST INDIES", "JUL-AUG 2027 · EXPECTED", 3), ("SOUTH AFRICA", "SEP 2027 · EXPECTED", 6), ("WORLD CUP", "OCT-NOV 2027 · TILL THE FINAL", 13)]
@@ -30,6 +32,7 @@ c = V.Claims("kohli_road_to_100"); CI, PR = "cricinfo", "press"
 c.check("Kohli 1st ODI runs", 136, {CI: 136, PR: 136}); c.check("Kohli 1st ODI balls", 96, {CI: 96, PR: 96})
 c.check("Kohli international hundreds", 87, {CI: 87}, scope="archive"); c.check("Kohli ODI hundreds", 56, {CI: 56}, scope="archive")
 GOLD = (255, 200, 40); MUTE = (205, 215, 240)
+assert (16 + 13 + 10) == 39
 KB = "data/licensed/ref/kohli_bg/"; FR = "data/licensed/ref/frames/k136"; KI = "STAT CHECK · VIRAT KOHLI"
 def sc(bg, lines, widget=None, dim=.35, kick=KI, **kw):
     d = {"type": "kbg", "kicker": kick, "lines": lines, "widget": widget, "dim": dim, "sfx": [{"kind": "whoosh", "at": .02}, {"kind": "stamp", "at": .3}]}
@@ -39,26 +42,28 @@ short = [
   "scene": sc("arms", [{"t": "87 HUNDREDS,"}, {"t": "13 TO GO", "c": "gold"}], {"k": "big", "t": "87", "sub": "INTERNATIONAL HUNDREDS", "bar": {"n": 87, "of": 100, "label": "13 TO GO"}}, dim=.10)},
  {"vo": f"Yesterday at Visakhapatnam, he made {w(136)}, off {w(96)} balls. That was number {w(ALL['h'])} overall, and number {w(ODI['h'])} in one-day internationals. No one has made more.",
   "scene": sc("clip", [{"t": "KOHLI,"}, {"t": "136 OFF 96", "c": "gold"}], {"k": "big", "t": "136", "sub": "OFF 96 BALLS · VISAKHAPATNAM", "foot": "HUNDRED NUMBER 87"}, dim=.05)},
- {"vo": f"The career so far. {w(ALL['runs']).capitalize()} runs in {w(ALL['mat'])} matches, at an average of fifty-two point seven five. {w(ALL['f']).capitalize()} fifties, and {w(ALL['h'])} hundreds.",
+ {"vo": f"The career so far. {w(ALL['runs']).capitalize()} runs in {w(ALL['mat'])} matches, at an average of fifty-two point seven five.",
   "scene": sc("walk", [{"t": "THE CAREER"}, {"t": "SO FAR", "c": "gold"}], {"k": "tiles", "rows": [["28,749", "RUNS", "ALL INTERNATIONALS"], ["571", "MATCHES", "2008 - 2026"], ["52.75", "AVERAGE", "TESTS + ODIS + T20IS"], ["149", "FIFTIES", "AND 87 HUNDREDS"]]}, dim=.6)},
- {"vo": f"In Tests, {w(TEST['h'])} hundreds, with a best of two fifty-four not out. In one-day cricket, {w(ODI['h'])}, at an average of fifty-eight point five one. In T-twenty internationals, just one, an unbeaten one twenty-two.",
+ {"vo": f"In Tests, {w(TEST['h'])} hundreds. In one-day cricket, {w(ODI['h'])}, averaging fifty-eight. In T-twenty internationals, one.",
   "scene": sc("kiss", [{"t": "THREE FORMATS,"}, {"t": "ONE RULER", "c": "gold"}], {"k": "tiles", "rows": [["30", "TEST HUNDREDS", "9,230 RUNS · BEST 254*"], ["56", "ODI HUNDREDS", "15,331 RUNS · AVG 58.51", GOLD], ["1", "T20I HUNDRED", "4,188 RUNS · 122* "], ["5", "WORLD CUP HUNDREDS", "1,795 RUNS · AVG 59.83"]]}, dim=.6)},
- {"vo": f"Only सचिन तेंदुलकर has more, with one hundred. Batting second in a match, Kohli has {w(BAT2)} hundreds, at an average of sixty-four point seven. When he sets or chases, the runs come.",
+ {"vo": f"Only सचिन तेंदुलकर has more, with one hundred. Batting second in a match, Kohli has {w(BAT2)} hundreds, at an average of sixty-four point seven.",
   "scene": sc("arms", [{"t": "ONLY ONE MAN"}, {"t": "IS AHEAD", "c": "gold"}], {"k": "tiles", "rows": [["100", "SACHIN TENDULKAR", "INTERNATIONAL HUNDREDS", MUTE], ["87", "VIRAT KOHLI", "AND COUNTING"], ["45", "BATTING SECOND", "AVERAGE 64.70"], ["43", "HUNDREDS AT HOME", "IN INDIA"]]}, dim=.6)},
- {"vo": "Tests and T-twenty internationals are behind him. From here, every hundred has to come in one-day cricket. One format, one target.",
-  "scene": sc("walk", [{"t": "ONE FORMAT"}, {"t": "LEFT", "c": "gold"}], {"k": "chips", "items": [["TEST", 0, "RETIRED"], ["T20I", 0, "RETIRED"], ["ODI", 1, "STILL PLAYS"]], "t": "THE 2027 WORLD CUP", "sub": "THE DEADLINE"}, dim=.55)},
- {"vo": "So count the matches. Sri Lanka, two more. Zimbabwe, three, in January. The Asia Cup, up to seven. West Indies, three. South Africa, six. And the World Cup, up to thirteen. Up to thirty-four matches.",
+ {"vo": "Tests and T-twenty internationals are behind him, so every hundred must come in one-day cricket. Count the matches. Sri Lanka, two more. Zimbabwe, three, in January. The Asia Cup, up to seven. West Indies, three. South Africa, six. And the World Cup, up to thirteen. Up to thirty-four matches.",
   "scene": sc("clip", [{"t": "THE ROAD,"}, {"t": "MATCH BY MATCH", "c": "gold"}], {"k": "ladder", "rows": SL, "total": "UP TO 34 MATCHES"}, dim=.75)},
  {"vo": "Thirteen hundreds in thirty-four matches. One every two and a half. It sounds steep. But look at his last season. Nine matches, three hundreds, an average of eighty-eight. One in every three. And this season, two hundreds in eight innings.",
   "scene": sc("kiss", [{"t": "STEEP?"}, {"t": "NOT FOR HIM", "c": "gold"}], {"k": "tiles", "rows": [["1 in 2.6", "WHAT HE NEEDS", "13 IN 34 MATCHES", MUTE], ["1 in 3", "LAST SEASON", "3 IN 9 · AVG 88"], ["2 in 8", "THIS SEASON", "INNINGS SO FAR"], ["11", "IN ONE YEAR", "TWICE: 2017, 2018"]]}, dim=.6)},
- {"vo": "Hundreds come in bunches. He made eleven in a calendar year, twice. Two thousand and seventeen, and two thousand and eighteen. Thirteen in the next eleven months would be a new peak, but not a stranger to him.",
-  "scene": sc("arms", [{"t": "HE HAS DONE"}, {"t": "11 IN A YEAR", "c": "gold"}], {"k": "big", "t": "11", "sub": "HUNDREDS IN 2017 · AND AGAIN IN 2018", "foot": "NEEDS 13 BEFORE THE WORLD CUP FINAL"}, dim=.35)},
+ {"vo": "Look at his calendar years. Eleven hundreds in two thousand and seventeen, eleven again in eighteen. Eight in twelve, in fourteen, and in twenty twenty-three. Thirteen in the next eleven months would be a new peak, but not a stranger to him.",
+  "scene": sc("walk", [{"t": "HUNDREDS BY"}, {"t": "CALENDAR YEAR", "c": "gold"}], {"k": "years", "data": YEARS, "hi": [2017, 2018], "foot": "87 HUNDREDS IN 19 YEARS · 11 TWICE"}, dim=.6)},
+ {"vo": "And who is coming? Sri Lanka, sixteen hundreds. West Indies, thirteen. South Africa, ten. In the Asia Cup, four. Only Zimbabwe has held him to a single hundred.",
+  "scene": sc("kiss", [{"t": "THE OPPONENTS"}, {"t": "ON THE ROAD", "c": "gold"}], {"k": "ladder", "rows": [("SRI LANKA", "76 MATCHES · AVERAGE 63.81", 16), ("WEST INDIES", "76 MATCHES · AVERAGE 59.97", 13), ("SOUTH AFRICA", "64 MATCHES · AVERAGE 59.14", 10), ("ASIA CUP", "16 ODIS · AVERAGE 61.83", 4), ("ZIMBABWE", "11 MATCHES · AVERAGE 50.83", 1)], "total": "39 OF 87 VS THREE OF THEM"}, dim=.7)},
+ {"vo": "The World Cup is in South Africa and Zimbabwe. In South Africa, he has five hundreds, averaging fifty-seven. In Zimbabwe, an average of sixty-five. And sixty of his eighty-seven hundreds came in winning matches.",
+  "scene": sc("arms", [{"t": "THE VENUES"}, {"t": "SUIT HIM", "c": "gold"}], {"k": "tiles", "rows": [["5", "IN SOUTH AFRICA", "33 MATCHES · AVG 57.02"], ["65.16", "IN ZIMBABWE", "11 MATCHES · AVERAGE"], ["5", "WORLD CUP HUNDREDS", "37 MATCHES · AVG 59.83"], ["60", "HUNDREDS IN WINS", "OF HIS 87"]]}, dim=.6)},
  {"vo": "On his career rate in one-day cricket, one hundred every five and a half innings, he gets to ninety-three. On last season's pace, one in three, he gets to ninety-eight. A hundred needs a hot streak. And he has had those.",
   "scene": sc("walk", [{"t": "93 TO 98"}, {"t": "ON THE ODDS", "c": "gold"}], {"k": "big", "t": "93-98", "sub": "HUNDREDS BY THE WORLD CUP FINAL", "bar": {"n": 98, "of": 100, "label": "2 SHORT AT BEST · 7 AT WORST"}}, dim=.45)},
  {"vo": "Our call: a stretch, but not a fantasy. If the World Cup goes his way, a hundred hundreds is on. Will he get there? Tell us in the comments.",
   "scene": sc("arms", [{"t": "POSSIBLE?"}, {"t": "YOUR CALL", "c": "gold"}], {"k": "stamp", "t": "POSSIBLE", "col": GOLD, "lines": ["A STRETCH, NOT A FANTASY", "100 BY THE WORLD CUP?"]}, dim=.3)},
  YT_CTA]
-SRC = ["Career figures (Tests+ODIs+T20Is: 571 matches, 28,749 runs, 87 hundreds; ODI 56 hundreds; Tests 30; T20Is 1; batting second, calendar-year and season splits): ESPNcricinfo Statsguru, captured by the channel owner on 14 Dec 2026 after the 1st ODI at Visakhapatnam.",
+SRC = ["Career figures (Tests+ODIs+T20Is: 571 matches, 28,749 runs, 87 hundreds; ODI 56 hundreds; Tests 30; T20Is 1; batting second, calendar-year, opposition, host-country and season splits): ESPNcricinfo Statsguru, captured by the channel owner on 14 Dec 2026 after the 1st ODI at Visakhapatnam.",
        "Visakhapatnam, 13 Dec 2026: Kohli 136 (96): IANS, ANI, NationPress match reports and our own Cricinfo ball-by-ball capture (see ind_sl_1odi_inn1).",
        "Remaining matches (Sri Lanka 2, Zimbabwe 3, Asia Cup up to 7, West Indies 3, South Africa 6, World Cup up to 13 = up to 34): one fixture list supplied by the channel owner; West Indies and South Africa dates are expected, not confirmed.",
        "Tendulkar 100 international hundreds (51 Test, 49 ODI): ICC and BCCI records. Kohli the ODI-hundreds record holder (56, ahead of Tendulkar's 49).",
