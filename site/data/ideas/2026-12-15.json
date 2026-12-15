@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-15",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "2nd ODI, Bengaluru (Chinnaswamy), Wed 16 Dec, 2 pm IST: India trail Sri Lanka 0-1 after the six-wicket loss at Vizag (SL 345/4 in 42.1 ov, 47 balls left, v 340)",
+   "url": "https://www.espn.in/cricket/scores/series/24286",
+   "note": "Must-win for India; preview today, replay on 17 Dec. 3rd ODI Ahmedabad 19 Dec"
+  },
+  {
+   "title": "India have never lost a home ODI or T20I series to Sri Lanka: 10 of 11 home ODI series won, one drawn (1997, Indore ODI abandoned after three overs); bilateral ODI series overall India 15, SL 3, 3 drawn",
+   "url": "https://crictoday.com/news/india-host-sri-lanka-with-unbeaten-home-record-in-focus-12901421",
+   "note": "The stakes hook for the 2nd ODI preview: lose in Bengaluru and the record is one match from going. Check on Cricinfo records before use"
+  },
+  {
+   "title": "Selection debate: Iyer left out for Kishan at four; Rahane warns of dressing-room insecurity, Gavaskar questions Nitish Reddy's role",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-2nd-match-ind-vs-sl-2026/",
+   "note": "Trending claims to test with data (headlines only; read the articles before quoting)"
+  },
+  {
+   "title": "IPL 2027 auction tomorrow, 16 Dec, 11 am, ITC Grand Goa: 282 players, 66 slots; Rs 1,002.05 cr of Rs 1,300 cr (77%) already spent on retentions; LSG Rs 47.45 cr (6.78 cr per open slot) down to GT Rs 8.75 cr and RCB 2.83 cr per slot",
+   "url": "https://www.businesstoday.in/latest/trends/photo/ipl-2027-auction-on-december-16-77-of-the-money-was-spent-before-bidding-began-571669-2026-12-07",
+   "note": "Purse-per-slot is a fresh data angle. Purse totals conflict: Business Today Rs 297.95 cr v Outlook Rs 295.60 cr; check the IPL media advisory"
+  },
+  {
+   "title": "Auction contenders at Rs 2 cr base: Stokes (back after three seasons; KKR need a captain after Rahane's retirement), Pathirana (Rs 18 cr in 2026, one match then injury), Deepak Chahar, Avesh Khan",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-auction-most-expensive-players-goa-december-16-top-contenders",
+   "note": "Myth/Stat Check angles on Stokes and Pathirana before bidding"
+  },
+  {
+   "title": "Five who could start bidding wars: Stokes, Shai Hope (20 sixes in the T20I series v India), Avesh, Sonny Baker (23), Trent Boult (37, released by MI after Rs 12.5 cr)",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-ben-stokes-trent-boult-among-five-players-who-could-trigger-bidding-wars-461501.html",
+   "note": "Overseas fee capped at Rs 18 cr (excess to BCCI); Green's Rs 25.20 cr is the overseas record"
+  },
+  {
+   "title": "Women's Under-19 Asia Cup (Dubai): India beat Indonesia by 9 wickets (Indonesia 54, Uma Kashvi POTM) and Pakistan by 99 runs (188/4 v 89); India v Thailand today; semis 18 Dec, final 20 Dec",
+   "url": "https://khelnow.com/cricket/competition/acc-womens-u19-asia-cup-1589/fixtures-and-results?competition=1589",
+   "note": "Defending champions two from two; Rising Star material if they reach the final. Pakistan result from one source only"
+  },
+  {
+   "title": "BBL opener in Chennai: Perth Scorchers beat Melbourne Renegades by four wickets (164/6 in 17.3 ov v 163/6); Turner 63* off 35, Bracewell 63 off 39 on BBL debut",
+   "url": "https://www.outlookindia.com/sports/cricket/perth-scorchers-vs-melbourne-renegades-bbl-2026-27-match-report",
+   "note": "First BBL match outside Australia; designated-batter rule in use. Single source so far"
+  },
+  {
+   "title": "South Africa v England, 1st Test, Wanderers, 17-21 Dec: SA top of the WTC (77.78%), England fifth (38.54%); Tongue out (toe), McKinney for Bethell, uncapped left-arm spinner Patterson-White in the squad; England 9 W, 7 L, 11 D in SA since 1994",
+   "url": "https://www.riotimesonline.com/england-south-africa-wanderers-test-2026-guide/",
+   "note": "Global-audience Test series starts Thursday. Automated article: confirm squads against CSA/ECB releases"
+  },
+  {
+   "title": "Bihar v Tamil Nadu (VHT, 14 Dec), Sooryavanshi's first game as captain: result not found today",
+   "url": "https://sportscafe.in/cricket/live/list-a/vijay-hazare-trophy/tan-vs-bih-7621891",
+   "note": "Re-check tomorrow; Bihar v Baroda 16 Dec"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 2nd ODI Preview | Lose Here and a 40-Year Home Record Wobbles",
+   "format": "tactics",
+   "why": "India have never lost a home ODI series to Sri Lanka and now trail 0-1. Show the stakes, then the plan: Chinnaswamy's short boundaries and dew, and how India bowl overs 11-40 after Mendis and Rathnayake added 243. Replace '40-year' with the verified span.",
+   "timing": "Today, by the evening of 15 Dec; the match starts 2 pm IST on 16 Dec",
+   "data": "Home series record from Cricinfo records (two sources); Chinnaswamy ODI par from Cricsheet ODIs ('in our archive'); 1st ODI ball-by-ball from the owner's capture",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 2nd ODI Analysis | <hook from the match>",
+   "format": "replay",
+   "why": "India's must-win game; the Replay Room has the 1st ODI already, so the 2nd turns it into a series story (win: how they levelled; loss: the first home series defeat to SL is one game away).",
+   "timing": "17 Dec, the morning after; Short the same night",
+   "data": "Cricinfo + Cricbuzz capture via ttm-capture, cricinfo_import.py; headline numbers against the official scorecard",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: Rs 6.78 Crore a Slot vs Rs 2.83 | Stat Check",
+   "format": "statcheck",
+   "why": "77% of the money was spent before bidding began. Rank the ten teams by purse per open slot, then show who can afford a Rs 18 cr overseas star and who can't. New angle on the posted 'What Every Team Needs' Data Story.",
+   "timing": "Short today (15 Dec), before the 11 am auction start on 16 Dec",
+   "data": "Purses and slots from the IPL media advisory and Business Today (the totals conflict: 297.95 v 295.60 cr, so cite the official figure)",
+   "priority": "High"
+  },
+  {
+   "title": "Every Big Buy of the IPL 2027 Auction, Rated by the Data #Shorts",
+   "format": "news",
+   "why": "Auction-night Short: the top five buys with one number each from their IPL record, and whether the Rs 18 cr overseas cap bit.",
+   "timing": "16 Dec night, as soon as the auction closes",
+   "data": "Prices from iplt20.com auction results; player numbers from Sportmonks IPL 2013-2026",
+   "priority": "High"
+  },
+  {
+   "title": "Ben Stokes Is an IPL Flop? | Myth or Data",
+   "format": "myth",
+   "why": "Stokes returns after three seasons at a Rs 2 cr base, with KKR linked as a captain. Test the common claim against his IPL batting and bowling by phase, compared with all-rounders who cost the same.",
+   "timing": "Today or before the auction on 16 Dec; still works after if he is bought",
+   "data": "Sportmonks IPL ball-by-ball (his seasons), official IPL stats pages for totals",
+   "priority": "High"
+  },
+  {
+   "title": "Rs 18 Crore, One Match: What Pathirana Actually Gives a Death Attack | The Lab",
+   "format": "lab",
+   "why": "KKR paid Rs 18 cr for Pathirana in 2026 and got one match. Model his death-over value (dot%, yorker-length economy) against the other quicks in this auction pool.",
+   "timing": "Before or right after the auction (16 Dec)",
+   "data": "Sportmonks IPL 2022-2026 death overs; injury/appearance count from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "Chasing 341 Against India, in India | Flip",
+   "format": "flip",
+   "why": "Sri Lanka's 345/4 in 42.1 overs at Vizag benchmarked against the biggest successful ODI chases against India at home, by target and by balls to spare.",
+   "timing": "Before the 2nd ODI (16 Dec)",
+   "data": "ESPNcricinfo records (Tier A) for the list; Cricsheet only as a cross-check, never for 'biggest ever'",
+   "priority": "Medium"
+  },
+  {
+   "title": "Kishan or Iyer at Four? What the Numbers Say | Myth or Data",
+   "format": "myth",
+   "why": "Rahane's warning after Iyer was dropped for Kishan makes No. 4 the debate of the series. Compare both at four in ODIs since the 2023 World Cup: average, strike rate, spin v pace.",
+   "timing": "Before the 2nd ODI XI is announced (toss 1:30 pm IST, 16 Dec)",
+   "data": "ODI ball-by-ball from captures and Cricsheet ODIs ('in our archive'); career figures from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "India Under-19 Women: 99-Run Win Over Pakistan, Semi on 18 Dec | Rising Star",
+   "format": "rising",
+   "why": "Defending champions are two from two (Indonesia all out for 54, Pakistan beaten by 99). A Rising Star card on Uma Kashvi or Nidhi Mahto (35* off 18) once their tournament figures are verified.",
+   "timing": "After the semi-final on 18 Dec, or the final on 20 Dec",
+   "data": "ACC/BCCI scorecards and Khel Now (two sources needed for each figure); not in Sportmonks or Cricsheet",
+   "priority": "Medium"
+  },
+  {
+   "title": "An Uncapped Spinner at the Wanderers? | The Lab",
+   "format": "lab",
+   "why": "England picked uncapped left-arm spinner Patterson-White for South Africa. How much Test bowling at the Wanderers has spin actually done, and what it took to win there.",
+   "timing": "Before the 1st Test starts (17 Dec, 1:30 pm IST)",
+   "data": "Cricsheet men's Tests at the Wanderers (filter gender male, label 'in our archive'); results from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "What Is a Designated Batter? | Did You Know #Shorts",
+   "format": "didyouknow",
+   "why": "The BBL used its designated-batter rule for the first time in Chennai. Explain the rule, draw an XI with the swap, and compare it with the IPL Impact Player.",
+   "timing": "This week, while the BBL is new",
+   "data": "Cricket Australia BBL playing conditions and the IPL Impact Player regulations (two sources; the match report's wording was unclear)",
+   "priority": "Low"
+  },
+  {
+   "title": "What If There Were No Retentions? | What If",
+   "format": "whatif",
+   "why": "77% of the money was gone before the hammer fell. Rebuild the auction with every retained player back in the pool and the full Rs 1,300 cr to spend.",
+   "timing": "Quiet day after the auction (from 17 Dec)",
+   "data": "Retention lists and prices from IPL releases; Sportmonks IPL for player value",
+   "priority": "Low"
+  }
+ ]
+}
