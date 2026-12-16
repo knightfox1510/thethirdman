@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-16",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "2nd ODI today, Chinnaswamy, 2 pm IST: India trail Sri Lanka 0-1 after slipping from 234/1 to 340 all out (eight for 64) at Vizag; SL have beaten India in three ODIs in a row for the first time since 2004-05 and are one win from a first bilateral ODI series win in India (India: 10 won, 1 drawn in 11 home series since 1982)",
+   "url": "https://www.espn.com/cricket/series/24286/preview/1529236/india-vs-sri-lanka-2nd-odi-24286",
+   "note": "Replay Room tomorrow either way: a loss makes history. Chinnaswamy: three of the last five ODIs 350+, all won batting first; highest chase 334/5 (Aus, 2017); dew under lights"
+  },
+  {
+   "title": "India selection: Kishan (retired hurt on 16 in the 1st ODI, batted in the nets without strapping) or Iyer at four; Morkel says Siraj's name is 'definitely on the cards' ahead of Brar/Arshdeep; Bumrah 0/49 in nine overs at Vizag",
+   "url": "https://www.espn.com/cricket/series/24286/preview/1529236/india-vs-sri-lanka-2nd-odi-24286",
+   "note": "Check the XI at the toss (1:30 pm IST); the middle-order collapse is the debate (NationPress: Gavaskar on 234/1 to 340)"
+  },
+  {
+   "title": "Middle order on trial: India lost eight for 64 after Kohli (136) and Rohit (116); Asitha Fernando four wickets; Rathnayake 119 off 87, his fourth ODI hundred, all in chases of 340+ (ESPN)",
+   "url": "https://www.nationpress.com/sports/india-must-fix-middle-order-to-stay-alive-vs-sl",
+   "note": "Collapse-rate and death-overs angles for a Lab or Myth episode; Rathnayake is a ready-made Flip"
+  },
+  {
+   "title": "IPL 2027 auction today, 11 am IST, ITC Grand Goa: 281 shortlisted (earlier lists said 282), 66 slots, no RTM cards, 184 retained (55 overseas), seven pre-auction trades of 16 players; LSG Rs 50.85 cr for eight slots, GT lowest Rs 8.75 cr",
+   "url": "https://khelnow.com/cricket/what-time-ipl-2027-auction-start-202612",
+   "note": "LSG purse conflicts with Business Today (Rs 47.45 cr) and the list size with the 282 in the IPL advisory: use the official final figures from the auction results"
+  },
+  {
+   "title": "PSL pull before the auction: Kusal Mendis withdrew from the IPL auction for a three-year PSL deal; Hasaranga signed by Quetta (US$360k) but stays in the pool (free only after the PSL ends 2 May); Pathirana declined a PSL deal and stays in at Rs 2 cr base",
+   "url": "https://india.com/sports/cricket/wanindu-hasaranga-picks-psl-2027-over-ipl-auction-joins-quetta-gladiators-8553528",
+   "note": "Single source; the headline and body disagree on Hasaranga. Availability will shape who goes unsold"
+  },
+  {
+   "title": "Vijay Hazare Trophy: Tamil Nadu beat Bihar by four runs in Rajkot; Sai Sudharsan 231 off 153, Sooryavanshi 102 off 42 (13 sixes) in his first game as captain, aged 15 (youngest men's List A captain per News Today)",
+   "url": "https://sportslightmedia.com/vijay-hazare-trophy-2026-27-sai-sudharsan-vaibhav-sooryavanshi-show-set-stage-in-thrilling-423-runs-chase/",
+   "note": "Totals conflict (Sportslight TN 422/6 v Bihar 418/8; News Today TN 387 v 383/8): check the BCCI scorecard. Bihar v Baroda today"
+  },
+  {
+   "title": "Tamil Nadu edge Bihar by four runs (agency report)",
+   "url": "https://newstodaynet.com/2026/12/15/tamil-nadu-edge-bihar-by-four-runs-in-rajkot-vijay-hazare-thriller/",
+   "note": "Second source for the result and Sai Sudharsan's 231; disagrees on totals"
+  },
+  {
+   "title": "Women's Under-19 Asia Cup: India beat Pakistan by 99 (188/4 v 89; Bhavika Ahire 86* off 47, Maitri Mankad 3/13) to reach the semis; India v Thailand result (15 Dec) not yet found",
+   "url": "https://gulfnews.com/sport/cricket/india-thrash-pakistan-by-99-runs-to-reach-womens-u19-asia-cup-semi-finals-1.500782217",
+   "note": "Second source for the Pakistan win (with Khel Now). Semis 18 Dec, final 20 Dec"
+  },
+  {
+   "title": "South Africa v England, 1st Test, Wanderers from Thursday 17 Dec: Lungi Ngidi out with a viral illness until at least Boxing Day; Dane Paterson (37, 29 wickets in eight Tests) called up; Rabada, Jansen, Nortje, Mulder, Bosch the seam options",
+   "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/proteas-lose-seamer-to-illness-ahead-of-england-tests",
+   "note": "WTC leaders v England; WION confirms (CSA statement 12 Dec)"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 2nd ODI Analysis | <hook from today's match>",
+   "format": "replay",
+   "why": "India's must-win at the Chinnaswamy. If SL win, it is their first bilateral ODI series win in India (India 10 won, 1 drawn in 11 home series): tell how it happened. If India win, show how the bowling defended (or chased) on a ground where the last five big totals were won batting first.",
+   "timing": "17 Dec by noon IST; Short the same night",
+   "data": "Owner's Cricinfo + Cricbuzz capture (ttm-capture) after the match, cricinfo_import.py; series record from Cricinfo records + ICC/BCCI",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st ODI | 234/1 to 340 All Out: Eight for 64 #Shorts",
+   "format": "myth",
+   "why": "Gavaskar and the previews blame the middle order. Test the claim: how often do ODI sides at 200+ for one wicket get bowled out, and was Vizag bad batting or Asitha Fernando's spell? Answer with the balls, not the mood.",
+   "timing": "Today before the 2 pm toss, or tomorrow alongside the replay if the middle order fails again",
+   "data": "1st ODI capture (Cricinfo/Cricbuzz) for the collapse; base rate from Cricsheet men's ODIs 2002+ ('in our archive')",
+   "priority": "High"
+  },
+  {
+   "title": "Every Big Buy of the IPL 2027 Auction, Rated by the Data #Shorts",
+   "format": "news",
+   "why": "Auction-night Short: the five dearest buys with one IPL number each, plus who went unsold and the PSL effect (Kusal Mendis out, Hasaranga available only after 2 May).",
+   "timing": "Tonight (16 Dec) as soon as the auction closes",
+   "data": "Prices from iplt20.com auction results; player numbers from Sportmonks IPL 2013-2026",
+   "priority": "High"
+  },
+  {
+   "title": "IPL 2027 Auction: Who Overpaid? Price per Run and per Wicket | Stat Check",
+   "format": "statcheck",
+   "why": "The long-form follow-up: rank today's buys by price against their IPL output since 2023 (runs per ball, death-over economy), and each team's squad after the hammer against what our 'What Every Team Needs' episode said they needed.",
+   "timing": "17-18 Dec, within 48 hours of the auction",
+   "data": "Official auction prices (iplt20.com, two outlets for each); Sportmonks IPL ball-by-ball",
+   "priority": "High"
+  },
+  {
+   "title": "Rathnayake: Four ODI Hundreds, All in 340-Plus Chases | Flip",
+   "format": "flip",
+   "why": "Pavan Rathnayake's 119 off 87 was his fourth ODI hundred and all four came chasing 340 or more (ESPN). Benchmark that against the best chasers in big ODI chases.",
+   "timing": "Today before the 2nd ODI, or after it if he scores again",
+   "data": "Cricinfo player page + ESPN (two sources for the four-hundreds claim); big-chase list from Cricinfo records, never Cricsheet alone",
+   "priority": "Medium"
+  },
+  {
+   "title": "Sooryavanshi, 15: Youngest List A Captain, 42-Ball Hundred | Rising Star",
+   "format": "rising",
+   "why": "In his first game as Bihar captain he hit 102 off 42 with 13 sixes, and Bihar fell four short of a 400-plus chase. A trading-card update on last year's 84-ball 190 kid, now leading men.",
+   "timing": "Within 48 h (by 18 Dec); add today's game v Baroda once verified",
+   "data": "BCCI domestic scorecard + Cricinfo (the two reports disagree on totals: TN 422/6 or 387); 'youngest captain' from two sources",
+   "priority": "Medium"
+  },
+  {
+   "title": "Sai Sudharsan 231: How Big Is a List A Double? | Did You Know",
+   "format": "didyouknow",
+   "why": "A plate-look explainer on List A cricket: what counts as List A, how many double hundreds there have been, and where 231 ranks, using Sai Sudharsan's innings as the hook.",
+   "timing": "This week",
+   "data": "Cricinfo List A records + ACS/ICC List A definition (two sources); score from the BCCI scorecard",
+   "priority": "Low"
+  },
+  {
+   "title": "Can Anyone Defend 350 at the Chinnaswamy? | Tactics Board",
+   "format": "tactics",
+   "why": "ESPN says India may need 350+ batting first and that dew helps the chase. Draw the ground (short boundaries), the death-overs field and where Sri Lanka's runs went at Vizag; label it illustrative.",
+   "timing": "Today before the 2 pm start; reusable for the 3rd ODI in Ahmedabad (19 Dec) if the series is alive",
+   "data": "Chinnaswamy ODI results from Cricinfo ground records; 1st ODI wagon data from the capture",
+   "priority": "Medium"
+  },
+  {
+   "title": "South Africa vs England - 1st Test Preview | Without Ngidi at the Wanderers",
+   "format": "tactics",
+   "why": "WTC leaders lose Ngidi to illness; 37-year-old Paterson is called up. Show the Wanderers seam plan (Rabada, Jansen, Nortje) against Root's England in Fleming's first Test as coach.",
+   "timing": "Today (16 Dec); the Test starts 17 Dec, 1:30 pm IST",
+   "data": "Squads from ICC/CSA/ECB; Wanderers pace-v-spin split from Cricsheet men's Tests (gender male, 'in our archive')",
+   "priority": "Low"
+  },
+  {
+   "title": "Bumrah Back in ODIs: Is He Being Wasted on Flat Pitches? | The Lab",
+   "format": "lab",
+   "why": "Bumrah went 0/49 in nine overs on his ODI return while India leaked 345. Model where his overs go (new ball, middle, death) and what his economy buys India relative to the rest of the attack.",
+   "timing": "Quiet slot after the ODIs (20-21 Dec), before the T20Is",
+   "data": "ODI captures for this series; Cricsheet men's ODIs 2002+ for his phase split ('in our archive'); career figures from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "What If Sri Lanka Win a Series in India? The 1997 Draw and the 10 Wins Since 1982 | What If",
+   "format": "whatif",
+   "why": "If SL win today, an 11-series home record ends. A sepia look back at the closest calls (1997 drawn, 2017) and what changed for India each time.",
+   "timing": "Tonight or 17 Dec only if SL win the 2nd ODI; otherwise hold for the 3rd ODI (19 Dec)",
+   "data": "Cricinfo series records + ESPN preview (two sources for every series result)",
+   "priority": "Medium"
+  }
+ ]
+}
