@@ -1,0 +1,344 @@
+{
+ "slug": "hope_srh_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORIES",
+ "tagsub": "IPL 2027 AUCTION · HOPE TO SRH",
+ "short_gap": {
+  ".": 0.9,
+  "?": 1.0,
+  "!": 0.9,
+  "default": 0.55
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep37_Shai_Hope_to_SRH_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "HOPE TO SRH."
+   },
+   {
+    "t": "₹3.8 CRORE",
+    "c": "gold"
+   }
+  ],
+  "hero": "3.8",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "HOPE TO SRH,"
+   },
+   {
+    "t": "₹3.8 CRORE",
+    "c": "gold"
+   }
+  ],
+  "sub": "A STEAL, IF HE PLAYS?",
+  "hero": "3.8"
+ },
+ "sources": [
+  "IPL 2027 auction, Goa, 16 Dec 2026: Shai Hope sold to Sunrisers Hyderabad for Rs 3.8 crore from a Rs 2 crore base after 10 bids with Delhi Capitals (Rs 3.6 crore the last rival bid); his 2024 Delhi price Rs 75 lakh; SRH purse left Rs 34.35 crore, 20 of 25 players, 7 of 8 overseas: auction app screens seen live by the channel owner.",
+  "Career figures (Tests+ODIs+T20Is; night matches, in India, T20 World Cups, 2026/27 season, as captain): ESPNcricinfo Statsguru, captured by the channel owner on 16 Dec 2026.",
+  "Strike rates of Abhishek Sharma, Ishan Kishan, Heinrich Klaasen, Nitish Kumar Reddy (IPL 2025-26) and Shai Hope (IPL 2024, his last IPL season), against the league average of 154.5: our own analysis of the Sportmonks ball-by-ball data.",
+  "Photos supplied or licensed by the channel owner; IPL site headshots; team icons from official iplt20.com assets."
+ ],
+ "short": [
+  {
+   "vo": "Shai Hope. Sunrisers हैदराबाद. Three point eight crore. Is that a steal?",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "HOPE TO SRH,"
+     },
+     {
+      "t": "₹3.8 CRORE",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/hope_bg/hero.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "at": 0.5
+     }
+    ],
+    "name": "Shai Hope",
+    "info": "WK-BATTER · WEST INDIES · BASE ₹2 CR"
+   }
+  },
+  {
+   "vo": "दिल्ली pushed it to three point six. हैदराबाद went one more. In twenty twenty-four, दिल्ली paid him seventy-five lakh. This is five times that. And Sunrisers still have thirty-four point three five crore.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "THE PRICE"
+     },
+     {
+      "t": "TAG",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹3.8 CR",
+       "SRH · 2027",
+       "10 BIDS VS DELHI",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "₹75 L",
+       "DC · 2024",
+       "HIS LAST IPL DEAL"
+      ],
+      [
+       "₹2 CR",
+       "BASE PRICE",
+       "THIS AUCTION"
+      ],
+      [
+       "₹34.35 CR",
+       "SRH PURSE LEFT",
+       "20 OF 25 PLACES FILLED"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/hope_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Why he fits. At night, he strikes at one thirty-nine, with sixty-six sixes. In India, he averages fifty-five, with eight hundreds. And at T-twenty World Cups, one forty-five. This season alone: five hundred and thirty-nine runs, in eight matches.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "BUILT FOR"
+     },
+     {
+      "t": "THE IPL",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "139",
+       "NIGHT STRIKE RATE",
+       "66 SIXES IN 857 BALLS",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "55.0",
+       "AVERAGE IN INDIA",
+       "8 HUNDREDS · 55 SIXES"
+      ],
+      [
+       "145",
+       "T20 WORLD CUP SR",
+       "20 SIXES IN 10 MATCHES"
+      ],
+      [
+       "539",
+       "RUNS THIS SEASON",
+       "8 MATCHES · 4 HUNDREDS"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/hope_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Sunrisers already have the fireworks. अभिषेक शर्मा, one ninety-nine point six. ईशान किशन, one seventy. Klaasen, one sixty-five. नितीश रेड्डी, one forty-seven. Hope, one fifty in his last IPL season. He is not the fireworks. He is the depth.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "SRH ALREADY"
+     },
+     {
+      "t": "HAVE FIREWORKS",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "ladder",
+     "rows": [
+      [
+       "ABHISHEK",
+       "502 BALLS · 71 SIXES",
+       "199.6",
+       "data/licensed/cut/abhishek_thumb.png"
+      ],
+      [
+       "ISHAN",
+       "562 BALLS · 47 SIXES",
+       "170.1",
+       "data/licensed/cut/ishan_thumb.png"
+      ],
+      [
+       "KLAASEN",
+       "672 BALLS · 56 SIXES",
+       "165.3",
+       "data/licensed/cut/klaasen_thumb.png"
+      ],
+      [
+       "HOPE · 2024",
+       "122 BALLS · 12 SIXES",
+       "150.0",
+       "data/licensed/cut/hope_thumb.png"
+      ],
+      [
+       "NITISH REDDY",
+       "329 BALLS · 25 SIXES",
+       "147.1",
+       "data/licensed/cut/nitish_thumb.png"
+      ]
+     ],
+     "total": "LEAGUE AVERAGE 154.5"
+    },
+    "dim": 0.3,
+    "photo": "data/licensed/ref/hope_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "The catch? Sunrisers have one overseas place left, and इशान and Klaasen already keep. Hope plays only if the XI has room. At three point eight crore, though, the risk is small. A steal, if he plays. Do you agree?",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "A STEAL,"
+     },
+     {
+      "t": "IF HE PLAYS",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/hope_bg/hero2.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "name": "Your call",
+    "info": "ONE OVERSEAS SLOT LEFT · ₹34.35 CR IN HAND"
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Shai Hope to SRH for 3.8 Crore: A Steal? | IPL 2027 Auction #Shorts",
+   "description": "Shai Hope to Sunrisers Hyderabad for Rs 3.8 crore: the West Indies wicketkeeper-batter was sold to SRH at the IPL 2027 auction in Goa on 16 December 2026, after 10 bids with Delhi Capitals from a Rs 2 crore base. His last IPL deal was Rs 75 lakh (Delhi, 2024). This season he has 539 runs in 8 matches with 4 hundreds (average 134.75). At night he strikes at 139 with 66 sixes; in India he averages 55 with 8 hundreds. SRH have Rs 34.35 crore left and one overseas place.\n\nSources: auction coverage, ESPNcricinfo, Sportmonks ball-by-ball.\n\n#ShaiHope #SRH #IPL2027 #IPLAuction",
+   "tags": [
+    "Shai Hope",
+    "Shai Hope SRH",
+    "Shai Hope IPL 2027",
+    "Sunrisers Hyderabad",
+    "SRH IPL 2027",
+    "IPL 2027 auction",
+    "SRH batting lineup",
+    "Abhishek Sharma",
+    "Heinrich Klaasen",
+    "Data Stories"
+   ]
+  }
+ }
+}
