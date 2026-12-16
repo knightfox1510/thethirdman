@@ -169,7 +169,9 @@
   "fieldmap",
   "stumps",
   "flip",
-  "kinetic"
+  "kinetic",
+  "fieldmap",
+  "stumps"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -341,6 +343,8 @@
   "kohli_road_to_100": "fieldmap",
   "kohli_road_to_100__igshort": "stumps",
   "kohli_road_to_100_fast": "flip",
-  "kohli_road_to_100_fast__igshort": "kinetic"
+  "kohli_road_to_100_fast__igshort": "kinetic",
+  "ben_stokes_kkr_2027": "fieldmap",
+  "ben_stokes_kkr_2027__igshort": "stumps"
  }
 }

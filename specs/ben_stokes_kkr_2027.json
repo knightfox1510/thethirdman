@@ -1,0 +1,419 @@
+{
+ "slug": "ben_stokes_kkr_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORIES",
+ "tagsub": "IPL 2027 AUCTION · STOKES TO KKR",
+ "short_gap": {
+  ".": 0.9,
+  "?": 1.0,
+  "!": 0.9,
+  "default": 0.55
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep35_Ben_Stokes_to_KKR_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "STOKES TO KKR."
+   },
+   {
+    "t": "₹14 CRORE",
+    "c": "gold"
+   }
+  ],
+  "hero": "14",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "STOKES TO KKR,"
+   },
+   {
+    "t": "₹14 CRORE",
+    "c": "gold"
+   }
+  ],
+  "sub": "KKR BEAT RCB IN A 57-BID WAR",
+  "hero": "14"
+ },
+ "sources": [
+  "IPL 2027 auction, Goa, 16 Dec 2026: Ben Stokes sold to Kolkata Knight Riders for Rs 14 crore from a base of Rs 2 crore; 57 bids alternating between KKR and RCB. Source: auction app player page seen live by the channel owner.",
+  "Earlier IPL prices (Rs 14.5 crore, Rising Pune Supergiants, 2017; Rs 16.25 crore, Chennai Super Kings, 2023): Outlook, ThePrint, SportsKeeda and Yahoo Sports reports of those auctions.",
+  "Stokes IPL bowling by season (44 overs 2017, 37 overs 2018, one over each in 2021 and 2023): Sportmonks ball-by-ball."
+ ],
+ "short": [
+  {
+   "vo": "Ben Stokes is a कोलकाता Knight Rider. Fourteen crore. Sold.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "STOKES TO KKR,"
+     },
+     {
+      "t": "₹14 CRORE",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/stokes_bg/hero.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "name": "Ben Stokes",
+    "info": "ALL-ROUNDER · ENGLAND · BASE ₹2 CR"
+   }
+  },
+  {
+   "vo": "It started at two crore. Then कोलकाता and बेंगलुरु traded bids, fifty-seven of them, all the way up to fourteen.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "KKR VS RCB,"
+     },
+     {
+      "t": "57 BIDS",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "bids",
+     "a": "KKR",
+     "b": "RCB",
+     "lo": 2,
+     "hi": 14,
+     "n": 57,
+     "done": "SOLD · KKR"
+    },
+    "dim": 0.1,
+    "photo": "data/licensed/ref/stokes_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "at": 0.85
+     }
+    ]
+   }
+  },
+  {
+   "vo": "In twenty twenty-three, चेन्नई paid sixteen point two five crore for him. In twenty seventeen, Rising Pune paid fourteen point five. कोलकाता's fourteen is right in that range.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "HIS PRICE TAGS"
+     },
+     {
+      "t": "OVER THE YEARS",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹16.25 CR",
+       "CSK",
+       "2023",
+       [
+        205,
+        215,
+        240
+       ]
+      ],
+      [
+       "₹14.5 CR",
+       "RISING PUNE",
+       "2017"
+      ],
+      [
+       "₹14 CR",
+       "KKR",
+       "2027",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "₹2 CR",
+       "BASE PRICE",
+       "THIS AUCTION"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/stokes_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "What is left? कोलकाता began with forty-one point six five crore. Now, twenty-seven point six five. Seven slots to fill, two of them overseas. That is about four crore a slot.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "WHAT IS"
+     },
+     {
+      "t": "LEFT?",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹27.65 CR",
+       "PURSE LEFT",
+       "FROM ₹41.65 CR",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "7",
+       "SLOTS LEFT",
+       "OF 8 BEFORE TODAY"
+      ],
+      [
+       "2",
+       "OVERSEAS LEFT",
+       "OF 3 BEFORE TODAY"
+      ],
+      [
+       "₹3.95 CR",
+       "PER SLOT",
+       "IF ALL 7 FILLED"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/stokes_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "कोलकाता need a fast bowler. Can they count on Stokes for four overs? In the IPL, he bowled forty-four overs in twenty seventeen. Since twenty twenty-one, just two overs in total.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "FOUR OVERS"
+     },
+     {
+      "t": "FROM STOKES?",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "44",
+       "OVERS IN 2017",
+       "14 WICKETS · ECON 6.93",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "37",
+       "OVERS IN 2018",
+       "9 WICKETS · ECON 7.92"
+      ],
+      [
+       "1",
+       "OVER IN 2021",
+       "ONE OVER"
+      ],
+      [
+       "1",
+       "OVER IN 2023",
+       "ONE OVER"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/stokes_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Say he gets the captaincy. Then he is the leader first, and a bowler second. कोलकाता will still have to buy a quick bowler with that twenty-seven crore.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "THE CAPTAIN,"
+     },
+     {
+      "t": "NOT THE QUICK",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/stokes_bg/hero.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "name": "Leader first, bowler second",
+    "info": "KKR STILL NEED A STRIKE BOWLER · ₹27.65 CR LEFT"
+   }
+  },
+  {
+   "vo": "Is Ben Stokes worth fourteen crore to कोलकाता? Tell us in the comments.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "WORTH"
+     },
+     {
+      "t": "₹14 CRORE?",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "stamp",
+     "t": "YOUR CALL",
+     "col": [
+      255,
+      200,
+      40
+     ],
+     "lines": [
+      "KKR WON THE BIDDING WAR",
+      "VERDICT IN THE COMMENTS"
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/stokes_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Ben Stokes to KKR for 14 Crore | KKR vs RCB Bidding War #Shorts",
+   "description": "Ben Stokes to KKR: the England all-rounder was sold to Kolkata Knight Riders for Rs 14 crore at the IPL 2027 auction in Goa on 16 December 2026, after KKR and RCB traded 57 bids from his Rs 2 crore base price. His earlier IPL prices: Rs 14.5 crore (Rising Pune Supergiants, 2017) and Rs 16.25 crore (Chennai Super Kings, 2023). It is his first IPL season since 2023.\n\nPurse and slots before the auction: Sportskeeda, Cricket News; purse left is our arithmetic (41.65 minus 14), assuming Stokes was the first buy. Captaincy is an assumption, not an announcement. Sources: IPL 2027 auction coverage, Outlook, ThePrint, SportsKeeda, Sportmonks.\n\n#BenStokes #KKR #RCB #IPL2027 #IPLAuction",
+   "tags": [
+    "Ben Stokes",
+    "Ben Stokes KKR",
+    "Ben Stokes IPL 2027",
+    "IPL 2027 auction",
+    "KKR vs RCB",
+    "Kolkata Knight Riders",
+    "Royal Challengers Bengaluru",
+    "IPL auction news",
+    "Data Stories"
+   ]
+  }
+ }
+}

@@ -1412,6 +1412,16 @@
    "status": "Ready",
    "link": "",
    "notes": "Built 2026-12-14; compact 67 s version; on Drive"
+  },
+  {
+   "id": 26,
+   "date": "2026-12-16",
+   "platform": "YouTube Short",
+   "series": "09 Data Stories",
+   "content": "Ben Stokes to KKR for 14 Crore | KKR vs RCB Bidding War #Shorts",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 2026-12-16; on Drive"
   }
  ]
 }

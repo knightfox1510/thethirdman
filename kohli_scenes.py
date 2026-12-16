@@ -88,7 +88,24 @@ def _w_years(c, s, w, t, D):
     q = eo(prog(t, 1.4, 2.0)); text(c, w["foot"], 540, 1490, E.fit(w["foot"], 900, 44, "bebas", 3), "bebas", GOLD, q, "c", track=3)
 
 
-WID = {"years": _w_years, "big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
+def _w_bids(c, s, w, t, D):
+    """Auction duel: two franchise badges trade bids; the price counter climbs from the base to the final price (n bids, first and last bidder = w['first'])."""
+    a = eo(prog(t, .1, .5)); p = eo(prog(t, .35, max(.8, D - 1.4))); n = int(1 + (w["n"] - 1) * p + .001); price = w["lo"] + (w["hi"] - w["lo"]) * p; price = round(price * 5) / 5
+    if p >= .999: n, price = w["n"], w["hi"]
+    cur = 0 if n % 2 == 1 else 1                                  # 0 = left (first bidder), 1 = right
+    _panel(c, 60, 740, 960, 760, a)
+    for i, nm in enumerate((w["a"], w["b"])):
+        cx = 250 + i * 580; on = (i == cur) and p < .999; won = (i == 0) and p >= .999; r = 150 + (22 if (on or won) else 0)
+        rrect(c, cx - 175, 800, 350, 350, 175, (255, 255, 255), .96 if (on or won) else .35 * a)
+        im = _img(f"data/licensed/logos/color/{nm}.png"); k = (2 * r - 40) / max(im.width(), im.height()) * (1 if (on or won) else .85)
+        c.drawImageRect(im, skia.Rect.MakeXYWH(cx - im.width() * k / 2, 975 - im.height() * k / 2, im.width() * k, im.height() * k), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), paint((255, 255, 255), 1 if (on or won) else .5))
+    text(c, "VS", 540, 1000, 60, "bebas", GOLD, a, "c")
+    price_s = ("%.2f" % price).rstrip("0").rstrip(".") if p < .999 else ("%g" % w["hi"])
+    text(c, "₹" + price_s + " CR", 540, 1330, E.fit("₹" + price_s + " CR", 900, 230, "bebas", 0), "bebas", GOLD, a, "c", glow=18 if p >= .999 else 6)
+    text(c, ("BID %d OF %d" % (n, w["n"])) if p < .999 else w.get("done", "SOLD"), 540, 1430, 54, "bebas", (255, 255, 255) if p < .999 else GRN, a, "c", track=4)
+
+
+WID = {"bids": _w_bids, "years": _w_years, "big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
 
 
 def sc_kbg(c, g, t, D, s):
