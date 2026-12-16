@@ -1,0 +1,334 @@
+{
+ "slug": "saharan_lsg_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORIES",
+ "tagsub": "IPL 2027 AUCTION · SAHARAN TO LSG",
+ "short_gap": {
+  ".": 0.9,
+  "?": 1.0,
+  "!": 0.9,
+  "default": 0.55
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep38_Uday_Saharan_to_LSG_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "SAHARAN TO LSG."
+   },
+   {
+    "t": "₹6.4 CRORE",
+    "c": "gold"
+   }
+  ],
+  "hero": "6.4",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "SAHARAN TO LSG,"
+   },
+   {
+    "t": "₹6.4 CRORE",
+    "c": "gold"
+   }
+  ],
+  "sub": "WORTH IT FOR AN UNCAPPED BATTER?",
+  "hero": "6.4"
+ },
+ "sources": [
+  "IPL 2027 auction, Goa, 16 Dec 2026: Uday Saharan sold to Lucknow Super Giants for Rs 6.4 crore from a Rs 30 lakh base after 47 bids with Punjab Kings (Rs 6.2 crore the last rival bid) and Gujarat Titans; first uncapped player sold: auction trail and coverage seen live by the channel owner.",
+  "First-class, T20 and Under-19 World Cup 2024 figures: stats table and player profile supplied by the channel owner on 16 Dec 2026.",
+  "Death-over strike rates of Pant, Pooran and Samad (IPL 2025-26) and LSG's middle-overs batting rank: our own analysis of the Sportmonks ball-by-ball data.",
+  "Photos supplied by the channel owner; team icons from official iplt20.com assets."
+ ],
+ "short": [
+  {
+   "vo": "उदय सहारन. लखनऊ. Six point four crore. For a player with a thirty lakh base. Who is he?",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "SAHARAN TO LSG,"
+     },
+     {
+      "t": "₹6.4 CRORE",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/saharan_bg/hero.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "at": 0.5
+     }
+    ],
+    "name": "Uday Saharan",
+    "info": "BATTER · PUNJAB · BASE ₹30 LAKH"
+   }
+  },
+  {
+   "vo": "Thirty lakh base. Six point four crore final. That is twenty-one times. Forty-seven bids. पंजाब, his home side, stayed in until six point two. लखनऊ went one more. And he is the first uncapped player sold in this auction.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "THE PRICE"
+     },
+     {
+      "t": "JUMP",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹6.4 CR",
+       "LSG · 2027",
+       "FROM A ₹30 L BASE",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "21×",
+       "THE BASE PRICE",
+       "PUNJAB STAYED TO ₹6.2 CR"
+      ],
+      [
+       "47",
+       "BIDS",
+       "PUNJAB, GUJARAT, LUCKNOW"
+      ],
+      [
+       "FIRST",
+       "UNCAPPED PLAYER SOLD",
+       "IPL 2027 AUCTION"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/saharan_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "The numbers. In first-class cricket, nine hundred and fifty-seven runs in eleven matches, average nearly sixty, three hundreds. In T-twenty, one seventy strike rate, sixteen sixes in ten innings. And at the Under-nineteen World Cup, he captained India, and finished top scorer, with three hundred and ninety-seven runs.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "WHAT HE"
+     },
+     {
+      "t": "HAS DONE",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "957",
+       "FIRST-CLASS RUNS",
+       "11 MATCHES · AVG 59.8 · 3 HUNDREDS",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "169.8",
+       "T20 STRIKE RATE",
+       "16 SIXES IN 10 INNINGS"
+      ],
+      [
+       "397",
+       "UNDER-19 WORLD CUP",
+       "TOP SCORER · INDIA CAPTAIN"
+      ],
+      [
+       "161",
+       "HIGHEST FIRST-CLASS SCORE",
+       "3 HUNDREDS IN 19 INNINGS"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/saharan_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Why लखनऊ? Last season, they were tenth with the bat in the middle overs. And the finisher पंत, two ten at the death, has gone to दिल्ली. Pooran kept one ninety-two. Samad, one eighty-seven. सहारन has played as pinch-hitter and finisher for पंजाब.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "THE LSG"
+     },
+     {
+      "t": "GAP",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "ladder",
+     "rows": [
+      [
+       "PANT · GONE",
+       "DEATH OVERS · IPL 2025-26",
+       "210"
+      ],
+      [
+       "POORAN",
+       "DEATH OVERS · IPL 2025-26",
+       "192"
+      ],
+      [
+       "SAMAD",
+       "DEATH OVERS · IPL 2025-26",
+       "187"
+      ],
+      [
+       "SAHARAN",
+       "T20 STRIKE RATE · 10 INNINGS",
+       "169.8",
+       "data/licensed/cut/saharan_thumb.png"
+      ]
+     ],
+     "total": "LSG: 10TH IN THE MIDDLE OVERS"
+    },
+    "dim": 0.3,
+    "photo": "data/licensed/ref/saharan_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "The risk? Ten T-twenty innings, and no IPL match yet. Six point four crore is a lot to pay for that. The upside? A twenty-two-year-old who has captained India, and strikes at one seventy. Worth it? Tell us in the comments.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "WORTH"
+     },
+     {
+      "t": "₹6.4 CRORE?",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/saharan_bg/hero3.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "name": "Your call",
+    "info": "22 · EX-INDIA UNDER-19 CAPTAIN"
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Uday Saharan to LSG for 6.4 Crore: Worth It? | IPL 2027 Auction #Shorts",
+   "description": "Uday Saharan to Lucknow Super Giants for Rs 6.4 crore: the former India Under-19 captain was sold to LSG at the IPL 2027 auction in Goa on 16 December 2026, after 47 bids with Punjab Kings and Gujarat Titans, from a Rs 30 lakh base (21 times). He is the first uncapped player sold in this auction. In first-class cricket he has 957 runs in 11 matches (average 59.8, 3 hundreds); in T20 he strikes at 169.8 with 16 sixes in 10 innings; at the 2024 Under-19 World Cup he captained India and was the leading run-scorer with 397 runs.\n\nSources: auction coverage, player stats supplied by the channel, Sportmonks ball-by-ball.\n\n#UdaySaharan #LSG #IPL2027 #IPLAuction",
+   "tags": [
+    "Uday Saharan",
+    "Uday Saharan LSG",
+    "Uday Saharan IPL 2027",
+    "Lucknow Super Giants",
+    "LSG IPL 2027",
+    "IPL 2027 auction",
+    "India Under-19 captain",
+    "uncapped players IPL",
+    "Data Stories"
+   ]
+  }
+ }
+}
