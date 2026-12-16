@@ -61,7 +61,7 @@ NAMES = {
     "Yashbardhan": "यशवर्धन", "Chauhan": "चौहान", "VK Vineeth": "वी के विनीत", "Vineeth": "विनीत", "Arjun Rajput": "अर्जुन राजपूत", "Arjun": "अर्जुन", "Rajput": "राजपूत",
     "Aryan Savsani": "आर्यन सावसानी", "Aryan": "आर्यन", "Savsani": "सावसानी", "Chigurupati Venkata": "चिगुरुपति वेंकट", "Chigurupati": "चिगुरुपति", "Venkata": "वेंकट",
     "Lakshya": "लक्ष्य", "Raichandani": "रायचंदानी",
-    "Uday Saharan": "उदय सहारन", "Saharan": "सहारन", "Matheesha Pathirana": "मथीशा पथिराना", "Pathirana": "पथिराना", "Wanindu Hasaranga": "वानिन्दु हसरंगा", "Hasaranga": "हसरंगा", "Deepak Chahar": "दीपक चाहर", "Chahar": "चाहर",
+    "Siddharth Joon": "सिद्धार्थ जून", "Joon": "जून", "Siddhant": "सिद्धांत", "Prashanth Veer": "प्रशांत वीर", "Uday Saharan": "उदय सहारन", "Saharan": "सहारन", "Matheesha Pathirana": "मथीशा पथिराना", "Pathirana": "पथिराना", "Wanindu Hasaranga": "वानिन्दु हसरंगा", "Hasaranga": "हसरंगा", "Deepak Chahar": "दीपक चाहर", "Chahar": "चाहर",
     "Washington Sundar": "वॉशिंगटन सुंदर", "Sundar": "सुंदर", "Akash Deep": "आकाश दीप",
     "Devdutt Padikkal": "देवदत्त पडिक्कल", "Padikkal": "पडिक्कल", "Prasidh": "प्रसिद्ध", "Akash": "आकाश", "Ravindra": "रवींद्र",
     "Shahrukh Khan": "शाहरुख़ खान", "Shahrukh": "शाहरुख़", "Rana": "राणा", "Pathum Nissanka": "पथुम निसंका", "Nissanka": "निसंका", "Goa": "गोवा",

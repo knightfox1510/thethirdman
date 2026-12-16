@@ -1,0 +1,337 @@
+{
+ "slug": "joon_lsg_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORIES",
+ "tagsub": "IPL 2027 AUCTION · JOON TO LSG",
+ "short_gap": {
+  ".": 0.9,
+  "?": 1.0,
+  "!": 0.9,
+  "default": 0.55
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep39_Siddharth_Joon_to_LSG_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "JOON TO LSG."
+   },
+   {
+    "t": "₹19.75 CRORE",
+    "c": "gold"
+   }
+  ],
+  "hero": "19.75",
+  "herosize": 420
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "JOON TO LSG,"
+   },
+   {
+    "t": "₹19.75 CRORE",
+    "c": "gold"
+   }
+  ],
+  "sub": "RECORD FOR AN UNCAPPED PLAYER",
+  "hero": "19.75"
+ },
+ "sources": [
+  "IPL 2027 auction, Goa, 16 Dec 2026: Siddharth Joon sold to Lucknow Super Giants for Rs 19.75 crore, the most expensive uncapped player in IPL history (previous record Rs 14.2 crore, Prashanth Veer and Kartik Sharma, Chennai Super Kings, IPL 2026 auction): News18 profile supplied by the channel owner.",
+  "Delhi Premier League figures (2025: 150 runs in 7 innings, strike rate 182.93; 2026: 327 runs in 13 matches, strike rate 204.38, 34 sixes; 83 not out off 34 and 76 off 24 balls; career 477 runs in 20 matches, strike rate 197.10): News18 profile supplied by the channel owner.",
+  "Joon's base price (Rs 30 lakh) and Delhi Capitals' last bid (Rs 19.5 crore): auction app screen seen live by the channel owner. Broadcast clip of the Delhi Premier League final supplied by the channel owner (rights confirmed by the owner, 16 Dec 2026).",
+  "Photo supplied by the channel owner, cut out onto our own background; team icons from official iplt20.com assets."
+ ],
+ "short": [
+  {
+   "vo": "सिद्धार्थ जून. Nineteen point seven five crore. He has never played a senior domestic match. Why did लखनऊ pay this?",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "JOON TO LSG,"
+     },
+     {
+      "t": "₹19.75 CRORE",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/joon_bg/hero.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "at": 0.5
+     }
+    ],
+    "name": "Siddharth Joon",
+    "info": "WK-BATTER · DELHI · AGE 20"
+   }
+  },
+  {
+   "vo": "It is the most expensive uncapped player in IPL history. The old record was fourteen point two crore, for प्रशांत वीर and कार्तिक शर्मा, last season. जून beat it by five point five five crore. Base price, thirty lakh. दिल्ली Capitals, his home side, stopped at nineteen point five.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "A NEW"
+     },
+     {
+      "t": "RECORD",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹19.75 CR",
+       "LSG · 2027",
+       "MOST EXPENSIVE UNCAPPED EVER",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "₹14.2 CR",
+       "THE OLD RECORD",
+       "VEER AND KARTIK · CSK 2026"
+      ],
+      [
+       "65×",
+       "THE BASE PRICE",
+       "FROM ₹30 LAKH · DC STOPPED AT ₹19.5 CR"
+      ],
+      [
+       "20",
+       "YEARS OLD",
+       "LEFT-HAND KEEPER-BATTER"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/joon_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "The numbers come from the दिल्ली Premier League. Twenty twenty-six: three hundred and twenty-seven runs in thirteen matches, at a strike rate of two hundred and four. Thirty-four sixes, the most in the tournament. Including eighty-three not out off thirty-four balls, and seventy-six off twenty-four.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "THE DELHI"
+     },
+     {
+      "t": "PREMIER LEAGUE",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "204",
+       "STRIKE RATE · 2026",
+       "327 RUNS IN 13 MATCHES",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "34",
+       "SIXES · MOST OF ANYONE",
+       "DPL 2026 TOP"
+      ],
+      [
+       "83*",
+       "OFF 34 BALLS",
+       "VS NEW DELHI TIGERS"
+      ],
+      [
+       "76",
+       "OFF 24 BALLS",
+       "VS NORTH DELHI STRIKERS"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/joon_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Add twenty twenty-five, and it is four hundred and seventy-seven runs in twenty matches, at one ninety-seven. The catch: that is one city's league, not senior state cricket. लखनऊ are paying for the ceiling, not the record.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "ONE CITY'S"
+     },
+     {
+      "t": "LEAGUE",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "477",
+       "DPL RUNS · 2025-26",
+       "20 MATCHES",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "197",
+       "CAREER STRIKE RATE",
+       "ACROSS TWO SEASONS"
+      ],
+      [
+       "183",
+       "STRIKE RATE · 2025",
+       "150 RUNS IN 7 INNINGS"
+      ],
+      [
+       "0",
+       "SENIOR STATE MATCHES",
+       "YET TO DEBUT"
+      ]
+     ]
+    },
+    "dim": 0.3,
+    "photo": "data/licensed/ref/joon_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "पंत left लखनऊ for दिल्ली. Now लखनऊ buy a दिल्ली wicketkeeper, at twenty. Is जून worth nineteen point seven five crore? Tell us in the comments.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "WORTH"
+     },
+     {
+      "t": "₹19.75 CRORE?",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/joon_bg/hero2.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "name": "Your call",
+    "info": "UNCAPPED · 20 · DELHI KEEPER"
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Siddharth Joon to LSG for 19.75 Crore: Record Price | IPL 2027 Auction #Shorts",
+   "description": "Siddharth Joon to Lucknow Super Giants for Rs 19.75 crore: the 20-year-old Delhi wicketkeeper-batter became the most expensive uncapped player in IPL history at the IPL 2027 auction in Goa on 16 December 2026, beating the Rs 14.2 crore record (Prashanth Veer and Kartik Sharma, CSK, 2026). In the Delhi Premier League he has 477 runs in 20 matches at a strike rate of 197; in 2026, 327 runs in 13 matches at 204 with 34 sixes. He has yet to play senior BCCI domestic cricket.\n\nSources: News18, auction coverage.\n\n#SiddharthJoon #LSG #IPL2027 #IPLAuction",
+   "tags": [
+    "Siddharth Joon",
+    "Siddharth Joon LSG",
+    "Siddharth Joon IPL 2027",
+    "Lucknow Super Giants",
+    "LSG IPL 2027",
+    "IPL 2027 auction",
+    "most expensive uncapped player",
+    "Delhi Premier League",
+    "Data Stories"
+   ]
+  }
+ }
+}
