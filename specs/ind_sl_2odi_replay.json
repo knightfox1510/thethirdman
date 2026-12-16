@@ -1,0 +1,891 @@
+{
+ "slug": "ind_sl_2odi_replay",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "replay",
+ "tag": "REPLAY ROOM",
+ "tagsub": "INDIA V SRI LANKA · 2ND ODI",
+ "short_gap": {
+  ".": 0.8,
+  "?": 1.0,
+  "!": 0.8,
+  "default": 0.5
+ },
+ "short_lead": 0.3,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Replay_Room_Ep17_India_vs_Sri_Lanka_2nd_ODI_How_397_Held_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "REPLAY ROOM · 2ND ODI",
+  "lines": [
+   {
+    "t": "397 v 301."
+   },
+   {
+    "t": "WON BY 96",
+    "c": "gold"
+   }
+  ],
+  "hero": "96",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "397 v 301."
+   },
+   {
+    "t": "WON BY 96",
+    "c": "gold"
+   }
+  ],
+  "sub": "INDIA V SRI LANKA · 2ND ODI",
+  "hero": "96"
+ },
+ "sources": [
+  "India vs Sri Lanka, 2nd ODI, M Chinnaswamy Stadium, Bengaluru, 16 Dec 2026: ESPNcricinfo ball-by-ball capture of both innings made by the channel owner (India 397/8 in 50 overs; Sri Lanka 301 all out in 39.4 overs; India won by 96 runs; the 1st ODI was won by Sri Lanka by six wickets, series level 1-1); every figure computed in make_ind_sl_2odi.py: run lines and fall of wickets, the 142-run stand (22.3 to 35.5 overs, 80 balls), India's seam bowling by length (Bumrah, Siraj, Brar, Nitish Reddy), Siraj's and Bumrah's spells.",
+  "Rohit Sharma 179 off 122 (100 in 72 balls), Player of the Match, Shubman Gill's remark, and Dunith Wellalage's 94 as Sri Lanka's highest ODI score from No. 8 or lower: post-match presentation and match statistics supplied by the channel owner. Siraj not in the XI for the 1st ODI: ESPNcricinfo selection report (see Ep16).",
+  "Photos and clips supplied by the channel owner, who confirmed the rights on 16 Dec 2026."
+ ],
+ "short": [
+  {
+   "vo": "Three ninety-seven. Sri Lanka answered with three hundred and one. India win by ninety-six runs, and the series is level.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "THE REPLAY ROOM · 2ND ODI",
+    "lines": [
+     {
+      "t": "397 v 301."
+     },
+     {
+      "t": "WON BY 96",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "at": 0.5
+     }
+    ],
+    "photo": "data/licensed/ref/rohit_bg/loft.jpg",
+    "name": "India v Sri Lanka · 2nd ODI",
+    "info": "BENGALURU · SERIES LEVEL"
+   }
+  },
+  {
+   "vo": "Player of the match, रोहित शर्मा. A hundred in seventy-two balls, one seventy-nine in all, with eleven sixes. शुभमन गिल called it one of the best knocks he has seen from him.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "THE REPLAY ROOM · 2ND ODI",
+    "lines": [
+     {
+      "t": "179 OFF 122"
+     },
+     {
+      "t": "PLAYER OF THE MATCH",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "frames": "data/licensed/ref/frames/rh_c",
+    "n": 228,
+    "fps": 30,
+    "name": "Rohit Sharma",
+    "info": "100 IN 72 BALLS · 11 SIXES"
+   }
+  },
+  {
+   "vo": "Then the chase. Sri Lanka were a hundred and forty for six after twenty-two overs. But दुनिथ वेल्लालगे and वानिन्दु हसरंगा added a hundred and forty-two in eighty balls. After thirty-five overs, India had two eighty-one. Sri Lanka, two seventy-nine.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "THE REPLAY ROOM · 2ND ODI",
+    "lines": [
+     {
+      "t": "THE CHASE"
+     },
+     {
+      "t": "NEARLY LEVEL",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "chase",
+     "ind": [
+      [
+       0.0,
+       0
+      ],
+      [
+       1.0,
+       3
+      ],
+      [
+       2.0,
+       8
+      ],
+      [
+       3.0,
+       13
+      ],
+      [
+       4.0,
+       22
+      ],
+      [
+       5.0,
+       30
+      ],
+      [
+       6.0,
+       40
+      ],
+      [
+       7.0,
+       51
+      ],
+      [
+       8.0,
+       56
+      ],
+      [
+       9.0,
+       63
+      ],
+      [
+       10.0,
+       73
+      ],
+      [
+       11.0,
+       76
+      ],
+      [
+       12.0,
+       85
+      ],
+      [
+       13.0,
+       91
+      ],
+      [
+       14.0,
+       96
+      ],
+      [
+       15.0,
+       103
+      ],
+      [
+       16.0,
+       112
+      ],
+      [
+       17.0,
+       115
+      ],
+      [
+       18.0,
+       128
+      ],
+      [
+       19.0,
+       143
+      ],
+      [
+       20.0,
+       148
+      ],
+      [
+       21.0,
+       156
+      ],
+      [
+       22.0,
+       166
+      ],
+      [
+       23.0,
+       172
+      ],
+      [
+       24.0,
+       180
+      ],
+      [
+       25.0,
+       189
+      ],
+      [
+       26.0,
+       196
+      ],
+      [
+       27.0,
+       201
+      ],
+      [
+       28.0,
+       215
+      ],
+      [
+       29.0,
+       224
+      ],
+      [
+       30.0,
+       232
+      ],
+      [
+       31.0,
+       239
+      ],
+      [
+       32.0,
+       249
+      ],
+      [
+       33.0,
+       258
+      ],
+      [
+       34.0,
+       272
+      ],
+      [
+       35.0,
+       281
+      ],
+      [
+       36.0,
+       288
+      ],
+      [
+       37.0,
+       293
+      ],
+      [
+       38.0,
+       303
+      ],
+      [
+       39.0,
+       319
+      ],
+      [
+       40.0,
+       324
+      ],
+      [
+       41.0,
+       332
+      ],
+      [
+       42.0,
+       341
+      ],
+      [
+       43.0,
+       352
+      ],
+      [
+       44.0,
+       357
+      ],
+      [
+       45.0,
+       363
+      ],
+      [
+       46.0,
+       370
+      ],
+      [
+       47.0,
+       384
+      ],
+      [
+       48.0,
+       389
+      ],
+      [
+       49.0,
+       396
+      ],
+      [
+       50.0,
+       397
+      ]
+     ],
+     "sl": [
+      [
+       0.0,
+       0
+      ],
+      [
+       1.0,
+       5
+      ],
+      [
+       2.0,
+       7
+      ],
+      [
+       3.0,
+       18
+      ],
+      [
+       4.0,
+       27
+      ],
+      [
+       5.0,
+       33
+      ],
+      [
+       6.0,
+       43
+      ],
+      [
+       7.0,
+       45
+      ],
+      [
+       8.0,
+       50
+      ],
+      [
+       9.0,
+       65
+      ],
+      [
+       10.0,
+       67
+      ],
+      [
+       11.0,
+       75
+      ],
+      [
+       12.0,
+       79
+      ],
+      [
+       13.0,
+       86
+      ],
+      [
+       14.0,
+       93
+      ],
+      [
+       15.0,
+       97
+      ],
+      [
+       16.0,
+       99
+      ],
+      [
+       17.0,
+       112
+      ],
+      [
+       18.0,
+       122
+      ],
+      [
+       19.0,
+       125
+      ],
+      [
+       20.0,
+       130
+      ],
+      [
+       21.0,
+       136
+      ],
+      [
+       22.0,
+       138
+      ],
+      [
+       23.0,
+       143
+      ],
+      [
+       24.0,
+       145
+      ],
+      [
+       25.0,
+       159
+      ],
+      [
+       26.0,
+       176
+      ],
+      [
+       27.0,
+       187
+      ],
+      [
+       28.0,
+       201
+      ],
+      [
+       29.0,
+       213
+      ],
+      [
+       30.0,
+       221
+      ],
+      [
+       31.0,
+       228
+      ],
+      [
+       32.0,
+       229
+      ],
+      [
+       33.0,
+       248
+      ],
+      [
+       34.0,
+       268
+      ],
+      [
+       35.0,
+       279
+      ],
+      [
+       36.0,
+       282
+      ],
+      [
+       37.0,
+       291
+      ],
+      [
+       38.0,
+       300
+      ],
+      [
+       39.0,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.666666666666664,
+       301
+      ],
+      [
+       39.67,
+       301
+      ]
+     ],
+     "wk": [
+      [
+       7.5,
+       49
+      ],
+      [
+       11.0,
+       75
+      ],
+      [
+       12.83,
+       84
+      ],
+      [
+       14.0,
+       93
+      ],
+      [
+       21.17,
+       136
+      ],
+      [
+       22.5,
+       140
+      ],
+      [
+       35.83,
+       282
+      ],
+      [
+       36.0,
+       282
+      ],
+      [
+       39.0,
+       301
+      ],
+      [
+       39.67,
+       301
+      ]
+     ],
+     "band": [
+      22.5,
+      35.83,
+      "142 IN 80 BALLS"
+     ],
+     "ind_lab": "INDIA 397",
+     "sl_lab": "SRI LANKA 301",
+     "foot": "AFTER 35 OVERS: INDIA 281 · SRI LANKA 279",
+     "foot2": "RED DOTS: SRI LANKA WICKETS"
+    },
+    "dim": 0.9,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/rohit_bg/plain.jpg"
+   }
+  },
+  {
+   "vo": "वेल्लालगे made ninety-four off sixty-four balls, the highest ODI score by a Sri Lankan from number eight or lower. Nine fours, seven sixes. Six short of a hundred, bowled by बुमराह.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "THE REPLAY ROOM · 2ND ODI",
+    "lines": [
+     {
+      "t": "94 OFF 64"
+     },
+     {
+      "t": "SIX SHORT",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "94",
+       "OFF 64 BALLS",
+       "9 FOURS · 7 SIXES",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "142",
+       "THE STAND",
+       "80 BALLS · WITH HASARANGA"
+      ],
+      [
+       "NO. 8+",
+       "SRI LANKA'S HIGHEST",
+       "ODI SCORE FROM NO. 8 OR LOWER"
+      ],
+      [
+       "6",
+       "SHORT OF A HUNDRED",
+       "BOWLED BY BUMRAH"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/rohit_bg/plain.jpg"
+   }
+  },
+  {
+   "vo": "Where did India bowl? Short and back-of-a-length balls went for eleven an over, but brought six wickets. Good length, six point seven. Full balls, six. Yorkers and full tosses, just four.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "THE REPLAY ROOM · 2ND ODI",
+    "lines": [
+     {
+      "t": "WHERE INDIA'S"
+     },
+     {
+      "t": "SEAMERS BOWLED",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "lenbars",
+     "rows": [
+      [
+       "SHORT / BACK OF A LENGTH",
+       "62 BALLS · 6 WICKETS",
+       11.3,
+       [
+        255,
+        96,
+        96
+       ]
+      ],
+      [
+       "GOOD LENGTH",
+       "44 BALLS · 2 WICKETS",
+       6.7,
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "FULL",
+       "54 BALLS · 1 WICKET",
+       6.0,
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "YORKER / FULL TOSS",
+       "24 BALLS · 0 WICKETS",
+       4.0,
+       [
+        90,
+        210,
+        255
+       ]
+      ]
+     ],
+     "foot": "RUNS PER OVER · BUMRAH, SIRAJ, BRAR, NITISH"
+    },
+    "dim": 0.9,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/rohit_bg/plain.jpg"
+   }
+  },
+  {
+   "vo": "And मोहम्मद सिराज. Left out of the first ODI, back for the second. Three wickets, the most for India. Two in two balls in the thirty-sixth over broke the stand. He gave away eighty-three, with one twenty-run over. बुमराह went at four point two seven.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "THE REPLAY ROOM · 2ND ODI",
+    "lines": [
+     {
+      "t": "SIRAJ"
+     },
+     {
+      "t": "BROKE THE STAND",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "3",
+       "WICKETS · MOST FOR INDIA",
+       "AFTER MISSING THE 1ST ODI",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "2 IN 2",
+       "BALLS · 36TH OVER",
+       "HASARANGA, THEN CHAMEERA"
+      ],
+      [
+       "9.2",
+       "SIRAJ ECONOMY",
+       "83 RUNS IN 9 OVERS"
+      ],
+      [
+       "4.3",
+       "BUMRAH ECONOMY",
+       "37 RUNS IN 8.4 OVERS",
+       [
+        90,
+        210,
+        255
+       ]
+      ]
+     ]
+    },
+    "dim": 0.15,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/indsl2_bg/hug.jpg",
+    "name": "Mohammed Siraj",
+    "info": "3 FOR 83 · BACK AFTER BEING LEFT OUT"
+   }
+  },
+  {
+   "vo": "Who won it? रोहित शर्मा's one seventy-nine, बुमराह's four point two seven, or सिराज's two in two balls? Tell us in the comments.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "THE REPLAY ROOM · 2ND ODI",
+    "lines": [
+     {
+      "t": "WHO WON"
+     },
+     {
+      "t": "THE MATCH?",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/indsl2_bg/bumrah.jpg",
+    "name": "Jasprit Bumrah",
+    "info": "2 FOR 37 · ECONOMY 4.27"
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "India vs Sri Lanka - 2nd ODI Analysis | How 397 Held vs a 142-Run Stand #Shorts",
+   "description": "India vs Sri Lanka, 2nd ODI at the M Chinnaswamy Stadium, Bengaluru (16 December 2026): India made 397/8 (Rohit Sharma 179 off 122, Player of the Match; Ishan Kishan 64, Shubman Gill 52) and won by 96 runs to level the series 1-1. Sri Lanka were 140/6 after 22 overs, then Dunith Wellalage (94 off 64) and Wanindu Hasaranga added 142 in 80 balls before Mohammed Siraj took two wickets in two balls in the 36th over; Sri Lanka were all out for 301. India's seamers conceded 11.3 an over on short and back-of-a-length balls (6 wickets), 6.7 on good length, 6.0 full, 4.0 on yorkers and full tosses; Jasprit Bumrah went at 4.27, Siraj 3 for 83.\n\nSources: ESPNcricinfo ball-by-ball, post-match presentation.\n\n#INDvSL #IndiaVsSriLanka #2ndODI",
+   "tags": [
+    "India vs Sri Lanka",
+    "India vs Sri Lanka 2nd ODI",
+    "IND vs SL 2nd ODI",
+    "Sri Lanka vs India ODI",
+    "Rohit Sharma 179",
+    "Mohammed Siraj",
+    "Dunith Wellalage",
+    "Jasprit Bumrah",
+    "Bengaluru ODI",
+    "Replay Room"
+   ]
+  }
+ }
+}

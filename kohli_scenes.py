@@ -135,7 +135,41 @@ def _w_wagon(c, s, w, t, D):
     if w.get("foot"): text(c, w["foot"], 540, cy + R + 215, E.fit(w["foot"], 960, 66, "bebas", 3), "bebas", GOLD, q, "c", track=3)
 
 
-WID = {"wagon": _w_wagon, "bids": _w_bids, "years": _w_years, "big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
+def _w_chase(c, s, w, t, D):
+    """Cumulative run lines of two innings against overs (x 0-50, y 0-400) with wicket dots and a shaded stand band."""
+    L, Rr, T, Bt = 130, 1000, 700, 1400; a = eo(prog(t, .05, .5)); xs = lambda o: L + (Rr - L) * o / 50; ys = lambda r: Bt - (Bt - T) * r / 400
+    _panel(c, 50, 640, 980, 880, a)
+    for g in (100, 200, 300, 400): c.drawLine(L, ys(g), Rr, ys(g), paint((120, 160, 255), .18 * a)); text(c, str(g), L - 14, ys(g) + 10, 26, "bebas", MUTE, a, "r")
+    for o in (0, 10, 20, 30, 40, 50): text(c, str(o), xs(o), Bt + 40, 26, "bebas", MUTE, a, "c")
+    text(c, "OVERS", Rr, Bt + 80, 24, "monoSB", MUTE, a, "r", track=2)
+    if w.get("band"):
+        b0, b1, lab = w["band"]; qb = eo(prog(t, D * .45, D * .45 + .5)); c.drawRect(skia.Rect.MakeLTRB(xs(b0), T, xs(b1), Bt), paint((255, 96, 96), .16 * qb)); text(c, lab, (xs(b0) + xs(b1)) / 2, T + 46, 34, "bebas", RED, qb, "c", track=2)
+    p = eo(prog(t, .3, max(1.2, D * .78))) * 50
+    for pts, col, wd in ((w["ind"], GOLD, 7), (w["sl"], (90, 210, 255), 7)):
+        path = skia.Path(); first = True
+        for (o, r) in pts:
+            if o > p: break
+            (path.moveTo if first else path.lineTo)(xs(o), ys(r)); first = False
+        pp = paint(col, 1, stroke=wd); pp.setStrokeCap(skia.Paint.kRound_Cap); pp.setStrokeJoin(skia.Paint.kRound_Join); c.drawPath(path, pp)
+    for (o, r) in w["wk"]:
+        if o <= p: c.drawCircle(xs(o), ys(r), 10, paint((255, 96, 96), 1)); c.drawCircle(xs(o), ys(r), 10, paint((255, 255, 255), .9, stroke=2.5))
+    q = eo(prog(t, D * .6, D * .6 + .5))
+    text(c, w["ind_lab"], xs(50) - 6, ys(w["ind"][-1][1]) - 20, 40, "bebas", GOLD, q, "r", track=2); text(c, w["sl_lab"], xs(w["sl"][-1][0]) + 8, ys(w["sl"][-1][1]) - 20, 40, "bebas", (90, 210, 255), q, "c", track=2)
+    if w.get("foot"): text(c, w["foot"], 540, 1600, E.fit(w["foot"], 980, 52, "bebas", 3), "bebas", (255, 255, 255), eo(prog(t, D * .5, D * .5 + .6)), "c", track=3)
+    if w.get("foot2"): text(c, w["foot2"], 540, 1668, E.fit(w["foot2"], 980, 44, "bebas", 3), "bebas", GOLD, eo(prog(t, D * .55, D * .55 + .6)), "c", track=3)
+
+
+def _w_lenbars(c, s, w, t, D):
+    """Horizontal bars: runs per over by length. rows = (label, sub, value, colour)."""
+    rows = w["rows"]; y0 = 770; rh = 190; top = max(r[2] for r in rows)
+    for i, (lab, sub, v, col) in enumerate(rows):
+        q = eo(prog(t, .2 + .25 * i, .8 + .25 * i)); y = y0 + i * rh; _panel(c, 60, y, 960, rh - 22, q)
+        text(c, lab, 100, y + 56, E.fit(lab, 620, 52, "bebas", 2), "bebas", (255, 255, 255), q, track=2); text(c, sub, 100, y + 96, E.fit(sub, 620, 30, "bebas", 3), "bebas", MUTE, q, track=3)
+        rrect(c, 100, y + 114, max(14, 620 * v / top * q), 26, 13, col, q); text(c, "%.1f" % v, 980, y + 120, 98, "bebas", col, q, "r", glow=6)
+    if w.get("foot"): text(c, w["foot"], 540, y0 + len(rows) * rh + 70, E.fit(w["foot"], 960, 56, "bebas", 3), "bebas", GOLD, eo(prog(t, D * .55, D * .55 + .6)), "c", track=3)
+
+
+WID = {"chase": _w_chase, "lenbars": _w_lenbars, "wagon": _w_wagon, "bids": _w_bids, "years": _w_years, "big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
 
 
 def sc_kbg(c, g, t, D, s):

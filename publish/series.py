@@ -49,6 +49,7 @@ EPISODES = {
     "nz_ind_series_review_long": ("replay", "14", "India vs New Zealand Test Series Review"),
     "ind_sl_1odi_inn1": ("replay", "15", "India vs Sri Lanka 1st ODI India Innings"),
     "ind_sl_1odi_analysis": ("replay", "16", "India vs Sri Lanka 1st ODI What Went Wrong"),
+    "ind_sl_2odi_replay": ("replay", "17", "India vs Sri Lanka 2nd ODI How 397 Held"),
     "lab_ep4_kohli_rauf_19th_over_hi": ("lab", "04h", "Kohli v Rauf The 19th Over Hindi"),
     "lab_ep4_kohli_rauf_19th_over": ("lab", "04", "Kohli v Rauf The 19th Over"),
     "lab_ep3_vaibhav_204": ("lab", "03", "Vaibhav Suryavanshi 204 Off 53"),
