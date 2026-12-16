@@ -1,0 +1,590 @@
+{
+ "slug": "psl_vs_ipl_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORIES",
+ "tagsub": "IPL vs PSL · THE MONEY GAP",
+ "short_gap": {
+  ".": 0.9,
+  "?": 1.0,
+  "!": 0.9,
+  "default": 0.55
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep40_IPL_vs_PSL_The_Money_Gap_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL vs PSL",
+  "lines": [
+   {
+    "t": "$2.8 MILLION."
+   },
+   {
+    "t": "ONE PLAYER",
+    "c": "gold"
+   }
+  ],
+  "hero": "2.8M",
+  "herosize": 420
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "$2.8 MILLION"
+   },
+   {
+    "t": "ONE PLAYER",
+    "c": "gold"
+   }
+  ],
+  "sub": "MARSH · IPL VS PSL",
+  "hero": "2.8M"
+ },
+ "sources": [
+  "Mitchell Marsh to Hyderabad Kingsmen: three years, USD 8.4 million (USD 2.8 million a year, about Rs 25.8 crore), confirmed to ESPNcricinfo by franchise and PSL officials; reported by Dawn, Geo, Business Recorder, Zee News, India TV (14-15 Dec 2026). Announced his IPL exit on 13 Dec 2026.",
+  "Marsh's LSG salary Rs 3.4 crore a season and IPL/PSL weeks: The Cricket News (Yahoo Sports, 14 Dec 2026).",
+  "PSL salary cap PKR 45 crore (50.5 crore with a direct signing), six direct signings before 23 Nov 2026 (Short PKR 9.15 cr, Ferguson 7.63, Henry 7.07, Kamindu Mendis 6.38, Rashid 6.20, Morris 5.50), PSL 12 dates 18 Mar-2 May 2027: MyKhel (27 Nov 2026), Pakistan Observer (15 Dec 2026: Nissanka USD 1.2 million, three years, Karachi Kings).",
+  "IPL 2025-27 salary cap Rs 157 crore for 2027: IPL regulations as reported by Business Today and Olympics.com; Houlihan Lokey IPL valuation study (29 Jul 2026): USD 20.6 billion, RCB sale USD 1.78 billion.",
+  "PSL expansion: Sialkot PKR 1.85 bn and Hyderabad PKR 1.75 bn (USD 12.75 million combined), 8 Jan 2026: Dawn, Tribune, AP/WTOP. PSL 2026-29 broadcast rights PKR 26.11 bn (about USD 93 million): Dawn, Tribune.",
+  "Pakistani pay figures (Saim Ayub USD 450,000; Babar Azam and Shaheen Afridi about a tenth of Marsh's deal) and the second-window signings: channel owner's analysis and commentary notes; Pathirana (Rs 28 crore) and Joon (Rs 19.75 crore) from the IPL 2027 auction, 16 Dec 2026.",
+  "Photos: official IPL site headshots and channel owner's licensed images, cut out onto our own background; franchise marks only to identify teams."
+ ],
+ "short": [
+  {
+   "vo": "Two point eight million dollars. A year. For one cricketer. Mitchell Marsh has left the IPL for the PSL. That is more than a whole PSL team may spend on its squad.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL vs PSL · THE MONEY GAP",
+    "lines": [
+     {
+      "t": "$2.8 MILLION"
+     },
+     {
+      "t": "A YEAR, ONE PLAYER",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0,
+    "photo": "data/licensed/ref/psl_bg/hero.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "at": 0.5
+     }
+    ],
+    "name": "Mitchell Marsh",
+    "info": "LSG → HYDERABAD KINGSMEN"
+   }
+  },
+  {
+   "vo": "हैदराबाद Kingsmen signed him for three years, eight point four million dollars in all. At लखनऊ he earned three point four crore a season. Seven times less. And the PSL runs five weeks, the IPL eleven.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL vs PSL · THE MONEY GAP",
+    "lines": [
+     {
+      "t": "MARSH'S"
+     },
+     {
+      "t": "PAY RISE",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "$8.4 M",
+       "THREE YEARS · KINGSMEN",
+       "$2.8 MILLION A YEAR",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "₹3.4 CR",
+       "HIS LSG SALARY",
+       "PER SEASON"
+      ],
+      [
+       "7×",
+       "THE PAY RISE",
+       "₹25.8 CR A YEAR VS ₹3.4 CR",
+       [
+        70,
+        225,
+        140
+       ]
+      ],
+      [
+       "5 vs 11",
+       "WEEKS OF CRICKET",
+       "PSL VS IPL"
+      ]
+     ]
+    },
+    "dim": 0.15,
+    "photo": "data/licensed/ref/psl_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Pakistan's own stars? The best paid Pakistani last year, साइम अयूब, got four hundred and fifty thousand dollars. Marsh earns six times that. बाबर आज़म and शाहीन अफ़रीदी get about a tenth.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL vs PSL · THE MONEY GAP",
+    "lines": [
+     {
+      "t": "AND PAKISTAN'S"
+     },
+     {
+      "t": "OWN STARS?",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "ladder",
+     "rows": [
+      [
+       "MARSH",
+       "KINGSMEN · A YEAR",
+       "$2.8M"
+      ],
+      [
+       "SAIM AYUB",
+       "BEST PAKISTANI, 2025",
+       "$450K"
+      ],
+      [
+       "BABAR · SHAHEEN",
+       "ABOUT A TENTH",
+       "1/10"
+      ]
+     ],
+     "total": "MARSH EARNS 6× THE BEST PAKISTANI"
+    },
+    "dim": 0.15,
+    "photo": "data/licensed/ref/psl_bg/plain2.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "How? A PSL team's salary cap is forty-five crore Pakistani rupees, about one point six million dollars. The IPL cap is one fifty-seven crore rupees, about seventeen million. But a second signing window has no limit, outside the cap.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL vs PSL · THE MONEY GAP",
+    "lines": [
+     {
+      "t": "THE SALARY"
+     },
+     {
+      "t": "CAP GAP",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹157 CR",
+       "IPL SALARY CAP 2027",
+       "ABOUT $17 MILLION",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "PKR 45 CR",
+       "PSL SALARY CAP",
+       "ABOUT $1.6 MILLION",
+       [
+        70,
+        225,
+        140
+       ]
+      ],
+      [
+       "$2.8 M",
+       "MARSH, ONE PLAYER",
+       "MORE THAN THE WHOLE PSL CAP"
+      ],
+      [
+       "NO LIMIT",
+       "SECOND SIGNING WINDOW",
+       "OUTSIDE THE CAP"
+      ]
+     ]
+    },
+    "dim": 0.15,
+    "photo": "data/licensed/ref/psl_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "He is not alone. Six teams signed stars directly before the auction: मैट शॉर्ट, लॉकी फर्ग्यूसन, मैट हेनरी, कमिंडु मेंडिस, आदिल राशिद and Lance Morris. Short's fee, nine point one five crore rupees, was the biggest.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL vs PSL · THE MONEY GAP",
+    "lines": [
+     {
+      "t": "SIX STARS"
+     },
+     {
+      "t": "SIGNED EARLY",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "SHORT",
+       "RAWALPINDIZ",
+       "PKR 9.15 CR",
+       [
+        255,
+        200,
+        40
+       ],
+       "data/licensed/in/ipl_all/matt_short_ipl.png"
+      ],
+      [
+       "FERGUSON",
+       "QUETTA GLADIATORS",
+       "PKR 7.63 CR",
+       [
+        255,
+        255,
+        255
+       ],
+       "data/licensed/in/ipl_all/lockie_ferguson_ipl.png"
+      ],
+      [
+       "HENRY",
+       "ISLAMABAD UNITED",
+       "PKR 7.07 CR",
+       [
+        255,
+        255,
+        255
+       ],
+       "data/licensed/in/ipl_all/matt_henry_ipl.png"
+      ],
+      [
+       "KAMINDU",
+       "LAHORE QALANDARS",
+       "PKR 6.38 CR",
+       [
+        255,
+        255,
+        255
+       ],
+       "data/licensed/in/ipl_all/kamindu_mendis_ipl.png"
+      ]
+     ]
+    },
+    "dim": 0.15,
+    "photo": "data/licensed/ref/psl_bg/plain2.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Then the second window. कुसल मेंडिस signed for three years. पथुम निसंका went to Karachi Kings, one point two million dollars. Jake Fraser-McGurk left the IPL auction for Multan Sultans. Marco Jansen may be next.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL vs PSL · THE MONEY GAP",
+    "lines": [
+     {
+      "t": "THEN THE"
+     },
+     {
+      "t": "SECOND WAVE",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "MARSH",
+       "KINGSMEN · $8.4M",
+       "3 YEARS",
+       [
+        255,
+        200,
+        40
+       ],
+       "data/licensed/cut/mitch_marsh_ipl.png"
+      ],
+      [
+       "NISSANKA",
+       "KARACHI KINGS",
+       "$1.2M · 3 YEARS",
+       [
+        255,
+        255,
+        255
+       ],
+       "data/licensed/cut/nissanka_sl_new.png"
+      ],
+      [
+       "FRASER-MCGURK",
+       "MULTAN SULTANS",
+       "OUT OF IPL AUCTION",
+       [
+        255,
+        255,
+        255
+       ],
+       "data/licensed/cut/fraser_mcgurk_dc.png"
+      ],
+      [
+       "KUSAL MENDIS",
+       "PSL · 3 YEARS",
+       "SIGNED"
+      ]
+     ]
+    },
+    "dim": 0.15,
+    "photo": "data/licensed/ref/psl_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "The scale? The IPL is a twenty point six billion dollar business. Royal Challengers alone sold for one point seven eight billion. Both new PSL teams together cost twelve point seven five million. That is one hundred and forty times less.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL vs PSL · THE MONEY GAP",
+    "lines": [
+     {
+      "t": "THE REAL"
+     },
+     {
+      "t": "SCALE",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "$20.6 BN",
+       "IPL BUSINESS VALUE",
+       "2026 VALUATION",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "$1.78 BN",
+       "RCB ALONE SOLD FOR",
+       "ONE IPL TEAM"
+      ],
+      [
+       "$12.75 M",
+       "BOTH NEW PSL TEAMS",
+       "SIALKOT + HYDERABAD",
+       [
+        70,
+        225,
+        140
+       ]
+      ],
+      [
+       "140×",
+       "RCB VS BOTH TEAMS",
+       "$1.78 BN VS $12.75 M"
+      ]
+     ]
+    },
+    "dim": 0.15,
+    "photo": "data/licensed/ref/psl_bg/plain2.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Same day, the IPL auction. पथिराना, twenty-eight crore. सिद्धार्थ जून, uncapped, nineteen point seven five. Hetmyer joins Sunrisers. One big cheque, or a bigger league? Tell us in the comments.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL vs PSL · THE MONEY GAP",
+    "lines": [
+     {
+      "t": "IPL OR PSL?"
+     },
+     {
+      "t": "TELL US",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹28 CR",
+       "PATHIRANA · MI",
+       "IPL RECORD",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "₹19.75 CR",
+       "JOON · LSG",
+       "UNCAPPED RECORD"
+      ],
+      [
+       "SRH",
+       "SHIMRON HETMYER",
+       "AT SUNRISERS",
+       [
+        255,
+        200,
+        40
+       ],
+       "data/licensed/in/ipl_all/shimron_hetmyer_ipl.png"
+      ],
+      [
+       "$2.8 M",
+       "MARSH · PSL",
+       "ONE PLAYER, ONE YEAR",
+       [
+        70,
+        225,
+        140
+       ]
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/psl_bg/close.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "IPL vs PSL: Mitchell Marsh's $2.8 Million Deal, Explained | Data Stories Ep 40 #Shorts",
+   "description": "IPL vs PSL: Mitchell Marsh signed with Hyderabad Kingsmen for USD 8.4 million over three years (USD 2.8 million a year) after announcing his IPL exit, against Rs 3.4 crore at Lucknow Super Giants. The PSL salary cap is PKR 45 crore per team (about USD 1.6 million); the IPL's is Rs 157 crore. How the money compares, who else has left, and the scale gap (IPL USD 20.6 billion; RCB sold for USD 1.78 billion).\n\nSources: ESPNcricinfo, Dawn, Geo, MyKhel, Pakistan Observer, Houlihan Lokey, The Cricket News.\n\n#IPLvsPSL #MitchellMarsh #PSL2027 #IPL2027",
+   "tags": [
+    "IPL vs PSL",
+    "Mitchell Marsh PSL",
+    "Mitchell Marsh Hyderabad Kingsmen",
+    "PSL 2027",
+    "IPL 2027",
+    "IPL vs PSL salary",
+    "Pakistan Super League",
+    "Marsh LSG",
+    "Data Stories"
+   ]
+  }
+ }
+}

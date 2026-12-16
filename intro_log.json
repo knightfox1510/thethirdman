@@ -183,7 +183,9 @@
   "flip",
   "kinetic",
   "fieldmap",
-  "stumps"
+  "stumps",
+  "flip",
+  "kinetic"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -369,6 +371,8 @@
   "rohit_back_to_back_2026": "flip",
   "rohit_back_to_back_2026__igshort": "kinetic",
   "ind_sl_2odi_replay": "fieldmap",
-  "ind_sl_2odi_replay__igshort": "stumps"
+  "ind_sl_2odi_replay__igshort": "stumps",
+  "psl_vs_ipl_2027": "flip",
+  "psl_vs_ipl_2027__igshort": "kinetic"
  }
 }

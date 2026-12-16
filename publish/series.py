@@ -111,6 +111,7 @@ EPISODES = {
     "hope_srh_2027": ("data", "37", "Shai Hope to SRH"),
     "saharan_lsg_2027": ("data", "38", "Uday Saharan to LSG"),
     "joon_lsg_2027": ("data", "39", "Siddharth Joon to LSG"),
+    "psl_vs_ipl_2027": ("data", "40", "IPL vs PSL The Money Gap"),
     "bhogle_never_played": ("channel", "04", "Harsha Bhogle, The Man Who Never Played for India"),
     "dyk_third_man": ("didyouknow", "01", "Third Man, Position and the Name Mystery"),
     "dyk_fielding_positions": ("didyouknow", "02", "Fielding Positions, Reading the Names"),
