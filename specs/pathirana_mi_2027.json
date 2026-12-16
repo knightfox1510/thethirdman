@@ -1,0 +1,314 @@
+{
+ "slug": "pathirana_mi_2027",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "data",
+ "tag": "DATA STORIES",
+ "tagsub": "IPL 2027 AUCTION · PATHIRANA TO MI",
+ "short_gap": {
+  ".": 0.9,
+  "?": 1.0,
+  "!": 0.9,
+  "default": 0.55
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Data_Story_Ep36_Pathirana_to_Mumbai_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "IPL 2027 AUCTION",
+  "lines": [
+   {
+    "t": "PATHIRANA TO MI."
+   },
+   {
+    "t": "₹28 CRORE",
+    "c": "gold"
+   }
+  ],
+  "hero": "28",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "PATHIRANA TO MI,"
+   },
+   {
+    "t": "₹28 CRORE",
+    "c": "gold"
+   }
+  ],
+  "sub": "A NEW IPL AUCTION RECORD",
+  "hero": "28"
+ },
+ "sources": [
+  "IPL 2027 auction, Goa, 16 Dec 2026: Matheesha Pathirana sold to Mumbai Indians for Rs 28 crore (auction app player page seen live by the channel owner: base Rs 2 crore, final Rs 28 crore, Delhi Capitals the last rival bidder at Rs 27.75 crore).",
+  "Previous records: Rishabh Pant Rs 27 crore, Lucknow Super Giants (2025 auction): Al Jazeera, Tribune, Outlook; Cameron Green Rs 25.20 crore, KKR (2026 auction): ESPN, Gulf News; Pathirana Rs 18 crore, KKR (2026 auction): Outlook, Free Press Journal.",
+  "Death-over economy and wickets, IPL 2025-26 (overs 17-20, legal balls, pace bowlers league average 10.39 runs an over): Sportmonks ball-by-ball. Mumbai attack = retained list plus Pathirana.",
+  "Photo supplied by the channel owner (rights confirmed by the owner)."
+ ],
+ "short": [
+  {
+   "vo": "Matheesha पथिराना is a मुंबई Indian. Twenty-eight crore, after दिल्ली pushed it to twenty-seven point seven five. A new IPL record.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "PATHIRANA TO MI,"
+     },
+     {
+      "t": "₹28 CRORE",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/pathirana_bg/hero.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "at": 0.5
+     }
+    ],
+    "name": "Matheesha Pathirana",
+    "info": "PACE BOWLER · SRI LANKA"
+   }
+  },
+  {
+   "vo": "The old record was ऋषभ पंत, twenty-seven crore, at लखनऊ. Last auction, Cameron Green got twenty-five point two. And पथिराना himself went for eighteen crore, to कोलकाता.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "THE NEW"
+     },
+     {
+      "t": "RECORD",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹28 CR",
+       "PATHIRANA · MI",
+       "2027",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "₹27 CR",
+       "PANT · LSG",
+       "THE OLD RECORD"
+      ],
+      [
+       "₹25.2 CR",
+       "GREEN · KKR",
+       "2026 AUCTION"
+      ],
+      [
+       "₹18 CR",
+       "PATHIRANA · KKR",
+       "2026 AUCTION"
+      ]
+     ]
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/pathirana_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Why so much? The death overs. In the last two IPL seasons, he gave nine point six nine an over at the death. The league gave ten point three nine. Eleven wickets, in a hundred and forty-three balls.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "THE DEATH"
+     },
+     {
+      "t": "OVERS",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "big",
+     "t": "9.69",
+     "sub": "RUNS AN OVER AT THE DEATH",
+     "foot": "LEAGUE AVERAGE 10.39 · 11 WICKETS IN 143 BALLS"
+    },
+    "dim": 0.2,
+    "photo": "data/licensed/ref/pathirana_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Now look at मुंबई's attack. बुमराह, पथिराना, Bosch, अर्शदीप. All four under the league average at the death. Only शार्दुल ठाकुर is above it.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "MUMBAI'S"
+     },
+     {
+      "t": "DEATH ATTACK",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "ladder",
+     "rows": [
+      [
+       "BUMRAH",
+       "176 BALLS · 14 WICKETS",
+       "7.26"
+      ],
+      [
+       "PATHIRANA",
+       "143 BALLS · 11 WICKETS",
+       "9.69"
+      ],
+      [
+       "BOSCH",
+       "49 BALLS · 5 WICKETS",
+       "9.80"
+      ],
+      [
+       "ARSHDEEP",
+       "194 BALLS · 16 WICKETS",
+       "9.90"
+      ],
+      [
+       "THAKUR",
+       "102 BALLS · 10 WICKETS",
+       "10.71"
+      ]
+     ],
+     "total": "LEAGUE AVERAGE 10.39"
+    },
+    "dim": 0.3,
+    "photo": "data/licensed/ref/pathirana_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Is this the best death attack in the IPL? Tell us in the comments.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "BEST DEATH"
+     },
+     {
+      "t": "ATTACK?",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "photo": "data/licensed/ref/pathirana_bg/hero.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "name": "Your call",
+    "info": "BUMRAH · PATHIRANA · ARSHDEEP · BOSCH"
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Matheesha Pathirana to Mumbai Indians for 28 Crore | IPL Record #Shorts",
+   "description": "Matheesha Pathirana to Mumbai Indians: the Sri Lanka pace bowler was sold to Mumbai for Rs 28 crore at the IPL 2027 auction in Goa on 16 December 2026, above Rishabh Pant's Rs 27 crore record. At the death in IPL 2025-26 he gave 9.69 runs an over (league 10.39) with 11 wickets in 143 balls. Mumbai's death attack: Bumrah 7.26, Pathirana 9.69, Bosch 9.80, Arshdeep 9.90, Thakur 10.71.\n\nSources: IPL 2027 auction coverage, Al Jazeera, Tribune, Outlook, ESPN, Gulf News, Sportmonks.\n\n#Pathirana #MumbaiIndians #IPL2027 #IPLAuction",
+   "tags": [
+    "Matheesha Pathirana",
+    "Pathirana Mumbai Indians",
+    "Pathirana 28 crore",
+    "IPL 2027 auction",
+    "IPL auction record",
+    "Mumbai Indians",
+    "Jasprit Bumrah",
+    "death overs",
+    "Data Stories"
+   ]
+  }
+ }
+}
