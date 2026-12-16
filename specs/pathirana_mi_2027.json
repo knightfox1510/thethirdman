@@ -50,6 +50,7 @@
  },
  "sources": [
   "IPL 2027 auction, Goa, 16 Dec 2026: Matheesha Pathirana sold to Mumbai Indians for Rs 28 crore (auction app player page seen live by the channel owner: base Rs 2 crore, final Rs 28 crore, Delhi Capitals the last rival bidder at Rs 27.75 crore).",
+  "Pathirana injuries: hamstring, ruled out of IPL 2026 (Republic World, MyKhel, Khel Now); calf strain, ruled out of the T20 World Cup 2026 (Free Press Journal, Outlook). Malinga at Mumbai (2013-19), Bumrah and Pathirana death-over figures: Sportmonks.",
   "Previous records: Rishabh Pant Rs 27 crore, Lucknow Super Giants (2025 auction): Al Jazeera, Tribune, Outlook; Cameron Green Rs 25.20 crore, KKR (2026 auction): ESPN, Gulf News; Pathirana Rs 18 crore, KKR (2026 auction): Outlook, Free Press Journal.",
   "Death-over economy and wickets, IPL 2025-26 (overs 17-20, legal balls, pace bowlers league average 10.39 runs an over): Sportmonks ball-by-ball. Mumbai attack = retained list plus Pathirana.",
   "Photos supplied by the channel owner (rights confirmed by the owner); other player heads from the IPL site headshots."
@@ -91,7 +92,7 @@
    }
   },
   {
-   "vo": "The old record was ऋषभ पंत, twenty-seven crore, at लखनऊ. Last auction, Cameron Green got twenty-five point two. And पथिराना himself went for eighteen crore, to कोलकाता.",
+   "vo": "The old record was रिषभ पंत, twenty-seven crore, at लखनऊ. Last auction, Cameron Green got twenty-five point two. And पथिराना himself went for eighteen crore, to कोलकाता.",
    "scene": {
     "type": "kbg",
     "kicker": "IPL 2027 AUCTION · GOA",
@@ -168,41 +169,7 @@
    }
   },
   {
-   "vo": "Why so much? The death overs. In the last two IPL seasons, he gave nine point six nine an over at the death. The league gave ten point three nine. Eleven wickets, in a hundred and forty-three balls.",
-   "scene": {
-    "type": "kbg",
-    "kicker": "IPL 2027 AUCTION · GOA",
-    "lines": [
-     {
-      "t": "THE DEATH"
-     },
-     {
-      "t": "OVERS",
-      "c": "gold"
-     }
-    ],
-    "widget": {
-     "k": "big",
-     "t": "9.69",
-     "sub": "RUNS AN OVER AT THE DEATH",
-     "foot": "LEAGUE AVERAGE 10.39 · 11 WICKETS IN 143 BALLS"
-    },
-    "dim": 0.2,
-    "photo": "data/licensed/ref/pathirana_bg/plain.jpg",
-    "sfx": [
-     {
-      "kind": "whoosh",
-      "at": 0.02
-     },
-     {
-      "kind": "stamp",
-      "at": 0.3
-     }
-    ]
-   }
-  },
-  {
-   "vo": "Now look at मुंबई's attack. बुमराह, पथिराना, Bosch, अर्शदीप. All four under the league average at the death. Only शार्दुल ठाकुर is above it.",
+   "vo": "Why so much? The death overs. In the last two seasons, he gave nine point six nine an over there, against the league's ten point three nine. Now look at मुंबई's attack. बुमराह, पथिराना, Bosch, अर्शदीप. All four under the league average at the death. Only शार्दुल ठाकुर is above it.",
    "scene": {
     "type": "kbg",
     "kicker": "IPL 2027 AUCTION · GOA",
@@ -252,6 +219,127 @@
      "total": "LEAGUE AVERAGE 10.39"
     },
     "dim": 0.3,
+    "photo": "data/licensed/ref/pathirana_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "मुंबई have done this before. लसिथ मलिंगा, at the death for मुंबई: eight point four nine an over, against nine point five for the league. बुमराह: seven point eight seven, against nine point eight. And पथिराना, across his IPL career: eight point four seven, against ten point three.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "MALINGA,"
+     },
+     {
+      "t": "BUMRAH, NOW HIM",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "ladder",
+     "rows": [
+      [
+       "MALINGA · MI",
+       "601 BALLS · 61 WKTS · LEAGUE 9.5",
+       "8.49",
+       "INIT:LM"
+      ],
+      [
+       "BUMRAH · MI",
+       "1,423 BALLS · 115 WKTS · LEAGUE 9.8",
+       "7.87",
+       "data/licensed/cut/bumrah_thumb.png"
+      ],
+      [
+       "PATHIRANA",
+       "388 BALLS · 35 WKTS · LEAGUE 10.3",
+       "8.47",
+       "data/licensed/cut/pathirana_mi_thumb.png"
+      ]
+     ],
+     "total": "ALL 1 TO 2 RUNS BETTER THAN THE LEAGUE"
+    },
+    "dim": 0.3,
+    "photo": "data/licensed/ref/pathirana_bg/plain.jpg",
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "vo": "The risk is fitness. In twenty twenty-six, कोलकाता paid eighteen crore, and he bowled eight balls. A hamstring injury ended his season. A calf strain had already ruled him out of the T-twenty World Cup. Twenty-eight crore needs him on the park.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "IPL 2027 AUCTION · GOA",
+    "lines": [
+     {
+      "t": "THE ONLY"
+     },
+     {
+      "t": "QUESTION",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "tiles",
+     "rows": [
+      [
+       "₹18 CR",
+       "PRICE IN 2026",
+       "KKR",
+       [
+        255,
+        200,
+        40
+       ],
+       "data/licensed/cut/pathirana_sl_thumb.png"
+      ],
+      [
+       "8",
+       "BALLS BOWLED",
+       "NO WICKETS",
+       [
+        255,
+        96,
+        96
+       ]
+      ],
+      [
+       "HAMSTRING",
+       "SEASON OVER",
+       "RULED OUT OF IPL 2026",
+       [
+        255,
+        96,
+        96
+       ]
+      ],
+      [
+       "CALF",
+       "T20 WORLD CUP",
+       "RULED OUT"
+      ]
+     ]
+    },
+    "dim": 0.2,
     "photo": "data/licensed/ref/pathirana_bg/plain.jpg",
     "sfx": [
      {

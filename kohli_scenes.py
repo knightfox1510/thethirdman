@@ -48,7 +48,9 @@ def _w_big(c, s, w, t, D):
 
 def _circ(c, path, cx, cy, r, a):
     """Player head in a round photo disc (square pre-cropped image), thin gold ring."""
-    c.drawCircle(cx, cy, r + 5, paint(GOLD, a)); c.save(); p = skia.Path(); p.addCircle(cx, cy, r); c.clipPath(p, skia.ClipOp.kIntersect, True)
+    c.drawCircle(cx, cy, r + 5, paint(GOLD, a))
+    if path.startswith("INIT:"): c.drawCircle(cx, cy, r, paint((20, 40, 100), a)); text(c, path[5:], cx, cy + r * .3, r * .9, "bebas", (255, 255, 255), a, "c", track=1); return
+    c.save(); p = skia.Path(); p.addCircle(cx, cy, r); c.clipPath(p, skia.ClipOp.kIntersect, True)
     im = _img(path); c.drawImageRect(im, skia.Rect.MakeXYWH(cx - r, cy - r, 2 * r, 2 * r), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), paint((255, 255, 255), a)); c.restore()
 
 
@@ -69,7 +71,7 @@ def _w_ladder(c, s, w, t, D):
         q = eo(prog(t, .15 + .35 * i, .6 + .35 * i)); y = y0 + i * (rh + 14); dx = (1 - q) * 80
         _panel(c, 80 + dx, y, 920, rh, q); tx = 120 + (110 if len(r) > 3 else 0)
         if len(r) > 3: _circ(c, r[3], 168 + dx, y + rh / 2, 44, q)
-        text(c, r[0], tx + dx, y + 62, 58, "bebas", (255, 255, 255), q, track=2); text(c, r[1], tx + dx, y + 100, E.fit(r[1], 560, 30, "bebas", 3), "bebas", MUTE, q, track=3)
+        text(c, r[0], tx + dx, y + 62, 58, "bebas", (255, 255, 255), q, track=2); text(c, r[1], tx + dx, y + 100, E.fit(r[1], 440 if len(r) > 3 else 560, 30, "bebas", 3), "bebas", MUTE, q, track=3)
         text(c, str(r[2]), 960 + dx, y + 88, 92, "bebas", GOLD, q, "r")
     q = eback(prog(t, .2 + .35 * len(rows), .8 + .35 * len(rows))); text(c, w["total"], 540, y0 + len(rows) * (rh + 14) + 90, E.fit(w["total"], 960, 88, "bebas", 0), "bebas", GOLD, clamp(q), "c", glow=10)
 
