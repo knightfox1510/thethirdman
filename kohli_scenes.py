@@ -117,7 +117,25 @@ def _w_bids(c, s, w, t, D):
     text(c, ("BID %d OF %d" % (n, w["n"])) if p < .999 else w.get("done", "SOLD"), 540, 1430, 54, "bebas", (255, 255, 255) if p < .999 else GRN, a, "c", track=4)
 
 
-WID = {"bids": _w_bids, "years": _w_years, "big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
+def _w_wagon(c, s, w, t, D):
+    """Wagon wheel on a dark disc: batter at the centre, bowler's end at the top, off side on the left (Cricinfo wagon grid, centre 181). pts = (x, y, kind) with kind s six / f four / n other scoring shot."""
+    cx, cy, R = 540, 1090, 400; a = eo(prog(t, .05, .5)); pts = w["pts"]; n = len(pts); shown = eo(prog(t, .25, max(1.0, D * .7))) * n
+    c.drawCircle(cx, cy, R + 8, paint((0, 0, 0), .25 * a, blur=22)); c.drawCircle(cx, cy, R, paint((10, 40, 70), .78 * a)); c.drawCircle(cx, cy, R, paint((120, 160, 255), .55 * a, stroke=3))
+    c.drawCircle(cx, cy, R * .5, paint((120, 160, 255), .22 * a, stroke=2)); rrect(c, cx - 11, cy - 110, 22, 220, 4, (214, 196, 150), .55 * a)
+    text(c, "OFF SIDE", cx - R + 14, cy + R + 52, 28, "monoSB", MUTE, a, "l", track=2); text(c, "LEG SIDE", cx + R - 14, cy + R + 52, 28, "monoSB", MUTE, a, "r", track=2)
+    text(c, "BOWLER'S END", cx, cy - R - 20, 26, "monoSB", MUTE, a, "c", track=2)
+    for i, (x, y, k) in enumerate(pts):
+        q = clamp(shown - i)
+        if q <= 0: continue
+        x2 = cx + (x - 181) / 181 * R * (.3 + .7 * q); y2 = cy - (y - 181) / 181 * R * (.3 + .7 * q); col = RED if k == "s" else (GOLD if k == "f" else (150, 190, 255))
+        pp = paint(col, (.95 if k != "n" else .55) * q); pp.setStrokeWidth(6 if k == "s" else (4.5 if k == "f" else 2.5)); c.drawLine(cx, cy, x2, y2, pp)
+        if k != "n": c.drawCircle(x2, y2, 10 if k == "s" else 7, paint(col, q))
+    q = eo(prog(t, D * .45, D * .45 + .6))
+    for j, (lab, col) in enumerate(w["legend"]): xx = 150 + j * 270; c.drawCircle(xx, cy + R + 120, 11, paint(col, q)); text(c, lab, xx + 22, cy + R + 130, 30, "bebas", (255, 255, 255), q, track=2)
+    if w.get("foot"): text(c, w["foot"], 540, cy + R + 215, E.fit(w["foot"], 960, 66, "bebas", 3), "bebas", GOLD, q, "c", track=3)
+
+
+WID = {"wagon": _w_wagon, "bids": _w_bids, "years": _w_years, "big": _w_big, "tiles": _w_tiles, "ladder": _w_ladder, "chips": _w_chips, "stamp": _w_stamp}
 
 
 def sc_kbg(c, g, t, D, s):

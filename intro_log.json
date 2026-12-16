@@ -179,7 +179,9 @@
   "flip",
   "kinetic",
   "fieldmap",
-  "stumps"
+  "stumps",
+  "flip",
+  "kinetic"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -361,6 +363,8 @@
   "saharan_lsg_2027": "flip",
   "saharan_lsg_2027__igshort": "kinetic",
   "joon_lsg_2027": "fieldmap",
-  "joon_lsg_2027__igshort": "stumps"
+  "joon_lsg_2027__igshort": "stumps",
+  "rohit_back_to_back_2026": "flip",
+  "rohit_back_to_back_2026__igshort": "kinetic"
  }
 }

@@ -1,0 +1,691 @@
+{
+ "slug": "rohit_back_to_back_2026",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "statcheck",
+ "tag": "STAT CHECK",
+ "tagsub": "ROHIT SHARMA · 116, THEN 179",
+ "short_gap": {
+  ".": 0.8,
+  "?": 1.0,
+  "!": 0.8,
+  "default": 0.5
+ },
+ "short_lead": 0.3,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Stat_Check_Ep03_Rohit_Back_to_Back_Hundreds_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "STAT CHECK · ROHIT SHARMA",
+  "lines": [
+   {
+    "t": "116, THEN 179."
+   },
+   {
+    "t": "21 SHORT",
+    "c": "gold"
+   }
+  ],
+  "hero": "179",
+  "herosize": 520
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "116, THEN 179."
+   },
+   {
+    "t": "21 SHORT",
+    "c": "gold"
+   }
+  ],
+  "sub": "ROHIT SHARMA · BACK-TO-BACK HUNDREDS",
+  "hero": "179"
+ },
+ "sources": [
+  "Rohit Sharma's innings in the 1st ODI (Visakhapatnam, 13 Dec 2026: 116 off 108, 13 fours, 4 sixes, hundred in 98 balls) and the 2nd ODI (M Chinnaswamy Stadium, Bengaluru, 16 Dec 2026: 179 off 122, 16 fours, 11 sixes, hundred in 72 balls, 130 runs in boundaries) and the wagon wheel: ESPNcricinfo ball-by-ball captures made by the channel owner, processed with our own tools.",
+  "Career hundreds (36 after the 1st ODI, 37 after the 2nd): ESPNcricinfo Statsguru ODI table captured by the channel owner on 14 Dec 2026.",
+  "His three ODI double hundreds (209 v Australia, Bengaluru, Nov 2013; 264 v Sri Lanka, Kolkata, Nov 2014; 208* v Sri Lanka, Mohali, Dec 2017) and that he is the only batter with three: Cricket.com.au, 'Rohit makes history with third ODI double' https://www.cricket.com.au/news/3286265/rohit-makes-history-with-third-odi-double ; Deccan Chronicle https://www.deccanchronicle.com/sports/cricket/141217/209-264-208-watch-all-3-rohit-sharma-odi-double-hundreds-here.html . 'Fourth-highest ODI score': from his highest scores against each opponent in the same Statsguru table.",
+  "Match clips (1st ODI hundred; 2nd ODI hundred and 155* moments, cropped to portrait) and photos supplied by the channel owner, who confirmed the rights on 16 Dec 2026."
+ ],
+ "short": [
+  {
+   "vo": "रोहित शर्मा. One sixteen. Then one seventy-nine. Back to back hundreds against Sri Lanka.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · ROHIT SHARMA",
+    "lines": [
+     {
+      "t": "116, THEN"
+     },
+     {
+      "t": "179",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "at": 0.5
+     }
+    ],
+    "frames": "data/licensed/ref/frames/rh_a",
+    "n": 240,
+    "fps": 30,
+    "name": "Rohit Sharma",
+    "info": "BACK-TO-BACK HUNDREDS · VS SRI LANKA"
+   }
+  },
+  {
+   "vo": "First ODI. One sixteen off one hundred and eight balls. Thirteen fours, four sixes. The hundred took ninety-eight balls.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · ROHIT SHARMA",
+    "lines": [
+     {
+      "t": "1ST ODI"
+     },
+     {
+      "t": "116 OFF 108",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "frames": "data/licensed/ref/frames/rh_b",
+    "n": 420,
+    "fps": 30,
+    "name": "13 fours · 4 sixes",
+    "info": "HUNDRED IN 98 BALLS"
+   }
+  },
+  {
+   "vo": "Second ODI, बेंगलुरु. The hundred came in seventy-two balls. Twenty-six balls faster. And he did not stop.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · ROHIT SHARMA",
+    "lines": [
+     {
+      "t": "100 OFF 72"
+     },
+     {
+      "t": "26 BALLS FASTER",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "frames": "data/licensed/ref/frames/rh_c",
+    "n": 228,
+    "fps": 30,
+    "name": "2nd ODI · Bengaluru",
+    "info": "THE HUNDRED CAME IN 72 BALLS"
+   }
+  },
+  {
+   "vo": "One seventy-nine off one twenty-two balls. Sixteen fours, eleven sixes. A hundred and thirty runs came in boundaries.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · ROHIT SHARMA",
+    "lines": [
+     {
+      "t": "EVERY RUN,"
+     },
+     {
+      "t": "MAPPED",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "wagon",
+     "pts": [
+      [
+       336,
+       134,
+       "n"
+      ],
+      [
+       325,
+       124,
+       "n"
+      ],
+      [
+       358,
+       239,
+       "f"
+      ],
+      [
+       113,
+       63,
+       "n"
+      ],
+      [
+       13,
+       90,
+       "f"
+      ],
+      [
+       34,
+       219,
+       "n"
+      ],
+      [
+       308,
+       248,
+       "n"
+      ],
+      [
+       8,
+       260,
+       "s"
+      ],
+      [
+       106,
+       49,
+       "n"
+      ],
+      [
+       359,
+       228,
+       "s"
+      ],
+      [
+       103,
+       357,
+       "f"
+      ],
+      [
+       327,
+       184,
+       "n"
+      ],
+      [
+       70,
+       184,
+       "n"
+      ],
+      [
+       360,
+       187,
+       "s"
+      ],
+      [
+       32,
+       197,
+       "n"
+      ],
+      [
+       116,
+       288,
+       "n"
+      ],
+      [
+       358,
+       233,
+       "s"
+      ],
+      [
+       255,
+       288,
+       "n"
+      ],
+      [
+       316,
+       196,
+       "n"
+      ],
+      [
+       16,
+       285,
+       "f"
+      ],
+      [
+       39,
+       187,
+       "n"
+      ],
+      [
+       335,
+       217,
+       "n"
+      ],
+      [
+       261,
+       298,
+       "n"
+      ],
+      [
+       6,
+       130,
+       "f"
+      ],
+      [
+       16,
+       80,
+       "f"
+      ],
+      [
+       306,
+       158,
+       "n"
+      ],
+      [
+       116,
+       137,
+       "n"
+      ],
+      [
+       358,
+       205,
+       "s"
+      ],
+      [
+       6,
+       147,
+       "f"
+      ],
+      [
+       304,
+       31,
+       "f"
+      ],
+      [
+       298,
+       256,
+       "n"
+      ],
+      [
+       77,
+       334,
+       "f"
+      ],
+      [
+       2,
+       194,
+       "f"
+      ],
+      [
+       295,
+       34,
+       "f"
+      ],
+      [
+       37,
+       135,
+       "n"
+      ],
+      [
+       116,
+       139,
+       "n"
+      ],
+      [
+       26,
+       156,
+       "n"
+      ],
+      [
+       357,
+       255,
+       "f"
+      ],
+      [
+       355,
+       131,
+       "f"
+      ],
+      [
+       355,
+       94,
+       "f"
+      ],
+      [
+       257,
+       287,
+       "n"
+      ],
+      [
+       281,
+       339,
+       "s"
+      ],
+      [
+       78,
+       285,
+       "n"
+      ],
+      [
+       326,
+       137,
+       "n"
+      ],
+      [
+       42,
+       229,
+       "n"
+      ],
+      [
+       292,
+       259,
+       "n"
+      ],
+      [
+       318,
+       144,
+       "n"
+      ],
+      [
+       327,
+       128,
+       "n"
+      ],
+      [
+       283,
+       279,
+       "n"
+      ],
+      [
+       17,
+       106,
+       "f"
+      ],
+      [
+       285,
+       24,
+       "f"
+      ],
+      [
+       307,
+       179,
+       "n"
+      ],
+      [
+       353,
+       101,
+       "s"
+      ],
+      [
+       228,
+       229,
+       "n"
+      ],
+      [
+       341,
+       182,
+       "n"
+      ],
+      [
+       56,
+       268,
+       "n"
+      ],
+      [
+       47,
+       190,
+       "n"
+      ],
+      [
+       334,
+       224,
+       "n"
+      ],
+      [
+       327,
+       123,
+       "n"
+      ],
+      [
+       352,
+       267,
+       "s"
+      ],
+      [
+       123,
+       258,
+       "n"
+      ],
+      [
+       310,
+       202,
+       "n"
+      ],
+      [
+       277,
+       335,
+       "s"
+      ],
+      [
+       32,
+       146,
+       "n"
+      ],
+      [
+       74,
+       332,
+       "s"
+      ],
+      [
+       199,
+       359,
+       "s"
+      ],
+      [
+       328,
+       120,
+       "n"
+      ],
+      [
+       40,
+       152,
+       "n"
+      ],
+      [
+       30,
+       193,
+       "n"
+      ]
+     ],
+     "legend": [
+      [
+       "SIX",
+       [
+        255,
+        96,
+        96
+       ]
+      ],
+      [
+       "FOUR",
+       [
+        255,
+        200,
+        40
+       ]
+      ],
+      [
+       "OTHER",
+       [
+        150,
+        190,
+        255
+       ]
+      ]
+     ],
+     "foot": "130 OF 179 IN BOUNDARIES"
+    },
+    "dim": 0.9,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/rohit_bg/plain.jpg"
+   }
+  },
+  {
+   "vo": "But he missed another double hundred, by twenty-one runs. It is his fourth-highest ODI score. His first double, two hundred and nine, came at this very ground, the चिन्नास्वामी, in twenty thirteen. His last was in twenty seventeen.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · ROHIT SHARMA",
+    "lines": [
+     {
+      "t": "21 RUNS SHORT"
+     },
+     {
+      "t": "OF A FOURTH",
+      "c": "gold"
+     }
+    ],
+    "widget": {
+     "k": "ladder",
+     "rows": [
+      [
+       "2013 · BENGALURU",
+       "209 V AUSTRALIA · FIRST DOUBLE",
+       "209"
+      ],
+      [
+       "2014 · KOLKATA",
+       "264 V SRI LANKA · HIGHEST EVER",
+       "264"
+      ],
+      [
+       "2017 · MOHALI",
+       "208* V SRI LANKA · THIRD DOUBLE",
+       "208*"
+      ],
+      [
+       "2026 · BENGALURU",
+       "179 V SRI LANKA · TODAY",
+       "179"
+      ]
+     ],
+     "total": "FOURTH-HIGHEST ODI SCORE"
+    },
+    "dim": 0.55,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/rohit_bg/pull.jpg"
+   }
+  },
+  {
+   "vo": "It was his thirty-seventh ODI hundred. Three doubles already, more than anyone. Will he get a fourth before he retires? Tell us in the comments.",
+   "scene": {
+    "type": "kbg",
+    "kicker": "STAT CHECK · ROHIT SHARMA",
+    "lines": [
+     {
+      "t": "WILL HE GET"
+     },
+     {
+      "t": "A FOURTH?",
+      "c": "gold"
+     }
+    ],
+    "widget": null,
+    "dim": 0.0,
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 0.3
+     }
+    ],
+    "photo": "data/licensed/ref/rohit_bg/arms.jpg",
+    "name": "Rohit Sharma",
+    "info": "37TH ODI HUNDRED · THREE DOUBLES SO FAR"
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "Rohit Sharma: 116, Then 179 | India vs Sri Lanka 2nd ODI #Shorts",
+   "description": "Rohit Sharma, India vs Sri Lanka: 116 in the 1st ODI and 179 in the 2nd ODI at the M Chinnaswamy Stadium, Bengaluru (16 December 2026). Back-to-back hundreds: 116 off 108 balls (13 fours, 4 sixes) and 179 off 122 (16 fours, 11 sixes), with the hundred in 72 balls, 26 faster than in the first match. 130 of the 179 came in boundaries. He fell 21 short of a fourth ODI double hundred (209 in 2013 at the same ground, 264 in 2014, 208* in 2017). It was his 37th ODI hundred.\n\nSources: ESPNcricinfo, Cricket.com.au, Deccan Chronicle.\n\n#RohitSharma #INDvSL #IndiaVsSriLanka #2ndODI",
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 179",
+    "Rohit Sharma 116",
+    "Rohit Sharma back to back hundreds",
+    "India vs Sri Lanka 2nd ODI",
+    "India vs Sri Lanka ODI",
+    "IND vs SL 2nd ODI",
+    "Rohit Sharma double hundred",
+    "Rohit Sharma 37th ODI hundred",
+    "Stat Check"
+   ]
+  }
+ }
+}

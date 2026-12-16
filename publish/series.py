@@ -56,6 +56,7 @@ EPISODES = {
     "stat_check_bumrah_rashid": ("statcheck", "01", "Bumrah or Rashid"),
     "kohli_road_to_100": ("statcheck", "02", "Kohli Road to 100"),
     "kohli_road_to_100_fast": ("statcheck", "02q", "Kohli Road to 100 Quick"),
+    "rohit_back_to_back_2026": ("statcheck", "03", "Rohit Back to Back Hundreds"),
     "bradman_ipl": ("whatif", "01", "Bradman in the IPL"),
     "bumrah_vs_90s": ("whatif", "02", "Bumrah vs 90s Sachin and Lara"),
     "dhoni_captain": ("whatif", "03", "Dhoni Never Became Captain"),
