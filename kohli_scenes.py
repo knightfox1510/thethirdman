@@ -46,20 +46,30 @@ def _w_big(c, s, w, t, D):
     if w.get("foot"): text(c, w["foot"], 540, 1560, E.fit(w["foot"], 960, 44, "bebas", 3), "bebas", MUTE, a, "c", track=3)
 
 
+def _circ(c, path, cx, cy, r, a):
+    """Player head in a round photo disc (square pre-cropped image), thin gold ring."""
+    c.drawCircle(cx, cy, r + 5, paint(GOLD, a)); c.save(); p = skia.Path(); p.addCircle(cx, cy, r); c.clipPath(p, skia.ClipOp.kIntersect, True)
+    im = _img(path); c.drawImageRect(im, skia.Rect.MakeXYWH(cx - r, cy - r, 2 * r, 2 * r), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), paint((255, 255, 255), a)); c.restore()
+
+
 def _w_tiles(c, s, w, t, D):
     rows = w["rows"]; cols = 2; n = len(rows); tw, th = 450, 235; gx, gy = 30, 28; y0 = 800
     for i, r in enumerate(rows):
         q = eback(prog(t, .2 + .13 * i, .8 + .13 * i)); x = 90 + (i % cols) * (tw + gx); y = y0 + (i // cols) * (th + gy) + (1 - clamp(q)) * 40
-        _panel(c, x, y, tw, th, clamp(q)); text(c, r[0], x + tw / 2, y + 128, E.fit(r[0], tw - 50, 120, "bebas", 1), "bebas", r[3] if len(r) > 3 else GOLD, clamp(q), "c", glow=8)
-        text(c, r[1], x + tw / 2, y + 180, E.fit(r[1], tw - 40, 40, "bebas", 3), "bebas", (255, 255, 255), clamp(q), "c", track=3)
-        if len(r) > 2 and r[2]: text(c, r[2], x + tw / 2, y + 217, E.fit(r[2], tw - 40, 28, "bebas", 2), "bebas", MUTE, clamp(q), "c", track=2)
+        _panel(c, x, y, tw, th, clamp(q)); im = len(r) > 4 and r[4]; cx = x + tw / 2 + (62 if im else 0); fw = tw - (180 if im else 50)
+        if im: _circ(c, r[4], x + 78, y + th / 2 - 10, 56, clamp(q))
+        text(c, r[0], cx, y + 128, E.fit(r[0], fw, 120, "bebas", 1), "bebas", r[3] if len(r) > 3 else GOLD, clamp(q), "c", glow=8)
+        text(c, r[1], cx, y + 180, E.fit(r[1], fw + 10, 40, "bebas", 3), "bebas", (255, 255, 255), clamp(q), "c", track=3)
+        if len(r) > 2 and r[2]: text(c, r[2], cx, y + 217, E.fit(r[2], fw + 10, 28, "bebas", 2), "bebas", MUTE, clamp(q), "c", track=2)
 
 
 def _w_ladder(c, s, w, t, D):
     rows = w["rows"]; y0 = 760; rh = 118
     for i, r in enumerate(rows):
         q = eo(prog(t, .15 + .35 * i, .6 + .35 * i)); y = y0 + i * (rh + 14); dx = (1 - q) * 80
-        _panel(c, 80 + dx, y, 920, rh, q); text(c, r[0], 120 + dx, y + 62, 58, "bebas", (255, 255, 255), q, track=2); text(c, r[1], 120 + dx, y + 100, 30, "bebas", MUTE, q, track=3)
+        _panel(c, 80 + dx, y, 920, rh, q); tx = 120 + (110 if len(r) > 3 else 0)
+        if len(r) > 3: _circ(c, r[3], 168 + dx, y + rh / 2, 44, q)
+        text(c, r[0], tx + dx, y + 62, 58, "bebas", (255, 255, 255), q, track=2); text(c, r[1], tx + dx, y + 100, E.fit(r[1], 560, 30, "bebas", 3), "bebas", MUTE, q, track=3)
         text(c, str(r[2]), 960 + dx, y + 88, 92, "bebas", GOLD, q, "r")
     q = eback(prog(t, .2 + .35 * len(rows), .8 + .35 * len(rows))); text(c, w["total"], 540, y0 + len(rows) * (rh + 14) + 90, E.fit(w["total"], 960, 88, "bebas", 0), "bebas", GOLD, clamp(q), "c", glow=10)
 

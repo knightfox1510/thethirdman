@@ -52,7 +52,7 @@
   "IPL 2027 auction, Goa, 16 Dec 2026: Matheesha Pathirana sold to Mumbai Indians for Rs 28 crore (auction app player page seen live by the channel owner: base Rs 2 crore, final Rs 28 crore, Delhi Capitals the last rival bidder at Rs 27.75 crore).",
   "Previous records: Rishabh Pant Rs 27 crore, Lucknow Super Giants (2025 auction): Al Jazeera, Tribune, Outlook; Cameron Green Rs 25.20 crore, KKR (2026 auction): ESPN, Gulf News; Pathirana Rs 18 crore, KKR (2026 auction): Outlook, Free Press Journal.",
   "Death-over economy and wickets, IPL 2025-26 (overs 17-20, legal balls, pace bowlers league average 10.39 runs an over): Sportmonks ball-by-ball. Mumbai attack = retained list plus Pathirana.",
-  "Photo supplied by the channel owner (rights confirmed by the owner)."
+  "Photos supplied by the channel owner (rights confirmed by the owner); other player heads from the IPL site headshots."
  ],
  "short": [
   {
@@ -115,22 +115,41 @@
         255,
         200,
         40
-       ]
+       ],
+       "data/licensed/cut/pathirana_mi_thumb.png"
       ],
       [
        "₹27 CR",
        "PANT · LSG",
-       "THE OLD RECORD"
+       "THE OLD RECORD",
+       [
+        205,
+        215,
+        240
+       ],
+       "data/licensed/cut/pant_thumb.png"
       ],
       [
        "₹25.2 CR",
        "GREEN · KKR",
-       "2026 AUCTION"
+       "2026 AUCTION",
+       [
+        205,
+        215,
+        240
+       ],
+       "data/licensed/cut/green_thumb.png"
       ],
       [
        "₹18 CR",
        "PATHIRANA · KKR",
-       "2026 AUCTION"
+       "2026 AUCTION",
+       [
+        205,
+        215,
+        240
+       ],
+       "data/licensed/cut/pathirana_sl_thumb.png"
       ]
      ]
     },
@@ -202,27 +221,32 @@
       [
        "BUMRAH",
        "176 BALLS · 14 WICKETS",
-       "7.26"
+       "7.26",
+       "data/licensed/cut/bumrah_thumb.png"
       ],
       [
        "PATHIRANA",
        "143 BALLS · 11 WICKETS",
-       "9.69"
+       "9.69",
+       "data/licensed/cut/pathirana_mi_thumb.png"
       ],
       [
        "BOSCH",
        "49 BALLS · 5 WICKETS",
-       "9.80"
+       "9.80",
+       "data/licensed/cut/bosch_thumb.png"
       ],
       [
        "ARSHDEEP",
        "194 BALLS · 16 WICKETS",
-       "9.90"
+       "9.90",
+       "data/licensed/cut/arshdeep_thumb.png"
       ],
       [
        "THAKUR",
        "102 BALLS · 10 WICKETS",
-       "10.71"
+       "10.71",
+       "data/licensed/cut/thakur_thumb.png"
       ]
      ],
      "total": "LEAGUE AVERAGE 10.39"
@@ -257,7 +281,7 @@
     ],
     "widget": null,
     "dim": 0.0,
-    "photo": "data/licensed/ref/pathirana_bg/hero.jpg",
+    "photo": "data/licensed/ref/pathirana_bg/hero2.jpg",
     "sfx": [
      {
       "kind": "whoosh",
@@ -268,8 +292,8 @@
       "at": 0.3
      }
     ],
-    "name": "Your call",
-    "info": "BUMRAH · PATHIRANA · ARSHDEEP · BOSCH"
+    "name": "Bumrah · Pathirana · Arshdeep",
+    "info": "MUMBAI INDIANS PACE TRIO, 2027"
    }
   },
   {
