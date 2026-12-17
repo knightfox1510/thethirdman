@@ -895,6 +895,7 @@ def install(engine):
     import plate; plate.install(engine)
     import needs_scenes; needs_scenes.install(engine, sys.modules[__name__])
     import kohli_scenes; kohli_scenes.install(engine, sys.modules[__name__])
+    import psl_scenes; psl_scenes.install(engine, sys.modules[__name__])
     import ind_sl_scenes; ind_sl_scenes.install(engine, sys.modules[__name__])
     import auction_scenes; auction_scenes.install(engine, sys.modules[__name__])
     import day1_scenes; day1_scenes.install(engine, sys.modules[__name__])
