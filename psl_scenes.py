@@ -40,12 +40,12 @@ def _tracker(c, t, s):
     st = s.get("q"); qt = s.get("qt", [0.3, 0.5, 0.7])
     if not st: return
     for i, lab in enumerate(QS):
-        q = eback(prog(t, qt[i], qt[i] + .4)); x = 80 + i * 312; w = 296; sv = st[i]; pulse = .5 + .5 * math.sin(t * 7) if sv == "now" else 0
+        q = eback(prog(t, qt[i], qt[i] + .4)); x = 80 + i * 315; w = 290; sv = st[i]; pulse = .5 + .5 * math.sin(t * 7) if sv == "now" else 0
         col = {"open": (120, 140, 200), "now": GOLD, "done": GRN}[sv]
         c.save(); c.translate(x + w / 2, 218); c.scale(clamp(q, 0, 1.15), clamp(q, 0, 1.15)); c.translate(-w / 2, -26)
         rrect(c, 0, 0, w, 52, 26, col if sv != "open" else NAVY, (.95 if sv != "open" else .6) * clamp(q), stroke=3, scol=col, sa=clamp(q) * (.7 + .3 * pulse))
         tc = NAVY if sv != "open" else col
-        text(c, ("%d  " % (i + 1)) + lab + ("  ?" if sv == "open" else ""), w / 2, 37, 31, "bebas", tc, clamp(q), "c", track=2); c.restore()
+        text(c, ("%d  " % (i + 1)) + lab, w / 2, 37, 30, "bebas", tc, clamp(q), "c", track=2); c.restore()
 
 
 def _head(c, g, t, s):
@@ -140,9 +140,11 @@ def _k_lock(c, g, t, D, s):
     if t > 3.0:
         _stamp(c, t, 3.0, "NO LIMIT", 540, 1565, 115, GRN, 4)
         text(c, "SECOND SIGNING WINDOW · OUTSIDE THE CAP", 540, 1690, 34, "bebas", MUTE, eo(prog(t, 3.3, 3.8)), "c", track=3)
-    for i, nm in enumerate(("MARSH", "K. MENDIS", "NISSANKA")):                  # stars stream through the open door
-        t0 = 3.4 + .55 * i; q = eo(prog(t, t0, t0 + 1.1))
-        if q > 0: rrect(c, -300 + q * 1420 - 140, 850 + i * 0, 260, 64, 32, NAVY, .8, stroke=3, scol=GOLD, sa=1); text(c, nm, -300 + q * 1420 - 10, 893, 38, "bebas", WHITE, 1, "c", track=2)
+    for i, nm in enumerate(("MARSH", "K. MENDIS", "NISSANKA")):                  # stars walk into the open lock and vanish inside it
+        t0 = 3.4 + .6 * i; q = eo(prog(t, t0, t0 + 1.3))
+        if 0 < q < 1:
+            cx_ = 110 + q * 430; sc_ = 1 - .45 * prog(q, .7, 1); al = 1 - prog(q, .8, 1)
+            c.save(); c.translate(cx_, 1160); c.scale(sc_, sc_); rrect(c, -130, -32, 260, 64, 32, NAVY, .85 * al, stroke=3, scol=GOLD, sa=al); text(c, nm, 0, 13, 38, "bebas", WHITE, al, "c", track=2); c.restore()
 
 
 def _k_chips(c, g, t, D, s):
