@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-17",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "India beat Sri Lanka by 96 runs in Bengaluru to level the ODI series 1-1: India 397/8, SL 301 all out in 39.4 ov. Rohit 179 off 122 (16x4, 11x6, POTM), Rohit-Gill opening stand 143, Kishan 64 off 46, Kohli 11; Wellalage 94 off 65 and Hasaranga 58 added 142 for the 7th wicket from 140/6",
+   "url": "https://www.newsx.com/sports/ind-vs-sl-2nd-odi-rohit-sharmas-explosive-179-bowlers-shine-as-india-hammer-sl-by-96-runs-to-level-series-1-1-299571/",
+   "note": "India match finished: Replay Room trigger. Rohit back-to-back hundreds (116 then 179) and the 3rd ODI on Saturday is now a decider. NewsX claims (37th ODI hundred, Wellalage's 94 the best SL score from No. 8 or lower) are single-source: verify on the Cricinfo card/records before use. Score line also in the Asianet sidebar"
+  },
+  {
+   "title": "Same-day reports: India level series 1-1, Rohit 179 (ANI headline)",
+   "url": "https://www.aninews.in/news/sports/cricket/ind-vs-sl-1st-odi-rohits-179-siraj-bumrahs-heroics-help-india-level-series-beat-sri-lanka-by-96-runs20261216221708/",
+   "note": "Second source for the 96-run margin and 179 (headline only; page could not be read). Wickets: Brar 2, Siraj 2, Bumrah and Nitish Reddy 1 each per NewsX"
+  },
+  {
+   "title": "IPL 2027 auction: Matheesha Pathirana to Mumbai Indians for Rs 28 crore, the highest price in IPL history (beats Pant's Rs 27 cr); Sonny Baker Rs 24 cr to DC; uncapped Siddharth Joon Rs 19.75 cr to LSG; B Yeswanth Rs 15.25 cr to SRH; Nahid Rana Rs 15 cr to RR; Ben Stokes Rs 14 cr to KKR",
+   "url": "https://newsable.asianetnews.com/sports/matheesha-pathirana-becomes-most-expensive-player-at-ipl-2027-auction-articleshow-gk3curg",
+   "note": "Auction done: Stat Check trigger (price per wicket, Pathirana's death-over numbers in Sportmonks). Record claim needs a second source (Cricinfo auction page) before any video"
+  },
+  {
+   "title": "Outlook auction headline: Pathirana most expensive; Siddharth Joon biggest uncapped deal",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-auction-mini-live-updates-players-list-team-wise-squads-purse-bids-tata-indian-premier-league-csk-rcb-dc-mi-dec-16-2",
+   "note": "Second source for the two headline buys (headline only). Other buys: Lawrence Rs 9 cr KKR, Saharan Rs 6.4 cr LSG, Boult Rs 5.2 cr PBKS, Chahar Rs 4 cr LSG, Hope Rs 3.8 cr SRH, Akash Deep and Nortje Rs 3.2 cr"
+  },
+  {
+   "title": "Vijay Hazare Trophy: Baroda beat Bihar by six wickets in Rajkot (Bihar 183 in 40.3 ov, Baroda 186/4 in 23.3); Sooryavanshi 35 off 36 (3x4, 3x6), out to Atit Sheth",
+   "url": "https://thesportstak.com/cricket/match/brd-vs-bih-match-23-vijay-hazare-trophy-16-december-2026-272786/highlights",
+   "note": "Bihar 0-2 under their 15-year-old captain after the 42-ball hundred. Also confirmed by sports-now.com; Cricinfo result line: Baroda won by 6 wickets with 159 balls left"
+  },
+  {
+   "title": "Vijay Hazare day one round-up: Bhuvneshwar 5 wkts for UP, Jaiswal 93, Bishnoi 3, Tilak 51, Varun 3/62",
+   "url": "https://khelnow.com/cricket/how-indians-perform-vijay-hazare-trophy-202612",
+   "note": "India players in domestic one-dayers: leads for a 'who is in form before the T20Is' piece"
+  },
+  {
+   "title": "South Africa v England, 1st Test, Wanderers starts today (17 Dec), 1:30 pm IST; Ngidi out ill, Root captain under new coach Fleming",
+   "url": "https://cricketaddictor.com/livescore/south-africa-vs-england-1st-test-sa-vs-eng-2026/",
+   "note": "WTC leaders v fifth-placed England: a neutral Test to watch; Ngidi news from the ICC (https://www.icc-cricket.com/tournaments/world-test-championship/news/proteas-lose-seamer-to-illness-ahead-of-england-tests)"
+  },
+  {
+   "title": "Women's Under-19 Asia Cup: India into the semis (beat Pakistan by 99); semi-finals 18 Dec, final 20 Dec in Dubai",
+   "url": "https://gulfnews.com/sport/cricket/india-thrash-pakistan-by-99-runs-to-reach-womens-u19-asia-cup-semi-finals-1.500782217",
+   "note": "Semi opponent still not found; watch for a breakout name (Bhavika Ahire 86*)"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 2nd ODI Analysis | How Rohit's 179 Rescued the Series",
+   "format": "replay",
+   "why": "From one down to 397/8: Rohit's 179 off 122 and the 143 opening stand, then how India stopped a Wellalage-Hasaranga stand of 142 from 140/6. Ball by ball, where the runs came from and the overs that decided it.",
+   "timing": "Today or tomorrow, before Saturday's decider (19 Dec, Ahmedabad)",
+   "data": "Owner's Cricinfo + Cricbuzz capture of the 2nd ODI (cricinfo_import.py); headline numbers checked against the official scorecard",
+   "priority": "High"
+  },
+  {
+   "title": "Back-to-Back Hundreds: Rohit 116 Then 179 | India vs Sri Lanka 2nd ODI #Shorts",
+   "format": "news",
+   "why": "Hook on screen: 116, 179. The daily Short from the match; one beat on Rohit's sixes (11 today), one on the series now level.",
+   "timing": "Today, while the match is fresh",
+   "data": "Official scorecards of the 1st and 2nd ODIs; any 'fifth time' or '37th hundred' claim only after a Cricinfo records check (two sources)",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 3rd ODI Preview | The Decider in Ahmedabad",
+   "format": "tactics",
+   "why": "1-1 with one to play, and Sri Lanka still chasing a first bilateral ODI series win in India. Board: how to bowl to Mendis and Rathnayake (the 243 stand at Vizag) and whether India bat first again after 340 was chased.",
+   "timing": "Post by Friday 18 Dec (match 19 Dec, 2 pm IST)",
+   "data": "Captures of the 1st and 2nd ODIs for SL batters' scoring zones; Narendra Modi Stadium ODI results from Cricinfo ground records",
+   "priority": "High"
+  },
+  {
+   "title": "Pathirana Rs 28 Crore: Is He Worth an IPL Record? | Stat Check",
+   "format": "statcheck",
+   "why": "The most expensive player in IPL history is a death-overs specialist. Price per expected wicket, his death-over economy and how often he went for 40-plus, set against Pant's Rs 27 cr and Starc's old record.",
+   "timing": "Within 48 hours, while auction talk peaks",
+   "data": "Sportmonks IPL ball-by-ball (Pathirana by phase, 2022-2026); price from the Cricinfo auction page plus Asianet (two sources)",
+   "priority": "High"
+  },
+  {
+   "title": "Rs 19.75 Crore for an Uncapped Keeper: Who Is Siddharth Joon? | Rising Star",
+   "format": "rising",
+   "why": "LSG paid the biggest uncapped price at this auction. Trading card: what his domestic T20 numbers actually say, and the list of uncapped big buys who did or did not repay the money.",
+   "timing": "This week (auction follow-up)",
+   "data": "Cricinfo domestic T20 records for Joon (Sportmonks has no SMAT); past uncapped buys' IPL output from Sportmonks",
+   "priority": "Medium"
+  },
+  {
+   "title": "The Auction in One Chart: Every Big Buy, Price vs Output | Data Story",
+   "format": "datastories",
+   "why": "All the Rs 10 cr-plus buys (Pathirana, Baker, Joon, Yeswanth, Rana, Stokes) on one chart: price against their T20 output, plus which team spent the most per slot.",
+   "timing": "Weekend, as the long-form auction wrap",
+   "data": "Cricinfo auction page for prices; Sportmonks for IPL/T20I output; label anything from one source 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "Wellalage 94 From Number Eight: Can Lower Orders Still Chase 398? | Myth or Data",
+   "format": "myth",
+   "why": "Claim: 'a big total is safe once you take six wickets'. Sri Lanka were 140/6 and still reached 301. How often do ODI sides recover from six down in a 350-plus chase, and how much damage does a 100-plus seventh-wicket stand do?",
+   "timing": "This week",
+   "data": "Cricsheet men's ODIs 2002-2026 (male filter, label 'in our archive'); Wellalage's record claim checked on Cricinfo before use",
+   "priority": "Medium"
+  },
+  {
+   "title": "Sooryavanshi as Captain: 102, Then 35, Bihar 0 and 2 | Flip",
+   "format": "flip",
+   "why": "The benchmark flip: a 42-ball hundred one day, 35 off 36 two days later. What a 15-year-old's List A start looks like next to the best teenage starts.",
+   "timing": "Before Bihar's next VHT game",
+   "data": "Scorecards: Cricinfo + SportsTak (Baroda game), News Today/Sportslight (TN game); career lines from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "Three Hundreds and a 340 Chase: Is Vizag-to-Bengaluru the Flattest Series Yet? | The Lab",
+   "format": "lab",
+   "why": "Totals of 340, 345/4, 397/8 and 301: compare this series' run rates with every India home ODI series since 2002. Is the 300-plus total now the par, not the target?",
+   "timing": "Quiet day after the series (20-21 Dec)",
+   "data": "Cricsheet men's ODIs (India home, male filter) for the baseline, labelled 'in our archive'; this series from the owner's captures",
+   "priority": "Low"
+  },
+  {
+   "title": "What If India Had Batted Out the 50 Overs at Vizag? | What If",
+   "format": "whatif",
+   "why": "India were 234/1 and lost eight for 64 to finish 340 in 49.5. Replay the last 18 overs at the run rate of the first 32 and see whether 345 was ever on.",
+   "timing": "Only if Sri Lanka win the decider (story becomes 'the collapse that cost the series')",
+   "data": "1st ODI capture (ball by ball); projections labelled illustrative",
+   "priority": "Low"
+  },
+  {
+   "title": "South Africa vs England - 1st Test | The Wanderers Without Ngidi",
+   "format": "tactics",
+   "why": "WTC leaders at home with Rabada, Jansen, Nortje against Root's first Test as captain under Fleming. Low priority for an India-first channel; only if India are quiet.",
+   "timing": "Today only; skip if the ODI content is not done",
+   "data": "Cricsheet Tests (male filter) for Wanderers seam averages; squads from ICC/ECB",
+   "priority": "Low"
+  },
+  {
+   "title": "Why Was That Not a Wide? The ODI Wide Line, Explained | Did You Know",
+   "format": "didyouknow",
+   "why": "Explainer Short on the ODI wide rules (leg side vs off side guide lines) using a plate field-guide figure; evergreen, fits a rest day between the ODIs and the T20Is.",
+   "timing": "Rest day 20-21 Dec",
+   "data": "MCC Laws (2026 edition, Law 22) and ICC Men's ODI Playing Conditions clause 22; check the clause number in the current edition",
+   "priority": "Low"
+  }
+ ]
+}
