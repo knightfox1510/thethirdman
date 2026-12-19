@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-19",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "India v Sri Lanka 3rd ODI, series decider at 1-1, today (Sat 19 Dec) at the Narendra Modi Stadium, Ahmedabad: toss 1:30 pm, start 2 pm IST. Preview expects dew in the second innings, so the toss could matter. Probable India XI: Rohit, Gill (c), Kohli, Kishan, Rahul (wk), Jadeja, Nitish Kumar Reddy, Washington Sundar, Bumrah, Siraj, Brar",
+   "url": "https://www.thedailyjagran.com/cricket/news/ind-vs-sl-3rd-odi-live-streaming-when-and-where-to-watch-india-vs-sri-lanka-for-free-pitch-report-probable-playing-xis-10340399",
+   "note": "Replay Room long + Shorts within 24 hours of the finish (owner to capture Cricinfo + Cricbuzz tonight). Rohit has hundreds in both games (116, 179)."
+  },
+  {
+   "title": "3rd ODI match page: scheduled, Sat 19 Dec, 2:00 pm, Narendra Modi Stadium; 1st ODI SL won by 6 wkts (13 Dec), 2nd ODI India won by 96 runs (16 Dec)",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-3rd-odi-ind-vs-sl-2026/",
+   "note": "Second source for time and venue; no toss/result yet at research time."
+  },
+  {
+   "title": "South Africa v England 1st Test, Wanderers: at day-two stumps England 372 and 88/2 lead by 310 after South Africa were bowled out for 150 in 50.5 overs (Tribe 35*, Root 20*; Duckett b Nortje 21)",
+   "url": "https://cricketaddictor.com/livescore/south-africa-vs-england-1st-test-sa-vs-eng-2026/",
+   "note": "Single live page, snapshot time unknown: confirm on the Cricinfo scorecard. England on course for a big win; Nortje's first-innings six-for now sits in a losing cause."
+  },
+  {
+   "title": "IPL 2027 auction: 8 talking points - Pathirana Rs 28 cr to MI (IPL record, above Pant's Rs 27 cr); overseas cap pays him Rs 18 cr, Rs 10 cr to welfare fund; uncapped Siddharth Joon Rs 19.75 cr (LSG; previous uncapped record Rs 14.20 cr); Baker Rs 24 cr DC; Nahid Rana Rs 15 cr RR; Stokes Rs 14 cr KKR; 68 sold for Rs 223.20 cr, 21 overseas, 43 uncapped; MI left with Rs 15 lakh; Prashant Veer back to CSK for Rs 30 lakh (was Rs 14.20 cr)",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-8-biggest-talking-points-records-and-surprise-buys-462119.html",
+   "note": "Stat Check / Myth angles: does the overseas cap make the 'record' fee a myth? Are uncapped jackpots worth it (Prashant Veer from 14.20 cr to 30 lakh)?"
+  },
+  {
+   "title": "Ashwin warns Sooryavanshi could be dropped and recalled like Samson if he lacks consistency; Sooryavanshi's T20I record so far: debut v England 4 July 2026, 10 matches, 295 runs, SR 185.53, HS 81, two fifties",
+   "url": "https://www.thedailyjagran.com/cricket/news/just-like-sanju-samson-was-dropped-vaibhav-sooryavanshi-gets-big-warning-ahead-of-sri-lanka-series-10339235",
+   "note": "Correction to yesterday's file: he is NOT a debutant on 22 Dec. Angle becomes consistency vs explosiveness (Myth or Data), with the T20I sample from Sportmonks."
+  },
+  {
+   "title": "India predicted XI for the Sri Lanka T20Is (Rajkot 22 Dec, Cuttack 24 Dec, Pune 27 Dec): Abhishek, Sooryavanshi, Kishan (wk), Iyer (c), Tilak (vc), Naman Dhir, Dube, Varun, Arshdeep, Prince Yadav, Siraj; Samson omitted",
+   "url": "https://khelnow.com/cricket/ind-vs-sl-india-predicted-xi-t20is-202612",
+   "note": "T20I preview (tactics) due 20-21 Dec, right after the ODI replay."
+  },
+  {
+   "title": "Iyer was named India's T20I captain in June 2026 (Suryakumar dropped) and Sooryavanshi got his first call-up then",
+   "url": "https://africa.espn.com/cricket/story/_/id/48981672/shreyas-iyer-confirmed-india-new-t20i-captain-suryakumar-yadav-dropped",
+   "note": "Iyer already has a T20I captaincy record (UK tour, Asian Games) to measure: Stat Check uses that, not just IPL."
+  },
+  {
+   "title": "Women's Under-19 Asia Cup: Bangladesh beat UAE by 28 runs and were set to face India in the semi-final on 18 Dec; final 20 Dec in Dubai",
+   "url": "https://www.daily-sun.com/sports/915163",
+   "note": "Semi result not found in today's searches; check before any Rising Star piece on the final."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 3rd ODI Analysis | <hook from the result>",
+   "format": "replay",
+   "why": "The decider finishes tonight. If India win, the hook is Rohit (a third straight hundred?) or the chase under dew; if Sri Lanka win, it is their first ODI series win in India, which must be checked on Cricinfo records before saying it. Template graphics (Rohit's series, SL's Vizag chase) can be built now.",
+   "timing": "Long by noon IST on 20 Dec, two Shorts the same day, IG carousel of top 3 insights.",
+   "data": "Owner's ttm-capture of the Cricinfo + Cricbuzz match pages tonight, cricinfo_import.py; headline numbers against the official scorecard; any 'first series win' claim from Cricinfo head-to-head records (Tier A).",
+   "priority": "High"
+  },
+  {
+   "title": "Rohit Sharma: 116, 179 ... and Ahmedabad? The Series in One Chart #Shorts",
+   "format": "flip",
+   "why": "Milestone within reach until 2 pm today: two hundreds in two games. Flip card his series against his career ODI average; if he reaches three, it becomes the replay Short instead.",
+   "timing": "Only before the 2 pm IST start today; otherwise fold into the replay Short tonight.",
+   "data": "Series scorecards (ESPN series page, Jagran report of 179 off 122); consecutive-hundreds context only from Cricinfo records.",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st T20I Preview | Iyer's New-Look Top Order in Rajkot",
+   "format": "tactics",
+   "why": "The T20Is start in three days with a reshaped side (Samson out, Abhishek + Sooryavanshi opening, Kishan at three in the predicted XI). Board scenes for the powerplay plan and Rajkot's short boundaries; Lab chart of the openers' powerplay strike rates.",
+   "timing": "Post 20-21 Dec, after the ODI replay and before the 7 pm IST start on 22 Dec.",
+   "data": "Sportmonks T20I ball-by-ball for the openers' powerplay numbers; Rajkot T20I ground record from Cricinfo + Cricsheet ('in our archive' if single-source); squad from Khel Now 4 Dec.",
+   "priority": "High"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi: Explosive but Inconsistent? | Myth or Data",
+   "format": "myth",
+   "why": "Ashwin says he could go the Samson way without consistency. Test the claim with his ten T20Is (295 runs at a strike rate of 185) and his IPL innings: how often he fails cheaply vs how much his big days are worth, against other young openers. Replaces yesterday's 'debut' framing, since he debuted in July.",
+   "timing": "20-21 Dec, before the 1st T20I on 22 Dec, while the Ashwin comment is in the news.",
+   "data": "Sportmonks T20I + IPL ball-by-ball (dismissal rule from analysis/lab_twin.py); T20I totals checked against Cricinfo (Tier A) before stating them.",
+   "priority": "High"
+  },
+  {
+   "title": "Pathirana's Rs 28 Crore Record: What He Actually Gets | Stat Check",
+   "format": "statcheck",
+   "why": "The 'record' fee is capped at Rs 18 crore for overseas players, with Rs 10 crore to the welfare fund; same for Baker (24 to 18). Compare the true salary to Pant's Rs 27 crore and to Pathirana's death-overs numbers: what MI pay per death over.",
+   "timing": "Within the next two days while auction talk lasts; IPL franchise logos allowed only in the data-story format.",
+   "data": "Auction prices from myKhel + Outlook (two sources) and the IPL auction page; Pathirana's IPL death-over economy from Sportmonks (2022-2026).",
+   "priority": "Medium"
+  },
+  {
+   "title": "The Uncapped Jackpot: Do Big-Money Uncapped Buys Pay Off? | Data Story",
+   "format": "datastories",
+   "why": "Siddharth Joon at Rs 19.75 crore breaks the uncapped record (previously Rs 14.20 crore), while Prashant Veer went from Rs 14.20 crore to Rs 30 lakh in a year. Track every uncapped Indian bought for big money and what they delivered the next season.",
+   "timing": "This week (quiet IPL news week); long-form watch time piece.",
+   "data": "Past auction prices from official IPL/Cricinfo auction pages; next-season output from Sportmonks IPL ball-by-ball; Joon's DPL numbers (327 runs, SR 204) only from two sources.",
+   "priority": "Medium"
+  },
+  {
+   "title": "South Africa vs England - 1st Test | 150 All Out After a Nortje Six-For",
+   "format": "news",
+   "why": "England lead by 310 at Wanderers after South Africa folded for 150; Nortje's six-for on day one now sits in a likely heavy defeat. A Short on how quickly the Test turned.",
+   "timing": "Day three today; post only after confirming the scores on the Cricinfo scorecard, ideally once the result is in (20-21 Dec).",
+   "data": "Cricinfo scorecard (Tier A) + a second report; the live page alone is a single source with an unknown snapshot time.",
+   "priority": "Medium"
+  },
+  {
+   "title": "India's Under-19 Women: The Road to the Asia Cup Final | Rising Star",
+   "format": "rising",
+   "why": "India went through the group unbeaten (wins by 9 wickets, 99 and 104 runs) and played Bangladesh in the semi on 18 Dec. If they reached the final (20 Dec), a trading card for the standout batter (Kumari Palak 57* off 34) fits.",
+   "timing": "Only if India are in the final: post on 20 Dec before or right after it.",
+   "data": "Semi result to be confirmed today (not found in searches); scores from News On AIR, Gulf News and the ACC/Cricinfo scorecards.",
+   "priority": "Low"
+  },
+  {
+   "title": "Dew in Day-Night ODIs: How Much Is the Toss Really Worth in India? | The Lab",
+   "format": "lab",
+   "why": "Every preview of the decider says dew makes the toss important. Measure it: win rate of the side batting second in Indian day-night ODIs, by month, against day games. A reusable answer for every home ODI.",
+   "timing": "Any time this week; refresh the Short with tonight's toss outcome.",
+   "data": "Cricsheet men's ODIs in India (male filter, 2002 on, label 'in our archive'), checked against Cricinfo ground records for the headline rate.",
+   "priority": "Medium"
+  },
+  {
+   "title": "What If India Had Picked Bhuvneshwar for the T20Is? | What If",
+   "format": "whatif",
+   "why": "Left out of the T20I squad, then five wickets in the Vijay Hazare Trophy. Model India's new-ball attack with and without a swing bowler: powerplay wickets per match in recent T20Is vs the Bhuvneshwar years.",
+   "timing": "Before or during the T20I series (22-27 Dec).",
+   "data": "Sportmonks T20I ball-by-ball for powerplay wickets by bowler type; Bhuvneshwar's VHT figures from two reports.",
+   "priority": "Low"
+  },
+  {
+   "title": "What Is the Overseas Cap in the IPL Auction? Where the Extra Rs 10 Crore Goes | Did You Know",
+   "format": "didyouknow",
+   "why": "Pathirana was bought for Rs 28 crore but gets Rs 18 crore. An explanatory Short on the auction rule: the cap, the welfare fund, why it exists, and the twist that the bid still counts against the purse.",
+   "timing": "This week while the auction numbers trend.",
+   "data": "IPL player regulations (official IPL/BCCI release) plus a second report (myKhel/Outlook); this is a league rule, not an MCC Law, so cite the IPL regulation.",
+   "priority": "Medium"
+  }
+ ]
+}
