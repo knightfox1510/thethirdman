@@ -185,7 +185,9 @@
   "fieldmap",
   "stumps",
   "flip",
-  "kinetic"
+  "kinetic",
+  "fieldmap",
+  "stumps"
  ],
  "assigned": {
   "sachin_t20": "flip",
@@ -373,6 +375,8 @@
   "ind_sl_2odi_replay": "fieldmap",
   "ind_sl_2odi_replay__igshort": "stumps",
   "psl_vs_ipl_2027": "flip",
-  "psl_vs_ipl_2027__igshort": "kinetic"
+  "psl_vs_ipl_2027__igshort": "kinetic",
+  "ind_sl_3odi_replay": "fieldmap",
+  "ind_sl_3odi_replay__igshort": "stumps"
  }
 }
