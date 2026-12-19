@@ -36,16 +36,21 @@ def _slab(c, x, y, rx, ry, th, a=1.0):
 def _panel(c, x, y, w, h, a, col=NAVY, stroke=(120, 160, 255)): rrect(c, x, y, w, h, 30, col, .66 * a, stroke=2, scol=stroke, sa=.4 * a)
 
 
+def _fit(txt, size, maxw, tf="bebas", track=0):
+    w = gfx.twidth(txt, size, tf, track) * 1.15
+    return size * maxw / w if w > maxw else size
+
+
 def _tracker(c, t, s):
     st = s.get("q"); qt = s.get("qt", [0.3, 0.5, 0.7])
     if not st: return
-    for i, lab in enumerate(QS):
-        q = eback(prog(t, qt[i], qt[i] + .4)); x = 80 + i * 315; w = 290; sv = st[i]; pulse = .5 + .5 * math.sin(t * 7) if sv == "now" else 0
+    for i, lab in enumerate(s.get("qs", QS)):
+        q = eback(prog(t, qt[i], qt[i] + .4)); x = 70 + i * 320; w = 300; sv = st[i]; pulse = .5 + .5 * math.sin(t * 7) if sv == "now" else 0
         col = {"open": (120, 140, 200), "now": GOLD, "done": GRN}[sv]
         c.save(); c.translate(x + w / 2, 218); c.scale(clamp(q, 0, 1.15), clamp(q, 0, 1.15)); c.translate(-w / 2, -26)
         rrect(c, 0, 0, w, 52, 26, col if sv != "open" else NAVY, (.95 if sv != "open" else .6) * clamp(q), stroke=3, scol=col, sa=clamp(q) * (.7 + .3 * pulse))
         tc = NAVY if sv != "open" else col
-        text(c, ("%d  " % (i + 1)) + lab, w / 2, 37, 30, "bebas", tc, clamp(q), "c", track=2); c.restore()
+        text(c, ("%d " % (i + 1)) + lab, w / 2, 36, _fit(("%d " % (i + 1)) + lab, 28, w - 56, "bebas", 1), "bebas", tc, clamp(q), "c", track=1); c.restore()
 
 
 def _head(c, g, t, s):
@@ -61,6 +66,7 @@ def _stamp(c, t, t0, txt, cx, cy, size, col=GOLD, rot=-6):
     if q <= 0: return
     k = 1 + (1 - eo(q)) * 1.6; c.save(); c.translate(cx, cy); c.rotate(rot); c.scale(k, k)
     w = gfx.twidth(txt, size, "bebas", 3) + 70
+    if w > 880: f_ = 880 / w; size = size * f_; w = 880
     rrect(c, -w / 2, -size * .72, w, size * 1.05, 26, NAVY, .7 * clamp(q), stroke=8, scol=col, sa=clamp(q)); text(c, txt, 0, size * .2, size, "bebas", col, clamp(q), "c", track=3, glow=14); c.restore()
 
 
@@ -227,7 +233,89 @@ def _k_ans3(c, g, t, D, s):
     if t > 3.6: c.save(); _shake(c, t, 3.6, 12, .5); _stamp(c, t, 3.6, "MARSH IS THE EXCEPTION", 540, 1760, 58, GOLD, 2); c.restore()
 
 
-KINDS = {"hook": _k_hook, "meter": _k_meter, "stacks": _k_stacks, "race": _k_race, "lock": _k_lock, "chips": _k_chips, "zoom": _k_zoom, "ans1": _k_ans1, "ans2": _k_ans2, "ans3": _k_ans3}
+# ---- ODI-chase kinds ---------------------------------------------------------------------------------------------------------------------------------
+IND = (110, 160, 255); SL = (255, 170, 60)
+
+
+def _k_score(c, g, t, D, s):
+    for i, (lab, big, col, t0) in enumerate(s["nums"]):
+        q = eback(prog(t, t0, t0 + .5)); y = 1500 + i * 190
+        c.save(); c.translate(80 + (1 - clamp(q)) * -500, 0); text(c, lab, 0, y - 78, 36, "bebas", WHITE, clamp(q), track=4)
+        text(c, big, 0, y + 40, 150, "bebas", col, clamp(q), glow=10 if i else 0); c.restore()
+    if t > 4.2: _stamp(c, t, 4.2, s.get("stamp", "9 WICKETS"), 765, 1610, 48, GRN, -6)
+
+
+def _k_duel(c, g, t, D, s):
+    rows = s["rows"]; y0 = 800; rh = 270
+    text(c, "INDIA", 80, y0 - 70, 34, "bebas", IND, eo(prog(t, .1, .5)), track=4); text(c, "SRI LANKA", 1000, y0 - 70, 34, "bebas", SL, eo(prog(t, .1, .5)), "r", track=4)
+    for i, (lab, a, b, mx, fa, fb) in enumerate(rows):
+        t0 = .5 + 1.3 * i; q = eo(prog(t, t0, t0 + 1.2)); y = y0 + i * rh
+        text(c, lab, 540, y + 20, _fit(lab, 38, 900, "bebas", 3), "bebas", WHITE, eo(prog(t, t0 - .2, t0 + .2)), "c", track=4)
+        wa = 440 * a / mx * q; wb = 440 * b / mx * q
+        rrect(c, 80, y + 50, 440, 64, 20, NAVY, .45); rrect(c, 560, y + 50, 440, 64, 20, NAVY, .45)
+        if wa > 3: rrect(c, 520 - wa, y + 50, wa, 64, 20, IND, .96)
+        if wb > 3: rrect(c, 560, y + 50, wb, 64, 20, SL, .96)
+        ft = lambda f, v: ("%d%%" if f == "p" else "%d") % round(v)
+        text(c, ft(fa, a * q), 500, y + 200, 72, "bebas", IND, eo(prog(t, t0, t0 + .4)), "r", glow=6 if q > .98 else 0); text(c, ft(fb, b * q), 580, y + 200, 72, "bebas", SL, eo(prog(t, t0, t0 + .4)), "l")
+    if s.get("stamp") and t > s["stamp"][0]: c.save(); _shake(c, t, s["stamp"][0], 14, .5); _stamp(c, t, s["stamp"][0], s["stamp"][1], 540, 1640, 84, GOLD, -3); c.restore()
+
+
+def _k_stand(c, g, t, D, s):
+    x0, w = 80, 920; mx = 300.0; y = 1000; q = eo(prog(t, .6, 4.0)); v = 273 * q
+    rrect(c, x0, y, w, 110, 30, NAVY, .55); rrect(c, x0, y, max(w * v / mx, 4), 110, 30, GOLD, .97)
+    text(c, "%d*" % round(v), 540, 900, 250, "bebas", GOLD, eo(prog(t, .4, .9)), "c", glow=16 if q > .98 else 6)
+    marks = ((255, "255 · INDIA'S OLD BEST", GRN, 1190, 560), (273, "273* · NZ 2023", WHITE, 1250, 700), (282, "282* · SA 2017", WHITE, 1310, 840), (286, "286 · SL 2006", WHITE, 1370, 860))
+    for val, lab, col, ty, tx in marks:
+        mxp = x0 + w * val / mx; hit = v >= val - .01; a = .45 + .55 * hit
+        c.drawLine(mxp, y - 18, mxp, y + 128, paint(col, a, stroke=4)); text(c, lab, tx, ty, 30, "bebas", col, a, "c", track=2)
+    if q >= .99: c.save(); _shake(c, t, 4.0, 18, .6); _stamp(c, t, 4.0, "INDIA'S BEST EVER CHASE STAND", 540, 1560, 70, GRN, -3); c.restore()
+
+
+def _k_gill(c, g, t, D, s):
+    q = eo(prog(t, .3, 2.4)); text(c, "%d*" % round(172 * q), 540, 1000, 330, "bebas", GOLD, eo(prog(t, .2, .6)), "c", glow=18 if q > .98 else 6)
+    text(c, "OFF 157 BALLS", 540, 1080, 52, "bebas", WHITE, eo(prog(t, 1.0, 1.5)), "c", track=5)
+    for i, (big, lab, t0) in enumerate((("22", "FOURS", 1.8), ("3", "SIXES", 2.3), ("109.6", "STRIKE RATE", 2.8))):
+        a = eback(prog(t, t0, t0 + .45)); x = 200 + i * 340; c.save(); c.translate(x, 1230); c.scale(clamp(a, 0, 1.08), clamp(a, 0, 1.08))
+        rrect(c, -150, -60, 300, 170, 26, NAVY, .7, stroke=3, scol=GOLD, sa=.8); text(c, big, 0, 40, 100, "bebas", WHITE, 1, "c"); text(c, lab, 0, 90, 34, "bebas", MUTE, 1, "c", track=3); c.restore()
+    if t > 4.0: c.save(); _shake(c, t, 4.0, 14, .5); _stamp(c, t, 4.0, "3RD 150+ THIS YEAR · A FIRST", 540, 1500, 62, GOLD, -3); c.restore()
+
+
+def _k_kohli(c, g, t, D, s):
+    q = eo(prog(t, .3, 2.2)); text(c, "%d*" % round(107 * q), 540, 980, 300, "bebas", GOLD, eo(prog(t, .2, .6)), "c", glow=16 if q > .98 else 6)
+    text(c, "OFF 111 BALLS · 57TH ODI HUNDRED", 540, 1055, 42, "bebas", WHITE, eo(prog(t, 1.0, 1.5)), "c", track=4)
+    for i, (lab, n, col, t0, y) in enumerate((("VS SRI LANKA", 12, GOLD, 1.8, 1180), ("VS WEST INDIES", 10, IND, 2.6, 1300))):
+        text(c, lab, 80, y - 8, 34, "bebas", WHITE, eo(prog(t, t0 - .2, t0 + .2)), track=3)
+        for k in range(n):
+            a = eback(prog(t, t0 + .1 * k, t0 + .1 * k + .3)); c.drawCircle(450 + k * 36, y - 20, 13 * clamp(a, 0, 1.15), paint(col, clamp(a) * .98))
+        text(c, str(n), 1000, y + 4, 70, "bebas", col, eo(prog(t, t0 + .5, t0 + 1.0)), "r")
+    if t > 4.0: c.save(); _shake(c, t, 4.0, 14, .5); _stamp(c, t, 4.0, "MOST VS ANY TEAM IN ODIS", 540, 1530, 70, GOLD, -3); c.restore()
+
+
+def _k_split(c, g, t, D, s):
+    rows = s["rows"]; y0 = 850
+    for i, (nm, b, o, tot) in enumerate(rows):
+        t0 = .5 + 1.5 * i; q = eo(prog(t, t0, t0 + 1.3)); y = y0 + i * 300; sc_ = 900 / 175.0
+        text(c, nm, 80, y - 14, 46, "bebas", WHITE, eo(prog(t, t0 - .2, t0 + .2)), track=4); rrect(c, 80, y, 920, 100, 26, NAVY, .45)
+        wb = b * sc_ * q; wo = o * sc_ * q
+        if wb > 3: rrect(c, 80, y, wb, 100, 26, GOLD, .97)
+        if wo > 3: rrect(c, 80 + wb, y, wo, 100, 26, IND, .97)
+        text(c, "%d IN BOUNDARIES" % round(b * q), 90, y + 150, 38, "bebas", GOLD, eo(prog(t, t0, t0 + .5)), track=3); text(c, "%d RUN BETWEEN WICKETS" % round(o * q), 1000, y + 205, 38, "bebas", IND, eo(prog(t, t0, t0 + .5)), "r", track=3)
+    if t > 4.4: c.save(); _shake(c, t, 4.4, 12, .5); _stamp(c, t, 4.4, "BOTH. DIFFERENT JOBS.", 540, 1620, 80, GRN, -3); c.restore()
+
+
+def _k_runs(c, g, t, D, s):
+    rows = (("TENDULKAR VS SRI LANKA", 3113, GOLD, .4), ("TENDULKAR VS AUSTRALIA", 3077, MUTE, 1.0), ("KOHLI VS SRI LANKA", 2906, IND, 1.6), ("JAYASURIYA VS INDIA", 2899, MUTE, 2.2))
+    for i, (nm, v, col, t0) in enumerate(rows):
+        y = 820 + i * 180; q = eo(prog(t, t0, t0 + 1.6)); text(c, nm, 80, y - 10, 40, "bebas", WHITE, eo(prog(t, t0 - .1, t0 + .3)), track=3); rrect(c, 80, y, 920, 84, 24, NAVY, .45)
+        w = 920 * (v / 3113.0) * q
+        if w > 3: rrect(c, 80, y, w, 84, 24, col, .96)
+        text(c, "{:,}".format(round(v * q)), 80 + max(w, 200) - 16, y + 62, 60, "bebas", NAVY, eo(prog(t, t0, t0 + .4)), "r")
+    if t > 3.6:
+        pu = .5 + .5 * math.sin((t - 3.6) * 6); a = eo(prog(t, 3.6, 4.1)); text(c, "207 SHORT OF TENDULKAR VS SL", 540, 1590, 48 + 2 * pu, "bebas", GOLD, a, "c", glow=12, track=3)
+        text(c, "KOHLI IS THIRD ON THE ALL-TIME LIST", 540, 1650, 36, "bebas", MUTE, a, "c", track=3)
+
+
+KINDS = {"hook": _k_hook, "meter": _k_meter, "stacks": _k_stacks, "race": _k_race, "lock": _k_lock, "chips": _k_chips, "zoom": _k_zoom, "ans1": _k_ans1, "ans2": _k_ans2, "ans3": _k_ans3, "score": _k_score, "duel": _k_duel, "stand": _k_stand, "gill": _k_gill, "kohli": _k_kohli, "split": _k_split, "runs": _k_runs}
 
 
 def sc_psl(c, g, t, D, s):

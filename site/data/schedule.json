@@ -1492,6 +1492,16 @@
    "status": "Posted",
    "link": "https://youtu.be/1h9tcNbDQ5w",
    "notes": "Rebuilt 2026-12-17 (animated, open-loop); on Drive"
+  },
+  {
+   "id": 34,
+   "date": "2026-12-19",
+   "platform": "YouTube Short",
+   "content": "India vs Sri Lanka - 3rd ODI Analysis | How 312 Was Chased for One Wicket #Shorts",
+   "series": "02 The Replay Room",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 2026-12-19; on Drive"
   }
  ]
 }

@@ -1,0 +1,556 @@
+{
+ "slug": "ind_sl_3odi_replay",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "replay",
+ "tag": "THE REPLAY ROOM",
+ "tagsub": "INDIA v SRI LANKA · 3RD ODI",
+ "short_gap": {
+  ".": 0.9,
+  "?": 1.0,
+  "!": 0.9,
+  "default": 0.55
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Replay_Room_Ep18_India_vs_Sri_Lanka_3rd_ODI_312_for_One_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "3RD ODI",
+  "lines": [
+   {
+    "t": "312 CHASED."
+   },
+   {
+    "t": "ONE WICKET",
+    "c": "gold"
+   }
+  ],
+  "hero": "273*",
+  "herosize": 420
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "312 CHASED."
+   },
+   {
+    "t": "ONE WICKET",
+    "c": "gold"
+   }
+  ],
+  "sub": "GILL 172* · KOHLI 107*",
+  "hero": "273*"
+ },
+ "sources": [
+  "India v Sri Lanka, 3rd ODI, Ahmedabad, 19 Dec 2026: scorecards (Sri Lanka 311/5 in 50; India 314/1 in 47.2, won by 9 wickets), partnerships, fall of wickets, scoring breakdown by phase, fours/sixes/dot-ball splits: ESPNcricinfo and Cricbuzz scoreboards supplied by the channel owner.",
+  "Records (273* Gill-Kohli: India's highest ODI chase stand, previous best 255; 273* Conway-Ravindra 2023, 282* Amla-de Kock 2017, 286 Jayasuriya-Tharanga 2006; most 150-plus scores as captain; first three 150-plus ODI scores in a calendar year; 12th ODI hundred v Sri Lanka, most against any opponent; most runs against an opponent): stats list by Roshan Gede (ESPNcricinfo) supplied by the channel owner.",
+  "Kohli's post-match quote: ESPNcricinfo post-match report supplied by the channel owner. Broadcast clips and photos supplied by the channel owner (rights confirmed by the owner)."
+ ],
+ "short": [
+  {
+   "vo": "Sri Lanka scored three eleven. India lost one wicket. Three questions. How did they do it? Whose knock mattered more? And what did कोहली just pass? The answers are at the end.",
+   "scene": {
+    "type": "psl",
+    "k": "score",
+    "kicker": "INDIA v SRI LANKA · 3RD ODI · AHMEDABAD",
+    "lines": [
+     {
+      "t": "312 CHASED."
+     },
+     {
+      "t": "ONE WICKET.",
+      "c": "gold"
+     }
+    ],
+    "dim": 0,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHOSE KNOCK?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     6.4,
+     7.9,
+     9.0
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.6
+     },
+     {
+      "kind": "stamp",
+      "at": 4.2
+     }
+    ],
+    "frames": "data/licensed/ref/frames/s3_hook",
+    "n": 163,
+    "fps": 25,
+    "nums": [
+     [
+      "SRI LANKA",
+      "311/5",
+      [
+       255,
+       170,
+       60
+      ],
+      0.6
+     ],
+     [
+      "INDIA",
+      "314/1",
+      [
+       110,
+       160,
+       255
+      ],
+      1.6
+     ]
+    ],
+    "stamp": "WON BY 9 WICKETS"
+   }
+  },
+  {
+   "vo": "Sri Lanka were good. कुसल मेंडिस hit a hundred. शनाका made seventy-nine not out, off sixty-one. But the middle overs belonged to India. One eighty-seven runs, with no wicket lost. Sri Lanka lost four, for one thirty-five.",
+   "scene": {
+    "type": "psl",
+    "k": "duel",
+    "kicker": "INDIA v SRI LANKA · 3RD ODI · AHMEDABAD",
+    "lines": [
+     {
+      "t": "WHERE IT"
+     },
+     {
+      "t": "WAS WON",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.2,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHOSE KNOCK?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/psl_bg/plain.jpg",
+    "rows": [
+     [
+      "POWERPLAY · INDIA 1 DOWN",
+      73,
+      63,
+      200,
+      "n",
+      "n"
+     ],
+     [
+      "MIDDLE OVERS · INDIA 0 DOWN · SL 4 DOWN",
+      187,
+      135,
+      200,
+      "n",
+      "n"
+     ],
+     [
+      "FINAL OVERS · SL 1 DOWN",
+      54,
+      113,
+      200,
+      "n",
+      "n"
+     ]
+    ],
+    "stamp": [
+     5.5,
+     "187 FOR NO LOSS"
+    ]
+   }
+  },
+  {
+   "vo": "रोहित fell for twenty-five. Then शुभमन गिल and कोहली put on two seventy-three, and were never separated. It is India's highest stand in any ODI chase. Third highest in history, level with the New Zealand pair.",
+   "scene": {
+    "type": "psl",
+    "k": "stand",
+    "kicker": "INDIA v SRI LANKA · 3RD ODI · AHMEDABAD",
+    "lines": [
+     {
+      "t": "THE STAND"
+     },
+     {
+      "t": "NOBODY BROKE",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.25,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHOSE KNOCK?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "frames": "data/licensed/ref/frames/s3_stand",
+    "n": 140,
+    "fps": 25
+   }
+  },
+  {
+   "vo": "गिल. One seventy-two, not out. Off a hundred and fifty-seven balls. Twenty-two fours. His third one-fifty score this year, a first for any batter in a calendar year. And the most by a captain.",
+   "scene": {
+    "type": "psl",
+    "k": "gill",
+    "kicker": "INDIA v SRI LANKA · 3RD ODI · AHMEDABAD",
+    "lines": [
+     {
+      "t": "GILL"
+     },
+     {
+      "t": "NOT OUT",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.3,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHOSE KNOCK?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "frames": "data/licensed/ref/frames/s3_gill",
+    "n": 150,
+    "fps": 25
+   }
+  },
+  {
+   "vo": "कोहली. One oh seven, off one eleven. His twelfth ODI hundred against Sri Lanka, more than against any other team. His own ten against the West Indies come next. He said, I got into a template, to rotate strike early.",
+   "scene": {
+    "type": "psl",
+    "k": "kohli",
+    "kicker": "INDIA v SRI LANKA · 3RD ODI · AHMEDABAD",
+    "lines": [
+     {
+      "t": "KOHLI"
+     },
+     {
+      "t": "THE TEMPLATE",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.3,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHOSE KNOCK?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "frames": "data/licensed/ref/frames/s3_kohli",
+    "n": 181,
+    "fps": 25
+   }
+  },
+  {
+   "vo": "Time for the answers. One. How? India hit thirty-six fours to twenty-three, and took the middle overs by fifty-two runs.",
+   "scene": {
+    "type": "psl",
+    "k": "duel",
+    "kicker": "INDIA v SRI LANKA · 3RD ODI · AHMEDABAD",
+    "lines": [
+     {
+      "t": "ANSWER"
+     },
+     {
+      "t": "ONE",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.2,
+    "q": [
+     "now",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHOSE KNOCK?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/psl_bg/plain2.jpg",
+    "rows": [
+     [
+      "FOURS",
+      36,
+      23,
+      40,
+      "n",
+      "n"
+     ],
+     [
+      "RUNS IN BOUNDARIES",
+      162,
+      140,
+      170,
+      "n",
+      "n"
+     ],
+     [
+      "DOT BALLS",
+      38,
+      44,
+      50,
+      "p",
+      "p"
+     ]
+    ],
+    "stamp": [
+     4.6,
+     "+52 IN THE MIDDLE"
+    ]
+   }
+  },
+  {
+   "vo": "Two. Whose knock mattered more? Both. गिल found the boundaries, a hundred and six runs in fours and sixes. कोहली ran, seventy-one runs between the wickets.",
+   "scene": {
+    "type": "psl",
+    "k": "split",
+    "kicker": "INDIA v SRI LANKA · 3RD ODI · AHMEDABAD",
+    "lines": [
+     {
+      "t": "ANSWER"
+     },
+     {
+      "t": "TWO",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.2,
+    "q": [
+     "done",
+     "now",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHOSE KNOCK?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/psl_bg/plain.jpg",
+    "rows": [
+     [
+      "GILL · 172*",
+      106,
+      66,
+      172
+     ],
+     [
+      "KOHLI · 107*",
+      36,
+      71,
+      107
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "Three. What did he pass? Nothing yet. कोहली has two thousand nine hundred and six runs against Sri Lanka, third on the all-time list for any opponent. Two hundred and seven short of तेंदुलकर.",
+   "scene": {
+    "type": "psl",
+    "k": "runs",
+    "kicker": "INDIA v SRI LANKA · 3RD ODI · AHMEDABAD",
+    "lines": [
+     {
+      "t": "ANSWER"
+     },
+     {
+      "t": "THREE",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.2,
+    "q": [
+     "done",
+     "done",
+     "now"
+    ],
+    "qs": [
+     "HOW?",
+     "WHOSE KNOCK?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/psl_bg/close.jpg"
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "India vs Sri Lanka - 3rd ODI Analysis | How 312 Was Chased for One Wicket #Shorts",
+   "description": "India vs Sri Lanka, 3rd ODI analysis: India chased Sri Lanka's 311/5 in 47.2 overs for the loss of one wicket at Ahmedabad on 19 December 2026. Shubman Gill 172 not out (157 balls, 22 fours, 3 sixes) and Virat Kohli 107 not out (111) added 273 unbeaten, India's highest stand in an ODI chase. How India won the middle overs (187/0 against 135/4), whose knock mattered more, and where Kohli stands among the all-time run-scorers against Sri Lanka.\n\nSources: ESPNcricinfo, Cricbuzz.\n\n#INDvSL #IndiaVsSriLanka #3rdODI #ShubmanGill #ViratKohli",
+   "tags": [
+    "India vs Sri Lanka",
+    "India vs Sri Lanka 3rd ODI",
+    "IND vs SL 3rd ODI",
+    "Shubman Gill 172",
+    "Virat Kohli 107",
+    "India vs Sri Lanka ODI series",
+    "Gill Kohli 273",
+    "The Replay Room"
+   ]
+  }
+ }
+}
