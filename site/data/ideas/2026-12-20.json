@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-20",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "3rd ODI, Ahmedabad (19 Dec): India won by 9 wickets, chasing 312. Sri Lanka 311/5 (50 ov), India 314/1 in 47.2 ov after bowling first. Shubman Gill 172 off 157 (22 fours, 3 sixes), Virat Kohli 107 off 111, Rohit 25 the only wicket. India take the series 2-1 (SL won by 6 wkts on 13 Dec, India by 96 on 16 Dec)",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-3rd-odi-ind-vs-sl-2026/",
+   "note": "Replay Room trigger: India series finished. Single live page so far (POTM/POTS not shown); verify the scorecard on Cricinfo/BCCI before building"
+  },
+  {
+   "title": "SA v England 1st Test, Wanderers: day-three stumps South Africa 160/2 chasing 391 (England 372 & 328/8; SA 150). Marques Ackerman 108* off 96, Bavuma 16*. Day four today 1:30 pm IST",
+   "url": "https://cricketaddictor.com/livescore/south-africa-vs-england-1st-test-sa-vs-eng-2026/",
+   "note": "A live 391 chase led by a new No.3 who also made a hundred against Bangladesh in Nov; England did not enforce the follow-on despite a 222 lead (Did You Know angle)"
+  },
+  {
+   "title": "IPL 2027 to run 27 March to 30 May (65-day window), dates given to franchises at a 15 Dec meeting; opener and venues not yet released",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2027-to-run-from-march-27-to-may-30-9457/",
+   "note": "Anchors the IPL content calendar; fixtures list still to come"
+  },
+  {
+   "title": "BCCI secretary: IPL 'will most probably begin on March 27'; the new Varanasi stadium may host one or two LSG games once ready",
+   "url": "https://www.siasat.com/ipl-2027-to-begin-on-march-27-varanasi-set-for-hosting-debut-3602632/amp/",
+   "note": "Possible new venue: a short news item when confirmed"
+  },
+  {
+   "title": "BCCI held an IPL stakeholders' meeting in Goa on 15 Dec, the day before the auction, to review past seasons and plan 2027",
+   "url": "https://khelnow.com/cricket/bcci-host-stakeholders-meeting-ipl-2027-202612",
+   "note": "Context only; no outcomes reported yet"
+  },
+  {
+   "title": "1st T20I v Sri Lanka: Tue 22 Dec, 7 pm IST, Saurashtra Cricket Association Stadium, Rajkot; series 22-27 Dec",
+   "url": "https://sportscafe.in/cricket/live/t20i/t20-series-india-vs-sri-lanka/ind-vs-sri-6920835/match-details",
+   "note": "Tactics preview window opens now (two days out). This page's squad list looks like a stale placeholder (Suryakumar, Hardik, Samson); use the BCCI squad of 4 Dec"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 3rd ODI Analysis | How Gill and Kohli Chased 312 for One",
+   "format": "replay",
+   "why": "India bowled first, conceded 311, then lost one wicket all chase. Rebuild the chase phase by phase: Gill's 172 run rate, the Gill-Kohli stand and when Sri Lanka's spinners lost control.",
+   "timing": "Today (20 Dec), while the series win is fresh and before the T20Is take over on 22 Dec",
+   "data": "Match capture (Cricinfo + Cricbuzz via ttm-capture) for the ball table; scorecard from Cricinfo/BCCI",
+   "priority": "High"
+  },
+  {
+   "title": "Shubman Gill 172 Not Out: The Captain's Knock That Won the Series | India vs Sri Lanka 3rd ODI #Shorts",
+   "format": "flip",
+   "why": "One number on screen in two seconds (172*), flipped against Gill's previous ODI best and India's best scores in ODI chases.",
+   "timing": "Today, as the daily Short",
+   "data": "Cricinfo scorecard + Cricinfo records (highest scores in successful ODI chases); two sources before any 'highest' claim",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st T20I Preview | Powerplay Plan for Abhishek and Sooryavanshi in Rajkot",
+   "format": "tactics",
+   "why": "Refresh of yesterday's idea now that the ODIs are done: Rajkot is a high-scoring ground; who bowls the powerplay for Sri Lanka against two left-handed openers.",
+   "timing": "21 Dec, the day before the 7 pm IST start in Rajkot",
+   "data": "Sportmonks T20I cache (India openers, Sri Lanka powerplay bowlers); Rajkot T20I history from Cricsheet ('in our archive')",
+   "priority": "High"
+  },
+  {
+   "title": "Virat Kohli in ODI Chases: Still the Best Ever? | Myth or Data",
+   "format": "myth",
+   "why": "Kohli 107 in a winning chase brings the 'chase master' claim back; test his chasing average and hundreds against the other greats.",
+   "timing": "Within 48 hours, riding the 3rd ODI",
+   "data": "Cricinfo records (batting in successful chases) as Tier A, cross-checked with Cricsheet only for post-2002 ball data",
+   "priority": "Medium"
+  },
+  {
+   "title": "Why England Didn't Enforce the Follow-On at the Wanderers | Did You Know Ep",
+   "format": "didyouknow",
+   "why": "SA were 150 against 372, a 222 lead, yet England batted again. Define the follow-on, the 200-run threshold for five-day Tests, and why captains decline it.",
+   "timing": "Before the Test ends (day four/five, 20-21 Dec)",
+   "data": "MCC Law 14 (check the 2026 edition clause number) + ICC Test Playing Conditions; match facts from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "South Africa vs England - 1st Test | Can South Africa Chase 391 at the Wanderers?",
+   "format": "news",
+   "why": "Ackerman 108* has SA 160/2; frame the remaining 231 and how often chases of this size succeed in Tests.",
+   "timing": "Today/tomorrow, before the result; update with the outcome",
+   "data": "Cricinfo scorecard and Test records (successful fourth-innings chases, Wanderers chases); no Cricsheet-only records",
+   "priority": "Medium"
+  },
+  {
+   "title": "Marques Ackerman: Two Test Hundreds in a Month | Rising Star",
+   "format": "rising",
+   "why": "A new South African No.3 with a hundred against Bangladesh in November and another against England now; trading-card format with verified numbers.",
+   "timing": "After the 1st Test ends, before the Boxing Day Test at Centurion",
+   "data": "Cricinfo player page + match scorecards (Tier A), Wikipedia as second source",
+   "priority": "Low"
+  },
+  {
+   "title": "Gill the ODI Captain: Series Record So Far | Data Story",
+   "format": "datastories",
+   "why": "The 2-1 win is a fresh data point; how Gill's captaincy and his own batting as captain compare with his batting before the job.",
+   "timing": "This week, before the Zimbabwe ODIs (3 Jan)",
+   "data": "Cricinfo captaincy records and series results (Tier A); match captures for 2026 series",
+   "priority": "Medium"
+  },
+  {
+   "title": "Chasing 300 in India: How Often Does It Work Now? | The Lab",
+   "format": "lab",
+   "why": "India chased 312 for one; was that unusual? Plot chase success by target in Indian ODIs by era.",
+   "timing": "Quiet window 28 Dec-2 Jan",
+   "data": "Cricsheet men's ODIs ('in our archive', since 2002) with Cricinfo records for any 'highest/first' claim",
+   "priority": "Low"
+  },
+  {
+   "title": "IPL 2027: 27 March to 30 May | What a 65-Day Window Means for the Season",
+   "format": "statcheck",
+   "why": "Dates are now set; compare the window and match density with past seasons, and the possible Varanasi games for LSG.",
+   "timing": "Low urgency; any quiet day this week",
+   "data": "Official IPL schedules by season (iplt20.com) + news reports; Sportmonks for match counts 2013-2026",
+   "priority": "Low"
+  },
+  {
+   "title": "What If Rohit and Kohli Had Quit ODIs After the 2023 World Cup? | What If",
+   "format": "whatif",
+   "why": "This series alone: Rohit 116, 179, 25; Kohli 136 and 107. Count what India's 2026 ODIs would have lost.",
+   "timing": "Over the Christmas lull (25-26 Dec)",
+   "data": "Cricinfo player ODI records for 2024-2026 (Tier A) and the match captures for this series",
+   "priority": "Low"
+  }
+ ]
+}
