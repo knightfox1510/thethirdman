@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-21",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "India v Sri Lanka ODI series confirmed 2-1 to India: SL won by 6 wkts in Vizag (13 Dec, 345/4 v 340), India by 96 in Bengaluru (16 Dec, 397/8 v 301) and by 9 wkts in Ahmedabad (19 Dec, 314/1 in 47.2 ov chasing 312, 16 balls left)",
+   "url": "https://www.espn.in/cricket/scores/series/24286",
+   "note": "Second source for the 3rd ODI result (after cricketaddictor): the series-level Replay Room is now buildable; Gill 172 / Kohli 107 still need a Tier A scorecard"
+  },
+  {
+   "title": "T20Is v Sri Lanka: Rajkot Tue 22 Dec, Cuttack Thu 24 Dec, Pune Sun 27 Dec, all 7 pm IST; Shreyas Iyer captain, Tilak Varma vice-captain, Samson left out; predicted XI opens with Abhishek Sharma and Vaibhav Sooryavanshi",
+   "url": "https://khelnow.com/cricket/ind-vs-sl-india-predicted-xi-t20is-202612",
+   "note": "Tactics preview window is today; first T20I tomorrow evening. XI is a prediction (6 Dec), not confirmed"
+  },
+  {
+   "title": "SA v England 1st Test, Wanderers: England won by 218 runs (Eng 372 & 328/8; SA 150 & 332). Atkinson 4/51 in the second innings",
+   "url": "https://cricketaddictor.com/livescore/south-africa-vs-england-1st-test-sa-vs-eng-2026/",
+   "note": "Single source so far, figures partly inconsistent on the page. Correction: the target was 551, not 391 as our 20 Dec notes said (222 lead + 328). Boxing Day Test at Centurion next"
+  },
+  {
+   "title": "Women's Under-19 Asia Cup: India beat Bangladesh by 55 in the semi (141/4 v 86; Ira Jadhav 51, Bhavika Ahire 45* off 25, player of the match; Maitri Maniar 3 wkts); final v Sri Lanka on 20 Dec",
+   "url": "https://www.outlookindia.com/sports/cricket/acc-womens-u19-asia-cup-2026-india-beat-bangladesh-by-55-runs-semi-final-bhavika-ahire-ira-jadhav",
+   "note": "Rising Star material; final result not found in today's searches, confirm before building"
+  },
+  {
+   "title": "IPL 2027 runs 27 March to 30 May; opener and venues not confirmed, RCB (defending champions) seen as likely to open at the Chinnaswamy",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-start-date-confirmed-bcci-confirms-march-27-opening-for-20th-edition-opening-match-reveal-461939.html",
+   "note": "Opener is speculation; wait for the fixture list"
+  },
+  {
+   "title": "WTC final due to begin 9 June; Australia and South Africa lead the table, so their IPL players could be pulled before the playoffs",
+   "url": "https://sportsdigest.in/ipl-2027-overseas-players-wtc-final-bgt/231983/",
+   "note": "Stat Check angle: which franchises lean most on Australian/South African/NZ players after the auction (date needs an ICC source)"
+  },
+  {
+   "title": "Vijay Hazare 2026 opening round: Sai Sudharsan 231 off 153 (second-highest in VHT history, 350 opening stand with Jagadeesan), Sooryavanshi 102 off 42 in Bihar's 4-run loss chasing 423, Yash Rathod 184",
+   "url": "https://newsable.asianetnews.com/sports/sai-sudharsan-hits-double-century-as-vht-2026-starts-with-a-bang-articleshow-bvwyu5g",
+   "note": "Domestic form for What If / Rising angles; 'second-highest' needs a record table before use"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 1st T20I Preview | Can Sri Lanka's Spinners Stop Abhishek and Sooryavanshi in Rajkot?",
+   "format": "tactics",
+   "why": "Two left-handed openers against Sri Lanka's powerplay spin: map who bowls overs one to six, matchup strike rates and the Rajkot dew factor, on a tilted-field board.",
+   "timing": "Today (21 Dec), before the 7 pm IST start in Rajkot tomorrow",
+   "data": "Sportmonks T20I cache (openers v spin/pace in the powerplay, SL bowlers' powerplay figures); Rajkot T20I history from Cricsheet 'in our archive'",
+   "priority": "High"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi vs Every Teenage T20I Opener | Flip #Shorts",
+   "format": "flip",
+   "why": "He already has 10 T20Is and goes in tomorrow; flip his strike rate and runs at the same innings count against other teenage openers.",
+   "timing": "Today or tomorrow morning, before the 1st T20I",
+   "data": "Sportmonks T20Is for his innings; ages and the comparison list checked against Cricinfo (no 'youngest/first' claim from Cricsheet)",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - ODI Series Analysis | From 340 Defended and Lost to 312 Chased for One",
+   "format": "replay",
+   "why": "Series arc in one story: Sri Lanka chased 341 in Vizag, India hit back with 397 and then a nine-wicket chase. What changed with the ball and the openers across the three games.",
+   "timing": "Today/tomorrow, before the T20Is take over the feed",
+   "data": "Match captures (Cricinfo + Cricbuzz via ttm-capture) for all three ODIs; results confirmed on ESPN series page; scorecards from Cricinfo/BCCI",
+   "priority": "High"
+  },
+  {
+   "title": "Do Teams Really Chase Better Under Lights in India? | Myth or Data",
+   "format": "myth",
+   "why": "Sri Lanka chased 341 and India chased 312 in this series, both in day-night games; test the 'dew decides it' claim on Indian day-night ODIs and T20Is.",
+   "timing": "Within 48 hours, before the night T20Is",
+   "data": "Cricsheet ODIs/T20Is in India since 2002 ('in our archive'), Sportmonks T20Is as second source; no record claims",
+   "priority": "Medium"
+  },
+  {
+   "title": "Bhavika Ahire and Ira Jadhav: India's Next Women's Batters | Rising Star",
+   "format": "rising",
+   "why": "Semi-final: Ahire 45* off 25 (player of the match), Jadhav 51; trading-card flip with their tournament numbers once the final result is confirmed.",
+   "timing": "This week, after confirming the 20 Dec final",
+   "data": "ACC/BCCI scorecards + Outlook match reports (two sources per number)",
+   "priority": "Medium"
+  },
+  {
+   "title": "England Win the Wanderers Test by 218 | South Africa vs England 1st Test #Shorts",
+   "format": "news",
+   "why": "Quick result Short with the one number (218) up front, plus the corrected target (551) and what it means for the Boxing Day Test.",
+   "timing": "Today, only after a second source confirms the result",
+   "data": "Cricinfo scorecard + ICC report (the only page found so far is a live page with inconsistent figures)",
+   "priority": "Medium"
+  },
+  {
+   "title": "IPL 2027 and the WTC Final: Which Teams Lose the Most Overseas Stars? | Stat Check",
+   "format": "statcheck",
+   "why": "If Australia or South Africa reach the WTC final, their players may leave before the playoffs; rank franchises by how much of their XI and purse sits with those countries.",
+   "timing": "Any day this week; refresh when the WTC final date is confirmed",
+   "data": "IPL auction results and retained lists (iplt20.com) + ICC WTC table; past seasons' playing time from Sportmonks",
+   "priority": "Medium"
+  },
+  {
+   "title": "Rajkot, the Highest-Scoring T20I Ground in India? | The Lab",
+   "format": "lab",
+   "why": "Rank Indian T20I venues by run rate and first-innings par, and where Rajkot sits, as a ground guide that stays useful for every Rajkot fixture.",
+   "timing": "Tomorrow morning as a Lab Short, or the quiet window 28 Dec-2 Jan as a long",
+   "data": "Cricsheet T20Is ('in our archive') checked with Sportmonks; any 'highest' claim against Cricinfo ground records",
+   "priority": "Medium"
+  },
+  {
+   "title": "What If Sai Sudharsan Had Opened in the Sri Lanka ODIs? | What If",
+   "format": "whatif",
+   "why": "231 in the Vijay Hazare opener the same week as Rohit and Gill opened for India; compare his List A numbers with India's ODI openers since 2024.",
+   "timing": "Christmas lull (25-26 Dec)",
+   "data": "Cricinfo List A and ODI records (Tier A); VHT scorecards",
+   "priority": "Low"
+  },
+  {
+   "title": "India vs Zimbabwe - 1st ODI Preview | Eden Gardens, 3 Jan",
+   "format": "tactics",
+   "why": "First ODI of 2027 at Eden; who India rest after the Sri Lanka series and the Eden par score.",
+   "timing": "1-2 Jan, before the 3 Jan start",
+   "data": "Cricsheet ODIs at Eden ('in our archive'); squad from BCCI when named",
+   "priority": "Low"
+  }
+ ]
+}
