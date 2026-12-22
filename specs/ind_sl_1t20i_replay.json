@@ -1,0 +1,669 @@
+{
+ "slug": "ind_sl_1t20i_replay",
+ "theme": "lab",
+ "captions": "lab",
+ "series": "replay",
+ "tag": "THE REPLAY ROOM",
+ "tagsub": "INDIA v SRI LANKA · 1ST T20I",
+ "short_gap": {
+  ".": 0.9,
+  "?": 1.0,
+  "!": 0.9,
+  "default": 0.55
+ },
+ "short_lead": 0.35,
+ "short_duck": {
+  "ratio": 3,
+  "attack": 80,
+  "release": 1500
+ },
+ "files": {
+  "long": "_unused",
+  "short": "Replay_Room_Ep19_India_vs_Sri_Lanka_1st_T20I_96_in_the_Powerplay_Short_9x16"
+ },
+ "thumb": {
+  "kicker": "1ST T20I",
+  "lines": [
+   {
+    "t": "96 IN THE"
+   },
+   {
+    "t": "POWERPLAY",
+    "c": "gold"
+   }
+  ],
+  "hero": "96/1",
+  "herosize": 420
+ },
+ "ig_cover": {
+  "lines": [
+   {
+    "t": "96 IN THE"
+   },
+   {
+    "t": "POWERPLAY",
+    "c": "gold"
+   }
+  ],
+  "sub": "ABHISHEK · 32 IN ONE OVER",
+  "hero": "96/1"
+ },
+ "sources": [
+  "India v Sri Lanka, 1st T20I, Niranjan Shah Stadium, Rajkot, 22 Dec 2026 (India won by 5 wickets, 21 balls remaining; Sri Lanka 168/8, India 169/5 in 16.3): ball-by-ball (phases, boundaries, dot balls, bowlers, fall of wickets) from the ESPNcricinfo match capture supplied by the channel owner; over-by-over totals and live notes (powerplay 96/1, 32-run second over, 50 in 2.3 overs) from Cricbuzz live text supplied by the channel owner.",
+  "Records (India's 25th T20I win over Sri Lanka in 35 matches, most wins against one opposition; Pakistan 24 and New Zealand 23 against each other in 50; includes Super Over wins): ESPNcricinfo stats by Deepu Narayanan, supplied by the channel owner.",
+  "Abhishek Sharma's post-match quote: ESPNcricinfo post-match report supplied by the channel owner. Photos supplied by the channel owner (rights confirmed by the owner)."
+ ],
+ "short": [
+  {
+   "vo": "India chased one sixty-eight with twenty-one balls to spare. Three questions. How did they hit ninety-six in the powerplay? Why did Sri Lanka fall short? And what record did India just extend? The answers are at the end.",
+   "scene": {
+    "type": "psl",
+    "k": "score",
+    "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+    "lines": [
+     {
+      "t": "ONE POWERPLAY."
+     },
+     {
+      "t": "NINETY-SIX.",
+      "c": "gold"
+     }
+    ],
+    "dim": 0,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHY SHORT?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     6.8,
+     8.2,
+     9.6
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crowd",
+      "at": 0.6
+     },
+     {
+      "kind": "stamp",
+      "at": 4.2
+     }
+    ],
+    "photo": "data/licensed/ref/t20_bg/hook.jpg",
+    "sx": 790,
+    "sy": 1440,
+    "nums": [
+     [
+      "SRI LANKA",
+      "168/8",
+      [
+       255,
+       170,
+       60
+      ],
+      0.6
+     ],
+     [
+      "INDIA",
+      "169/5",
+      [
+       110,
+       160,
+       255
+      ],
+      1.6
+     ]
+    ],
+    "stamp": "WON BY 5 WICKETS"
+   }
+  },
+  {
+   "vo": "Sri Lanka's powerplay was fifty-eight for two. India's was ninety-six for one. Then the middle overs flipped. India, fifty-six for four. Sri Lanka, seventy-five for three. It was won in the first six overs.",
+   "scene": {
+    "type": "psl",
+    "k": "duel",
+    "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+    "lines": [
+     {
+      "t": "WHERE IT"
+     },
+     {
+      "t": "WAS WON",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.8,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHY SHORT?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/t20_bg/toss.jpg",
+    "rows": [
+     [
+      "POWERPLAY · IND 1 DOWN · SL 2 DOWN",
+      96,
+      58,
+      100,
+      "n",
+      "n"
+     ],
+     [
+      "MIDDLE OVERS · IND 4 DOWN · SL 3 DOWN",
+      56,
+      75,
+      100,
+      "n",
+      "n"
+     ],
+     [
+      "LAST OVERS · INDIA NEEDED 9 BALLS",
+      17,
+      35,
+      100,
+      "n",
+      "n"
+     ]
+    ],
+    "stamp": [
+     5.5,
+     "96 FOR ONE"
+    ]
+   }
+  },
+  {
+   "vo": "The second over did it. अभिषेक शर्मा against थीक्षणा. Six, six, six, six, four, four. Thirty-two runs. India were fifty up in fifteen balls.",
+   "scene": {
+    "type": "psl",
+    "k": "over",
+    "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+    "lines": [
+     {
+      "t": "THE OVER"
+     },
+     {
+      "t": "THAT DID IT",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.3,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHY SHORT?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "crack",
+      "at": 0.6
+     },
+     {
+      "kind": "crack",
+      "at": 1.15
+     },
+     {
+      "kind": "crack",
+      "at": 1.7
+     },
+     {
+      "kind": "crack",
+      "at": 2.25
+     },
+     {
+      "kind": "stamp",
+      "at": 4.2
+     }
+    ],
+    "photo": "data/licensed/ref/t20_bg/abhi.jpg",
+    "bl": [
+     6,
+     6,
+     6,
+     6,
+     4,
+     4
+    ],
+    "stamp": [
+     4.2,
+     "50 IN 15 BALLS"
+    ]
+   }
+  },
+  {
+   "vo": "वैभव सूर्यवंशी, on his India home debut, made twenty-three off nine balls. Two fours, two sixes. He fell in the third over. But the damage was done.",
+   "scene": {
+    "type": "psl",
+    "k": "card",
+    "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+    "lines": [
+     {
+      "t": "THE DEBUT"
+     },
+     {
+      "t": "CAMEO",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.42,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHY SHORT?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/t20_bg/vaibhav.jpg",
+    "big": 23,
+    "sub": "OFF 9 BALLS · HOME DEBUT",
+    "tl": [
+     [
+      "2",
+      "FOURS",
+      1.8
+     ],
+     [
+      "2",
+      "SIXES",
+      2.3
+     ],
+     [
+      "255.6",
+      "STRIKE RATE",
+      2.8
+     ]
+    ],
+    "stamp": [
+     4.0,
+     "OUT IN THE 3RD OVER"
+    ]
+   }
+  },
+  {
+   "vo": "Then India slowed. ईशान किशन, अभिषेक and श्रेयस went in three overs, from the eighth to the tenth. A hundred and fifteen for two became one twenty-one for four. But the chase was already safe.",
+   "scene": {
+    "type": "psl",
+    "k": "card",
+    "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+    "lines": [
+     {
+      "t": "THEN IT"
+     },
+     {
+      "t": "SLOWED",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.35,
+    "q": [
+     "open",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHY SHORT?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/t20_bg/ishan.jpg",
+    "big": "3 WKTS",
+    "bsz": 210,
+    "sub": "IN 3 OVERS · OVERS EIGHT TO TEN",
+    "tl": [
+     [
+      "115/2",
+      "ISHAN OUT",
+      1.8
+     ],
+     [
+      "117/3",
+      "ABHISHEK OUT",
+      2.5
+     ],
+     [
+      "121/4",
+      "IYER OUT",
+      3.2
+     ]
+    ],
+    "stamp": [
+     4.8,
+     "STILL SAFE"
+    ]
+   }
+  },
+  {
+   "vo": "Time for the answers. One. How? Eighty-four of the ninety-six came in boundaries. Eight sixes in six overs. Sri Lanka's whole powerplay had two.",
+   "scene": {
+    "type": "psl",
+    "k": "duel",
+    "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+    "lines": [
+     {
+      "t": "ANSWER"
+     },
+     {
+      "t": "ONE",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.75,
+    "q": [
+     "now",
+     "open",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHY SHORT?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/t20_bg/ishan2.jpg",
+    "rows": [
+     [
+      "POWERPLAY BOUNDARY RUNS",
+      84,
+      48,
+      100,
+      "n",
+      "n"
+     ],
+     [
+      "POWERPLAY SIXES",
+      8,
+      2,
+      10,
+      "n",
+      "n"
+     ],
+     [
+      "POWERPLAY DOT BALLS",
+      10,
+      16,
+      20,
+      "n",
+      "n"
+     ]
+    ],
+    "stamp": [
+     4.6,
+     "+36 IN BOUNDARIES"
+    ]
+   }
+  },
+  {
+   "vo": "Two. Why did Sri Lanka fall short? अक्षर पटेल. Four overs, twenty-seven runs, four wickets, two of them in the second over. कमिंडु मेंडिस took them to ninety-four for three after nine. Then they managed seventy-four in eleven. अभिषेक said, twenty to thirty runs short.",
+   "scene": {
+    "type": "psl",
+    "k": "bowl",
+    "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+    "lines": [
+     {
+      "t": "ANSWER"
+     },
+     {
+      "t": "TWO",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.5,
+    "q": [
+     "done",
+     "now",
+     "open"
+    ],
+    "qs": [
+     "HOW?",
+     "WHY SHORT?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/t20_bg/axar.jpg",
+    "fig": [
+     4,
+     27
+    ],
+    "sub": "AXAR PATEL · 4 OVERS",
+    "rows": [
+     [
+      "OVER 2",
+      "NISSANKA",
+      1.6
+     ],
+     [
+      "OVER 2",
+      "KUSAL MENDIS",
+      2.2
+     ],
+     [
+      "OVER 12",
+      "SHANAKA",
+      2.8
+     ],
+     [
+      "OVER 14",
+      "UDARA",
+      3.4
+     ]
+    ],
+    "stamp": [
+     5.0,
+     "94/3 → 168/8"
+    ]
+   }
+  },
+  {
+   "vo": "Three. What record? India's twenty-fifth T-twenty win over Sri Lanka, in thirty-five matches. No side has beaten another more often in T-twenty internationals. Next is Pakistan, with twenty-four against New Zealand.",
+   "scene": {
+    "type": "psl",
+    "k": "wins",
+    "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+    "lines": [
+     {
+      "t": "ANSWER"
+     },
+     {
+      "t": "THREE",
+      "c": "gold"
+     }
+    ],
+    "dim": 0.75,
+    "q": [
+     "done",
+     "done",
+     "now"
+    ],
+    "qs": [
+     "HOW?",
+     "WHY SHORT?",
+     "WHAT RECORD?"
+    ],
+    "qt": [
+     0.1,
+     0.2,
+     0.3
+    ],
+    "sfx": [
+     {
+      "kind": "whoosh",
+      "at": 0.02
+     },
+     {
+      "kind": "stamp",
+      "at": 2.0
+     }
+    ],
+    "photo": "data/licensed/ref/t20_bg/sl.jpg",
+    "mx": 25,
+    "rows": [
+     [
+      "INDIA V SRI LANKA · 35 MATCHES",
+      25,
+      1,
+      0.4
+     ],
+     [
+      "PAKISTAN V NEW ZEALAND · 50 MATCHES",
+      24,
+      0,
+      1.0
+     ],
+     [
+      "NEW ZEALAND V PAKISTAN · 50 MATCHES",
+      23,
+      0,
+      1.6
+     ]
+    ],
+    "stamp": [
+     3.8,
+     "MOST WINS VS ONE OPPONENT",
+     "T20 INTERNATIONALS"
+    ]
+   }
+  },
+  {
+   "vo": "Want the full breakdown? Subscribe to The Third Man on YouTube.",
+   "scene": {
+    "type": "cta",
+    "lines": [
+     {
+      "t": "WANT THE FULL"
+     },
+     {
+      "t": "BREAKDOWN?",
+      "c": "gold"
+     }
+    ],
+    "yt": {
+     "label": "THE THIRD MAN",
+     "handle": "@thethirdman_angle",
+     "sub": "SUBSCRIBE · INSTAGRAM @thethirdman.angle",
+     "bio": null
+    }
+   }
+  }
+ ],
+ "yt": {
+  "short": {
+   "title": "India vs Sri Lanka - 1st T20I Analysis | How India Hit 96 in the Powerplay #Shorts",
+   "description": "India vs Sri Lanka, 1st T20I analysis: India chased Sri Lanka's 168/8 in 16.3 overs at Rajkot on 22 December 2026 and won by five wickets with 21 balls to spare. Abhishek Sharma hit 32 off one Maheesh Theekshana over (6, 6, 6, 6, 4, 4) and India reached 96/1 in the powerplay. How India won the powerplay, why Sri Lanka finished 20 to 30 runs short, and the record India extended: 25 T20I wins over Sri Lanka, the most against any one opponent.\n\nSources: ESPNcricinfo, Cricbuzz.\n\n#INDvSL #IndiaVsSriLanka #1stT20I #AbhishekSharma",
+   "tags": [
+    "India vs Sri Lanka",
+    "India vs Sri Lanka 1st T20I",
+    "IND vs SL 1st T20I",
+    "Abhishek Sharma",
+    "Vaibhav Sooryavanshi",
+    "Axar Patel",
+    "India vs Sri Lanka T20I series",
+    "India powerplay 96",
+    "The Replay Room"
+   ]
+  }
+ }
+}

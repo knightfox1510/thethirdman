@@ -242,7 +242,7 @@ def _k_score(c, g, t, D, s):
         q = eback(prog(t, t0, t0 + .5)); y = 1500 + i * 190
         c.save(); c.translate(80 + (1 - clamp(q)) * -500, 0); text(c, lab, 0, y - 78, 36, "bebas", WHITE, clamp(q), track=4)
         text(c, big, 0, y + 40, 150, "bebas", col, clamp(q), glow=10 if i else 0); c.restore()
-    if t > 4.2: _stamp(c, t, 4.2, s.get("stamp", "9 WICKETS"), 765, 1610, 48, GRN, -6)
+    if t > 4.2: _stamp(c, t, 4.2, s.get("stamp", "9 WICKETS"), s.get("sx", 765), s.get("sy", 1610), 48, GRN, -6)
 
 
 def _k_duel(c, g, t, D, s):
@@ -315,7 +315,64 @@ def _k_runs(c, g, t, D, s):
         text(c, "KOHLI IS THIRD ON THE ALL-TIME LIST", 540, 1650, 36, "bebas", MUTE, a, "c", track=3)
 
 
-KINDS = {"hook": _k_hook, "meter": _k_meter, "stacks": _k_stacks, "race": _k_race, "lock": _k_lock, "chips": _k_chips, "zoom": _k_zoom, "ans1": _k_ans1, "ans2": _k_ans2, "ans3": _k_ans3, "score": _k_score, "duel": _k_duel, "stand": _k_stand, "gill": _k_gill, "kohli": _k_kohli, "split": _k_split, "runs": _k_runs}
+def _k_card(c, g, t, D, s):
+    """Generic player card: big counter text, sub line, up to three tiles, stamp. s: big (int or str), sub, tiles [[big,lab,t0]], stamp [t, txt, colour]"""
+    big = s["big"]; q = eo(prog(t, .3, 2.2))
+    txt = ("%d%s" % (round(big * q), s.get("suf", ""))) if isinstance(big, (int, float)) else big
+    text(c, txt, 540, 1000, s.get("bsz", 320), "bebas", GOLD, eo(prog(t, .2, .6)), "c", glow=16 if q > .98 else 6)
+    text(c, s["sub"], 540, 1080, 46, "bebas", WHITE, eo(prog(t, 1.0, 1.5)), "c", track=4)
+    for i, (b2, lab, t0) in enumerate(s.get("tl", [])):
+        a = eback(prog(t, t0, t0 + .45)); x = 200 + i * 340; c.save(); c.translate(x, 1230); c.scale(clamp(a, 0, 1.08), clamp(a, 0, 1.08))
+        rrect(c, -150, -60, 300, 170, 26, NAVY, .7, stroke=3, scol=GOLD, sa=.8); text(c, b2, 0, 40, 100, "bebas", WHITE, 1, "c"); text(c, lab, 0, 90, 34, "bebas", MUTE, 1, "c", track=3); c.restore()
+    st = s.get("stamp")
+    if st and t > st[0]: c.save(); _shake(c, t, st[0], 14, .5); _stamp(c, t, st[0], st[1], 540, 1500, 60, st[2] if len(st) > 2 else GOLD, -3); c.restore()
+
+
+def _k_over(c, g, t, D, s):
+    """The 32-run over: six ball chips (6 6 6 6 4 4) pop in, running total counts."""
+    balls = s["bl"]; tot = 0; t0 = .5; gap = .55
+    for i, b in enumerate(balls):
+        a = eback(prog(t, t0 + i * gap, t0 + i * gap + .4)); x = 150 + (i % 3) * 390; y = 860 + (i // 3) * 250
+        if a > 0:
+            c.save(); c.translate(x, y); c.scale(clamp(a, 0, 1.12), clamp(a, 0, 1.12)); col = GOLD if b == 6 else IND
+            c.drawCircle(0, 0, 105, paint(NAVY, .78)); c.drawCircle(0, 0, 105, paint(col, 1, stroke=7)); text(c, str(b), 0, 46, 150, "bebas", col, 1, "c", glow=10 if b == 6 else 0)
+            text(c, "SIX" if b == 6 else "FOUR", 0, 160, 32, "bebas", WHITE, .9, "c", track=4); c.restore()
+        if t >= t0 + i * gap + .25: tot += b
+    text(c, "%d" % tot, 540, 1430, 220, "bebas", GOLD, 1, "c", glow=14 if tot == sum(balls) else 4)
+    text(c, s.get("lab", "RUNS IN ONE OVER"), 540, 1500, 44, "bebas", WHITE, eo(prog(t, 1.0, 1.5)), "c", track=5)
+    st = s.get("stamp")
+    if st and t > st[0]: c.save(); _shake(c, t, st[0], 16, .5); _stamp(c, t, st[0], st[1], 540, 1640, 66, GRN, -3); c.restore()
+
+
+def _k_bowl(c, g, t, D, s):
+    """Bowling figures: big 4/27, wicket rows slide in. s: big, sub, rows [[over, name, t0]]"""
+    q = eo(prog(t, .3, 1.6)); a, b = s["fig"]
+    text(c, "%d/%d" % (round(a * q), round(b * q)), 540, 980, 330, "bebas", GOLD, eo(prog(t, .2, .6)), "c", glow=16 if q > .98 else 6)
+    text(c, s["sub"], 540, 1060, 46, "bebas", WHITE, eo(prog(t, 1.0, 1.5)), "c", track=4)
+    for i, (ov, nm, t0) in enumerate(s["rows"]):
+        k = eback(prog(t, t0, t0 + .4)); y = 1170 + i * 92
+        if k <= 0: continue
+        c.save(); c.translate((1 - clamp(k)) * 400, 0); rrect(c, 130, y, 820, 72, 24, NAVY, .7, stroke=3, scol=GOLD, sa=.8)
+        text(c, "%d" % (i + 1), 175, y + 50, 40, "bebas", GOLD, 1, "c"); text(c, nm, 230, y + 50, _fit(nm, 40, 460, "bebas", 2), "bebas", WHITE, 1, "l", track=2); text(c, ov, 920, y + 50, 38, "bebas", MUTE, 1, "r", track=2); c.restore()
+    st = s.get("stamp")
+    if st and t > st[0]: c.save(); _shake(c, t, st[0], 14, .5); _stamp(c, t, st[0], st[1], 540, 1640, 62, GOLD, -3); c.restore()
+
+
+def _k_wins(c, g, t, D, s):
+    """Horizontal race bars. s: rows [[label, value, colourname, t0]], mx, stamp"""
+    rows = s["rows"]; mx = float(s["mx"])
+    for i, (nm, v, hi, t0) in enumerate(rows):
+        y = 840 + i * 200; q = eo(prog(t, t0, t0 + 1.6)); text(c, nm, 80, y - 10, _fit(nm, 40, 900, "bebas", 3), "bebas", WHITE, eo(prog(t, t0 - .1, t0 + .3)), track=3); rrect(c, 80, y, 920, 84, 24, NAVY, .45)
+        w = 920 * (v / mx) * q
+        if w > 3: rrect(c, 80, y, w, 84, 24, GOLD if hi else (150, 165, 200), .96)
+        text(c, "%d" % round(v * q), 80 + max(w, 140) - 16, y + 62, 60, "bebas", NAVY, eo(prog(t, t0, t0 + .4)), "r")
+    st = s.get("stamp")
+    if st and t > st[0]:
+        pu = .5 + .5 * math.sin((t - st[0]) * 6); a = eo(prog(t, st[0], st[0] + .5)); text(c, st[1], 540, 1590, _fit(st[1], 52 + 2 * pu, 900, "bebas", 3), "bebas", GOLD, a, "c", glow=12, track=3)
+        if len(st) > 2: text(c, st[2], 540, 1650, 36, "bebas", MUTE, a, "c", track=3)
+
+
+KINDS = {"hook": _k_hook, "meter": _k_meter, "stacks": _k_stacks, "race": _k_race, "lock": _k_lock, "chips": _k_chips, "zoom": _k_zoom, "ans1": _k_ans1, "ans2": _k_ans2, "ans3": _k_ans3, "score": _k_score, "duel": _k_duel, "stand": _k_stand, "gill": _k_gill, "kohli": _k_kohli, "split": _k_split, "runs": _k_runs, "card": _k_card, "over": _k_over, "bowl": _k_bowl, "wins": _k_wins}
 
 
 def sc_psl(c, g, t, D, s):
