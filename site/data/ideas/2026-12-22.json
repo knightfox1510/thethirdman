@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-22",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "1st T20I India v Sri Lanka tonight in Rajkot (7 pm IST): probable XI opens with Abhishek Sharma and Vaibhav Sooryavanshi (in for Samson); Iyer captain; India 16-4 in home T20Is this year, unbeaten v Sri Lanka in T20Is since 2023 (six wins incl. two ties); Rajkot usually good for batting, no rain",
+   "url": "https://africa.espn.com/cricket/series/24286/preview/1529238/india-vs-sri-lanka-1st-t20i-24286",
+   "note": "Match day: Replay Room T20I tomorrow (Sportmonks covers T20Is); probable XIs for the Short"
+  },
+  {
+   "title": "Sooryavanshi, under 16, set to become the youngest to play international cricket in India (ESPN preview)",
+   "url": "https://africa.espn.com/cricket/series/24286/preview/1529238/india-vs-sri-lanka-1st-t20i-24286",
+   "note": "Milestone within reach today: news Short + flip; 'youngest' is a record claim, so check Tier A before saying it"
+  },
+  {
+   "title": "Abhishek Sharma has 86 T20I sixes in 2026, the most by any Full Member player this year; three T20Is left in the year",
+   "url": "https://africa.espn.com/cricket/series/24286/preview/1529238/india-vs-sri-lanka-1st-t20i-24286",
+   "note": "Calendar-year sixes race with an expiry (27 Dec is India's last T20I of 2026); check the all-time calendar-year record"
+  },
+  {
+   "title": "Sri Lanka's T20I win-loss ratio over two years is 0.629, the lowest among Full Members; India form LLWWW, Sri Lanka WLLWL",
+   "url": "https://africa.espn.com/cricket/series/24286/preview/1529238/india-vs-sri-lanka-1st-t20i-24286",
+   "note": "Lab angle on Sri Lanka's T20I slump; Sportmonks T20I cache"
+  },
+  {
+   "title": "Iyer's T20I captaincy began with six straight completed losses (2-0 v Ireland, India's first international loss to Ireland, then 4-0 in England, July 2026)",
+   "url": "https://africa.espn.com/cricket/story/_/id/49336206/eng-vs-ind-5th-t20i-going-make-better-going-forward-shreyas-iyer-tough-start-captaincy",
+   "note": "Background for a captaincy Myth or Data; the 16-4 home year suggests a turnaround"
+  },
+  {
+   "title": "Vijay Hazare round 3 (19 Dec): Pant 112 off 82 (Delhi beat Rajasthan by 66), Jaiswal 106* in a 222 chase, Sarfaraz 91* off 61, Rinku 62 off 38, Bhuvneshwar 11 wickets in three games",
+   "url": "https://khelnow.com/cricket/indias-stars-performance-vht-round-3-202612",
+   "note": "Form of India players outside the T20I squad ahead of the Zimbabwe ODIs"
+  },
+  {
+   "title": "IPL 2027: BCCI asks the 13 host state units to upgrade facilities; KKR spent Rs 41.65 cr on eight players incl. Stokes (Rs 14 cr); Siddharth Joon (LSG, Rs 19.75 cr) the most expensive uncapped player in auction history; season likely 27 Mar to 30 May",
+   "url": "https://crictoday.com/news/bcci-promises-fan-experience-upgrade-at-all-13-ipl-2027-venues-12928522",
+   "note": "Stat Check / Rising angles on the auction buys"
+  },
+  {
+   "title": "Vijay Hazare 21 Dec: Madhya Pradesh 338 v Bihar 214 (scores only, result and Sooryavanshi's part unconfirmed)",
+   "url": "https://sportscafe.in/cricket/live/list-a/vijay-hazare-trophy/map-vs-bih-7621940/match-details",
+   "note": "Unverified; do not use without a second source"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Vaibhav Sooryavanshi: The Youngest to Play for India at Home? | India vs Sri Lanka 1st T20I #Shorts",
+   "format": "news",
+   "why": "Hook: his age on screen in two seconds. ESPN says he becomes the youngest to play international cricket in India tonight; show it next to the previous youngest home debutants.",
+   "timing": "Today, before the 7 pm IST start (or straight after the toss confirms he plays)",
+   "data": "ESPNcricinfo/ICC records for youngest players in India (Tier A) plus a second source; never from Cricsheet alone",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 1st T20I Analysis | <hook from the match>",
+   "format": "replay",
+   "why": "First home T20I of the Abhishek-Sooryavanshi opening pair; break down the powerplay and how Sri Lanka's spinners were played, ball by ball.",
+   "timing": "23 Dec by noon IST, a day before the Cuttack T20I",
+   "data": "Sportmonks T20I ball-by-ball (fetch after the match), checked against the official scorecard",
+   "priority": "High"
+  },
+  {
+   "title": "Abhishek Sharma: 86 T20I Sixes in 2026 - The Most Ever in a Year? | Flip #Shorts",
+   "format": "flip",
+   "why": "A record chase with a deadline: three T20Is left in 2026. Flip his year against the best calendar-year six-hitting seasons by Full Member players.",
+   "timing": "Before the 2nd T20I (24 Dec); update after each game, expires 31 Dec",
+   "data": "ESPNcricinfo calendar-year records (Tier A) + Sportmonks T20I cache for the 2026 sixes; 'most ever' only if Tier A confirms",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 2nd T20I Preview | Cuttack and the Dew Question",
+   "format": "tactics",
+   "why": "Barabati night match: toss, dew and first-innings totals, plus how Sri Lanka adjust after Rajkot.",
+   "timing": "23 Dec evening, for the 24 Dec 7 pm IST game",
+   "data": "Sportmonks T20I cache for Cuttack history (labelled 'in our archive' if single source); squads from official releases",
+   "priority": "Medium"
+  },
+  {
+   "title": "Shreyas Iyer: From Six Straight Defeats to 16 Home Wins? | Myth or Data",
+   "format": "myth",
+   "why": "The claim 'Iyer's India have lost their T20I edge' tested: the July losses to Ireland and England against the home run since, adjusted for opposition.",
+   "timing": "Before the 3rd T20I (27 Dec), when the series result frames the debate",
+   "data": "Sportmonks T20Is for results and margins; ESPNcricinfo captaincy records for the totals",
+   "priority": "Medium"
+  },
+  {
+   "title": "Why Sri Lanka Keep Losing T20Is: The Lowest Win Ratio Among Full Members | The Lab",
+   "format": "lab",
+   "why": "0.629 win-loss over two years, lowest of the Full Members: find where they lose (powerplay wickets, death overs) in the data.",
+   "timing": "During the series (25-26 Dec), a quiet window between games",
+   "data": "Sportmonks T20I cache (2025-26), phase splits asserted in code; headline ratio checked on ESPNcricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "Siddharth Joon: Who Is the Rs 19.75 Crore Uncapped Player? | Rising Star",
+   "format": "rising",
+   "why": "The most expensive uncapped buy in IPL auction history: what his domestic numbers say about why LSG paid it.",
+   "timing": "This week, while the auction is still talked about",
+   "data": "Domestic T20 records (ESPNcricinfo / BCCI), Sportmonks if he has IPL data; verify the record claim twice",
+   "priority": "Medium"
+  },
+  {
+   "title": "Ben Stokes at Rs 14 Crore: What KKR Bought | Stat Check",
+   "format": "statcheck",
+   "why": "KKR spent Rs 41.65 cr on eight players, Stokes the headline. Check his IPL returns per match against what KKR now pay.",
+   "timing": "Within the week (auction 16 Dec), before the T20I series ends",
+   "data": "Sportmonks IPL ball-by-ball for Stokes's IPL seasons; auction prices from official IPL lists",
+   "priority": "Medium"
+  },
+  {
+   "title": "Pant 112, Jaiswal 106*: The Vijay Hazare Case for the Zimbabwe ODIs | What If",
+   "format": "whatif",
+   "why": "What if India picked on Vijay Hazare form for the Zimbabwe ODIs (3 Jan)? Line up the domestic hundreds against the current ODI squad.",
+   "timing": "Late December, before the Zimbabwe ODI squad questions peak",
+   "data": "Vijay Hazare scorecards (ESPNcricinfo + one news source); ODI records from ESPNcricinfo",
+   "priority": "Low"
+  },
+  {
+   "title": "South Africa vs England - 2nd Test Preview: Can the Proteas Level at Centurion? #Shorts",
+   "format": "news",
+   "why": "England lead 1-0 after the 218-run Wanderers win; Boxing Day at Centurion. A short WTC-stakes explainer.",
+   "timing": "25 Dec, for the 26 Dec start",
+   "data": "Official squads (ECB, CSA); Wanderers result to confirm on ESPNcricinfo (still single source)",
+   "priority": "Low"
+  }
+ ]
+}
