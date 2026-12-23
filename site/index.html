@@ -386,7 +386,7 @@ function fRefreshUI(p, optsByKey){   // update the multi-select summaries and hi
 const T = {edit:false, rows:null, dirty:false, saving:false, msg:""};
 const chanOf = r => { const p = r.platform || ""; const o = []; if (/youtube/i.test(p)) o.push("YouTube"); if (/instagram|\bIG\b/i.test(p)) o.push("Instagram"); return o.length ? o : ["Other"]; };
 const kindOf = r => { const p = r.platform || "", o = []; if (/long/i.test(p)) o.push("Long video"); if (/short/i.test(p)) o.push("Short"); if (/reel/i.test(p)) o.push("Reel"); if (/carousel/i.test(p)) o.push("Carousel"); return o.length ? o : ["Other"]; };
-const SERIES_LIST = ["01 Myth or Data","02 The Replay Room","03 Tactics Board","04 The Lab","05 Stat Check","06 What If","07 Rising Star","08 Flip","09 Data Stories","10 Channel","11 Did You Know"];   // = the Drive folders
+const SERIES_LIST = ["01 Myth or Data","02 The Replay Room","03 Tactics Board","04 The Lab","05 Stat Check","06 What If","07 Rising Star","08 Flip","09 Data Stories","10 Channel","11 Did You Know", "12 Anthems"];   // = the Drive folders
 function trkOpts(rows){
   return {
     month: optsFrom(countBy(rows, r => r.date ? r.date.slice(0,7) : "none"), null, monthName).sort((a,b) => (a.v==="none") - (b.v==="none") || b.v.localeCompare(a.v)),

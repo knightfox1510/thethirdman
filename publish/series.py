@@ -17,6 +17,7 @@ SERIES = [  # (id, folder number, name, file prefix)
     ("data", 9, "Data Stories", "Data_Story"),
     ("channel", 10, "Channel", "Channel"),
     ("didyouknow", 11, "Did You Know", "Did_You_Know"),
+    ("anthems", 12, "Anthems", "Anthems"),
 ]
 # slug -> (series id, episode label, subject as shown in the Drive folder name)
 EPISODES = {
@@ -51,6 +52,7 @@ EPISODES = {
     "ind_sl_1odi_analysis": ("replay", "16", "India vs Sri Lanka 1st ODI What Went Wrong"),
     "ind_sl_2odi_replay": ("replay", "17", "India vs Sri Lanka 2nd ODI How 397 Held"),
     "ind_sl_3odi_replay": ("replay", "18", "India vs Sri Lanka 3rd ODI 312 for One"),
+    "athaarah_kohli_anthem": ("anthems", "01", "Kohli Athaarah"),
     "ind_sl_1t20i_replay": ("replay", "19", "India vs Sri Lanka 1st T20I 96 in the Powerplay"),
     "lab_ep4_kohli_rauf_19th_over_hi": ("lab", "04h", "Kohli v Rauf The 19th Over Hindi"),
     "lab_ep4_kohli_rauf_19th_over": ("lab", "04", "Kohli v Rauf The 19th Over"),

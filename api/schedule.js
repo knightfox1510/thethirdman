@@ -5,7 +5,7 @@ const { getJSON, setJSON, storageReady, authed, send } = require("./_lib");
 
 const KEY = "ttm:schedule";
 const STATUSES = ["Idea", "To build", "To do", "Ready", "Uploading", "Uploaded (private)", "Posted", "Hold", "Cancelled"];
-const SERIES = ["01 Myth or Data", "02 The Replay Room", "03 Tactics Board", "04 The Lab", "05 Stat Check", "06 What If", "07 Rising Star", "08 Flip", "09 Data Stories", "10 Channel", "11 Did You Know"];   // same names as the Drive folders (publish/series.py)
+const SERIES = ["01 Myth or Data", "02 The Replay Room", "03 Tactics Board", "04 The Lab", "05 Stat Check", "06 What If", "07 Rising Star", "08 Flip", "09 Data Stories", "10 Channel", "11 Did You Know", "12 Anthems"];   // same names as the Drive folders (publish/series.py)
 const clip = (v, n) => (v == null || v === "" ? null : String(v).slice(0, n));
 
 function clean(rows) {
