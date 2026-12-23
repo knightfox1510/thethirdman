@@ -1522,6 +1522,16 @@
    "status": "Ready",
    "link": "",
    "notes": "Built 2026-12-23; on Drive; AI visuals + music, tick synthetic-content disclosure"
+  },
+  {
+   "id": 37,
+   "date": "2026-12-23",
+   "platform": "YouTube Short",
+   "content": "SAU: The Hundred Every Fan Is Waiting For | Virat Kohli Anthems Ep 2",
+   "series": "12 Anthems",
+   "status": "Ready",
+   "link": "",
+   "notes": "Built 2026-12-23; on Drive"
   }
  ]
 }
