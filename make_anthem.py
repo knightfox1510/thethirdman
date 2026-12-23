@@ -38,8 +38,13 @@ def prep_stills():
 
 
 def scene_clip(i, a, b):
-    dst = f"{TMP}/c{i:02d}.mp4"; n = int(round((b - a) * FPS))
-    zin = i % 2 == 0                                                   # alternate push-in / pull-out
+    """animated Canva clip (data/licensed/ref/anthem/clips/cNN.mp4) trimmed to the scene window, upscaled to 1080x1920; falls back to the still push-in"""
+    dst = f"{TMP}/c{i:02d}.mp4"; n = int(round((b - a) * FPS)); src = f"data/licensed/ref/anthem/clips/c{i + 1:02d}.mp4"
+    if os.path.exists(src):
+        vf = f"scale={W_}:{H_}:flags=lanczos,fps={FPS},format=yuv420p"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", vf, "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", dst], check=True)
+        return dst
+    zin = i % 2 == 0
     z = f"'1.0+0.14*on/{n}'" if zin else f"'1.14-0.14*on/{n}'"
     dx = (-1 if i % 3 == 0 else 1) * 40
     vf = f"zoompan=z={z}:x='iw/2-(iw/zoom/2)+{dx}*(on/{n}-0.5)':y='ih/2-(ih/zoom/2)':d={n}:s={W_}x{H_}:fps={FPS},format=yuv420p"
@@ -120,7 +125,7 @@ def srt(path):
 
 def build(ig):
     suffix = "_IG" if ig else ""; out = f"{OUT}/{BASE}{suffix}.mp4"
-    clips = [scene_clip(i, a, b) for i, (a, b) in enumerate(SCENES)] if not os.path.exists(f"{TMP}/c10.mp4") else [f"{TMP}/c{i:02d}.mp4" for i in range(len(SCENES))]
+    clips = [scene_clip(i, a, b) for i, (a, b) in enumerate(SCENES)]
     end = f"{TMP}/end{'_ig' if ig else ''}.jpg"; end_card(end, ig)
     open(f"{TMP}/list.txt", "w").write("".join(f"file '{c}'\n" for c in clips))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{TMP}/list.txt", "-c", "copy", f"{TMP}/body.mp4"], check=True)
