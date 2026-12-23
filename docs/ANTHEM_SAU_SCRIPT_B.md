@@ -3,7 +3,7 @@
 Same rules and facts as docs/ANTHEM_SAU_SCRIPT.md (v2 rap format, no count of hundreds spoken, no claim that he wants it). Different angle: not a history of the chase but a fan's direct address, seen from rooftops, sofas and gullies.
 
 ## Lyrics (Devanagari vocal | Hinglish caption, *gold*) - scene
-0. spoken: "सौ। सिर्फ़ तीन अंक। पर करोड़ों की दुआ।" | "Sau. Sirf teen ank. Par *karodon* ki dua." | title SAU over the face
+0. spoken: "सौ। बस एक नंबर। पर करोड़ों की दुआ।" | "Sau. Bas ek number. Par *karodon* ki dua." | title SAU over the face
 1. तू बोले ना बोले, हम बोलेंगे, भाई | "Tu bole na bole, hum *bolenge*, bhai" | face close-up, then a fan's wide grin
 2. तेरे हर शतक पे हमने छत पे दौड़ लगाई | "Tere har shatak pe humne *chhat* pe daud lagayi" | kids running on a rooftop, kites
 3. बचपन में टीवी के आगे, साँस रोक के बैठे | "Bachpan mein TV ke aage, *saans* rok ke baithe" | family on a sofa, TV glow
