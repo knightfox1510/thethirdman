@@ -80,6 +80,7 @@ def main():
     status = {"privacyStatus": "private" if a.publish_at else a.privacy, "selfDeclaredMadeForKids": False,
               "embeddable": True}
     if a.publish_at: status["publishAt"] = a.publish_at
+    if spec.get("synthetic"): status["containsSyntheticMedia"] = True       # AI-disclosure ("altered or synthetic content")
     body = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "17",   # Sports
                         "defaultLanguage": "en", "defaultAudioLanguage": "en-IN"}, "status": status}
     print(f"uploading {os.path.basename(video)} ({os.path.getsize(video) / 1e6:.0f} MB) …")
