@@ -1,7 +1,7 @@
 """Anthems Ep02 'SAU' (Kohli 100th hundred, fans' wish): packs the pop-word render (segments from the owner's clips, built by the working renderer) + the owner's song 'The Centurion' into the YouTube Short + Instagram version.
 Usage: python3 make_anthem_sau.py <body.mp4> <song.mp3>   (writes deliver/sau_kohli_anthem/*)"""
 import os, subprocess, sys
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 SLUG = "sau_kohli_anthem"; OUT = "deliver/" + SLUG; os.makedirs(OUT, exist_ok=True); W_, H_ = 1080, 1920
 BASE = "Anthems_Ep02_Kohli_Sau_Short_9x16"; BODY = 83.0; END = 2.5; TOT = BODY + END
@@ -16,12 +16,12 @@ def end_card(path, ig):
     im = Image.new("RGB", (W_, H_), NAVY); d = ImageDraw.Draw(im)
     for y in range(H_): d.line([(0, y), (W_, y)], fill=(int(10 + 14 * y / H_), int(18 + 24 * y / H_), int(46 + 40 * y / H_)))
     f = font(FBEB, 300); t = "SAU"; d.text(((W_ - d.textlength(t, font=f)) / 2, 280), t, font=f, fill=GOLD)
-    fh = font(FB, 78); lines = ["FULL BREAKDOWN", "ON YOUTUBE"] if ig else ["WANT THE FULL", "BREAKDOWN?"]
+    fh = font(FB, 78); lines = ["FOLLOW FOR", "MORE ANTHEMS"] if ig else ["SUBSCRIBE FOR", "MORE ANTHEMS"]
     for k, ln in enumerate(lines): d.text(((W_ - d.textlength(ln, font=fh)) / 2, 640 + k * 96), ln, font=fh, fill=WHITE if k == 0 else GOLD)
     logo = Image.open("brand/youtube_logo_red.png").convert("RGBA"); lw = 300; logo = logo.resize((lw, int(logo.height * lw / logo.width))); im.paste(logo, ((W_ - lw) // 2, 900), logo)
     fn = font(FB, 64); t = "THE THIRD MAN"; d.text(((W_ - d.textlength(t, font=fn)) / 2, 1090), t, font=fn, fill=WHITE)
     fs = font(FB, 40); t = "@thethirdman.angle" if ig else "@thethirdman_angle"; d.text(((W_ - d.textlength(t, font=fs)) / 2, 1190), t, font=fs, fill=GOLD)
-    f3 = font(FB, 34); t = "LINK IN BIO" if ig else "SUBSCRIBE  ·  INSTAGRAM @thethirdman.angle"; d.text(((W_ - d.textlength(t, font=f3)) / 2, 1270), t, font=f3, fill=(190, 200, 230)); im.save(path, quality=95)
+    f3 = font(FB, 34); t = "YOUTUBE @thethirdman_angle" if ig else "INSTAGRAM @thethirdman.angle"; d.text(((W_ - d.textlength(t, font=f3)) / 2, 1270), t, font=f3, fill=(190, 200, 230)); im.save(path, quality=95)
 def srt(path):
     ts = lambda x: "%02d:%02d:%06.3f" % (int(x // 3600), int(x % 3600 // 60), x % 60)
     open(path, "w").write("".join("%d\n%s --> %s\n%s\n\n" % (k, ts(a).replace(".", ","), ts(b).replace(".", ","), t) for k, (a, b, t) in enumerate(LINES, 1)))
@@ -30,7 +30,21 @@ def build(body, song, ig):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", body, "-loop", "1", "-framerate", "30", "-t", str(END), "-i", end, "-i", song, "-filter_complex",
         f"[1:v]fps=30,setpts=PTS+{BODY}/TB[e];[0:v][e]overlay=0:0:enable='gte(t,{BODY})'[v]", "-map", "[v]", "-map", "2:a", "-af", f"apad=whole_dur={TOT},afade=t=out:st={BODY - .3}:d=1.2", "-t", str(TOT),
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True); return out
+def cover(path):
+    import numpy as np; os.environ.setdefault("MODNET", "/tmp/ccw/modnet.onnx"); import cutout
+    ph = Image.open("data/licensed/in/kohli_wc23_hundred_raised_bat.jpg").convert("RGB"); ph = ph.resize((ph.width * 3, ph.height * 3), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 90, 2))
+    a = cutout.matte(ph).filter(ImageFilter.GaussianBlur(1.0)); per = ph.convert("RGBA"); per.putalpha(a); per = per.crop(per.getbbox())
+    im = Image.new("RGB", (W_, H_), NAVY); d = ImageDraw.Draw(im)
+    for y in range(H_): d.line([(0, y), (W_, y)], fill=(int(8 + 22 * y / H_), int(14 + 30 * y / H_), int(40 + 60 * y / H_)))
+    ph_h = 1250; per = per.resize((int(per.width * ph_h / per.height), ph_h), Image.LANCZOS)
+    glow = Image.new("RGBA", (W_, H_), (0, 0, 0, 0)); ImageDraw.Draw(glow).ellipse((60, 520, 1020, 1480), fill=(225, 6, 0, 70)); im.paste(glow.filter(ImageFilter.GaussianBlur(120)), (0, 0), glow.filter(ImageFilter.GaussianBlur(120)))
+    f = font(FBEB, 760); m = Image.new("L", (W_, 900), 0); ImageDraw.Draw(m).text((W_ / 2, 450), "SAU", font=f, fill=255, anchor="mm"); bb = m.getbbox(); m = m.crop(bb)
+    im.paste(Image.new("RGB", m.size, (225, 6, 0)), ((W_ - m.width) // 2, 300), m)
+    px = (W_ - per.width) // 2; im.paste(per, (px, 350), per)
+    d = ImageDraw.Draw(im); d.rounded_rectangle((60, 270 - 40, 520, 270 + 22), 31, fill=GOLD); d.text((90, 236), "ANTHEMS  ·  EP 02", font=font(FB, 38), fill=NAVY)
+    t = "THE HUNDRED WE ARE ALL WAITING FOR"; f2 = font(FB, 46); d.text(((W_ - d.textlength(t, font=f2)) / 2, 1610), t, font=f2, fill=WHITE, stroke_width=4, stroke_fill=(5, 10, 30))
+    d.text((60, 1670 - 0), "THE THIRD MAN", font=font(FB, 30), fill=GOLD); im.save(path, quality=93)
 if __name__ == "__main__":
     body, song = sys.argv[1:3]; a = build(body, song, False); b = build(body, song, True); srt(f"{OUT}/{BASE}.srt"); srt(f"{OUT}/{BASE}_IG.srt")
-    for suf in ("", "_IG"): subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "66.2", "-i", a, "-frames:v", "1", "-q:v", "2", f"{OUT}/{BASE}{suf}_cover.jpg"], check=True)
+    for suf in ("", "_IG"): cover(f"{OUT}/{BASE}{suf}_cover.jpg")
     print(a, b)
