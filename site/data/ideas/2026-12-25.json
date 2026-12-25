@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-25",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "2nd T20I, Cuttack (24 Dec): India 191/8 beat Sri Lanka 161/7 by 30 runs to win the three-match series with a game to spare (2-0). Sri Lanka chose to bowl, slid to 27/4, Ratnayake 51 off 33 (five sixes). Kishan left with a back spasm, Prabhsimran kept wicket",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-2nd-t20i-ind-vs-sl-2026/",
+   "note": "Triggers today's Replay Room. Single source so far (live-score page; ESPN/cricket.com.au not yet updated): check every number against the Cricinfo scorecard before building. India's top scorer and player of the match not confirmed (a headline mentions Kishan 82)"
+  },
+  {
+   "title": "Headline on the same page: Arshdeep Singh passes Tim Southee to become the leading T20I powerplay wicket-taker",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-2nd-t20i-ind-vs-sl-2026/",
+   "note": "Possible Flip/News milestone; headline only, no figure. Needs Cricinfo or ICC confirmation before use"
+  },
+  {
+   "title": "3rd T20I: Sun 27 Dec, MCA Stadium, Pune, 7 pm IST (all three T20Is start 7 pm local)",
+   "url": "https://www.espn.in/cricket/scores/series/24286",
+   "note": "Dead rubber: rotation likely (Kishan fitness, fringe players). Preview Short window 26-27 Dec. Wisden schedule page agrees"
+  },
+  {
+   "title": "All ten IPL 2027 captains: CSK Gaikwad, DC KL Rahul (new), GT Gill, KKR Stokes (new), LSG Pooran (new), MI Rohit (returns), PBKS Iyer, RR Parag, RCB Patidar, SRH Cummins (MyKhel marks him 'expected to continue')",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-captains-list-all-10-teams-and-their-captains",
+   "note": "Outlook and MyKhel (both 22 Dec) agree on the list; SRH is the one open item. Full captain table for a Stat Check"
+  },
+  {
+   "title": "England won the 1st Test at the Wanderers by 218 runs (1-0); 2nd Test starts Boxing Day at Centurion. Jamie Smith back in contention, debutant Asa Tribe (56 and 36) backed by Root; no specialist spinner, four seamers expected (Atkinson, Robinson, Archer, Baker)",
+   "url": "https://www.khaleejtimes.com/sports/cricket/selection-dilemma-for-england-after-test-victory-over-south-africa",
+   "note": "Reuters, 22 Dec. Confirms the 218-run margin that was single-source yesterday. Global-audience News piece; Test data from match capture"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 2nd T20I Analysis | How 27/4 Decided the Series",
+   "format": "replay",
+   "why": "Sri Lanka chose to bowl, then lost four wickets for 27 chasing 192; Ratnayake's 51 off 33 came too late. Break down the powerplay that sealed a 2-0 series win, and India's innings that set 191 on a Cuttack night.",
+   "timing": "Today (25 Dec) by noon IST; Shorts the same day",
+   "data": "Sportmonks T20I ball-by-ball (refresh the cache); every headline number checked against the Cricinfo scorecard, since today's report is single-source",
+   "priority": "High"
+  },
+  {
+   "title": "Four Down for 27: Sri Lanka's Powerplay at Cuttack | India vs Sri Lanka 2nd T20I #Shorts",
+   "format": "replay",
+   "why": "One-insight Short from the Replay Room: the four wickets in the first overs, who took them and with what length. Hook: '27 for 4' on screen in two seconds.",
+   "timing": "Today with the long video",
+   "data": "Sportmonks T20I ball-by-ball; Cricinfo scorecard for the fall of wickets",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Sri Lanka - 3rd T20I Preview | Pune in Three Numbers #Shorts",
+   "format": "tactics",
+   "why": "Ground guide for the dead rubber: first-innings scores, chasing record and pace vs spin at the MCA Stadium, plus who might come in if Kishan's back keeps him out.",
+   "timing": "Sat 26 Dec or by 3 pm IST Sun 27 Dec, before the 7 pm start",
+   "data": "Sportmonks T20I cache at Pune (and IPL games there, labelled separately); 'in our archive' if the sample is small; Cricinfo ground records for any headline",
+   "priority": "High"
+  },
+  {
+   "title": "Arshdeep Singh: The Powerplay Wicket Record | Flip #Shorts",
+   "format": "flip",
+   "why": "Reported as passing Tim Southee for the most T20I powerplay wickets. Flip his powerplay wickets, economy and dot-ball share against Southee and Bhuvneshwar at the same match count.",
+   "timing": "Only once a Tier A source confirms the record; then before the 3rd T20I (27 Dec)",
+   "data": "Sportmonks T20I ball-by-ball (overs 1-6); record and totals from Cricinfo/ICC (Tier A), since Cricsheet/Sportmonks alone cannot back a 'most ever' claim",
+   "priority": "Medium"
+  },
+  {
+   "title": "IPL 2027: All 10 Captains Ranked by Their Record | Stat Check",
+   "format": "statcheck",
+   "why": "Every franchise has now named a captain (three new, Rohit back at MI). One table: wins, win % and titles as IPL captain, and batting form, with Stokes as the only first-time captain. Extends yesterday's three-captain idea now that the list is complete.",
+   "timing": "This week, before interest moves to fixtures",
+   "data": "Sportmonks IPL 2013-2026 (captain per match); pre-2013 captaincy and titles from Cricinfo; captain list from Outlook + MyKhel (22 Dec)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Sri Lanka Always Collapse Against India? | Myth or Data",
+   "format": "myth",
+   "why": "27/4 at Cuttack revives the line. Test it: Sri Lanka's wickets lost by over 10 and collapse rate (say four wickets for under 30 runs) against India vs against other teams since 2021.",
+   "timing": "Before the 3rd T20I (27 Dec) while the collapse is fresh",
+   "data": "Sportmonks T20Is (collapse rate via dataops.measures); define 'collapse' on screen",
+   "priority": "Medium"
+  },
+  {
+   "title": "After Kishan: India's T20I Keeper Options, Compared | The Lab",
+   "format": "lab",
+   "why": "Kishan's back spasm put Prabhsimran behind the stumps. Compare the candidates (Kishan, Prabhsimran, Samson, Jurel, Pant) as T20 batters: strike rate by phase, boundary %, dismissal rate, in our archive.",
+   "timing": "Within the week; evergreen until the next T20I squad",
+   "data": "Sportmonks IPL + T20Is (batting by phase); keeping stats only from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "What If Sri Lanka Had Batted First at Cuttack? | What If",
+   "format": "whatif",
+   "why": "They won the toss, chose to bowl and conceded 191. Use our win-probability model on night T20Is in India to ask whether batting first changes the odds, with the dew caveat said plainly.",
+   "timing": "Any time this week (quiet holiday days)",
+   "data": "Sportmonks T20I + IPL night matches in India; win probability labelled 'our model'",
+   "priority": "Low"
+  },
+  {
+   "title": "South Africa vs England - 2nd Test Preview | Four Seamers, No Spinner at Centurion",
+   "format": "news",
+   "why": "England lead 1-0 after a 218-run win and plan an all-pace attack at Centurion; Jamie Smith may return. A quick preview for the global Boxing Day audience.",
+   "timing": "Today, before the 26 Dec start",
+   "data": "Match captures (tools/ttm-capture) for the 1st Test; Centurion Test records from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "India vs Zimbabwe - ODI Series Preview | The Head-to-Head in Numbers",
+   "format": "statcheck",
+   "why": "Zimbabwe's first bilateral ODI tour of India in about 25 years (reported); Sikandar Raza leads a squad with uncapped players. India's record against them, venues, and who is likely to play with the Test camp from 5 Jan.",
+   "timing": "Build next week; post 1-2 Jan before the 1st ODI (3 Jan, Eden Gardens)",
+   "data": "Cricinfo head-to-head and records (Tier A; Sportmonks has no ODIs); 'first in 25 years' only with a second source",
+   "priority": "Low"
+  }
+ ]
+}
