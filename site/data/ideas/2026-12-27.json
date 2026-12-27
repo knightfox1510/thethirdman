@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-27",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "3rd T20I India v Sri Lanka, Pune (MCA), tonight 7 pm IST: India lead 2-0, dead rubber (match page still 'scheduled'; team news not found at 06:34 IST)",
+   "url": "https://cricketaddictor.com/livescore/india-vs-sri-lanka-3rd-t20i-ind-vs-sl-2026/",
+   "note": "India match finishes tonight: Replay Room long + Shorts by noon 28 Dec. Capture Cricinfo + Cricbuzz after the match."
+  },
+  {
+   "title": "Jaiswal makes three straight Vijay Hazare hundreds: 106* v Jharkhand, 166 v Saurashtra, 133* off 106 v Hyderabad (24 Dec); 511 runs in five innings, out once; not picked for the Zimbabwe ODIs",
+   "url": "https://crictoday.com/news/133-166-106-yashasvi-jaiswal-scores-three-consecutive-hundreds-in-vijay-hazare-trophy-2026-12944570",
+   "note": "The 'Jaiswal left out' debate got stronger since yesterday: Myth or Data angle with fresh numbers. IANS copy adds career List A 2,371 runs in 46 at 64.08."
+  },
+  {
+   "title": "IANS: Jaiswal's VHT innings 93, 13, 106*, 166, 133*; Mumbai five wins from five, top of Elite Group B; quarter-finals 2-3 Jan, semis 5-6 Jan, final Visakhapatnam 8 Jan",
+   "url": "https://www.ap7am.com/en/142135/vijay-hazare-trophy-yashasvi-slams-third-straight-century-as-mumbai-beat-hyderabad",
+   "note": "Second source for the Jaiswal numbers; VHT knockout dates for the fixtures list."
+  },
+  {
+   "title": "Sameer Rizvi hits 17 sixes in 159 off 82 at No. 7 for UP v Assam (24 Dec): reported as the most sixes in a Vijay Hazare innings, passing Gaikwad's 16",
+   "url": "https://thenewsmill.com/2026/12/sameer-rizvi-hits-17-sixes-breaks-vijay-hazare-record/",
+   "note": "Record claim from one outlet (ANI inputs): needs a Tier A check before any Short. Same page: Porel 182, Chinmay Sutar 214*."
+  },
+  {
+   "title": "Vijay Hazare Trophy 2026-27 format: 32 teams in four Elite groups of eight, top two advance; knockouts in Vizianagaram/Visakhapatnam, final 8 Jan; Vidarbha v Bihar at Rajkot on 27 Dec",
+   "url": "https://khelnow.com/cricket/vijay-hazare-trophy-2026-27-all-details-202612",
+   "note": "Fixture dates for the domestic stars (Jaiswal, Sooryavanshi, Sai Sudharsan) while India's ODI side plays Zimbabwe."
+  },
+  {
+   "title": "Reuters preview, 2nd Test SA v England, Centurion from 26 Dec: Pretorius out (fractured thumb), Tribe ill, Smith may return; SA 25 wins, 3 defeats in 31 Tests at Centurion; England unbeaten in Test series in SA since Jan 2000",
+   "url": "https://www.thestar.com.my/sport/cricket/2026/12/24/cricket-south-africa-seek-test-rebound-against-england-at-centurion",
+   "note": "Big non-India Test. Day-one score not found at the 06:34 IST run; keep as a news watch item."
+  },
+  {
+   "title": "BCCI to meet IPL owners in late January 2027, first such meeting in over two years; agenda: IPL's 20th-edition celebrations (retro Season One jerseys, documentary)",
+   "url": "https://www.newsbytesapp.com/news/sports/bcci-ipl-team-owners-meeting-to-be-held-in-january-2027/story",
+   "note": "Hook for an IPL 20-seasons data story in the quiet weeks before the season (Sportmonks 2013-2026 + Cricsheet for 2008-12)."
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Sri Lanka - 3rd T20I Analysis | <hook from tonight's match>",
+   "format": "replay",
+   "why": "Tonight's dead rubber closes the series: find the one phase that decided it (death overs, powerplay or Sri Lanka's chase) and show it ball by ball. If India sweep, frame it as the series in three numbers.",
+   "timing": "Capture tonight; long + 2 Shorts by noon IST 28 Dec",
+   "data": "Sportmonks T20I ball-by-ball (verify it has the match) + Cricinfo/Cricbuzz capture; scorecard check against ESPNcricinfo",
+   "priority": "High"
+  },
+  {
+   "title": "India 3-0 Sri Lanka? The T20I Series in Numbers | India vs Sri Lanka #Shorts",
+   "format": "news",
+   "why": "A quick series wrap Short: top run-scorer, top wicket-taker, Axar's 4/26 and the 27/4 collapse in Cuttack, on one board.",
+   "timing": "Morning of 28 Dec, before the long Replay",
+   "data": "Sportmonks T20I cache for the three matches, cross-checked with the ESPN series page",
+   "priority": "High"
+  },
+  {
+   "title": "Yashasvi Jaiswal: 511 Runs, Out Once, Still Not Picked? | Myth or Data",
+   "format": "myth",
+   "why": "The left-out debate grew since yesterday: three straight VHT hundreds (106*, 166, 133*) and 511 runs at one dismissal, yet no Zimbabwe call-up. Test the claim 'domestic runs get you picked' against India's ODI openers since 2023 and define 'deserves a place' before computing.",
+   "timing": "28-30 Dec, before the Zimbabwe squad assembles; refresh if he scores again",
+   "data": "List A numbers from Cricinfo (Tier A) + IANS/crictoday reports; India ODI openers from match capture/Cricinfo; Cricsheet only as 'in our archive' baseline",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Zimbabwe - 1st ODI Preview | Eden Gardens and Shreyas Iyer's Return",
+   "format": "tactics",
+   "why": "The series starts 3 Jan: a ground guide for Eden (first-innings scores, dew, toss) plus Iyer's captaincy return and the Kushagra/Kishan keeping question.",
+   "timing": "Post 1-2 Jan (Tactics preview long + ground-guide Short)",
+   "data": "Cricinfo Eden Gardens ODI records (Tier A); Cricsheet ODIs since 2002 labelled 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "17 Sixes From Number Seven: Sameer Rizvi's Record? | Did You Know / Flip #Shorts",
+   "format": "flip",
+   "why": "159 off 82 with 17 sixes at 115/5 reportedly beats Gaikwad's 16, the VHT single-innings record. Flip format: the previous record vs the new one, side by side. Only if a second source confirms the record.",
+   "timing": "Within 48 h (by 29 Dec) while it trends",
+   "data": "Cricinfo scorecard + Cricinfo VHT records page (Tier A) to confirm the 16 and 17; one-outlet claim until then",
+   "priority": "Medium"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi: Every T20I Innings So Far, Mapped | Rising Star",
+   "format": "rising",
+   "why": "The youngest in India's T20I side finishes his home series tonight: a trading-card episode on his strike rate by phase and how bowlers have attacked him, with the List A hundreds as the back of the card.",
+   "timing": "29-30 Dec, after the Pune match adds a data point",
+   "data": "Sportmonks T20I ball-by-ball (his innings), Cricinfo profile for verified totals; List A from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "Who Should Open in the Australia Tests? Jaiswal, Rahul, Gill and the New Ball | Stat Check",
+   "format": "statcheck",
+   "why": "With the Nagpur Test on 21 Jan and Jaiswal out of the ODI plans, compare India's Test openers on new-ball survival and home averages; a statcheck the BGT build-up will lean on.",
+   "timing": "Early January, before the camp (5-10 Jan)",
+   "data": "Cricinfo Test records (Tier A); Cricsheet Tests filtered to men (info.gender == male) for ball-level splits, labelled 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "Twenty Seasons of the IPL: What Changed Most? | Data Story",
+   "format": "lab",
+   "why": "The BCCI owners' meeting on the 20th edition is the hook: run rate, sixes per match, powerplay and death-over scoring by season, asserted in code. Evergreen, long-form watch time in a quiet IPL window.",
+   "timing": "Any time in January; best before the late-January owners' meeting news",
+   "data": "Sportmonks IPL 2013-2026 cache + Cricsheet for 2008-12 (check era stability), headline totals against iplt20.com",
+   "priority": "Medium"
+  },
+  {
+   "title": "Centurion: South Africa's Fortress? 25 Wins in 31 Tests | Data Story #Shorts",
+   "format": "news",
+   "why": "Reuters' stat makes a clean Short if SA level the series; if England win, flip it: England's first series win in SA since 2000 extended.",
+   "timing": "After the result (likely 29-30 Dec)",
+   "data": "Cricinfo ground records (Tier A) + the Reuters preview; Cricsheet Tests (men) for 2002+ splits",
+   "priority": "Low"
+  },
+  {
+   "title": "What If India Had Picked on Vijay Hazare Form? The ODI XI of December 2026 | What If",
+   "format": "whatif",
+   "why": "Build an alternative ODI XI from the VHT leaders (Jaiswal, Sai Sudharsan's 231, Jurel, Porel 182) and compare it with the Zimbabwe squad on List A records. Illustrative and clearly labelled.",
+   "timing": "Quiet window 30 Dec-2 Jan",
+   "data": "Cricinfo List A career records (Tier A) and VHT 2026-27 stats; no Cricsheet records claims",
+   "priority": "Low"
+  }
+ ]
+}
