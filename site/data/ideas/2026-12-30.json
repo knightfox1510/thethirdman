@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-30",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "SA v England 2nd Test, Centurion: no result found in today's sources. Latest confirmed: SA 247 & 405/9 (Bedingham 182), England 267; SA lead 385 at day-three close, England 1-0 up. 3rd Test Newlands 3-7 Jan; ODIs Paarl 10 Jan, Bloemfontein 13 and 15 Jan",
+   "url": "https://www.skysports.com/share/13626009",
+   "note": "A big fourth-innings chase or SA levelling the series is a ready Lab/data-story hook; check the result before building anything. Pretorius (broken thumb) out of the series per Sky"
+  },
+  {
+   "title": "Centurion day two: Gus Atkinson 75 gave England a first-innings lead; SA closed 83/2, 63 ahead",
+   "url": "https://www.skysports.com/cricket/news/13627841/england-revived-by-gus-atkinson-fifty-on-day-two-of-second-test-before-south-africa-close-with-lead-of-63-runs",
+   "note": "Context for the result story: a No. 8-9 fifty that swung the first innings"
+  },
+  {
+   "title": "David Bedingham passes 1,000 Test runs for South Africa",
+   "url": "https://www.newsbytesapp.com/news/sports/bedingham-surpasses-1-000-runs-in-tests-for-south-africa/story",
+   "note": "Milestone + his 182 at Centurion; a Flip/Stat Check on how fast he got there versus SA middle-order peers"
+  },
+  {
+   "title": "India v Zimbabwe ODIs 3-9 Jan: 1st ODI Eden Gardens Sun 3 Jan 2 pm IST. India: Shreyas Iyer (c), Kishan (vc), Rohit, Kohli, Gaikwad, Tilak, Kushagra (uncapped), Dubey, Kamboj; no Gill, Rahul, Bumrah, Jadeja. Zimbabwe: Raza (c), Taylor, Bennett, Muzarabani",
+   "url": "https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_India_in_2026%E2%80%9327",
+   "note": "Tactics preview window opens 1-2 Jan; first bilateral tour of India since 2002 (their last ODI series against India was a 2-3 loss under Ganguly's India, per Crictoday)"
+  },
+  {
+   "title": "Test regulars skip the Zimbabwe ODIs: reach Bengaluru 4 Jan, camp 5-10 Jan, to Nagpur 16 Jan; 1st Test v Australia 21 Jan",
+   "url": "https://crictoday.com/news/rohit-sharma-to-return-as-india-captain-big-names-to-skip-zim-odi-series-to-prepare-for-bgt-2027-report-12897850",
+   "note": "Border-Gavaskar build-up starts in three weeks: the long-form Tactics/Lab slate for January"
+  },
+  {
+   "title": "Vijay Hazare Trophy, 29 Dec: Railways 254, Bihar 250 at Sanosara (Railways chose to bat); Sooryavanshi in Bihar's squad, his score not on the page",
+   "url": "https://sportscafe.in/cricket/live/list-a/vijay-hazare-trophy/rai-vs-bih-7621994/match-details",
+   "note": "Bihar's campaign ends near the bottom; quarter-finals 2-3 Jan. Confirm the result and his score before using"
+  },
+  {
+   "title": "Sooryavanshi named NDTV Young Indian of the Year (7 Dec); met Amit Shah, told to 'stay humble'",
+   "url": "https://gulfnews.com/amp/story/sport%2Fcricket%2Fvaibhav-sooryavanshi-shares-special-moment-with-telugu-superstar-ram-charan-as-both-win-ndtv-indian-of-the-year-awards-1.500774774",
+   "note": "Year-end retrospectives: his 2026 in numbers (204 off 53 v UAE, T20I debut 4 Jul, Asian Games gold) is the obvious 'year in data' Short"
+  },
+  {
+   "title": "IPL 2027 runs 27 Mar-30 May; captains set (Stokes KKR, Pooran LSG, Rahul DC, Rohit MI); fixtures not yet out",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2027-to-run-from-march-27-to-may-30-9457/",
+   "note": "Quiet IPL news week: evergreen Stat Check/Lab on new captains still works; fixtures release will be the next trigger"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Zimbabwe - 1st ODI Preview | Iyer's First Series as ODI Captain at Eden",
+   "format": "tactics",
+   "why": "No Gill, Rahul, Bumrah or Jadeja: a new-look XI under Iyer against Raza's spinners and Muzarabani's bounce. Board scenes for Eden's powerplay and how India's middle order (Kishan, Tilak, Kushagra) handles left-arm/off-spin through overs 11-40.",
+   "timing": "Publish 1-2 Jan, before the 3 Jan 2 pm start; Short on the morning of 3 Jan",
+   "data": "Match capture (Cricinfo+Cricbuzz) of India's 2026 ODIs incl. the Sri Lanka series; Zimbabwe ODI bowling from Cricinfo records; Eden ODI venue record (Cricinfo ground page)",
+   "priority": "High"
+  },
+  {
+   "title": "Zimbabwe in India: 25 Years Since the Last Tour, in Numbers | Data Story #Shorts",
+   "format": "news",
+   "why": "First bilateral tour since 2002. Hook: what has changed for both sides since then (ODI wins, run rates, top scores) in one minute.",
+   "timing": "31 Dec-2 Jan, as the series build-up starts",
+   "data": "Cricinfo head-to-head records and 2002 series scorecards (Tier A) cross-checked with Wikipedia; no Cricsheet (pre-2002 gap)",
+   "priority": "High"
+  },
+  {
+   "title": "Can England Chase It at Centurion? What Fourth-Innings History Says | The Lab",
+   "format": "lab",
+   "why": "England faced a target over 400 after SA reached 405/9 (lead 385). Whatever the result, a fourth-innings-chase probability chart by target size is a strong evergreen Lab piece, anchored on this Test.",
+   "timing": "Today or tomorrow, once the result is confirmed (Test ends 30 Dec)",
+   "data": "Cricinfo records for highest successful chases + Centurion ground record (Tier A); Cricsheet men's Tests (gender filter) for the 'in our archive' curve; label win odds 'our model'",
+   "priority": "High"
+  },
+  {
+   "title": "Sooryavanshi's 2026 in Numbers: The Year a 15-Year-Old Rewrote the Records | Rising Star",
+   "format": "rising",
+   "why": "Year-end peg plus the NDTV award: T20I debut, 204 off 53, 100 T20 sixes in a calendar year, Bihar captain in VHT. Card flip: front the avatar, back the verified numbers.",
+   "timing": "31 Dec (year-end), before New Year retrospectives saturate",
+   "data": "Sportmonks for T20Is; Cricinfo player page and BCCI for List A/VHT; every 'youngest/record' claim checked against Tier A",
+   "priority": "High"
+  },
+  {
+   "title": "India's 2026 by the Numbers: 29 T20I Wins and What Drove Them | Data Story",
+   "format": "lab",
+   "why": "Long-form year review for watch time: the record T20I wins, run-rate jump, which XI changes mattered. Fits the YPP push before Feb 2027.",
+   "timing": "31 Dec-1 Jan (New Year's Day long video)",
+   "data": "Sportmonks T20I ball-by-ball (2026 India matches), win count cross-checked with Cricinfo team records",
+   "priority": "Medium"
+  },
+  {
+   "title": "Shreyas Iyer as Captain: Better Batter With the Armband? | Myth or Data",
+   "format": "myth",
+   "why": "Iyer leads India in ODIs now and PBKS in the IPL. The claim fans make is that captaincy lifts his batting; test it across IPL and T20I/ODI innings as captain vs not.",
+   "timing": "Before the 1st ODI (2 Jan) so it rides the captaincy debate",
+   "data": "Sportmonks IPL 2013-2026 + T20Is for captain flag; ODIs from Cricinfo Statsguru (Tier A)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Kumar Kushagra: Who Is India's Uncapped Keeper? | Rising Star #Shorts",
+   "format": "rising",
+   "why": "The one uncapped name in the ODI squad; a debut is possible with Kishan keeping or batting at four. Explain his domestic numbers in 60 seconds.",
+   "timing": "Post 2 Jan; repost/update if he debuts 3, 6 or 9 Jan",
+   "data": "Cricinfo player page (List A, first-class) + BCCI domestic stats; Sportmonks for any IPL innings",
+   "priority": "Medium"
+  },
+  {
+   "title": "Bedingham to 1,000 Test Runs: Faster Than SA's Best Middle-Order Batters? | Flip #Shorts",
+   "format": "flip",
+   "why": "Benchmark flip: innings taken to 1,000 Test runs for Bedingham vs Kallis, de Villiers, Amla, Bavuma.",
+   "timing": "30-31 Dec while the Centurion 182 is fresh",
+   "data": "Cricinfo Statsguru (Tier A) cross-checked with Wikipedia",
+   "priority": "Medium"
+  },
+  {
+   "title": "Gus Atkinson the Batter: How Often Do No. 8s Swing a Test? | Stat Check",
+   "format": "statcheck",
+   "why": "His 75 turned a deficit into a lead at Centurion. Check how England's lower order compares with other Test sides since 2023.",
+   "timing": "This week, alongside the Centurion result",
+   "data": "Cricsheet men's Tests (gender filter, labelled 'in our archive') + Cricinfo team batting by position",
+   "priority": "Low"
+  },
+  {
+   "title": "What If Bumrah Played All Five Border-Gavaskar Tests? | What If",
+   "format": "whatif",
+   "why": "Bumrah is rested for the ODIs to be ready for Australia. Model India's bowling with and without him in home Tests, ahead of a five-Test series in six weeks.",
+   "timing": "Mid-January, before Nagpur (21 Jan); script now",
+   "data": "Cricsheet men's Tests (gender filter) for with/without splits; Cricinfo for his Test record; win odds labelled 'our model'",
+   "priority": "Low"
+  },
+  {
+   "title": "Vijay Hazare Quarter-Finals: The Four Numbers That Decide Them | News #Shorts",
+   "format": "news",
+   "why": "Knockouts on 2-3 Jan; a fast data preview of the qualifiers' top run-getters and wicket-takers once the line-up is confirmed.",
+   "timing": "1 Jan, after round 7 closes",
+   "data": "BCCI domestic site and Cricinfo scorecards (Tier A); two sources per figure",
+   "priority": "Low"
+  }
+ ]
+}
