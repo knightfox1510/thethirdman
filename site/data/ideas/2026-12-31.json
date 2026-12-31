@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-31",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "South Africa beat England by 191 runs at Centurion; series level 1-1 before the Newlands decider (3-7 Jan). SA 247 & 428, Eng 267 & 217 (38.2 ov, target 409). Bedingham 182 (POTM), Rabada 4 and Nortje 4 in the second innings",
+   "url": "https://www.vavel.com/en/cricket/2026/12/30/1285541-south-africa-vs-england-2nd-test-day-5-live-proteas-cricket-scorecard-wickets-and-centurion-upd.html",
+   "note": "Scores from VAVEL; result, POTM and wicket split from Yahoo/Willow (https://sports.yahoo.com/boxing/articles/boxing-day-test-south-africa-190900299.html). England lost seven wickets in 26 overs. A live decider for a Lab angle; check the Cricinfo scorecard before using any figure"
+  },
+  {
+   "title": "Rohit Sharma can reach 300 ODIs (on 299), 400 ODI sixes (on 398, would be the first ever) and 12,500 ODI runs (on 12,470) in the Zimbabwe series",
+   "url": "https://www.newsbytesapp.com/news/sports/rohit-sharma-can-attain-these-feats-in-zimbabwe-odis/story",
+   "note": "Three milestones, all expiring from 3 Jan at Eden. Single source (NewsBytes, 22 Dec): check Cricinfo/ICC before building. Triggers news + flip"
+  },
+  {
+   "title": "Zimbabwe ODIs: Eden braces for 'Ro-Ko's' likely last home ODI before the 2027 World Cup; 3 Jan is Rohit's 300th ODI (his 264 came at Eden in 2014)",
+   "url": "https://www.nationalheraldindia.com/sports/india-vs-zimbabwe-odi-series-virat-kohli-rohit-sharma-eden-gardens",
+   "note": "National Herald, 23 Dec. After this series India's pre-World Cup ODIs are away. Squad: Iyer (c), Kishan (vc), no Gill, Rahul, Bumrah"
+  },
+  {
+   "title": "Year-ender: India's 2026 - first team to defend the T20 World Cup, then a shake-up (Iyer T20I captain, 0-2 v Ireland, 0-4 v England); Tests 2 wins, 3 draws; Rohit 954 and Kohli 892 ODI runs, four hundreds each",
+   "url": "https://www.deccanherald.com/sports/cricket/year-ender-2026-a-world-cup-and-a-shakeup-highs-and-lows-for-indian-cricket-4264605",
+   "note": "Deccan Herald, 23 Dec. Says India need four wins out of five v Australia for the WTC final; Telangana Today/IANS says all five: a numbers dispute we can settle"
+  },
+  {
+   "title": "IANS review 2026: T20 World Cup final won by 96 v NZ; sixth U19 World Cup (Sooryavanshi 175 off 80); batters 4-8 made 34% of India's ODI runs since 2025; Gill 1,158 ODI runs at 96.50; Kishan most T20I runs in a calendar year",
+   "url": "https://telanganatoday.com/indias-men-cricket-review-2026-t20-world-cup-glory-under-19-titles-and-test-concerns",
+   "note": "Telangana Today, 26 Dec. Several data hooks; ODI World Cup 2027 in SA/Zimbabwe/Namibia, 2 Oct-21 Nov"
+  },
+  {
+   "title": "1st ODI India v Zimbabwe: Sun 3 Jan, Eden Gardens, 2 pm, scheduled",
+   "url": "https://cricketaddictor.com/livescore/india-vs-zimbabwe-1st-odi-ind-vs-zim-2027/",
+   "note": "Preview window is 1-2 Jan"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Zimbabwe - 1st ODI Preview | Rohit's 300th at Eden, 2 Sixes From 400",
+   "format": "tactics",
+   "why": "Replaces yesterday's Iyer-captaincy hook: the milestone story is bigger. Eden ODI par and pace-vs-spin in the first 10 overs, plus how Zimbabwe's seamers (Muzarabani, Bennett) bowl to Rohit's hook and pull.",
+   "timing": "Post 1-2 Jan, before the 3 Jan 2 pm start",
+   "data": "Cricsheet ODIs at Eden (in our archive) + match captures of India's 2026 home ODIs; milestone counts from Cricinfo/ICC (two sources)",
+   "priority": "High"
+  },
+  {
+   "title": "Rohit Sharma: 2 Sixes From the First 400 in ODI History #Shorts",
+   "format": "news",
+   "why": "A world-first is within reach in the next ODI. Hook: '398' on screen in two seconds, then how far ahead of the next-best he is.",
+   "timing": "Publish 1-2 Jan; expires once he hits two sixes (possibly 3 Jan)",
+   "data": "Cricinfo ODI most-sixes records page + ICC/news cross-check; on Cricsheet only for per-year split, labelled 'in our archive'",
+   "priority": "High"
+  },
+  {
+   "title": "Flip: Rohit vs Afridi vs Gayle - ODI Sixes After the Same Number of Matches",
+   "format": "flip",
+   "why": "The benchmark flip makes the 400-six milestone visual: the race by match count, Rohit pulling away after his 2019 run.",
+   "timing": "Before 3 Jan (same expiry as the milestone)",
+   "data": "Cricinfo career totals (Tier A); per-match curves from Cricsheet from 2002 on, labelled 'in our archive' (Afridi's early career missing, so say so or start the curve at 2002)",
+   "priority": "High"
+  },
+  {
+   "title": "Can South Africa Win the Newlands Decider? What 1-1 Series Deciders Say | The Lab",
+   "format": "lab",
+   "why": "Centurion swung it: SA won by 191 after England had a first-innings lead, and England lost seven wickets in 26 overs chasing 409. The question: does the side with momentum win the decider, and how does Newlands treat touring seamers?",
+   "timing": "Post 1-2 Jan, before the 3rd Test starts on 3 Jan",
+   "data": "Cricsheet men's Tests (filter gender == male), Newlands results; series-decider outcomes from Cricinfo records (Tier A) for any 'how often' claim",
+   "priority": "High"
+  },
+  {
+   "title": "Rohit & Kohli in 2026: 954 and 892 ODI Runs at 39 and 38 - Too Old for 2027? | Myth or Data",
+   "format": "myth",
+   "why": "'Likely last home ODI' is trending before Eden. Test the claim that age is catching them: 2026 ODI output vs their own peak and vs other openers/No.3s in their late 30s.",
+   "timing": "Before or right after the 1st ODI (3 Jan)",
+   "data": "2026 ODI figures from the match captures (Cricinfo + Cricbuzz) and official totals; age-curve baseline from Cricsheet ODIs, 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "WTC Final Maths: Do India Need Four Wins or Five Against Australia? | Myth or Data",
+   "format": "myth",
+   "why": "Two outlets disagree (Deccan Herald: four of five; IANS: all five). We settle it with the points-percentage table, including what a draw does.",
+   "timing": "Any day before the 1st Test (21 Jan); best around the Bengaluru camp (5-10 Jan)",
+   "data": "Official ICC WTC standings (points, PCT) + the remaining fixtures of every contender; no Cricsheet needed",
+   "priority": "Medium"
+  },
+  {
+   "title": "India's ODI Middle Order: How Batters 4-8 Made 34% of the Runs | The Lab",
+   "format": "lab",
+   "why": "A stat from the IANS year review we can test and extend: is India's ODI side less top-heavy than in the Rohit-Gill-Kohli peak years, and who carries the middle (Iyer, Kishan, Axar)?",
+   "timing": "Zimbabwe series week (3-9 Jan), when Iyer captains and Kishan bats at four",
+   "data": "Match captures of 2025-26 ODIs (Cricinfo + Cricbuzz) for the share; earlier years from Cricsheet ODIs, 'in our archive'",
+   "priority": "Medium"
+  },
+  {
+   "title": "Bedingham's 182: The Best Fourth-Day Rescue Knocks Since 2010 | Stat Check",
+   "format": "statcheck",
+   "why": "SA were 63 ahead at 83/2 and Bedingham turned it into a 409 target. Measure second-innings hundreds that set up wins from a first-innings deficit.",
+   "timing": "1-3 Jan, before the decider",
+   "data": "Cricsheet men's Tests for the sample ('in our archive'); Bedingham's figures from the Cricinfo scorecard",
+   "priority": "Low"
+  },
+  {
+   "title": "What If Sanju Samson Had Kept His Place After the World Cup? | What If",
+   "format": "whatif",
+   "why": "Player of the Series at the T20 World Cup (321 runs in five), then dropped in the shake-up while India lost 0-2 to Ireland and 0-4 to England. Rebuild those T20Is with his scoring rates.",
+   "timing": "Quiet window, any day in January",
+   "data": "Sportmonks T20Is (2026 T20 World Cup and the Ireland/England series); totals from Cricinfo",
+   "priority": "Low"
+  },
+  {
+   "title": "IPL 2027's New Captains: How First Seasons in Charge Usually Go | Stat Check",
+   "format": "statcheck",
+   "why": "All ten captains are now set (Rohit back at MI, Stokes KKR, Pooran LSG, Rahul DC). Test how a captain's first season at a franchise compares with the side's previous year.",
+   "timing": "Any time before the BCCI-owners meeting (late Jan); refresh before the IPL starts on 27 Mar",
+   "data": "Sportmonks IPL 2013-2026 line-ups and results; captain names from official team announcements",
+   "priority": "Low"
+  },
+  {
+   "title": "Harsh Dubey and Anshul Kamboj: Who Replaces Siraj and Kuldeep for the Wankhede ODI? | Rising Star #Shorts",
+   "format": "rising",
+   "why": "Two uncapped-in-ODIs call-ups for the 3rd ODI on 9 Jan; a short card on what their domestic numbers say.",
+   "timing": "6-8 Jan, after the 2nd ODI",
+   "data": "Domestic List A figures from Cricinfo (Tier A); IPL numbers from Sportmonks; check debut status twice",
+   "priority": "Low"
+  }
+ ]
+}
