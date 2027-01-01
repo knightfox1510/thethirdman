@@ -1,0 +1,126 @@
+{
+ "date": "2027-01-01",
+ "by": "Daily ideas task",
+ "news": [
+  {
+   "title": "Vijay Hazare Trophy quarter-finals set: Vidarbha v Chhattisgarh and Mumbai v Uttar Pradesh (2 Jan), Punjab v Andhra and Karnataka v Gujarat (3 Jan), all 9 am IST in Visakhapatnam/Vizianagaram; semis 5-6 Jan, final 8 Jan Vizag",
+   "url": "https://www.mykhel.com/cricket/vijay-hazare-trophy-2026-27-quarter-finals-full-lineup-schedule-qualified-teams-top-stats-463387.html",
+   "note": "Knockouts run through the Zimbabwe ODIs: a daily domestic thread for Rising Star and Shorts. Karnataka the only unbeaten side (7/7). Top scorers: Uday Saharan 726, Utkarsh Singh 708, Jaiswal 664; top wicket-taker Darshan Nalkande 19, Anshul Kamboj 17"
+  },
+  {
+   "title": "Jaiswal's fourth hundred of the campaign (137* v Haryana) levels Prithvi Shaw's Mumbai record for most hundreds in one Vijay Hazare edition: 664 runs in seven innings at 221.33",
+   "url": "https://www.ap7am.com/en/142478/vijay-hazare-trophy-jaiswal-matches-shaws-record-as-eight-teams-seal-quarter-final-spots",
+   "note": "A Test opener out of the ODI side piling up List A runs weeks before the Border-Gavaskar Trophy; QF v Uttar Pradesh on 2 Jan could break the record. Single source (IANS): check the Cricinfo scorecards first"
+  },
+  {
+   "title": "England add Jack Leach (spin cover) and James Rew (batting cover) for the Newlands decider, 3-7 Jan; series level 1-1",
+   "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/england-add-batting-cover-ahead-of-third-south-africa-test",
+   "note": "Illness has hit England through the series (Timeslive/Reuters: Leach's last Test was Rawalpindi, Oct 2024). A possible two-spinner England XI at Newlands is a Tactics angle; the decider is the biggest non-India Test of the week"
+  },
+  {
+   "title": "England call up Leach for third Test in Cape Town",
+   "url": "https://www.timeslive.co.za/sport/cricket/2026-12-28-england-call-up-leach-for-third-test-in-cape-town/",
+   "note": "Marcus North: 'prudent to add depth ... additional spin-bowling cover'. Ollie Pope added the week before"
+  },
+  {
+   "title": "India v Zimbabwe 1st ODI: Sunday 3 Jan, Eden Gardens, 2 pm, status scheduled; India won 4 of their last 5 v Sri Lanka",
+   "url": "https://cricketaddictor.com/livescore/india-vs-zimbabwe-1st-odi-ind-vs-zim-2027",
+   "note": "The preview has to be live by the evening of 2 Jan. Rohit's 300th ODI / 400 sixes milestones carried from the 31 Dec file (NewsBytes, single source): verify before any on-screen number"
+  },
+  {
+   "title": "BCCI and IPL franchise owners to meet at the end of January 2027",
+   "url": "https://www.crictracker.com/cricket-news/bcci-and-ipl-franchise-owners-to-meet-at-end-of-january-2027-0327/?amp=1",
+   "note": "IPL 2027 is the 20th edition (27 Mar-30 May): an evergreen 'IPL at 20' long-form window before the season, when search interest climbs"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "India vs Zimbabwe - 1st ODI Preview | Can Raza's Zimbabwe Survive Eden's Middle Overs?",
+   "format": "tactics",
+   "why": "Tomorrow's slot: India without Gill, Bumrah, Jadeja against Zimbabwe's first bilateral tour of India since 2002. Build around where Zimbabwe can compete (Raza's overs v India's 4-7) with a Board field plan for Kuldeep at Eden, plus Rohit's 300th as the hook.",
+   "timing": "Post by the evening of 2 Jan; 1st ODI 3 Jan 2 pm IST",
+   "data": "Cricsheet ODIs (Eden par scores, India middle-overs v spin, in our archive); Cricinfo/ICC for the head-to-head and Rohit's milestones (two sources)",
+   "priority": "High"
+  },
+  {
+   "title": "India vs Zimbabwe - 1st ODI Analysis | <hook from the match>",
+   "format": "replay",
+   "why": "The first India match of 2027; the Replay Room carries the series. Prepare the spec template tonight so the breakdown is out the morning after.",
+   "timing": "4 Jan morning, day after the 1st ODI",
+   "data": "Owner's Cricinfo + Cricbuzz capture (cricinfo_import.py); headline numbers against the official scorecard",
+   "priority": "High"
+  },
+  {
+   "title": "Will England Play Two Spinners at Newlands? | South Africa vs England - 3rd Test Preview",
+   "format": "tactics",
+   "why": "Leach is back in the squad for the first time since Oct 2024 and Rew is batting cover after illness in both Tests. Angle: how spin and seam have shared Newlands wickets, and whether a second spinner pays in a 1-1 decider.",
+   "timing": "Post 2 Jan, before the 3 Jan start",
+   "data": "Cricsheet Tests at Newlands since 2002 (male only, in our archive); squad news from ICC + Reuters",
+   "priority": "High"
+  },
+  {
+   "title": "Yashasvi Jaiswal: 4 Hundreds, 664 Runs at 221 - Vijay Hazare Record Watch #Shorts",
+   "format": "news",
+   "why": "He levelled Prithvi Shaw's Mumbai record for hundreds in one edition; one more in the QF v Uttar Pradesh (2 Jan) breaks it. A Test opener in form three weeks before Australia.",
+   "timing": "2 Jan morning (before the QF); update if he scores",
+   "data": "Cricinfo VHT scorecards + IANS (two sources); record check on ESPNcricinfo domestic records",
+   "priority": "High"
+  },
+  {
+   "title": "Uday Saharan: 726 Runs, the Top Scorer in the Vijay Hazare Trophy | Rising Star",
+   "format": "rising",
+   "why": "Punjab's batter leads the run charts ahead of Jaiswal and goes into a QF v Andhra on 3 Jan. Trading-card format: verified List A numbers on the back.",
+   "timing": "3 Jan, before Punjab's quarter-final",
+   "data": "Cricinfo VHT stats + BCCI domestic site (two sources); career List A from Cricinfo",
+   "priority": "Medium"
+  },
+  {
+   "title": "Flip: Jaiswal's Vijay Hazare Season vs the Best List A Seasons by Indian Openers",
+   "format": "flip",
+   "why": "664 runs at 221.33 in seven innings sounds absurd; put it next to the biggest single-edition hauls at the same point and let the numbers flip.",
+   "timing": "After the QF (2-3 Jan), while he is trending",
+   "data": "ESPNcricinfo VHT records by season (Tier A); no Cricsheet (domestic List A not covered)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Zimbabwe Haven't Toured India for an ODI Series in 25 Years - Are They a Walkover? | Myth or Data",
+   "format": "myth",
+   "why": "The easy claim is a 3-0 stroll. Test it: India's record v Zimbabwe, Zimbabwe's recent ODI form against Full Members, and how many India XI players are on debut or returning.",
+   "timing": "2 Jan, alongside the preview (Short + long)",
+   "data": "ESPNcricinfo head-to-head and Zimbabwe ODI results (Tier A) + Cricsheet ODIs since 2002 (Tier B)",
+   "priority": "Medium"
+  },
+  {
+   "title": "Does a Big Vijay Hazare Season Lead to an India ODI Cap? | Stat Check",
+   "format": "statcheck",
+   "why": "Kamboj (17 wickets) is in the ODI squad for the Wankhede game and Saharan/Jaiswal top the run charts. Check how often the top VHT run-scorers and wicket-takers since 2015 went on to play ODIs within a year.",
+   "timing": "5-6 Jan, around the semi-finals",
+   "data": "ESPNcricinfo VHT season leaders + India ODI debut lists (Tier A), cross-checked on Wikipedia",
+   "priority": "Medium"
+  },
+  {
+   "title": "Karnataka Won All 7: Do Unbeaten League Teams Win the Vijay Hazare Trophy? | The Lab",
+   "format": "lab",
+   "why": "A quick model of knockout cricket: league dominance vs one-off knockout luck, using past editions. Karnataka meet Gujarat in the QF on 3 Jan.",
+   "timing": "3 Jan morning; revisit after the 8 Jan final",
+   "data": "ESPNcricinfo VHT points tables and knockout results by season (Tier A); say which seasons are covered",
+   "priority": "Low"
+  },
+  {
+   "title": "IPL at 20: How a Winning Total Changed Across Twenty Seasons | Data Story",
+   "format": "lab",
+   "why": "IPL 2027 is the 20th edition and the BCCI-owners meeting lands at the end of January. A long-form evergreen that earns watch time before the 1 Feb YPP change; distinct from the 2026 'IPL changed T20 batting' video by tracking winning first-innings totals and chase success season by season.",
+   "timing": "Late January, around the owners' meeting",
+   "data": "Sportmonks IPL 2013-2026 + Cricsheet IPL 2008-2012 (in our archive); season totals cross-checked on iplt20.com",
+   "priority": "Medium"
+  },
+  {
+   "title": "What If India Picked Their Border-Gavaskar Openers From the Vijay Hazare Trophy? | What If",
+   "format": "whatif",
+   "why": "Quiet-day slot before the Test squad: Jaiswal's List A form, Gill's ODI season and who else is in form, set against how India's openers fared in home Tests against Australia.",
+   "timing": "Before the BGT squad announcement (date not yet public); aim for 8-10 Jan",
+   "data": "Cricinfo domestic scorecards (Tier A); Cricsheet Tests India v Australia in India since 2004 (male only, in our archive)",
+   "priority": "Low"
+  }
+ ]
+}
